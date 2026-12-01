@@ -1,0 +1,116 @@
+{
+  "round": 2323,
+  "mode": "pace",
+  "completedAt": "2026-12-01 19:13:41 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "notifyReason": "new_admits",
+  "alertMessage": "【早期打新雷达 R2323】新收录 3 项：Sworn @Swornfund（Tape/电路，https://x.com/Swornfund）在 X Layer 上用 TapeOut 芯片封存股票基金规则，官网 https://sworn.nerom.site/ 可打开，未见代币或开铸窗；Sapper @SapperAgents（Elysium，https://x.com/SapperAgents）官网自称在 Elysium（Kinetiq 的 Hyperliquid L2）做合约升级复现审计，页内回链官推，仪表盘未实测；Zhen @usezhen（Tape/电路，https://x.com/usezhen）是 X Layer 上的 TapeOut 电路查重工具，官网 https://usezhen.xyz/ 可打开，3 粉极早期。全部 focus 否。另：@LayerZero_Core 宣布 ATLAS 改至 2026-12-03 07:00 CST（12-02 15:00 PT），约 36h 后，不是 ≤2h。面板：https://reboot7454.github.io/early-scout/",
+  "alert": "【早期打新雷达 R2323】新收录 3 项：Sworn @Swornfund（Tape/电路，https://x.com/Swornfund）在 X Layer 上用 TapeOut 芯片封存股票基金规则，官网 https://sworn.nerom.site/ 可打开，未见代币或开铸窗；Sapper @SapperAgents（Elysium，https://x.com/SapperAgents）官网自称在 Elysium（Kinetiq 的 Hyperliquid L2）做合约升级复现审计，页内回链官推，仪表盘未实测；Zhen @usezhen（Tape/电路，https://x.com/usezhen）是 X Layer 上的 TapeOut 电路查重工具，官网 https://usezhen.xyz/ 可打开，3 粉极早期。全部 focus 否。另：@LayerZero_Core 宣布 ATLAS 改至 2026-12-03 07:00 CST（12-02 15:00 PT），约 36h 后，不是 ≤2h。面板：https://reboot7454.github.io/early-scout/",
+  "dsFallback": true,
+  "dsReason": "DeepSeek HTTP 401 invalid api key (request_id c3dffdd4-6a25-4517-aa91-b7b4c9711d1a); local fallback, no high-cost model",
+  "dsNote": "DeepSeek HTTP 401 invalid api key; dsFallback",
+  "xReads": 19,
+  "xReadsMain": 18,
+  "xReadsSilent": 1,
+  "remainingBefore": 472,
+  "remaining": 449,
+  "remainingAfter": 449,
+  "modeBudget": "pace",
+  "softCap": 18,
+  "minSpend": 18,
+  "silentCap": 2,
+  "ufCursor": 1121,
+  "ufCursorBefore": 1073,
+  "docsSynced": true,
+  "discordPeekDeferred": true,
+  "tenLanes": true,
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true,
+    "打新": true,
+    "台子/Meme": true,
+    "Elysium": true,
+    "挖矿": false,
+    "GO盘": false
+  },
+  "silentAccounts": {
+    "ran": true,
+    "lane": "挖矿",
+    "search_users": false,
+    "seen": 2,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 2,
+    "nextLane": "台子/Meme"
+  },
+  "newAdmits": [
+    "swornfund",
+    "sapperagents",
+    "usezhen"
+  ],
+  "newCount": 3,
+  "newIds": [
+    "swornfund",
+    "sapperagents",
+    "usezhen"
+  ],
+  "admissions": [
+    {
+      "id": "swornfund",
+      "handle": "@Swornfund",
+      "category": "Tape/电路",
+      "name": "Sworn",
+      "x": "https://x.com/Swornfund",
+      "why": "X Layer 上用 TapeOut 芯片封存股票基金规则，官网可打开，未见代币或开铸窗"
+    },
+    {
+      "id": "sapperagents",
+      "handle": "@SapperAgents",
+      "category": "Elysium",
+      "name": "Sapper",
+      "x": "https://x.com/SapperAgents",
+      "why": "官网自称在 Elysium（Kinetiq L2）做合约升级复现审计，页内回链官推"
+    },
+    {
+      "id": "usezhen",
+      "handle": "@usezhen",
+      "category": "Tape/电路",
+      "name": "Zhen",
+      "x": "https://x.com/usezhen",
+      "why": "X Layer 上的 TapeOut 电路查重工具，3 粉极早期，官网可打开"
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "@landingpadfun",
+      "reason": "2025-07 建号，LPAD 已在 pump.fun/DEX 交易，发射台仍写 mainnet not open，不够早期"
+    },
+    {
+      "handle": "@genesisxonsol",
+      "reason": "Solana 遗传发射台已有大量已毕业币与约 $1.25M 曲线，过热"
+    }
+  ],
+  "le2h": [
+    "runin-ai",
+    "blockpay-genesis"
+  ],
+  "clearedPrevNewThisRound": [
+    "ripmefun",
+    "shiny-ball",
+    "pegisium",
+    "gasokinu"
+  ],
+  "atlasUpdate": {
+    "startsAtCST": "2026-12-03 07:00 CST",
+    "source": "https://x.com/LayerZero_Core/status/2127542785196892494"
+  },
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "loginOk": null,
+  "push": null,
+  "pushSha": null
+}
