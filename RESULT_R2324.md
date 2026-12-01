@@ -28,4 +28,4 @@
 - 监控补挂：elysiumidxyz、steadypad → UF + elysiumWatch；agentlabchain → UF + bnAgentWatch + agentPadWatch + freeMintWatch；lastcallgame、clawlings → UF + freeMintWatch；goupward → 仅 UF。未加入 forcePanelIds，未改 focus/focusIds。Canton/Glaze/TokenWorks 软债 lastChecked 已刷新。厚表 nextStart 未因未读而改动。
 - docsSynced=true（bash scripts/sync_docs_panel.sh）。
 
-- 推送：pending
+- 推送：7fe782ab5855bf1903fd0f4e6644ccc68ff1dd4c（remoteVerified=true，origin/main 与 HEAD 均为 7fe782a）
