@@ -1,0 +1,23 @@
+# RESULT R2335
+
+- 时间：2026-12-02 01:51:35 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：零 X（zero-x）。写盘前 git pull，远程已是最新（R2334 tip a0d265b）。本路升为 R2335。距 R2334 约 39 分钟。不是 post-reset-full。
+- notify=false（无新收录；库内三条仍为 ≤2h，但均已在此前轮通知，不重推）：Bunny Open Studio 首个 OCT 官宣窗仍约至 02:50 CST，官网仍是介绍页 + 审核制申请表，不能写成已开盘；Hood Havoc 第一场 FCFS 01:00–03:00 CST 仍在进行、第二场仍为 03:00 CST（R2333/R2334 已预告）；Hora Rates 主网代币已上线（R2334 已通知），其余 8 个 perps 是否已跟上本轮无独立新证。
+- DeepSeek：HTTP 401 invalid api key（request_id 29f454ff-b585-456d-bf8b-c273b4f2e5d0；密钥尾 e5bb），判断/文案为本地兜底（dsFallback=true），未改用高成本模型，未再重试 DeepSeek。
+- X 额度：remainingBefore=0，remainingAfter=0，xReads=0。mode=zero-x，softCap=0，minSpend=0，silentCap=0。开火搜索 UF 分片时 X 工具直接拒绝：日额 1000 已用尽，重置 2026-12-02T00:00:00.000Z（2026-12-02 08:00 CST）。该拒绝不计入成功读取，此后未再调用 X。相对 R2334 收工 remainingAfter=6，约 6 次被共享额度占用。alloc 全 0。六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。距重置约 12 轮。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动）。
+- UF：本轮未读。游标保持 1578 @group__1st。已把过期的 userFollowWatch.nextStart=1554（@https_elysium）校正为 1578 @group__1st，避免重置后误重读 R2334 已刷的 1554–1577。wrap=false。ufCursor=1578。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（zero-x）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、后续轮均未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2335。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2335Added == []。未改历史卡的首次收录轮，也未把已有卡标成 focus 或本轮新。
+- 状态更新（非新卡，仅官网/OpenSea 复核）：
+  - bunnyos：官网仍为介绍页；/characters/launch 仍是三步申请表，写明团队审核后才发币。未见已开盘或新 CA。le2h=true（tentative，约至 02:50 CST）。R2334 已通知，不重推。
+  - hood-havoc：第一场 FCFS 窗口仍在进行，第二场仍为 03:00 CST。OpenSea 合集页 Total Supply 2,100、Owners 515、Floor 0.00008 ETH；不要把二级 floor 写成铸造价。官网仍为预揭示介绍页。已知窗口不重推。
+  - horarate：官网页仍写 $HORA on Elysium Live，CA 仍为 0x7873a47fe4622c80ea992A1b7Aaaec7AA228f0d1。app 可见 Rounds 页，未列出各 perp 是否已全部开放。R2334 已通知上线，不重推。
+  - halfdotfamily / runin-ai / jebi / giwa-fun / quid-protocol / obyx / avenza / tapebox / isobath / capricorn-hood / jpeg-monkes：仅刷新 lastChecked，无新 X 信号，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=511）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。UF 游标未前移。
+- 推送：pushSha=PENDING，remoteVerified=PENDING。
