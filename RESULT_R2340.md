@@ -1,0 +1,26 @@
+# RESULT R2340
+
+- 时间：2026-12-02 04:41:06 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：零 X（zero-x）。写盘前 git pull，远程已是最新（R2339 tip 20cde8e / 307936e）。本路升为 R2340。距 R2339 约 37 分钟。不是 post-reset-full。
+- notify=true：无真新收录，但 Hood Havoc 第二场免费 FCFS 本轮首次出现铸满证据（OpenSea 供给 3,002→5,555/5,555，Robinhood RPC totalSupply=5555）。R2333/R2334 已预告窗口，但此前不能写成第二场已在铸；铸满是本轮新证据，需通知一次。basedgirl 交易对仍在开盘后 2 小时内，已在 R2338 通知，不重推。
+- DeepSeek：沿用 R2336–R2339 的 HTTP 401 invalid api key（密钥尾 e5bb），本轮未再重试；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=0，remainingAfter=0，xReads=0。mode=zero-x，softCap=0，minSpend=0，silentCap=0。开跑时 x_budget.py 依据 R2339 收工 remainingAfter=0 与重置 2026-12-02 08:00 CST 给出 zero-x；本轮未调用 X（无探测搜索）。相对 R2339 额度未回升。alloc 全 0。六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。距重置约 3.3 小时、约 6 轮。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动）。
+- UF：本轮未读。游标保持 1578 @group__1st。wrap=false。ufCursor=1578。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（zero-x）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、后续轮均未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2340。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2340Added == []。上一轮本轮新标记已为空，无需再清。未改历史卡的首次收录轮。
+- 状态更新（非新卡，仅官网/OpenSea/官方接口/Robinhood RPC 复核）：
+  - hood-havoc：第一场 FCFS 已于 03:00 CST 结束。第二场仍为 03:00 CST 开始、时长未写明。R2339 约 03:59 CST OpenSea 供给仍为 3,002、Owners 704、Floor 0.0001399 ETH、sales=3522。本轮约 04:37 CST OpenSea：Total Supply / unique_item_count 均为 5,555（+2,553）、Owners 1,940、Floor 0.0000999 ETH、sales=6082；成交量约 0.07237→0.07047 ETH（未随销售笔数上升，与免费铸造相符）。Robinhood 官方 RPC https://robinhood.rpc.pinax.network 对合约 0x728f5fc6ea98df4f0fa9fac402528a08b1b151ef 返回 totalSupply()=5555（0x15b3），chainId=4663（0x1237），getCode 非空（代理字节码）。链上已铸数量与官宣总量 5,555 一致，剩余供给为 0；未见提高上限的证据。官网仍为预揭示介绍页。本号不自动 mint。本轮零 X，未拉新官帖。公开场即使先前写在第二场之后，按当前供给已无剩余可铸。le2h=true（铸满发生在本轮复核窗内）。已记入 le2hAlreadyNotified.hood-havoc-fcfs2-soldout，此后不要按同一场再推。
+  - basedgirl：官方市场接口仍将其列为唯一 native 社区 OCT（$BGRL，CA 不变）。Dexscreener 交易对仍为 03:12:43 CST 创建，复核时仍 ≤2h（至约 05:12 CST），已通知不重推。复核时刻价约 $0.000050，流动性约 $4.2万，成交约 $11.9万。角色站 https://basedgirl.fans/ 仍 HTTPS 200，Telegram 仍为 https://t.me/BasedGirlFans。本轮零 X，未拉 @basedgirlfans 近帖。focus=false。
+  - bunnyos：官网仍为介绍页；/characters/launch 前端 JS 仍是审核制申请表。官方 /api/market/characters 仍只有 $OS（CA 仍为 0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B，接口价约 $0.000145、24h 约 -$19.2%、量约 $20.0K）与已在库 $BGRL。TOSHI/BRETT 等仍为 external，不建新卡。本卡 le2h=false，不重推旧的 02:50 窗。
+  - horarate：官网页仍写 Contract · $HORA on Elysium Live，CA 仍为 0x7873a47fe4622c80ea992A1b7Aaaec7AA228f0d1。页上「The other 8 perps open」仍在 T+1h 时间线，不能当成已证实其余 8 个已开放。app 仍可见 Rounds 表头并显示 Reading the rounds…。R2334 已通知上线，不重推。le2h=false。
+  - capricorn-hood：collection 详情接口本轮恢复 200（R2339 为 401），Total Supply 仍为 593，与 R2338 上次成功读取一致。stats 仍为 Owners 41、Floor 0.15 USDG、sales 592。开铸已超过 2 小时，不重推。
+  - pearly：官网 https://pearly.fun 仍写 opening soon，未见 CA，不是免费铸造 LIVE，不是 ≤2h，不重推。
+  - halfdotfamily / runin-ai / jebi / giwa-fun / quid-protocol / obyx / avenza / tapebox / isobath / jpeg-monkes / zero-chain / atlas-lz / secretwiz-rgb / mopao：仅刷新 lastChecked，无新 X 信号，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=510）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程，并为 hood-havoc 写入链上供给核验。厚表 nextStart 未改。UF 游标未前移。
+- 推送：pushSha=8363edddabdcb16e17e4bcfd415241201295486b，remoteVerified=true（origin/main 已与数据提交一致；本 RESULT 提交另记）。
