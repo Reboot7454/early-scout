@@ -1,0 +1,71 @@
+{
+  "round": 2329,
+  "completedAt": "2026-12-01 22:24:45 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "docsSynced": true,
+  "discordPeekDeferred": true,
+  "dsFallback": true,
+  "dsOk": false,
+  "dsModel": "deepseek-flash",
+  "dsReason": "DeepSeek HTTP 401 invalid api key（request_id 9feb6ec7-4aa1-4f2b-9db8-186a0926ca32）；本轮判断/文案/打分为本地兜底，未改用高成本模型。",
+  "newThisRound": [
+    "tapebox"
+  ],
+  "le2h": [
+    "runin-ai"
+  ],
+  "xReads": 13,
+  "remainingBefore": 195,
+  "remaining": 180,
+  "mode": "tight",
+  "softCap": 10,
+  "minSpend": 10,
+  "silentCap": 1,
+  "ufCursor": 1410,
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true,
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 42,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 42,
+    "lane": "GIWA",
+    "search_users": false,
+    "deferredHandles": [
+      "SanSanYzz",
+      "Adziyro",
+      "WadexWorks",
+      "MOB_Exchange_",
+      "Icp_chinese",
+      "agentfly_id",
+      "kingjackson_eth",
+      "kongtou222"
+    ],
+    "note": "lane=GIWA（按 R2328 silentNext / 2328%11=7，不用 plan --round 2329 以免跳栏）。tight silentCap=1，本连接器无 search_users，只打了 SILENT_MEN_GIWA 1 次，未做上一轮 deferred handle 批量解析。sentToReview=0，admitted=0。deferredHandles 留给下轮：SanSanYzz, Adziyro, WadexWorks, MOB_Exchange_, Icp_chinese, agentfly_id, kingjackson_eth, kongtou222。skipReasons: too_many_posts=21, already_in_library=12, profile_unresolved=9。"
+  },
+  "silentNext": "DogeEVM",
+  "mentionsNext": [
+    "GIWA",
+    "BTC+Starknet",
+    "LayerZero",
+    "Elysium"
+  ],
+  "candidateCount": 5242,
+  "alertMessage": "【早期打新雷达 R2329】新收录 1 项：Tapebox @tapebox（台子/Meme / TapeOut，https://x.com/tapebox）官网 https://tapebox-phi.vercel.app/ 是 X Layer（chain 196）上的 TapeOut 合约免费沙盒，今日 21:09 CST 建号，仅 6 粉 / 1 帖，官帖与站点标题互证，仓库 https://github.com/preciousadepoju/tapebox；静态页未见回链官推，npm 包名 @zevbuilds/tapebox 与仓库主人不一致，不是铸造窗口也不是 ≤2h。库内已提醒过的每日 20:00 CST $RMINE 窗口不重推。面板：https://reboot7454.github.io/early-scout/",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "pushSha": "f04cef7645ed4b8633906ce9bc071a435531696b",
+  "remoteVerified": true
+}
