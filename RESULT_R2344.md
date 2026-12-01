@@ -26,4 +26,4 @@
 - 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=510）。
 - Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
 - 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程，并复核 Hood Havoc / Hood Terminals 链上供给，以及 Capricorn 的 OpenSea 供给。厚表 nextStart 未改。UF 游标未前移。
-- 推送：pushSha 待提交后回填，remoteVerified 待推送后核验。
+- 推送：pushSha=8a8a36d99ffccd292eb49b2910c2323557c68a39，remoteVerified=true（origin/main 已与数据提交一致；本 RESULT 提交另记）。
