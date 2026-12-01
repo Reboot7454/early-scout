@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "早期打新雷达",
-    "updated": "2026-12-02 00:38 CST",
+    "updated": "2026-12-02 00:59 CST",
     "timezone": "Asia/Shanghai",
     "disclaimer": "高风险·非投资建议",
     "source": "x-radar",
@@ -10610,14 +10610,11 @@
       "bnagent": true
     },
     "lastManualAdmit": {
-      "id": "mist",
-      "at": "2026-12-01 21:36 CST",
+      "id": "bunnyos",
+      "at": "2026-12-02 00:59 CST",
       "by": "user",
-      "handle": "@UseMistProtocol",
-      "alsoUpdated": [
-        "pearly"
-      ],
-      "note": "用户点名补收 Mist，并复核已在库的 Pearly。未改 meta.round / newThisRound / notify / ufCursor。"
+      "handle": "@officialbunnyos",
+      "note": "用户点名补收 Bunny Open Studio（@officialbunnyos）。此前 R2191/R2228/R2232 已扫到但按极早期规则跳过未建卡，也未进 UF。未改 meta.round / newThisRound / notify / ufCursor。未写入 elysiumWatch。"
     },
     "agentTradingWatch": {
       "listendotmoney": {
@@ -11216,7 +11213,7 @@
       "aura-nodes",
       "ink-pixel-ghosts"
     ],
-    "updatedAt": "2026-12-02 00:38:03 CST",
+    "updatedAt": "2026-12-02 00:59:54 CST",
     "lastRun": "2026-11-26 16:45:15 CST",
     "round351Added": [
       "aao-pad",
@@ -16498,7 +16495,8 @@
         "@useisobath",
         "@QuidProtocol",
         "@Obyx_Vault",
-        "@Avenzafinance"
+        "@Avenzafinance",
+        "@officialbunnyos"
       ],
       "candidateIds": [
         "elysatrade",
@@ -19183,7 +19181,8 @@
         "isobath",
         "quid-protocol",
         "obyx",
-        "avenza"
+        "avenza",
+        "bunnyos"
       ],
       "pending": [],
       "note": "R2328 soft-brush 1314→1362; kept 48, walk 48, skip_already=[], NF_skip=0, wrap=false; firstKept @MineOnFloat, lastKept @HypeWaveDeFi。下轮起点 1362 @Enter_Ghosts。",
@@ -27787,6 +27786,13 @@
         "nextStartHandle": "MineOnFloat",
         "wrap": false,
         "note": "priority 5 folded into MUST; shard 1266-1313 kept 48, no known NF in this slice; no re-read of known NF."
+      },
+      "r2333User": {
+        "action": "user-named watch+admit",
+        "handle": "@officialbunnyos",
+        "candidateId": "bunnyos",
+        "at": "2026-12-02 00:59 CST",
+        "note": "用户点名补收；此前 R2191/R2228/R2232 已扫到，因建号偏早、粉量较高、Base 登陆日期含糊、不是极早期而跳过未建卡，且未进 UF。"
       }
     },
     "round775Added": [
@@ -398234,6 +398240,103 @@
         "lastChecked": "2026-12-02 00:38:03 CST",
         "note": "早期观察，不是铸造窗，不是 ≤2h；勿标 Elysium。"
       }
+    },
+    {
+      "id": "bunnyos",
+      "name": "Bunny Open Studio",
+      "handle": "@officialbunnyos",
+      "twitter": "@officialbunnyos",
+      "hasTwitter": true,
+      "accountCreatedCST": "2025-09-26 11:19:11 CST",
+      "xUserId": "1971414100694663171",
+      "chain": "Base",
+      "category": "台子/Meme",
+      "zone": "台子/Meme",
+      "zoneOf": null,
+      "zoneHint": "Base 上的角色 IP / AI 工作室发射台（Open Character Token）；不是 Elysium，也不是 Tape。",
+      "ecosystem": "Base",
+      "status": "watching",
+      "focus": false,
+      "lzVerified": false,
+      "followers": 3884,
+      "xFollowers": 3884,
+      "xTweets": 1212,
+      "verified": true,
+      "source": "用户点名补收 2026-12-02",
+      "freeLIVE": false,
+      "freeMintLIVE": false,
+      "freeRegistration": false,
+      "selfClaimedFreeMint": false,
+      "summary": "Bunny Open Studio（@officialbunnyos / https://bunnyos.ai/）自称在 Base 上做角色 IP 的 AI 工作室和发射台（Open Character Token Standard / OCT）。X 资料 2025-09-26T03:19:11.000Z 建号（2025-09-26 11:19:11 CST），xUserId 1971414100694663171，蓝标，本轮 3884 粉 / 988 关注 / 1212 帖。资料栏是 https://linktr.ee/officialbunnyos；Linktree 指向 Launch Platform https://bunnyos.ai/、litepaper、Discord，以及标注为 $OS 的 Dexscreener 交易对。官网 HTTPS 200，标题「Bunny Open Studio」，meta twitter:site 与 schema.org sameAs 回链 https://x.com/officialbunnyos，官网↔官推经 Linktree 互证。置顶帖 2026-11-11 07:29 CST（https://x.com/officialbunnyos/status/2120297880733077630）介绍平台和 OCT，称仍在早期测试。官网静态页和主 JS 包没有直接写出 0x CA，但 JS 链到 CoinGecko https://www.coingecko.com/en/coins/bunnyos，该条目 homepage/twitter 与本卡一致，列出 Base 代币 0xd34cf0759cb65a0fe508bb1dae0a16cb5109bb7b（bunnyOS / $OS）；Linktree 的 $OS 指向 Uniswap V2 交易对 0x525a1f4db6384434a9c9d413c6d86ebbf432a47b，Dexscreener 显示该对约 2026-05-29 01:47 CST 创建。未审计合约，也未交互。不是 Elysium，也不是 Tape。不是免费铸造，也不是 ≤2h。本号不自动交互。DeepSeek HTTP 401，本卡评分与文案为 dsFallback。此前 R2191、R2228、R2232 已扫到该号，因建号偏早、粉量较高、登陆日期含糊、不是极早期而跳过，未建卡，也未进 userFollowWatch。",
+      "blurb": "Base 上的角色 IP / AI 发射台，2025-09 建号；官网与官推互证，代币 $OS 已在 Base 交易，置顶仍写早期测试。",
+      "highlights": [
+        "官网 HTTPS 200 且回链 @officialbunnyos，资料栏 Linktree 指向 bunnyos.ai，官网↔官推互证",
+        "用户点名补收；此前 R2191 / R2228 / R2232 已扫到，但按极早期规则未建卡"
+      ],
+      "drawbacks": [
+        "2025-09-26 建号，本轮 3884 粉 / 1212 帖，不是极早期",
+        "官网页未直接写出 CA；Linktree / CoinGecko 给出的 $OS 约 2026-05-29 已开盘，未审计；置顶仍写早期测试"
+      ],
+      "scores": {
+        "early": 28,
+        "actionable": 48,
+        "novelty": 62,
+        "risk": 72,
+        "overall": 42
+      },
+      "earlyScore": 28,
+      "overall": 42,
+      "score": 42,
+      "riskScore": 72,
+      "tags": [
+        "用户点名",
+        "台子/Meme",
+        "Base",
+        "AI",
+        "发射台",
+        "有官推",
+        "有官网",
+        "合约未在官网页写出"
+      ],
+      "links": {
+        "x": "https://x.com/officialbunnyos",
+        "twitter": "https://x.com/officialbunnyos",
+        "website": "https://bunnyos.ai/",
+        "site": "https://bunnyos.ai/",
+        "web": "https://bunnyos.ai/",
+        "linktree": "https://linktr.ee/officialbunnyos",
+        "docs": "https://bunnyos.ai/litepaper.pdf",
+        "litepaper": "https://bunnyos.ai/litepaper.pdf",
+        "discord": "https://discord.gg/bunnyos",
+        "tweet": "https://x.com/officialbunnyos/status/2120297880733077630",
+        "dexscreener": "https://dexscreener.com/base/0x525a1f4db6384434a9c9d413c6d86ebbf432a47b",
+        "coingecko": "https://www.coingecko.com/en/coins/bunnyos",
+        "token": "0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B",
+        "basescan": "https://basescan.org/token/0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B"
+      },
+      "caUnverified": true,
+      "round": 2333,
+      "newThisRound": false,
+      "firstSeen": "2026-11-25 18:32 CST",
+      "addedAt": "2026-12-02 00:59 CST",
+      "lastChecked": "2026-12-02 00:59:54 CST",
+      "updatedAt": "2026-12-02 00:59:54 CST",
+      "dsFallback": true,
+      "dsReason": "DeepSeek HTTP 401 invalid api key；本卡判断/文案/打分为本地兜底，未改用高成本模型。",
+      "le2h": false,
+      "siteXMutualNote": "资料栏指向 https://linktr.ee/officialbunnyos，Linktree 含 Launch Platform https://bunnyos.ai/；官网 HTTPS 200，meta twitter:site=@officialbunnyos，schema.org sameAs 含 https://x.com/officialbunnyos，官网↔官推互证。",
+      "whatsNew": "【用户点名】2026-12-02 补收。此前 R2191（2026-11-25 18:32 CST 左右）把该号当成 2025-09 老号、登陆 Base 日期含糊而跳过；R2228（2026-11-26 14:03 CST 左右）记下建号 2025-09-26、约 14 个月、三千粉级、Base 发射预告，判定不是极早期；R2232（2026-11-26 16:12 CST 左右）再与其他旧号噪音一起跳过。当时未建卡，也未写入 userFollowWatch，所以后来的 UF 分片不会系统回扫，且当时 notify 不为 true，没有通知用户。这次按用户点名补收。官网 https://bunnyos.ai/ 经 Linktree 与 @officialbunnyos 互证；置顶帖 2026-11-11 07:29 CST 称早期测试。官网页未直接写出 CA；Linktree 的 $OS 与官网 JS 所链 CoinGecko 条目给出 Base 代币 0xd34cf0759cb65a0fe508bb1dae0a16cb5109bb7b（Uniswap V2 交易对 0x525a1f4db6384434a9c9d413c6d86ebbf432a47b，约 2026-05-29 01:47 CST 创建）。不是免费铸造，也不是 ≤2h。DeepSeek HTTP 401，判断与文案为 dsFallback。",
+      "schedule": {
+        "status": "watching",
+        "timezone": "Asia/Shanghai",
+        "le2h": false,
+        "officialHandle": "@officialbunnyos",
+        "website": "https://bunnyos.ai/",
+        "siteXMutual": "yes",
+        "freeLIVE": false,
+        "lastChecked": "2026-12-02 00:59:54 CST",
+        "note": "平台置顶仍写早期测试；$OS 已在 Base 交易，但官网页未直接写出 CA，合约未审计。不是免费铸造，不是 ≤2h。本号不自动交互。"
+      }
     }
   ],
   "newThisRound": [],
@@ -398241,8 +398344,8 @@
   "roundNAdded": [
     "tapebox"
   ],
-  "updatedAt": "2026-12-02 00:38:03 CST",
-  "updated": "2026-12-02 00:38 CST",
+  "updatedAt": "2026-12-02 00:59:54 CST",
+  "updated": "2026-12-02 00:59 CST",
   "round365Added": [
     "nockd",
     "inkora"
