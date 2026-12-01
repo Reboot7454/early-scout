@@ -26,4 +26,4 @@
 - 监控补挂：swornfund、usezhen → UF + tapeWatch + tapeOutWatch；sapperagents → UF + elysiumWatch。未加入 forcePanelIds，未改 focus/focusIds。Canton/Glaze/TokenWorks 软债 lastChecked 已刷新。厚表 nextStart 未因未读而改动。
 - docsSynced=true（bash scripts/sync_docs_panel.sh）。
 
-- 推送：见 commit（本文件与 data.json / docs/data.json / ROUND2323_RESULT.json 一并推送）
+- 推送：107bad9e41dfa519e3916193f315868fa496c93e（remoteVerified=true，origin/main 与 HEAD 均为 107bad9）
