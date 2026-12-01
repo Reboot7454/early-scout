@@ -25,3 +25,4 @@
 - 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=511）。
 - Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
 - 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。
+- 推送：pushSha=862be1869b806451739463aa0b520fed80510313，remoteVerified=true（origin/main 已与 HEAD 一致）。
