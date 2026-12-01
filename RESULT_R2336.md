@@ -1,0 +1,24 @@
+# RESULT R2336
+
+- 时间：2026-12-02 02:25:09 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：零 X（zero-x）。写盘前 git pull，远程已是最新（R2335 tip c53570f）。本路升为 R2336。距 R2335 约 33 分钟。不是 post-reset-full。
+- notify=false（无新收录；库内两条仍为 ≤2h，但均已在此前轮通知，不重推）：Bunny Open Studio 首个社区 OCT 官宣窗仍约至 02:50 CST，官网仍是介绍页 + 审核制申请表，发射台目前只列出已在库的平台代币 Bunny Agent $OS，不能写成该窗已开盘；Hood Havoc 第一场 FCFS 01:00–03:00 CST 仍在进行、第二场仍为 03:00 CST（R2333/R2334 已预告）。Hora Rates 主网代币仍在线（R2334 已通知），「其余 8 个 perps 一小时内跟上」约至 01:42 CST 的窗口已过，本轮将 le2h 改为 false，仍未独立证实全部 perp 已开放，不重推。
+- DeepSeek：HTTP 401 invalid api key（request_id bff9b5e8-7b22-4644-830c-6bd43b07dcee；密钥尾 e5bb），判断/文案为本地兜底（dsFallback=true），未改用高成本模型，未再重试 DeepSeek。
+- X 额度：remainingBefore=0，remainingAfter=0，xReads=0。mode=zero-x，softCap=0，minSpend=0，silentCap=0。开跑探测搜索时 X 工具直接拒绝：日额 1000 已用尽，重置 2026-12-02T00:00:00.000Z（2026-12-02 08:00 CST）。该拒绝不计入成功读取，此后未再调用 X。相对 R2335 收工 remainingAfter=0，额度未回升。alloc 全 0。六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。距重置约 11 轮。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动）。
+- UF：本轮未读。游标保持 1578 @group__1st。wrap=false。ufCursor=1578。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（zero-x）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、后续轮均未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2336。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2336Added == []。未改历史卡的首次收录轮，也未把已有卡标成 focus 或本轮新。
+- 状态更新（非新卡，仅官网/OpenSea 复核）：
+  - bunnyos：官网仍为介绍页；/characters/launch 仍是申请表，写明团队审核后才发币。本轮补看 /characters 发射台，仅列出已在库的 Bunny Agent $OS（CA 仍为 0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B，页上约 $0.0002178、24h 量约 $4.5K），未见第二个角色代币或新 CA。le2h=true（tentative，约至 02:50 CST）。R2334 已通知，不重推。
+  - hood-havoc：第一场 FCFS 窗口仍在进行，第二场仍为 03:00 CST。OpenSea 合集页 Total Supply 2,100、Owners 506、Floor 0.000159 ETH（相对 R2335 的 Owners 515 / Floor 0.00008 ETH，属二级页变动）；不要把二级 floor 写成铸造价。官网仍为预揭示介绍页。已知窗口不重推。
+  - horarate：官网页仍写 $HORA on Elysium Live，CA 仍为 0x7873a47fe4622c80ea992A1b7Aaaec7AA228f0d1。页上写 Rounds are open，以及 Hyperliquid 上 179 个 perp（HL 市场数，不是 Hora 已开放轮次清单）。app 可见 Rounds 表头，仍未列出各 perp 是否已全部开放。其余 8 个 perp 的一小时预告窗已过，le2h=false。R2334 已通知上线，不重推。
+  - capricorn-hood：OpenSea Total Supply 593、Owners 41、Floor 0.000089 ETH（R2334 官帖 592/3333）。开铸已超过 2 小时，不重推。
+  - halfdotfamily / runin-ai / jebi / giwa-fun / quid-protocol / obyx / avenza / tapebox / isobath / jpeg-monkes / zero-chain / atlas-lz / secretwiz-rgb / mopao：仅刷新 lastChecked，无新 X 信号，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=511）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。UF 游标未前移。
+- 推送：pushSha=pending，remoteVerified=false（推送后回写）。
