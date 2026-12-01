@@ -1,0 +1,30 @@
+# RESULT R2333
+
+- 时间：2026-12-02 00:38:03 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：X 雷达（near-exhausted）。写盘前 git pull，远程已是最新（R2332 tip 103b428）。本路升为 R2333。距 R2332 约 33 分钟，按 near-exhausted 轮，不是 post-reset-full。
+- notify=true（无新收录；库内 Hood Havoc 官宣 FCFS 即将开铸，属首次 FCFS 开窗官宣 / 可操作窗）。Half Family Crits 未见新官宣，日程截止已过且 R2330 已提醒，本轮不重推。库内已提醒过的每日 20:00 CST $RMINE 窗口此时尚未进入 ≤2h，不重推。
+- DeepSeek：HTTP 401 invalid api key（request_id 9b5e0f18-486e-4c2e-a1ed-14742120867d；密钥尾 e5bb），判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型，未再重试 DeepSeek。
+- X 额度：remainingBefore=44，remainingAfter=39，xReads=3（UF 分片 2 + MUST 1）。mode=near-exhausted，softCap=8，minSpend=6，silentCap=0。开火首读脚注 43/1000，故 remainingBefore=44（相对 R2332 收工 66，约 22 次被共享额度占用）。UF_S2 与 MUST1 并行收工脚注 40/1000 与 39/1000。本轮实际调用 3 次；44-39=5，其中 2 次为轮中共享额度占用。eveningReserve=80。重置 2026-12-02 08:00 CST。remainingBefore<50，只跑 UF+≤2h；六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。xReads=3 低于 minSpend=6，是因为禁止为凑次数去跑关键词或 mentions；距重置约 14 轮，39 次额度按约 3 次/轮 pacing。无翻页、无额外核验读、无探索性资料读取。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动；elysiumWatch nextStart=283 未改）。薄栏 Watch 名单已不再短，本轮未做全表 from:，官号锚点放进 MUST。本片无 NF skip。
+- UF：分片按 near-exhausted ufAccountShard=24，自 1530 @oryndotfamily 起 walk kept=24（1530–1553 @hoodrockers）。40 柄规划在首读前按 remaining=66 的 tight 预算起草，开火后脚注确认 remainingBefore=44，故收束为 24 柄：UF_S1 20 柄（1530–1549）24h 命中 25 且有 next_token 未再翻页（hoodicorns / trybaum / RogueSociety_ / Elypx402）；UF_S2 4 柄（1550–1553 @aqueductfun @UMLADEV @ernapp @hoodrockers）命中 0。wrap=false。下轮起点 1554 @https_elysium。ufCursor=1554。MUST1 打包 ≤2h / 官号 / 近新卡（含 halfdotfamily、HoodHavocNFTS、jebi_giwa、Giwa_fun，以及 R2331 新卡 useisobath / QuidProtocol / Obyx_Vault / Avenzafinance），30 柄一次读完，命中 25 且有 next_token 未再翻页。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（near-exhausted）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、本轮未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2333。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2333Added == []。R2332 本就无新卡可清。
+- 拒收：未把 @envio_indexer（Enter_Elysium 欢迎其作为 Elysium 实时数据索引）收成新卡，属已知基础设施，不是极早期打新。未把社区转发里的 12 月 4 日 mint 写成 Rogue Society 官方日程。未把 Hoodicorns 征名额或 20:30 UTC 提及当成已开铸或 ≤2h。
+- 状态更新（非新卡）：
+  - hood-havoc：官宣 FCFS 即将开铸。2026-12-02 00:32:16 CST 官帖写明 “FCFS IN 30 MIN”：GTD is done；FCFS opens at 5 PM UTC and runs for 2 hours（即 2026-12-02 01:00–03:00 CST）；随后还有一场面向活跃 Robinhood Chain 用户的第二场 FCFS；Public follows right after。t.co 展开为 https://opensea.io/collection/hood-havoc 。本轮 OpenSea 页标题为 Hood Havoc < 0.0001 ETH，源码仍见 Minting now；不要把二级 floor 写成铸造价。此前公开时刻记录 2026-12-03 00:00 CST 已被本轮官帖“Public follows right after”取代，不再当作仍确认的时刻。R2332 只通知了 GTD IS LIVE；本轮首次见到 FCFS 开窗官宣并通知。
+  - halfdotfamily：MUST 仍是 23:44:51 CST 那条文章链接，未见关铸官宣。R2330 已提醒，本轮不重推。仍未核到 CA。le2h=false。
+  - runin-ai：每日 20:00 CST $RMINE 窗此时尚未进入 ≤2h，此前已提醒，不重推。
+  - jebi / giwa-fun：MUST 本窗 0 帖，不重推。
+  - isobath：MUST 见漏洞赏金首个有效报告与 HYPE market v3 已上线，已在库内，不重推。
+  - quid-protocol / obyx / avenza：仅刷新 lastChecked / whatsNew，不重推。
+  - hood-terminals：UF 见征 200 个 $MONTRA 持仓 FCFS 名额、24h 内抽 2 个 GTD，以及 20:30 UTC（04:30 CST）提及；不是 ≤2h，不重推。
+  - rogue-society：钱包更新；社区提及 12 月 4 日 mint，未当作官方日程，不重推。
+  - elypx402 / tapebox：产品说明刷新，不重推。
+  - horarate：自称已为 Elysium 主网就绪，下一步合约上线并开首轮；尚未写明开盘时刻，不是 ≤2h，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=510）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。
+- 推送：pushSha=PENDING，remoteVerified=PENDING。
