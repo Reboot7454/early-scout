@@ -1,0 +1,26 @@
+# RESULT R2332
+
+- 时间：2026-12-02 00:04:52 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：X 雷达（tight）。写盘前 git pull，远程已是最新（R2331 tip 19ce80b）。本路升为 R2332。距 R2331 约 34 分钟，按 tight 轮，不是 post-reset-full。
+- notify=true（无新收录；库内 Hood Havoc 官宣 GTD 已开铸，属首次开铸官宣 / 可操作窗）。Half Family Crits 官网仍写 PUBLIC MINT LIVE，但日程约 2026-12-02 00:00 CST 截止已过，R2330 已就本窗提醒，本轮不重推。库内已提醒过的每日 20:00 CST $RMINE 窗口已过，不重推。
+- DeepSeek：HTTP 401 invalid api key（request_id 74745e44-ba7a-403f-9fe0-ab5febbd3d90；密钥尾 e5bb），判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型，未再重试 DeepSeek。
+- X 额度：remainingBefore=78，remainingAfter=66，xReads=12（UF 分片 2 + MUST 1 + 瘦栏 24h KW 6 + mentions 2 + 静号 1）。mode=tight，softCap=10，minSpend=10，silentCap=1。开火首读脚注 77/1000，故 remainingBefore=78（相对 R2331 收工 106，约 28 次被共享额度占用）。收工最后一读脚注 66/1000。本轮实际调用 12 次，78-66=12，与调用次数一致。eveningReserve=0。重置 2026-12-02 08:00 CST。十栏覆盖：六个瘦栏各 1 次独立 24h KW 全部跑到。tight（remainingBefore<200）alloc.kwCore=0，核心栏独立 KW 全部延期。主路径 11 次，略高于 softCap=10，因 40 柄 UF 查询偏长必须拆成 UF_S1/S2；软顶是 pacing 不是砍栏借口。另 silent 1 次不占 softCap。无翻页、无额外核验读、无探索性资料读取。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动；elysiumWatch nextStart=283 未改）。薄栏 Watch 名单已不再短，本轮未做全表 from:，官号锚点放进 MUST。本片无 NF skip。
+- UF：分片自 1490 @DotHoodDomain 起 walk kept=40（1490–1529 @FarmFilch），本片无已知 NF 跳过。40 柄 from: 查询偏长，拆成 UF_S1/S2 各 20。UF_S1 24h 命中 0；UF_S2 命中 8（FarmFilch / SentElysium）。wrap=false。下轮起点 1530 @oryndotfamily。ufCursor=1530。MUST1 打包 ≤2h / 官号 / 近新卡（含 halfdotfamily、HoodHavocNFTS、jebi_giwa、Giwa_fun，以及 R2331 新卡 useisobath / QuidProtocol / Obyx_Vault / Avenzafinance），30 柄一次读完。
+- 十栏关键词：瘦栏 24h 六组均已跑（命中 LayerZero 12、Tape 25、GIWA 25、DogeEVM 25、BTC 25、Starknet 25；有 next_token 未再翻页；Starknet 栏大量 Bramble 鸟类噪声）。核心 24h 全部延期（打新 / 挖矿 / 台子/Meme / GO盘 / Elysium）。未补 30m 再加读。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium 均为 false。
+- mentions 本轮：Tape / DogeEVM（命中 10/9）。下一轮：GIWA / BTC。
+- 静号：按 R2331 silentNext=Starknet 跑本轮（不用 plan --round 2332，以免跳到 打新）。tight silentCap=1，本连接器无 search_users，只跑 SILENT_MEN_STARK 24h n=2 未再翻页，未做上一轮 deferred handle 批量解析。filter seen=16，sentToReview=0，admitted=0，skipped=16（too_many_posts 6，profile_unresolved 10）。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。silentNext=打新。silentAccounts.ran=true / seen=16 / sentToReview=0 / admitted=0 / skipped=16。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2332Added == []。已清 R2331 四张新卡的 newThisRound 标记（isobath、quid-protocol、obyx、avenza）。
+- 拒收：KW/mentions 中的评论号与社区号（如 @TapeAfeng、@karimv9z7、@flc_434、@pupbyss）不收录。@privatedogesol 为 Solana pump 代币蹭 DogeOS 新闻，不是官方路径，不收录。@TW_Terminal 自称计划做 DogeOS 交易终端，号龄已久且非本轮新项目，未做探索性补读，不收录。第三方观察名单里的 @ParnianCoin 等未做探索性资料读取，不收录。@primeradical 仅为 Isobath 回复对象，不是项目号。
+- 状态更新（非新卡）：
+  - hood-havoc：官宣 GTD 已开铸。2026-12-02 00:00:05 CST 官帖写明 “GTD IS LIVE”，OpenSea 免费铸造，Robinhood Chain，符合资格钱包最多 2 个，作品暂不揭晓。铸造页 https://opensea.io/collection/hood-havoc 本轮显示 Minting now。此前日程记录 GTD 为 12-01 00:00、FCFS 为 12-02 00:00，本轮按官帖用词记录为 GTD 已开，不改写成 FCFS 已开。R2331 未见开铸官宣；本轮首次见到官宣并通知。
+  - halfdotfamily：MUST 23:44:51 CST 仅发 X 文章链接，未见关铸官宣。日程截止约 2026-12-02 00:00 CST 已过，但官网 https://half.family/crits 仍写 PUBLIC MINT LIVE。R2330 已提醒，本轮不重推。仍未核到 CA。le2h=false。
+  - runin-ai：每日 20:00 CST $RMINE 窗已过，此前已提醒，不重推。
+  - jebi / giwa-fun：MUST 本窗 0 帖，不重推。
+  - isobath / quid-protocol / obyx / avenza：仅刷新 lastChecked / whatsNew，已清 newThisRound，不重推。
+  - farm-filch / sent：UF 见既有项目更新，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=508）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。
+- 推送：pushSha=PENDING，remoteVerified=PENDING。
