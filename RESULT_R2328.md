@@ -32,4 +32,4 @@
 - 观察名单：新卡均挂入 UF。elyflow / horarate / ported / ravq 另入 elysiumWatch（nextStart=283 未改）。vydron / murmur / urbanova / czcatz 不进 elysiumWatch。urbanova 另入 bnAgentWatch，czcatz 在存在 flapPadWatch 时挂入，厚表 nextStart 均未改。
 - docsSynced=true（bash scripts/sync_docs_panel.sh：根目录 data.json 与 docs/data.json 一并提交；docs 为面板瘦身副本）。
 - discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28；父进程应立刻补 Discord Peek）。
-- 推送：pushSha=1b1bbec7e8b9c1e5a3655f46661705eeed7dd8d0，remoteVerified=pending。
+- 推送：pushSha=600dbb6c02c45cc9831bfdf1ee91c6df3318e53e，remoteVerified=true。
