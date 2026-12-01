@@ -26,4 +26,4 @@
 - 观察名单：新卡均挂入 UF。emorning 另入 elysiumWatch（nextStart=283 未改）。ostrix / quicall / asphodelnft / qliphoth 不进 elysiumWatch。厚表 agentPad/bnAgent/freeMint nextStart 未改。
 - docsSynced=true（bash scripts/sync_docs_panel.sh：根目录 data.json 与 docs/data.json 一并提交）。
 - discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28；父进程应立刻补 Discord Peek）。
-- 推送：pushSha 待提交后回写。
+- 推送：pushSha=077a5d11f6998ba87e779d3be7eed05fbdb653e0（077a5d1），remoteVerified=true。已核对 origin/main 与本地 HEAD 一致。
