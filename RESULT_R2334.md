@@ -1,0 +1,27 @@
+# RESULT R2334
+
+- 时间：2026-12-02 01:12:08 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：X 雷达（near-exhausted）。写盘前 git pull，远程已是最新（R2333 后 tip 6ebb18b，含用户点名补收 Bunny Open Studio）。本路升为 R2334。距 R2333 约 34 分钟，按 near-exhausted 轮，不是 post-reset-full。
+- notify=true（无新收录；库内三条可操作窗）：Bunny Open Studio 官宣首个 OCT 将在未来 2 小时内上线（此前补收卡仍写不是 ≤2h，本轮首次写入该窗）；Hood Havoc 官回首次写明第二场 FCFS 为 20:00 CET / 03:00 CST（第一场 01:00–03:00 CST 窗口 R2333 已预告，本轮不把时钟走过 01:00 当成新开盘重推）；Hora Rates 官宣 $HORA 已在 Montra 上线并开启首批主网轮次（R2333 时仍是“下一步合约上线”）。
+- DeepSeek：HTTP 401 invalid api key（request_id 6d29ca44-b81a-4b4d-a26e-cdd1d742c78b；密钥尾 e5bb），判断/文案为本地兜底（dsFallback=true），未改用高成本模型，未再重试 DeepSeek。
+- X 额度：remainingBefore=9，remainingAfter=6，xReads=3（UF 分片 2 + MUST 1）。mode=near-exhausted，softCap=8，minSpend=6，silentCap=0。开火首读脚注 8/1000，故 remainingBefore=9（相对 R2333 收工 39，约 30 次被共享额度占用）。UF_S2 与 MUST1 并行收工脚注 7/1000 与 6/1000。本轮实际调用 3 次；9-6=3，与三次调用一致。eveningReserve=80。重置 2026-12-02 08:00 CST。remainingBefore<50，只跑 UF+≤2h；六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。xReads=3 低于 minSpend=6，是因为禁止为凑次数去跑关键词或 mentions；距重置约 13 轮，6 次额度需继续 pacing。无翻页、无额外核验读、无探索性资料读取。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动）。薄栏 Watch 名单已不再短，本轮未做全表 from:，官号锚点放进 MUST。本片无 NF skip。
+- UF：分片按 near-exhausted ufAccountShard=24，自 1554 @https_elysium 起 walk kept=24（1554–1577 @Edward_nfteth）。UF_S1 20 柄（1554–1573）24h 命中 25 且有 next_token 未再翻页（jpegmonkes 占大部分；CapricornH00D 官帖确认 592/3333 已在铸）；UF_S2 4 柄（1574–1577 @AgentCatRh @clause_protocol @ZeroGuysNFT @Edward_nfteth）命中 0。wrap=false。下轮起点 1578 @group__1st。ufCursor=1578。MUST1 打包 ≤2h / 官号 / 近新卡（含 halfdotfamily、HoodHavocNFTS、jebi_giwa、Giwa_fun、RuninAI_com、officialbunnyos，以及 R2328–R2331 近卡），30 柄一次读完，命中 25 且有 next_token 未再翻页。MUST 未重复读取本片 UF 中的 TwinkleNFTs / ZROfun / getsarf / ZeroGuysNFT。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（near-exhausted）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、R2333 与本轮均未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2334。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2334Added == []。未改 Bunny Open Studio 的首次收录轮（仍为 2333），也未把它标成 focus 或本轮新。
+- 拒收：未把 @envio_indexer（Enter_Elysium 欢迎其作为 Elysium 实时数据索引）收成新卡，属已知基础设施。未把 jpegmonkes 社区赠送/转发写成新开铸。未把 Hood Havoc 或 Capricorn 的 OpenSea 报价写成铸造价。未把 bunnyos.ai 介绍页或 /characters/launch 写成 OCT 已开盘。
+- 状态更新（非新卡）：
+  - bunnyos：00:50:56 CST 官帖宣布首个开放角色代币（OCT）将在未来 2 小时内上线（约至 02:50 CST，tentative，无精确 startsAt，无新 CA）。t.co 仅为该帖配图。官网本轮仍是介绍页。用户点名补收时卡上仍写不是 ≤2h，本轮首次写入该窗并通知。
+  - hood-havoc：官号 00:48:22 CST 回复写明第二场免费 FCFS 为 8 PM CET（03:00 CST），面向活跃 Robinhood Chain 用户。第一场 FCFS 01:00–03:00 CST 此时应已开始（R2333 已预告）。OpenSea 仍见 Minting now，标题 0.0002 ETH，约 2,100 items；免费铸造，floor 不是铸造价。
+  - horarate：00:42:35 CST 官宣 $HORA is live on @MontraXYZ，CA 0x7873a47fe4622c80ea992A1b7Aaaec7AA228f0d1；称首批主网轮次已对 BTC、ETH、SOL、HYPE 开放，其余 8 个 perps 一小时内跟上。另称 Dev just burned $HORA（记录指向 elysium.kinetiq.xyz 交易），Dexscreener 为 elysium 对 0x8a4167…c149。R2333 时仍是主网就绪、首轮未开，本轮按官宣通知。未把燃烧数量写成已核实数字。
+  - capricorn-hood：UF 见 19:30:23 CST 官帖 592/3333 has been minted，入口 OpenSea collection/capricornh00d。此前仅有第三方 RT。已改为 live。开铸已超过 2 小时，不按新开窗通知。OpenSea 标题 0.15 USDG，不要写成铸造价。
+  - halfdotfamily：MUST 首页未见新官宣。日程截止已过，R2330 已提醒，不重推。仍未核到 CA。
+  - runin-ai：每日 20:00 CST $RMINE 窗此时尚未进入 ≤2h，此前已提醒，不重推。
+  - jebi / giwa-fun / quid-protocol / obyx / avenza / tapebox / isobath：无新开盘窗，不重推。
+  - jpeg-monkes：社区转发与赠送，无新开铸窗，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=511）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程。厚表 nextStart 未改。
