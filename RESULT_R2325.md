@@ -24,4 +24,4 @@
 - 观察名单：新卡均挂入 UF。layerzeroth 另入 layerZeroWatch；hoodwale 另入 freeMintWatch；elysiumzero 因未过 Elysium 门槛，不进 elysiumWatch。厚表 nextStart 未改。
 - docsSynced=true（bash scripts/sync_docs_panel.sh：根目录 data.json 与 docs/data.json 一并提交）。
 - discordPeekDeferred=true（本环境无浏览器，上次 Peek 为 R2322 / 11-28；父进程应立刻补 Discord Peek）。
-- 推送：见本文件末或 ROUND2325_RESULT.json 的 pushSha / remoteVerified。
+- 推送：pushSha=9e725ea078b4663d6aa0ad0aa860f1eaa7e1e60b（9e725ea），remoteVerified=true。已核对 origin/main 与本地 HEAD 一致。
