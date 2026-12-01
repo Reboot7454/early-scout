@@ -1,0 +1,25 @@
+# RESULT R2338
+
+- 时间：2026-12-02 03:35:00 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：零 X（zero-x）。写盘前 git pull，远程已是最新（R2337 tip 99ae581 / 99a1824）。本路升为 R2338。距 R2337 约 38 分钟。不是 post-reset-full。
+- notify=true（真新收录 basedgirl，且交易对创建仍 ≤2h）：Bunny Open Studio 官方市场接口本轮新出现社区 OCT basedgirl（$BGRL，@basedgirlfans）。库内此前无此卡。Dexscreener Uniswap v4 交易对创建于 2026-12-02 03:12:43 CST，复核时仍在开盘后 2 小时内。官宣约至 02:50 CST 的两小时窗已过，实际开盘晚约 22 分钟。本轮未买、未签。Hood Havoc 第二场 FCFS 仍为已知窗口（R2333/R2334 已预告），不重推。
+- DeepSeek：沿用 R2336/R2337 的 HTTP 401 invalid api key（密钥尾 e5bb），本轮未再重试；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=0，remainingAfter=0，xReads=0。mode=zero-x，softCap=0，minSpend=0，silentCap=0。开跑时 x_budget.py 依据 R2337 收工 remainingAfter=0 与重置 2026-12-02 08:00 CST 给出 zero-x；本轮未调用 X（无探测搜索）。相对 R2337 额度未回升。alloc 全 0。六个瘦栏独立 KW、核心栏 KW、mentions、静号全部延期。距重置约 4.5 小时、约 8–9 轮。未刷厚表分片（agentPad / bnAgent / elysium / freeMint nextStart 未动）。
+- UF：本轮未读。游标保持 1578 @group__1st。wrap=false。ufCursor=1578。已把 @basedgirlfans / basedgirl 写入 userFollowWatch.accounts 与 candidateIds，避免只建卡不盯。
+- 十栏关键词：六个瘦栏独立 24h KW 全部延期（zero-x）。核心 24h 全部延期。laneReads 打新/挖矿/台子/Meme/GO盘/Elysium/LayerZero/Tape/电路/GIWA/DogeEVM/BTC/Starknet 均为 false。
+- mentions 本轮：未跑。mentionsNext 仍为 GIWA / BTC（R2332 留下、后续轮均未跑）。
+- 静号：silentCap=0，ran=false，seen=sentToReview=admitted=skipped=0。未打 X，不用 plan --round 2338。silentNext 仍为打新。deferredHandles 仍为上一轮排队：MasterChiefNFTs, eddietardio, MrBlack4384, itsdonnyok, sanjfomojis, BasedMiningCo, ParnianCoin, wbk518, TheEyesBTC, backseats_eth。
+- 新收录 1 项：meta.newThisRound == 顶层 newThisRound == round2338Added == ["basedgirl"]。未改历史卡的首次收录轮。新卡 focus=false，已写 links.x=https://x.com/basedgirlfans。
+  - basedgirl：Bunny Open Studio 官方 studio 角色 basedgirl（Community original，id da0f7202-0d91-42f0-abc3-fac4385f91cf），市场接口 platform=native、$BGRL、Base CA 0xa5e57C91986BDc6c1cCAaD63Bc667095e2253786。Dexscreener 交易对 0xf741f64386f382240534fe3ad21f1e12e3c7b0fddbf5c3f4234506e713f03051 创建于 03:12:43 CST。复核时刻价约 $0.000062–0.000065，流动性约 $5.1万–5.2万，刚开盘成交约 $8.4万。本轮零 X，未拉 @basedgirlfans 档案。同接口 TOSHI/BRETT 等为 platform=external，不是新社区 OCT，不建卡。
+- 状态更新（非新卡，仅官网/OpenSea/官方接口复核）：
+  - bunnyos：官网仍为介绍页；/characters/launch 仍是审核制申请表。官方 /api/market/characters 除已在库 $OS（CA 仍为 0xD34cF0759cb65A0fe508bb1DaE0A16Cb5109bB7B，接口价约 $0.000145、24h 约 -$19.8%、量约 $15.5K）外，新增 native $BGRL，已另建卡并通知。本卡 le2h 保持 false，不重推旧的 02:50 窗。status 改为 live。
+  - hood-havoc：第一场 FCFS 已于 03:00 CST 结束。第二场仍为 03:00 CST 开始、时长未写明（已知窗口不重推）。OpenSea API Total Supply 仍为 3,002（与 R2337 相同，未见新铸）、Owners 704、Floor 0.0001439 ETH、stats.sales=3483。不能写成第二场已在铸、已关铸或已售罄（总量仍为 5,555）。官网仍为预揭示介绍页。因第二场开始时刻已到且时长未写死，le2h=true。
+  - horarate：官网页仍写 $HORA on Elysium Live，CA 仍为 0x7873a47fe4622c80ea992A1b7Aaaec7AA228f0d1。页上「The other 8 perps open」仍在 T+1h 时间线，不能当成已证实其余 8 个已开放。app 仍可见 Rounds 表头并显示 Reading the rounds…。R2334 已通知上线，不重推。le2h=false。
+  - capricorn-hood：本轮 collection 详情接口恢复 200。OpenSea API Total Supply 593、Owners 41、Floor 0.15 USDG、sales 592。开铸已超过 2 小时，不重推。
+  - halfdotfamily / runin-ai / jebi / giwa-fun / quid-protocol / obyx / avenza / tapebox / isobath / jpeg-monkes / zero-chain / atlas-lz / secretwiz-rgb / mopao：仅刷新 lastChecked，无新 X 信号，不重推。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=510）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程，并新增 basedgirl。厚表 nextStart 未改。UF 游标未前移。
+- 推送：pushSha=PENDING，remoteVerified=PENDING。
