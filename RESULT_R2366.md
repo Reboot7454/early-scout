@@ -1,0 +1,26 @@
+# R2366 RESULT
+
+- 时间：2026-12-02 19:52:27 CST（Asia/Shanghai）
+- 本轮升为 R2366。R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按 near-exhausted pacing，不连续两轮 full。写盘前 git pull。
+- notify=false（无真新收录；secretwiz-rgb 与 zropunks 仍在今日 21:00 CST 的 ≤2h 窗，约 1.1h，但 R2365 已按进入 ≤2h 通知，本轮官网/官帖无新的开铸证据，不重推；runin-ai 日常 20:00 CST 窗临近，但是已 LIVE 并已通知的日常窗，不按新开盘重推；keystrokenft 官方档期 22:00 CST，距开火约 2.1h，不是 ≤2h，不重推；无其它已核实 ≤2h 新窗；推送见下文）。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2365 相同，request_id 173d2d1f-d2bc-40bb-a27a-fc5ed8961261），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=18，remainingAfter=13，remaining=13，xReads=5（xReadsMain=5，xReadsSilent=0，xReadsProbe=0，xReadsExtra=0）。mode=near-exhausted，softCap=8，minSpend=6，silentCap=0，ufAccountShard=24。开跑 MUST/探测 searchPostsAll from:RuninAI_com 2h，页脚第一枪后 remaining=17，故 remainingBefore=18（相对 R2365 RESULT 收工 44，差额 26 为共享日额并发占用）；python3 scripts/x_budget.py 18 给出上述 pacing（alloc uf=5 mustLe2h=3 kwThin=0 kwCore=0 mentionsThin=0 mentionsRest=0 silent=0；silent 不计进 softCap 加总）。因 remaining<50，六个瘦栏独立 KW、核心栏 KW、mentions 全部延后。硬顺序已跑：① UF 分片 1 次（24 号）② MUST/≤2h（from:RuninAI_com 2h 11 帖；from:secretwiz_rgb 2h 3 帖；from:zropunks 2h 0 帖；另读 approaching 的 from:keystrokenft 2h 2 帖）③ 薄栏独立 KW 延后 ④ 静号 silentCap=0 未跑 ⑤ 核心栏 KW 延后 ⑥ 薄栏 mentions 延后。按页脚收工额度 remaining=13（18−5=13，本轮未见额外共享占用；重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。实际 xReads=5，略低于 minSpend=6：同 handle 每轮只读 1 次，已无其它 ≤2h 官号可补一枪，禁止用探索性读或薄栏 KW 凑数。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。资料已随 expansions 带回，无额外批量解析。
+- UF：0-based 2552 @offhooker 起 kept 24（firstKept offhooker → lastKept getnodera），wrap=false。ufCursor=2576 @probity_xyz。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。厚表 nextStart 未改。
+- 十栏关键词：六条薄栏独立 KW 因 near-exhausted 全部延后（laneReads：LayerZero=false，Tape/电路=false，GIWA=false，DogeEVM=false，BTC=false，Starknet=false）。核心栏 KW 延后。mentionsThis=[]；mentionsNext=["Elysium+kinetiq","Tape","GIWA","BTC"]。
+- 静号：silentCap=0，ran=false，seen=0，sentToReview=0，admitted=0，skipped=0。remaining 盖不住 softCap 之外的静号配额，故本路径未打 X。上轮排队的 DIBA_io / ZNS_Connect 继续留给 silentCap≥2 的轮次（不占 softCap）。silentNext 仍为 挖矿（本轮未跑，不轮转）。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2366Added == []。未改历史卡的首次收录轮。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。判断为 dsFallback。
+- 未收录（抽样）：本轮 near-exhausted，未做关键词盲捞或静号送审；UF 命中的 @nofeeapp / @OffRouter / @Lengoapp / @ElyTrenches / @cloakxdotfun / @sourceboundHQ / @pearlydotfun 均已在库，只更新既有卡，不新开卡。
+- 既有窗口卡：
+  - secretwiz-rgb：MUST 再见已记录的 18:23 CST 澄清帖，无新档期。官网 https://secretwiz.xyz/ HTTPS 200，静态页仍是 allowlist/社交任务报名，未见公开铸造已开。官方档期仍为今日 21:00 CST / MASKED，距本轮约 1.1h，仍在 ≤2h，但 R2365 已通知，不重推。本号不自动铸造。
+  - zropunks：本轮 from:zropunks 2h 0 帖。维持官方今日 21:00 CST GTD / 21:15 WL / 21:45 公售（0.3 ZRO 或 0.0002 ETH，Base）。官网 https://www.zropunks.xyz/ HTTPS 200，静态页仅提示需要 JavaScript，未能独立核到开铸按钮。距本轮约 1.1h，仍在 ≤2h，但 R2365 已通知，不重推。本号不自动铸造。
+  - runin-ai：MUST 再见多条官帖，仍确认每日 20:00 CST $RMINE、Agent ID + PoW、只付 gas，CA 未改。窗口临近，但是已 LIVE 并已通知的日常窗，不是新的 ≤2h 开盘，不重推。
+  - keystrokenft：官网已从旧 WL 文案换成 Chapter 2 铸造页。JS 倒计时目标 Date.UTC(2026,11,2,14,0,0)=今日 22:00 CST；GTD 14:00–15:00 UTC 免费，随后公售至 00:00 UTC、价格 0.001 ETH；供应 1,555。本轮 from:keystrokenft 2h 仅两条回复，无新档期帖。OpenSea 合集 https://opensea.io/collection/keystrokenft-syndicate HTTPS 200，写 Minting soon、0 items，10% creator fee，未见已开铸。距开火约 2.1h，不是 ≤2h，不重推。本号不自动铸造。
+  - nofeeapp：UF 官帖称 $NFA is LIVE，自称 CA 0x6368018e13019fccd3a7b25ea13ccb994aba2e10，并推出 No Fee Terminal。本轮未独立核链。代币已自称上线约 14h，不是新的 ≤2h 开盘，不重推。
+  - offrouter / lengo / elytrenches / cloakx / sourcebound / pearly：UF 再见路线图、股票抵押借贷预告、GradGame/TG 机器人私测、钱包与代币化股票交易对、Token Check Dice 投票等，均不是新的免费铸造窗，不重推。
+  - antopia / pandalzero / atlas-lz / zero-chain / mopao：本轮未再读这些官号，档期沿用上轮（分别约 09:56 次日 / PENDING / 2026-12-03 07:00 CST / 同 ATLAS / 2026-12-03 23:00 CST），均不是已核实的 ≤2h 新窗，不重推。
+  - Canton / Glaze / TokenWorks 本轮无新 admit，已刷 lastChecked。
+- 面板：已跑 bash scripts/sync_docs_panel.sh。docsSynced=true。
+- silentAccounts：{"ran": false, "seen": 0, "sentToReview": 0, "admitted": 0, "skipped": 0}
+- discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
+- laneReads：LayerZero=false，Tape/电路=false，GIWA=false，DogeEVM=false，BTC=false，Starknet=false。
+- 推送：sha pending（push 后回填），docsSynced=true。
