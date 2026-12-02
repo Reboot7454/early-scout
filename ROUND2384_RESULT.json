@@ -1,0 +1,74 @@
+{
+  "round": 2384,
+  "completedAt": "2026-12-03 06:26:34 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": false,
+  "alertMessage": "",
+  "dsFallback": true,
+  "dsOk": false,
+  "dsModel": "deepseek-flash",
+  "dsError": "HTTP 401 invalid api key (tail e5bb), request_id ff54ba22-2393-4c56-91a7-c788eb432f84",
+  "docsSynced": true,
+  "newThisRound": [],
+  "round2384Added": [],
+  "le2h": [
+    "zero-chain",
+    "atlas-lz"
+  ],
+  "le2hAlreadyNotified": {
+    "ids": [
+      "zero-chain",
+      "atlas-lz"
+    ],
+    "firstNotifiedRound": 2382,
+    "reason": "official ATLAS/Zero window still <=2h but already notified on first entry in R2382; no reschedule, RPC only advanced blocks; keystroke official-site public end is now <=2h but that is an end time not a new open"
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remainingAfter": 0,
+    "remaining": 0,
+    "mode": "zero-x",
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "xReadsExtra": 0,
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "ufCursor": 2576,
+    "resetAtCST": "2026-12-03 08:00 CST"
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "tenLanes": false,
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0
+  },
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2346,
+  "pushSha": "ec91afca0b7534d27a1465e0ca8be37289d76dd7",
+  "remoteVerified": true,
+  "didNotTrade": true,
+  "hours": {
+    "ks_ago": 7.442919741388889,
+    "zp_ago": 8.69291974138889,
+    "sw_ago": 9.44291974138889,
+    "atlas_in": 0.5570802586111111,
+    "ant_in": 3.4904135919444443,
+    "ks_end_in": 1.557080258611111
+  },
+  "pushShaShort": "ec91afc",
+  "pushRange": "c61b177..ec91afc"
+}
