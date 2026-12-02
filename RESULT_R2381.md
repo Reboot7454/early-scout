@@ -22,6 +22,6 @@
 - silentAccounts：{"ran": false, "seen": 0, "sentToReview": 0, "admitted": 0, "skipped": 0}
 - discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
 - laneReads：LayerZero=false，Tape/电路=false，GIWA=false，DogeEVM=false，BTC=false，Starknet=false。
-- 推送：sha pending（待 push 后回填），docsSynced=true。slim docs/data.json cands=564。
+- 推送：sha 9e5034e448bb86effbd4825b9c9494e5dd01bedc（短 9e5034e），remoteVerified=true（33aa85b..9e5034e main → origin/main）。docsSynced=true。slim docs/data.json cands=564。
 - dsFallback=true。xReads=0，remainingBefore=0，remaining=0，mode=zero-x，softCap=0，minSpend=0，ufCursor=2576。
 - docsSynced=true。slim docs/data.json cands=564。
