@@ -1,0 +1,26 @@
+# RESULT R2362
+
+- 时间：2026-12-02 17:31:50 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：tight（R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按 tight pacing，不连续两轮 full）。写盘前 git pull，远程已是最新。本路升为 R2362。
+- notify=true（真新收录 1 项 melyon；无 ≤2h 窗口；推送见下文）。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2361 相同，request_id d226258a-00d0-4aec-bc2f-d7c203b99216），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=181，remainingAfter=168，remaining=168，xReads=11（xReadsMain=10，xReadsSilent=1，xReadsProbe=1 已计入 MUST，xReadsExtra=0）。mode=tight，softCap=10，minSpend=10，silentCap=1，ufAccountShard=40。开跑探测 searchPostsAll 页脚 remainingBefore=181（相对 R2361 RESULT 收工 201，差额 20 为共享日额并发占用）；python3 scripts/x_budget.py 181 给出上述 pacing（alloc uf=1 mustLe2h=1 kwThin=6 kwCore=0 mentionsThin=2 mentionsRest=0 silent=1；silent 不计进 softCap 加总）。六条薄栏 2h 关键词均有命中，故无 24h 补枪（xReadsExtra=0）。硬顺序已跑：① UF 分片 1 次（40 号）② MUST/≤2h（探测 from:Enter_Elysium 计入 MUST，2h 0 帖；tight 无第二枪，未再读未在本分片的窗口官号）③ 六个瘦栏独立 KW ④ 静号 1 次 ⑤ 核心栏 KW 按 tight 配额延后 ⑥ 薄栏/排队 mentions 2 条（Elysium+kinetiq / Tape）。按页脚收工额度 remaining=168（181−11=170，另见 2 次共享占用；重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。实际 xReads 达到 minSpend。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。资料已随 expansions 带回，无额外批量解析。
+- UF：0-based 2392 @sleighpad 起 kept 40（firstKept sleighpad → lastKept GunsOfTheHood），wrap=false。ufCursor=2432 @AbyssLabsNFTCol。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。厚表 nextStart 未改。本分片含 @secretwiz_rgb 与 @mopaoxyz，未再单独读。
+- 十栏关键词：六条薄栏独立 KW 全部跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW 按 tight 配额延后。mentionsThis=["Elysium+kinetiq","Tape"]；mentionsNext=["GIWA","BTC","mining-squeek+Nutshell","BN Agent pads+STARX"]。
+- 静号：silentCap=1，ran=true，seen=0，sentToReview=0，admitted=0，skipped=0。本轮按 silent_accounts.py plan --round 2362 --remaining 181 / silentRotation=DogeEVM（userQuery=DogeEVM）。本目录无 search_users，第一枪为 searchPostsAll 24h 首页（按当轮 silentRotation.userQuery，全栏轮换，不是只搜 Elysium/BNB/Robinhood），结果 0 帖。silentCap=1，未打第二枪，故未批量解析上轮排队的 ZNS_Connect（账号此前不可解析/已 suspended，继续留给下轮 silentCap，不占 softCap）。payload 在 /tmp，未提交。filter 口径：seen=0，sentToReview=0，skipped=0，admitted=0。静号路径只审 ≤3 帖的号，主路径观察项不计入 silentAccounts.admitted。silentNext 轮到 BTC。
+- 新收录 1 项：melyon。meta.newThisRound == 顶层 newThisRound == round2362Added == ["melyon"]。未改历史卡的首次收录轮。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。判断为 dsFallback。
+  - melyon（@melyonxyz / https://melyon.xyz/）：2026-11-02 22:12:45 CST 建号，本轮 351 粉 / 63 帖。简介 Financial Superintelligence on @Enter_Elysium。官网 HTTPS 200，twitter:site=@melyonxyz，互证成立。站点称用自有钱包在 Elysium 与 Hyperliquid 自动交易，覆盖 Elysium 代币以及 Ascend / Montra / Kleos 新盘。满足 Elysium 口径（Announced + 明确部署）。focus=false。不是免费铸造，不是 ≤2h。已入 userFollowWatch 与 elysiumWatch。本号不自动交易。
+- 未收录（抽样）：@ZeltoApp（2026-12-01 建号，153 粉 / 2 帖，简介称在 Elysium 做可充值虚拟卡，无资料栏网站、无部署/测试网证据，未过 Elysium 门槛）；@prpzfun（prpz.fun 互证，Hyperliquid 永续前端，Elysium 只是充值来源之一，不是部署在 Elysium 的产品，不按新台收录）；@SpindleNeo / spindleneobank.site 与库内已有卡 spindle-neobank（@SpindleNeobank / spindleneobank.com）产品文案几乎相同，两站均写 Robinhood Chain，不是 Elysium，不新开卡；@Zainmskx / @TapeAfeng 等为互动号，不是项目官号。
+- 既有窗口卡：
+  - secretwiz-rgb：本轮 UF 再见同一条官帖 https://x.com/secretwiz_rgb/status/2128043799439888629（16:29 CST），仍确认今日 1 PM UTC / 21:00 CST，wallet checker LIVE。约 3h+，不是 ≤2h，不重推。
+  - antopia：官帖 https://x.com/antopia_xyz/status/2128048997470196172（16:49 CST）称 7,921 / 8,888（剩 967 packs），单价 0.00088 BNB，截止 2026-12-03 01:56 UTC / 09:56 CST。本轮未做链上复核。约 16h，不是 ≤2h，只是进度，不重推。
+  - keystrokenft / zropunks / runin-ai / pandalzero / atlas-lz / zero-chain：tight 仅 1 次 MUST 且已用于 from:Enter_Elysium 探测（0 帖），本轮未再读这些官号，档期沿用上轮（分别约 22:00 / 21:00 / 每日 20:00 / PENDING / 2026-12-03 07:00 CST），均不是已核实的 ≤2h 新窗，不重推。
+  - mopao：已在本轮 UF 分片，2h 首页未见新帖；档期仍为 2026-12-03 23:00 CST。
+  - triforge / coffee-agents：此前已是 LIVE 并已通知，本轮未再读官号，不重推。
+  - isobath / hood-terminals / the-forge-en / kitzyclubz / jose-on-canton / tokenworks-playground / cartoon-money / acrux-computer 仅刷 lastChecked 或沿用。Canton / Glaze / TokenWorks 本轮无新 admit，已刷 lastChecked。
+- 面板：已跑 bash scripts/sync_docs_panel.sh，docs/data.json 为瘦面板（cands=568，round=2362，added=['melyon']）。docsSynced=true。
+- silentAccounts：{"ran": true, "seen": 0, "sentToReview": 0, "admitted": 0, "skipped": 0}
+- discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
+- laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true。
+- 推送：sha 待写入（本文件随 data.json 首推后再补 remoteVerified）。
