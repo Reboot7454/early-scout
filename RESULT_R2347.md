@@ -1,0 +1,24 @@
+# RESULT R2347
+
+- 时间：2026-12-02 08:56:50 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：ample（R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按正常 pacing，不连续两轮 full）。写盘前 git pull，远程已是最新（R2346 tip 18dc7fc / 数据提交 f831202）。本路升为 R2347。
+- notify=true（真新收录 3 项）。无新进入的 ≤2h 铸造/开盘窗。ATLAS/Zero 2026-12-03 07:00 CST、mopao 2026-12-03 23:00 CST、runin-ai 每日 20:00 CST、$MIST CA 已于更早公布、Hood Havoc 售罄等已知窗均不是 ≤2h，不重推。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2346 相同），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=935，remainingAfter=909，remaining=909，xReads=24（xReadsMain=20，xReadsSilent=2，xReadsExtra=2）。mode=ample，softCap=28，minSpend=20，silentCap=2，ufAccountShard=50。开跑探测 searchPostsAll 页脚 934/1000，remainingBefore 记为 935（相对 R2346 收工 965，差额为共享日额并发占用，同 R2323/R2346 记法）；`python3 scripts/x_budget.py 935` 给出上述 pacing（alloc uf=2 mustLe2h=2 kwThin=6 kwCore=4 mentionsThin=3 mentionsRest=1）。硬顺序已跑：① UF 分片 ② MUST/≤2h ③ 六个瘦栏独立 KW ④ 静号 ⑤ 核心栏 5 条 KW（虽 alloc.kwCore=4，仍不砍栏）⑥ 薄栏 mentions ⑦ 其余 mentions（本轮为排队的挖矿 + BN Agent pads）。额外 2 次为短名单 getUsersByUsernames 与 from:cubitsrh，用于收录取证，不是闲逛翻页。收工页脚 909/1000（重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。935−909=26，高于自有 24，差额记为共享日额并发占用，不计入 xReads。实际 xReads 达到 minSpend、低于 softCap。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。
+- UF：0-based 1658 @ClankBots 起 kept 50（firstKept ClankBots → lastKept mizukaironft），wrap=false，NF_skip 0。ufCursor=1708 @Eely_elysium。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。50 个分片号均已在库，仅软刷。新收录已写入 userFollowWatch.accounts 与 candidateIds。
+- 十栏关键词：六个瘦栏独立 KW 全跑（laneReads LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet 均为 true；LayerZero 本窗口 0 帖，Starknet 2h 窗口几乎全是 Bramble/owl 碰撞噪音）。核心栏 KW 全跑（打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均为 true）。未把瘦栏关键词并进 Elysium / BNB / Robinhood 大搜索。
+- mentions 本轮：跑完排队的 mining-squeek+Nutshell 与 BN Agent pads+STARX，并跑 Tape / GIWA / BTC。mentionsNext = Starknet+DogeEVM / LayerZero / Elysium+kinetiq。mentionsNextRound 再往后为 Tape / GIWA / BTC / mining-squeek+Nutshell。
+- 静号：silentCap=2，ran=true，seen=23，sentToReview=1，admitted=1，skipped=22。honoured 排队 silentNext=挖矿（未改用 2347%11=LayerZero）。本目录无 search_users，第一枪为当轮挖矿栏 userQuery「GPU mine」，第二枪因 deferred 队列为空改打别人帖子里的 @（挖矿栏 mention query），结果 0 帖。payload 在 /tmp，未提交。filter 送审 1 个 @coblyngame，已写入带 links.x 的新卡，计入 silentAccounts.admitted=1。跳过原因：too_many_posts 9、profile_unresolved 10、deferred_overflow 3。下一轮 deferredHandles：OpenAI / TheGingerBill / oct_gems / grok / nym / Luisenriquepl / LunariumCoin / InvestwithDoc / NexaMoney / _gnoland（待在 silentCap 内批量解析，不占 softCap）。cubits / megafi 由主路径收录，不计入 silentAccounts.admitted。silentNext 轮到 台子/Meme。
+- 新收录 3 项：meta.newThisRound == 顶层 newThisRound == round2347Added == ["coblyn", "cubits", "megafi"]。未改历史卡的首次收录轮。新卡 focus=false，均已写 links.x。Elysium 项（megafi）按 Announced+明确部署宣称收录，硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。megafi 合约为自称、本轮未链上核实（caUnverified=true）。
+  - coblyn：@coblyngame，建号 2026-12-02 05:57 CST，1 粉 / 1 帖。Gno.land 测试网浏览器 GPU 挖矿小游戏，官网 https://coblyn.xyz 跳到 https://testnet.coblyn.xyz/，标题 Coblyn · GPU mining on Gno.land。Alpha Season 2026-12-03 至 12-31。官网未见回链官推。静号路径收录。不是 ≤2h。
+  - cubits：@cubitsrh，建号 2026-11-23 20:59 CST，2778 粉 / 3 帖。Robinhood 可收集数字生物，官网 https://cubitsrh.xyz/ 写 Mint Coming soon，GTD/WL 申请进行中。官网正文点名 @cubitsrh，未抽出明确 x.com 回链。不是免费铸，不是 ≤2h。
+  - megafi：@MegaFiworld，建号 2026-11-23 13:37 CST，0 粉 / 1 帖。自称 Elysium HYPE 流动性金库，官网 https://megafi.world/，自称 CA 0xa7503b955aea3be455d77e04c0cd22bb83efd6d2。官网未见回链官推。不是 ≤2h。
+- 状态更新（非新卡，不重推）：
+  - MUST/窗口号（bunnyos / basedgirl / Hood Havoc / halfdotfamily / pearly / runin-ai / mopao / mist / giwa / isobath / Zero 等）：仅刷新 lastChecked，无新的 ≤2h 窗，不重推。ATLAS/Zero 仍为 2026-12-03 07:00 CST，不是 ≤2h。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked（含 barryoncanton / bulloncanton / loloncanton / tokenworks-playground，以及 cantonWatch / glazeWatch / tokenWorksWatch）。
+- 跳过（未收录）：ponsdotfamily / Pons（2026-07 建号，95395 粉 / 448 帖，已是成熟 Robinhood 发射台，仅官宣 v3，不够早期）；ama_protocol（2019 年老号、11 万粉，The Wolf Gang 免费铸偏晚/薄）；agentfly_id / $FRUITFLY（2020 年老号，Fourmeme 已上线）；Enter1984Art / Hooligan Pets（艺术家个人号，非正式项目官号）；DragonXchain（2022 年老 POW 币，静号路径 too_many_posts）；TheEyesBTC（约 228 天，mint still coming soon，R2346 已跳过）。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=518）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过交易：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / 日程，并新增上述 3 张卡。厚表 nextStart 未改。UF 游标已前移到 1708 @Eely_elysium。
+- 推送：pushSha=4c1a8097075b5e63186c6568c9c217f7d2893500，remoteVerified=true（origin/main 已与数据提交一致；本 RESULT 提交另记）。
