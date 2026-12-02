@@ -26,4 +26,4 @@
 - silentAccounts：{"ran": true, "seen": 9, "sentToReview": 0, "admitted": 0, "skipped": 9}
 - discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
 - laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true。
-- 推送：见提交后补记。
+- 推送：sha 0ccaca262dac98c76a609c165d12a882f7df110c（短 0ccaca2），remoteVerified=true（1aa8e6d..0ccaca2 main → origin/main）。docsSynced=true。
