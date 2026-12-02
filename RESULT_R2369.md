@@ -1,0 +1,23 @@
+# R2369 RESULT
+
+- 时间：2026-12-02 21:36:49 CST（Asia/Shanghai）
+- 本轮升为 R2369。R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按 zero-x pacing，不连续两轮 full。写盘前 git pull。
+- notify=true（无真新收录；zropunks 首次核到 Base 开铸成交证据：totalMinted()=7，R2368 复核时为 0，首笔约 21:06:59 CST，按开铸成交通知。keystrokenft Chapter 2 官方 GTD 今日 22:00 CST，距本轮约 0.4h，仍在 ≤2h，但 R2367 已按进入窗口通知，本轮官网/OpenSea 仍写未开铸，不按 Keystroke 重推。secretwiz-rgb 官方档期今日 21:00 CST / MASKED 已过钟点，官网仍为 allowlist，MASKED 端未独立核到开铸，R2365 已通知，不重推。runin-ai 每日 20:00 CST 窗已过，但是已 LIVE 并已通知的日常窗，不按新开盘重推。无其它已核实 ≤2h 新窗；推送见下文）。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2368 相同，request_id 06eab3e2-795c-48d8-be3f-0e24036fbb3c），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=0，remainingAfter=0，remaining=0，xReads=0（xReadsMain=0，xReadsSilent=0，xReadsProbe=0，xReadsExtra=0）。mode=zero-x，softCap=0，minSpend=0，silentCap=0，ufAccountShard=0。相对 R2368 收工 remaining=0，重置仍为 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST。本轮未再探测 X：上轮已记录日额 1000 用尽，且写明禁止再调用 X 工具直到重置；被拒调用不计入 xReads。python3 scripts/x_budget.py 0 给出上述 pacing（alloc uf=0 mustLe2h=0 kwThin=0 kwCore=0 mentionsThin=0 mentionsRest=0 silent=0；silent 不计进 softCap 加总）。按规则 remaining=0→08:00：零 X，只本地 Watch 修+推。硬顺序全部未打 X：① UF 分片未跑（ufCursor 仍 2576）② 未拉 MUST/≤2h 官帖，只做官网/OpenSea/官方 JS / Base RPC 复核 ③ 薄栏独立 KW 延后 ④ 静号 silentCap=0 未跑 ⑤ 核心栏 KW 延后 ⑥ 薄栏 mentions 延后。禁止再调用 X 工具直到重置。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。
+- UF：未跑。ufCursor 仍为 2576 @probity_xyz。厚表 nextStart 未改。
+- 十栏关键词：六条薄栏独立 KW 因 zero-x 全部延后（laneReads：LayerZero=false，Tape/电路=false，GIWA=false，DogeEVM=false，BTC=false，Starknet=false）。核心栏 KW 延后。mentionsThis=[]；mentionsNext=["Elysium+kinetiq","Tape","GIWA","BTC"]。
+- 静号：silentCap=0，ran=false，seen=0，sentToReview=0，admitted=0，skipped=0。remaining 为 0，盖不住 softCap 之外的静号配额，故本路径未打 X。上轮排队的 DIBA_io / ZNS_Connect 继续留给 silentCap≥2 的轮次（不占 softCap）。silentNext 仍为 挖矿（本轮未跑，不轮转）。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2369Added == []。未改历史卡的首次收录轮。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。判断为 dsFallback。新卡规则未触发（无新卡，未标 focus）。
+- 既有窗口卡（本地官网/OpenSea/官方 JS / Base RPC 复核）：
+  - zropunks：官网 https://www.zropunks.xyz/ HTTPS 200，静态页仍提示需要 JavaScript。官方 js/config.js 未改：MINT_START=2026-12-02T13:00:00Z（21:00 CST GTD），GTD_MINUTES=15（21:15 WL），WL_MINUTES=30（21:45 公售），PRICE_ZRO=0.3、PRICE_ETH=0.0002，BASE_CHAIN=base；合约仍为 nft 0x9700319616761b7849177De972E76D99ef30f1A4、market 0xd2Ec0bC44416aBe91051530866f0afBa04d08106，deployBlock=64939178。本轮首次核到开铸成交：totalMinted()=7（选择器 0xa2309ff8）。三路独立复核：Base 官方 RPC https://mainnet.base.org（块高 65140289）、publicnode（65140283）、drpc（65140285），getCode 仍非空（NFT 9169 字节，market 5218 字节），三路 totalMinted() 均为 7。publicnode Transfer 日志（from 0x0，块 65130000–65140291）正好 7 笔：首笔块 65132221 / 2026-12-02 21:06:59 CST，tokenId=1，tx 0x17f14777746f479354a87ba6ea05849fc7c5d843aed2fb9c6222f426970759f8；随后 21:07:23 tokenId=2；21:15:16 tokenId=3–4；21:25:12 tokenId=5；21:32:18 tokenId=6–7。相对 R2368（块 65131296–65131300、约 21:03:54 CST、totalMinted=0）已有成交。本轮复核时官方时钟处于 WL（21:15–21:45 CST）。R2365 只按进入 ≤2h 通知过；本轮按首次开铸成交证据通知。本号不自动铸造。
+  - keystrokenft：官网 https://keystrokenft.xyz/ HTTPS 200，标题 KEYSTROKE SYNDICATE · Chapter 2。JS 倒计时目标仍为 Date.UTC(2026,11,2,14,0,0)=今日 22:00 CST GTD，以及 Date.UTC(2026,11,2,15,0,0)=23:00 CST（GTD 结束/公售开始）；可见文案写 2 DEC 2026 · 14:00 UTC · OPENSEA，Supply 1,555，GTD free。静态 HTML 倒计时位是 00:00:00:00，视为未注水占位，不以它判断已开铸。OpenSea 合集 https://opensea.io/collection/keystrokenft-syndicate HTTPS 200，仍写 Minting soon、0 items、10% creator fee；阶段时间戳未变：13:50–14:00 UTC 预窗、14:00–15:00 UTC GTD、15:00 UTC 至 2026-12-03 15:00 UTC 公售。距 GTD 开火约 0.4h，仍在 ≤2h，但 R2367 已通知，未见已开铸，不按 Keystroke 重推。本号不自动铸造。
+  - secretwiz-rgb：官网 https://secretwiz.xyz/ HTTPS 200，标题 SecretWiz — RGB UDA NFT Collection，静态页仍是 allowlist/社交任务报名，未见公开铸造已开。官方档期仍为今日 21:00 CST / MASKED，钟点已过，但 MASKED 端无法在本环境独立核验，官网上仍无开铸证据。仍在事件窗附近，但 R2365 已通知，不重推。本号不自动铸造。
+  - runin-ai：零 X，未再拉官帖。每日 20:00 CST $RMINE 窗口已过，但这是自 11 月 25 日起已 LIVE 并已通知的日常窗，不是新的 ≤2h 开盘，不重推。CA 沿用 0xfB50746BCc9D585AEb49cd410Fa0100b657ce9e6。
+  - antopia / pandalzero / atlas-lz / zero-chain / mopao：本轮零 X 未再读这些官号或站点，档期沿用上轮（分别约 09:56 次日 / PENDING / 2026-12-03 07:00 CST / 同 ATLAS / 2026-12-03 23:00 CST），均不是已核实的 ≤2h 新窗，不重推。
+  - Canton / Glaze / TokenWorks 本轮无新 admit，已刷 lastChecked。
+- 面板：已跑 bash scripts/sync_docs_panel.sh。docsSynced=true。
+- silentAccounts：{"ran": false, "seen": 0, "sentToReview": 0, "admitted": 0, "skipped": 0}
+- discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
+- laneReads：LayerZero=false，Tape/电路=false，GIWA=false，DogeEVM=false，BTC=false，Starknet=false。
+- 推送：sha 待写入（push 后回填），docsSynced=true。
