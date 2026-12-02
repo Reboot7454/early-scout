@@ -1,0 +1,26 @@
+# R2365 RESULT
+
+- 时间：2026-12-02 19:19:22 CST（Asia/Shanghai）
+- 本轮升为 R2365。R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按 tight pacing，不连续两轮 full。写盘前 git pull。
+- notify=true（无真新收录；secretwiz-rgb 与 zropunks 官方档期均为今日 21:00 CST，距开火约 1.7h，此前未按 ≤2h 通知，本轮进入 ≤2h 故通知；runin-ai 日常 20:00 CST 窗距开火约 0.7h，但是已 LIVE 并已通知的日常窗，不按新开盘重推；无其它已核实 ≤2h 新窗；推送见下文）。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2364 相同，request_id 4c9634c0-21c1-4ccf-831b-68f9c07b2c42），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=60，remainingAfter=44，remaining=44，xReads=12（xReadsMain=10，xReadsSilent=1，xReadsProbe=0，xReadsExtra=1）。mode=tight，softCap=10，minSpend=10，silentCap=1，ufAccountShard=40。开跑 MUST/探测 searchPostsAll from:RuninAI_com 2h，页脚 remainingBefore=60（相对 R2364 RESULT 收工 87，差额 27 为共享日额并发占用）；python3 scripts/x_budget.py 60 给出上述 pacing（alloc uf=1 mustLe2h=1 kwThin=6 kwCore=0 mentionsThin=2 mentionsRest=0 silent=1；silent 不计进 softCap 加总）。因 secretwiz-rgb 与 zropunks 均进入 ≤2h，将 2 条 mentionsThin 名额改用于这两次官号复核。LayerZero 2h 关键词 0 帖，补 1 次 24h（xReadsExtra=1，4 帖）；其余五条薄栏 2h 均有命中。硬顺序已跑：① UF 分片 1 次（40 号）② MUST/≤2h（from:RuninAI_com 2h 10 帖；from:secretwiz_rgb 2h 8 帖；from:zropunks 2h 0 帖）③ 六个瘦栏独立 KW（LZ 含 24h 补枪）④ 静号 1 次 ⑤ 核心栏 KW 按 tight 配额延后 ⑥ 薄栏 mentions 为给 ≤2h 官号让路而延后。按页脚收工额度 remaining=44（60−12=48，另见 4 次共享占用；重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。实际 xReads 达到 minSpend。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。资料已随 expansions 带回，无额外批量解析。
+- UF：0-based 2512 @dexpaidfun 起 kept 40（firstKept dexpaidfun → lastKept rangetail），wrap=false。ufCursor=2552 @offhooker。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。厚表 nextStart 未改。
+- 十栏关键词：六条薄栏独立 KW 全部跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW 按 tight 配额延后。mentionsThis=[]；mentionsNext=["Elysium+kinetiq","Tape","GIWA","BTC"]。
+- 静号：silentCap=1，ran=true，seen=54，sentToReview=0，admitted=0，skipped=54。本轮按 silent_accounts.py plan --round 2365 --remaining 60 / silentRotation=打新（userQuery=fair mint）。本目录无 search_users，第一枪为 searchPostsAll 24h 首页（按当轮 silentRotation.userQuery，全栏轮换，不是只搜 Elysium/BNB/Robinhood），带回 25 帖 / 52 个 included users，filter 无送审项（too_many_posts 41 / already_in_library 9 / not_new 2 / profile_unresolved 2）。silentCap=1，未打第二枪，故未批量解析上轮排队的 DIBA_io / ZNS_Connect，继续留给下轮 silentCap≥2（不占 softCap）。payload 在 /tmp，未提交。filter 口径：seen=54，sentToReview=0，skipped=54，deferredHandles=["DIBA_io","ZNS_Connect"]。静号路径没有送审项、没有新收录。silentNext 轮到 挖矿。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2365Added == []。未改历史卡的首次收录轮。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。判断为 dsFallback。
+- 未收录（抽样）：@patriagiwa 称在 Dogstarter 上 fair launch 的 $HATCH（2 粉个人盘，不新开卡）；MEXC CEX BTC Launchpad；@SovereignCats27（此前已判偏营销中后期）；@BitMask_App GOATs fair mint coming（老号、不够早期，且静号路径 too_many_posts）；@DIBA_io / @ZNS_Connect 仍排队待 silentCap≥2 批量解析（profile_unresolved），不送审、不收录。
+- 既有窗口卡：
+  - secretwiz-rgb：MUST 再见多条官帖。https://x.com/secretwiz_rgb/status/2128072462265102845（18:23 CST）澄清 WL/GTD 可获 1 次免铸（铸价 0 sat，仍收 1,800 sats 封装费）+ 1 次付费铸；非白名单公售合计 6,800 sats。另称 Masked 安卓端故障已修复。官网 https://secretwiz.xyz/ HTTPS 200，静态页仍是 allowlist/社交任务报名，未见公开铸造已开。官方档期仍为今日 21:00 CST / MASKED，距本轮约 1.7h，此前未按 ≤2h 通知，本轮通知。本号不自动铸造。
+  - zropunks：本轮 from:zropunks 2h 0 帖。维持官方今日 21:00 CST GTD / 21:15 WL / 21:45 公售（0.3 ZRO 或 0.0002 ETH，Base）。官网 https://www.zropunks.xyz/ HTTPS 200，静态页仅提示需要 JavaScript，未能独立核到开铸按钮。距本轮约 1.7h，此前未按 ≤2h 通知，本轮通知。本号不自动铸造。
+  - runin-ai：MUST 再见多条官帖，仍确认每日 20:00 CST $RMINE、Agent ID + PoW、只付 gas，CA 未改。距本轮约 0.7h，但是已 LIVE 并已通知的日常窗，不是新的 ≤2h 开盘，不重推。
+  - keystrokenft：本轮未再读官号，档期仍为今日 22:00 CST GTD FREE，距约 2.7h，不是 ≤2h，不重推。
+  - antopia / pandalzero / atlas-lz / zero-chain / mopao：本轮未再读这些官号，档期沿用上轮（分别约 09:56 次日 / PENDING / 2026-12-03 07:00 CST / 同 ATLAS / 2026-12-03 23:00 CST），均不是已核实的 ≤2h 新窗，不重推。
+  - pixelpuddings / rtpnft / overdriveagents / mogtown：UF 再见日常活动（Pudding Panic 小游戏、EMBER MONK 1/1 赠票、Elysium 创意赛、第 32 位住院病人），不是新开盘，不新开卡、不重推。
+  - honestbull：社区有人转发「mint is now open」，但官网仍写「本轮铸造已停止 / 第一档已结束」，维持 closed，不重开、不重推。
+  - Canton / Glaze / TokenWorks 本轮无新 admit，已刷 lastChecked。
+- 面板：已跑 bash scripts/sync_docs_panel.sh。docsSynced=true。
+- silentAccounts：{"ran": true, "seen": 54, "sentToReview": 0, "admitted": 0, "skipped": 54}
+- discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
+- laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true。
+- 推送：sha 1ae3c6de27683e44bbba7db7e9ef4354a2047020（短 1ae3c6d），remoteVerified=true（896bebb..1ae3c6d main → origin/main）。docsSynced=true。
