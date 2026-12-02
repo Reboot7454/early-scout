@@ -21,4 +21,4 @@
 - docsSynced=true。已 bash scripts/sync_docs_panel.sh，docs/data.json 与根目录 data.json 的 meta.round=2383、updated=2026-12-03 05:46:46 CST 一致（面板为精简镜像）。
 - discordPeekDeferred=true（本轮无浏览器补 Discord Peek，父代理可随后补扫）。
 - 未买、未签、未桥、未提交交易。
-- pushSha：待推送后回填。
+- pushSha=c13e1f1（c13e1f12e8ea1633055055947d9788c389dd5b04），pushRange=f6a9ae3..c13e1f1，remoteVerified=true。
