@@ -1,0 +1,32 @@
+# RESULT R2346
+
+- 时间：2026-12-02 08:16:50 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：post-reset-full（08:00 CST 重置后首轮全量补扫；R2344/R2345 为零 X，本路不得连续两轮 full-after-reset，本轮是重置后第一轮）。写盘前 git pull，远程已是最新（R2345 tip 0e93150 / 数据提交 370db14）。本路升为 R2346。
+- notify=true（真新收录 10 项）。无新进入的 ≤2h 铸造/开盘窗。$MIST 官帖公布 CA 已约 4 小时，不重推。Hood Havoc 售罄、ATLAS/Zero 2026-12-03 07:00 CST、mopao 2026-12-03 23:00 CST、runin-ai 每日 20:00 CST 等已知窗均不是 ≤2h，不重推。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2345 相同），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=998，remainingAfter=965，remaining=965，xReads=27（xReadsMain=25，xReadsSilent=2）。mode=post-reset-full，softCap=50，minSpend=24，silentCap=2。开跑探测 searchPostsAll 页脚 997/1000，remainingBefore 记为 998；`python3 scripts/x_budget.py 998` 给出上述 pacing。硬顺序已跑：① UF 分片 ② MUST/≤2h ③ 六个瘦栏独立 KW ④ 静号 ⑤ 核心栏 5 条 KW（虽 alloc.kwCore=4，post-reset-full 不砍栏）⑥ 薄栏 mentions ⑦ 其余 mentions。收工页脚 965/1000（重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。998−965=33，高于自有 27，差额记为共享日额并发占用（同 R2323），不计入 xReads。实际 xReads 达到 minSpend、低于 softCap。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。
+- UF：0-based 1578 @group__1st 起 kept 80（firstKept group__1st → lastKept perpsiumxyz），wrap=false，NF_skip 0。ufCursor=1658 @ClankBots。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。新收录已写入 userFollowWatch.accounts 与 candidateIds。
+- 十栏关键词：六个瘦栏独立 KW 全跑（laneReads LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet 均为 true）。核心栏 KW 全跑（打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均为 true）。未把瘦栏关键词并进 Elysium / BNB / Robinhood 大搜索。
+- mentions 本轮：跑完排队的 4 组（Tape / GIWA / BTC / Starknet+DogeEVM），并补 LayerZero 与 Elysium+kinetiq。mentionsNext = mining-squeek+Nutshell / BN Agent pads+STARX。mentionsNextRound 再往后为 Tape / GIWA / BTC / Starknet+DogeEVM。
+- 静号：silentCap=2，ran=true，seen=67，sentToReview=0，admitted=0，skipped=67。honoured 排队 silentNext=打新（未改用 2346%11=GO盘）。本目录无 search_users，第一枪为当轮打新栏 userQuery，第二枪 getUsersByUsernames 解析上一轮排队的 10 个 deferred handle；payload 在 /tmp，未提交。filter 跳过原因：too_many_posts 56、already_in_library 10、no_product_signal 1（@EvilsApe）。静号路径未送审、未从该路径收录；@EvilsApe 由主路径另行判断收录，不计入 silentAccounts.admitted。上一轮 deferred 10 个已处理，本轮 deferredHandles 清空。silentNext 轮到 挖矿。
+- 新收录 10 项：meta.newThisRound == 顶层 newThisRound == round2346Added == ["claimrail", "prism-hooks", "elyroute", "spaceball", "daemon-ai", "shopfront", "margio", "genesys-ely", "norce", "evils-ape"]。未改历史卡的首次收录轮。新卡 focus=false，均已写 links.x。Elysium 项按 Announced+明确部署宣称收录，硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。合约均为自称、本轮未链上核实（caUnverified=true）。
+  - claimrail：@Claimrail，建号 2026-12-02 01:41 CST，43 粉 / 62 帖。创作者费用市场，官网 https://claimrail.io/，自称 CA 0x04fe8c3187069708b98e2542f0d19cb6ebec4a90。官网未回链官推。
+  - prism-hooks：@Prism_Hooks，建号 2026-12-01 20:31 CST，50 粉 / 33 帖。可编程发币 / Uniswap v4 hooks，官网 https://prismhooks.xyz/，自称 CA 0xc5c42ea90326accc4d50cc54c5a51f6c862d45b0。官网未回链官推。
+  - elyroute：@elyrouteu，建号 2026-12-01 16:17 CST，110 粉 / 21 帖。兑换与 USDC 桥报价，官网 https://elyroute.space/ 已互证，自称地址 0x2da45262374e7faca302fde120b2817a9ae2c195。官帖 08:02 CST 介绍持仓视图，不是铸造窗。
+  - spaceball：@spaceballfun，建号 2026-12-02 01:55 CST，7 粉 / 8 帖。喊单发射台，官网 https://www.spaceball.fun/ 标题 Live，未见回链。
+  - daemon-ai：@DAEMONAIXYZ，建号 2026-12-01 17:15 CST，56 粉 / 25 帖。钱包签名推理 / $DMN，官网 https://daemonai.xyz/ 已互证。
+  - shopfront：@shopfrontelysi，建号 2026-12-01 23:42 CST，1 粉 / 2 帖。AI 购物演示，$SHOPFRONT on Montra，无独立官网。官帖 08:07 CST 介绍演示店，不是铸造窗。
+  - margio：@Margioxyz，建号 2026-11-30 07:28 CST，299 粉 / 4 帖。合成永续，官网 https://margio.xyz/ 已互证。不在硬排除 perp 名单。
+  - genesys-ely：@genesysELY，建号 2026-11-30 21:45 CST，471 粉 / 19 帖。Agentic Capital Layer，官网 https://genesysely.xyz/，未见回链。
+  - norce：@norceagent，建号 2026-11-30 10:21 CST，97 粉 / 44 帖。无代码交易代理，官网 https://norceagent.com/ 已互证，自称 $NORCE CA 0x528bd0520a3e568252653115df608058c6f6aaee。
+  - evils-ape：@EvilsApe，建号 2026-11-22 16:23 CST，47 粉 / 2 帖。自称 Robinhood / Drop EVM 免费铸；简介写 2,000、官帖 07:30 CST 写 2,222 supply。无官网、无合约，未见确认开铸，不是 ≤2h。
+- 状态更新（非新卡，不重推）：
+  - mist（@UseMistProtocol）：官帖 2026-12-02 04:08 CST 称 $MIST is live，公布自称 CA 0xD27EFB0522B3c6a9eCA76F455920361CB03AcBe2。距本轮约 4 小时，不是 ≤2h。本轮未链上核实。不改首次收录轮（R2327）。
+  - hood-havoc / hood-terminals / pearly / bunnyos / basedgirl / halfdotfamily / runin-ai / mopao：仅刷新 lastChecked，无新的 ≤2h 窗，不重推。ATLAS/Zero 仍为 2026-12-03 07:00 CST，不是 ≤2h。
+  - Canton / Glaze / TokenWorks：只刷 lastChecked（含 barryoncanton / bulloncanton / loloncanton / tokenworks-playground）。
+- 跳过（未收录，举例）：TheEyesBTC（建号已约 228 天，mint still coming soon）；tryfademarkets（0 帖，虽站点 200，证据不足）；DigiGolds999（站点落到 ariete.website，官方性不明）；IMGonElysium / stonkpack_ / elycheckbot / Callersoft / TheChartkins / ParnianCoin / ama_protocol 等偏晚、证据薄或已是库内项目。
+- 同步：docsSynced=true（bash scripts/sync_docs_panel.sh，data.json 与精简 docs/data.json 一并提交 main；面板 cands=516）。
+- Discord Peek：discordPeekDeferred=true（本环境未跑浏览器 Peek，上次 Peek 为 R2322 / 11-28）。
+- 跳过交易：未买、未签、未提交交易。未改历史卡身份，只刷新 lastChecked / whatsNew / 日程，并新增上述 10 张卡。厚表 nextStart 未改。UF 游标已前移到 1658 @ClankBots。
+- 推送：pushSha=（提交后回填），remoteVerified=（推送后回填）。
