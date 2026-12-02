@@ -21,3 +21,5 @@
 - Discord Peek：本轮 zero-x 未跑桌面补扫，discordPeekDeferred=true。无新卡可补录。
 - 面板：已 bash scripts/sync_docs_panel.sh，docsSynced=true。data.json 与 docs/data.json 一并推送 main。
 - notify=false。未买、未签、未桥、未提交交易。
+
+- 推送：fa474ed（fa474ed2bddd8c11fa4605b915759d6c38ab6e99），范围 c93ce3f..fa474ed，remoteVerified=true。docsSynced=true。
