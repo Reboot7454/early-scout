@@ -23,3 +23,5 @@
 - 面板：已跑 bash scripts/sync_docs_panel.sh，docs/data.json 为瘦面板（cands=562，round=2359，含 6 张新卡）。docsSynced=true。将 data.json 与 docs/data.json 一起提交 main。
 - Discord Peek：discordPeekDeferred=true（上次 Peek 约 R2322 / 2026-11-28）。本轮未跑 computerUse。
 - 推送：见本文件末尾补记。
+
+- 推送补记：data.json + docs/data.json 已推 main，sha **c9bf584**（c9bf58470cbedcb46332fe95decaaa4108843c52）。remoteVerified=true。面板源 main:/docs。
