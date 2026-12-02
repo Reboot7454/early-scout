@@ -1,0 +1,31 @@
+# RESULT R2361
+
+- 时间：2026-12-02 17:05:19 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：pace（R2346 已是 08:00 CST 重置后首轮 full-after-reset，lastFullAfterReset 仍为 2346；本轮按正常 pacing，不连续两轮 full）。写盘前 git pull，远程已是最新（R2360 tip 956987b / data 530f05f）。本路升为 R2361。
+- notify=false（无真新收录，也无 ≤2h 窗口，推送成功）。未买、未签、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2360 相同，request_id 8e212451-aa3e-4005-9f54-20b54a52b107），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案/打分为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=224，remainingAfter=201，remaining=201，xReads=21（xReadsMain=19，xReadsSilent=2，xReadsProbe=1 已计入 MUST，xReadsExtra=0）。mode=pace，softCap=18，minSpend=18，silentCap=2，ufAccountShard=48。开跑探测 searchPostsAll 页脚 remainingBefore=224（相对 R2360 RESULT 收工 252，差额 28 为共享日额并发占用，模式与前几轮相同）；python3 scripts/x_budget.py 224 给出上述 pacing（alloc uf=2 mustLe2h=2 kwThin=6 kwCore=3 mentionsThin=3 mentionsRest=1 silent=2；silent 不计进 softCap 加总）。六条薄栏 2h 关键词均有命中，故无 24h 补枪（xReadsExtra=0）。为保留全部薄栏与排队 mentions 并达到 minSpend，本路仍跑完 5 条核心栏 KW + 4 条 queued mentions。主路径 19 次（含探测），略超 softCap，未砍 ① UF 或六条薄栏独立 KW。硬顺序已跑：① UF 分片 ② MUST/≤2h（探测 from:Enter_Elysium 计入 MUST1，MUST2 为既有官号/窗口号合查；useatlaspad 已在 UF S2，MUST2 去重未再读）③ 六个瘦栏独立 KW ④ 静号 ⑤ 核心栏 5 条 KW ⑥ 薄栏 mentions（mining-squeek+Nutshell / BN Agent pads+STARX / Starknet+DogeEVM）⑦ 其余 mentions（本轮为排队的 LayerZero）。按页脚收工额度 remaining=201（224−21=203，另见 2 次共享占用；重置 2026-12-03T00:00:00.000Z = 2026-12-03 08:00 CST）。实际 xReads 达到 minSpend。未刷厚表分片（agentPad nextStart 仍 387，bnAgent 169，elysium 283，freeMint 66）。资料已随 expansions 带回，无额外批量解析。
+- UF：0-based 2344 @orynxhq 起 kept 48（firstKept orynxhq → lastKept useClassified），wrap=false。ufCursor=2392 @sleighpad。同 handle 每轮只读 1 次；UF 未把 softCap 花在整表上。厚表 nextStart 未改。
+- 十栏关键词：六条薄栏独立 KW 全部跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true），核心栏 KW 打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 也全部跑到。mentionsThis=["mining-squeek+Nutshell","BN Agent pads+STARX","Starknet+DogeEVM","LayerZero"]；mentionsNext=["Elysium+kinetiq","Tape","GIWA","BTC"]。
+- 静号：silentCap=2，ran=true，seen=57，sentToReview=1，admitted=0，skipped=56。本轮按 silent_accounts.py plan --round 2361 --remaining 224 / silentRotation=GIWA（userQuery=GIWA launch）。本目录无 search_users，第一枪为 searchPostsAll 24h 首页（按当轮 silentRotation.userQuery，全栏轮换，不是只搜 Elysium/BNB/Robinhood）。silentCap=2，第二枪按计划打第三方 @mentions（队列空；query=`has:mentions (GIWA OR GIWA_by_Upbit) (mint OR launch) -is:retweet`；未翻页、未打 getUsersByUsernames）。payload 在 /tmp，未提交。filter 口径：seen=57，sentToReview=1（@Centrysk，1 帖 / 29 粉，bio 写 Pooled bets on @Enter_Elysium，无站点、无链上证据，不满足 Elysium「On testnet 或 Announced+明确部署」门槛，未收录），skipped=56（too_many_posts 36、already_in_library 15、no_product_signal 4、profile_unresolved 1），admitted=0，deferredHandles=["ZNS_Connect"]（账号不可解析/已 suspended，留给下轮 silentCap，不占 softCap）。@Noodle_Fi 为 0 帖 / 630 粉、无站点、无链上证据，站立规则应标 shell_deferred；脚本分类为 no_product_signal，本路未送审、未收录。静号路径只审 ≤3 帖的号，主路径观察项不计入 silentAccounts.admitted。silentNext 轮到 DogeEVM。
+- 新收录 0 项：meta.newThisRound == 顶层 newThisRound == round2361Added == []。未改历史卡的首次收录轮。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium。判断为 dsFallback。
+- 未收录（抽样）：@elysiumpadfun（2026-12-02 16:15 CST 建号，0 粉 / 2 帖，站点 https://elysiumsolana.fun/ HTTPS 200 标题为 Elysium Pad，仅 459 字节 SPA，页内无回链官推）与已在库的 elysium-pad（@elysiumdotfun / https://elysium.fun）高度同名，互证不成立，按未核实仿站/分身不收录；@RuGPTagent 已在 Orynx/pons 上线的 meme 代币，不是新台或可挂窗口；@Centrysk 无站点无部署，未过 Elysium 门槛；@FeralFelines_ / @hushkinrh / @PepePixelsRH / @Quackiezzz / @MemeHash_rh 无站点或非早期；@TheEyesBTC 站点 https://eyes4384.com/ 自称 21000 Bitcoin ordinals 免费铸 coming soon，夹带 ape 赠送话术，无日期，不收录；@gamatiles 0 帖无站点；Pairdfamily 上轮已跳过。
+- 既有窗口卡：
+  - keystrokenft：旧卡仍写 Elysium、lastChecked 停在 2026-11-08。本轮见官号转推「WL is closed. Mint today · 14:00 UTC GTD: FREE」。官网 https://keystrokenft.xyz/ HTTPS 200、twitter:site=@keystrokenft，写明 Chapter 2 · Robinhood Chain，但可见正文仍停在 28.11 14:00 UTC 开 WL 的旧倒计时，不能证实已开铸。已更正 chain=Robinhood，档期 2026-12-02 22:00 CST，距本轮约 5h，不是 ≤2h，不是新卡，不重推。
+  - secretwiz-rgb：官帖 https://x.com/secretwiz_rgb/status/2128043799439888629（16:29 CST）再次确认今日 1 PM UTC / 21:00 CST，wallet checker LIVE；官网仍为 allowlist。约 4h，不是 ≤2h，不重推。
+  - zropunks：维持官方今日 21:00 CST GTD / 21:15 WL / 21:45 public；官网本轮静态页仅提示需要 JavaScript。约 4h，不是 ≤2h，不重推。
+  - runin-ai：MUST 官帖仍写每日 20:00 CST $RMINE（例如 https://x.com/RuninAI_com/status/2128050609693806923）。约 3h，不是 ≤2h，不重推。
+  - pandalzero：官网 https://www.pandalzero.xyz/ 本轮仍为 Mint. PENDING / Mint not open yet / Waiting for the collection’s contract to go live，单价 0.0007 ETH、3,333。不是 ≤2h，不重推。
+  - atlas-lz / zero-chain：维持 2026-12-03 07:00 CST（约 14h），不是 ≤2h。
+  - mopao：维持 2026-12-03 23:00 CST。
+  - triforge：官帖 https://x.com/TriForgeAgent/status/2127959632765415924（10:54 CST）称 Keys 1,237/3,333，pool live；此前已是 LIVE 并已通知，只更新进度，不重推。官网本轮 HTTP 402。
+  - coffee-agents：官帖 https://x.com/thecoffeeagents/status/2127945549429313816（09:58 CST）称 204/1,500，免费窗至 Dec 7，reveal Dec 9。此前已通知 LIVE，只更新进度，不重推。
+  - ankou：官帖 https://x.com/ankou_art/status/2128021354591191133 称 collab codes opening，不是公开铸造 LIVE。
+  - namu：官网仍 200 且 twitter:site=@namudotfm，维持 GIWA 测试网 live，不重推。
+  - isobath / hood-terminals / the-forge-en / kitzyclubz / jose-on-canton / tokenworks-playground 仅刷 lastChecked。Canton / Glaze / TokenWorks 本轮无新 admit，已刷 lastChecked。
+- 面板：已跑 bash scripts/sync_docs_panel.sh，docs/data.json 为瘦面板（cands=568，round=2361，added=[]）。docsSynced=true。
+- silentAccounts：{"ran": true, "seen": 57, "sentToReview": 1, "admitted": 0, "skipped": 56}
+- discordPeekDeferred=true（本轮未跑 Discord Peek，沿用既有延期；上次 Peek 约 R2322）。
+- laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true。
+- 推送：sha 3fc7d619f98ecd7b15cac427940a5f7d830fd7e0（短 3fc7d61），remoteVerified=true（956987b..3fc7d61 main → origin/main）。docsSynced=true。
