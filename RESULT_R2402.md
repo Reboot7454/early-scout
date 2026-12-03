@@ -69,4 +69,4 @@
 - Canton 200、TokenWorks playground 200、Glaze 429，只刷 lastChecked
 
 ## push
-- 将写入 commit 后的 sha
+- pushSha: 8377182ddabcb563ac09be41d048c64964947211
