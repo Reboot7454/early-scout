@@ -1,0 +1,123 @@
+{
+  "round": 2393,
+  "time": "2026-12-03 11:40:45 CST",
+  "mode": "ample",
+  "notify": true,
+  "dsFallback": true,
+  "dsNote": "DeepSeek HTTP 401 invalid api key (tail e5bb, request_id 7084aaec-1d09-4aab-8ab8-8f6362749cff); local admit/copy; did not switch to a higher-cost model",
+  "docsSynced": true,
+  "discordPeekDeferred": true,
+  "ufCursor": 115,
+  "ufCursorBefore": 65,
+  "mentionsThis": [
+    "Starknet+DogeEVM",
+    "LayerZero",
+    "Elysium+kinetiq"
+  ],
+  "mentionsNext": [
+    "Tape",
+    "GIWA",
+    "BTC"
+  ],
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true,
+    "打新": true,
+    "挖矿": true,
+    "台子/Meme": true,
+    "GO盘": true,
+    "Elysium": true
+  },
+  "xBudget": {
+    "remainingBefore": 679,
+    "remainingAfter": 651,
+    "remaining": 651,
+    "mode": "ample",
+    "xReads": 26,
+    "xReadsMain": 23,
+    "xReadsSilent": 2,
+    "xReadsProbe": 1,
+    "xReadsExtra": 0,
+    "softCap": 28,
+    "minSpend": 20,
+    "silentCap": 2,
+    "ufAccountShard": 50,
+    "resetAtCST": "2026-12-04 08:00 CST",
+    "checkedAt": "2026-12-03 11:40:45 CST",
+    "eveningReserve": 80,
+    "note": "remainingBefore=679（含开跑探针前）。探针 1 次后 footer 678/1000。本轮主路径 23 次（UF 2 + 薄栏 Watch 5 + must 1 + 薄栏 KW 6 + 核心 KW 5 + mentions 3 + mentionsRest 1）+ silent 2 + probe 1，xReadsExtra=0。末次 footer 651/1000，相对算术 679-26=653，中途共享占用约 2。"
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 36,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 36,
+    "deferredHandles": [
+      "CryptoHayes",
+      "0xfunnyss",
+      "Blonskr",
+      "MrWhale",
+      "AirdropAlchemis",
+      "QuantaVentUS",
+      "muyitapeout",
+      "lanhubiji",
+      "yanzhimin1987",
+      "bigbottle44"
+    ],
+    "skipReasons": {
+      "too_many_posts": 24,
+      "already_in_library": 2,
+      "profile_unresolved": 10
+    },
+    "lane": "Tape/电路",
+    "userQuery": "TapeOut",
+    "reads": 2,
+    "secondGun": "get_users_by_usernames 一次批量解析上一轮 deferred handles，未改打 mentionQuery，未翻页。10 个均 too_many_posts，未送审。",
+    "admittedIds": []
+  },
+  "newThisRound": [
+    "payroll",
+    "zeys",
+    "haven",
+    "userpay",
+    "pundotfun",
+    "zins",
+    "elyseed",
+    "zecpump",
+    "sakrie",
+    "zelosfi"
+  ],
+  "tenLanes": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": [
+      "payroll",
+      "zeys",
+      "haven",
+      "userpay",
+      "pundotfun",
+      "elyseed",
+      "zecpump",
+      "sakrie",
+      "zelosfi"
+    ],
+    "GO盘": false,
+    "LayerZero": [
+      "zins"
+    ],
+    "Elysium 生态": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "note": "九栏加 BTC/Starknet 均已独立扫到；本轮新卡按栏目落入台子/Meme（9）与 LayerZero（zins）。Elysium 栏无新卡。"
+  },
+  "alertMessage": "【早期打新雷达 R2393】\n本轮新收录 10 项：Payroll（今日级 stonk.fun 手续费转 X Money 工具，官网 payrollsf.xyz）、Zeys（今日级古希腊多人浏览器游戏，官网 zeys.gg，给出治理 CA 未核，自称 Elysium 不进该栏）、Haven（昨日起号的公平发射台，官网 havenhl.xyz，毕业币自称自动上 Hyperliquid，部署未核，不进 Elysium 栏）、UserPay（约三天、仅 2 帖的手续费转用户名发射层，官网 userpay.xyz）、Pun（约四天、仅 1 帖的 pump.fun 手续费分成发射台，官网 pundotfun.com）、zins（约一周的 Zero 33002 LZ-20 铭文公平铸，官网 zinsprotocol.com，自称非官方 LZ 产品、非链上 OFT）、elyseed（约十天、仅 1 帖的资金盘，官网 elyseed.garden，给出 CA 未核，不进 Elysium 栏）、ZECPUMP（约十天、仅 1 帖的隐私发射台，官网 zecpump.cash，给出 CA 未核，不进 Elysium 栏）、sakrie（约十天、仅 1 帖的永续合约，官网 sakrie.pro，给出 CA 未核，不进 Elysium 栏）、ZELOSFI（约二十天、仅 5 帖的离线短信钱包，官网 zelosfi.xyz，部署未核，不进 Elysium 栏）。均有官推和官网，未标焦点。无新的 ≤2h 铸造/开盘窗。Keystroke 链上 1087/1555（+2）只是进度。Sourcebound 12pm ET 仍对应 12-04 01:00 CST。Ozz Bot/cartoon-money 仍为 12-04 约 15:00 cStarknet。Antopia 官称售罄，链上仍 6461/8888 且 saleOpen=0，不是新开盘。面板：https://reboot7454.github.io/early-scout/",
+  "le2h": false,
+  "pushSha": null,
+  "remoteVerified": false
+}
