@@ -1,0 +1,69 @@
+# RESULT R2397
+
+- time: 2026-12-03 14:01:30 CST（Asia/Shanghai）
+- round: 2397
+- mode: pace
+- notify: true
+- dsFallback: true
+- dsNote: DeepSeek HTTP 401 invalid api key (tail e5bb, same key as R2394/R2395/R2396); local admit/copy; did not switch to a higher-cost model
+- docsSynced: true
+- discordPeekDeferred: true
+- lastFullAfterReset: 2387
+- xReads: 24
+- remainingBefore: 466
+- remaining: 438
+- remainingAfter: 438
+- softCap: 18
+- minSpend: 18
+- silentCap: 2
+- ufCursor: 315（nextHandle=HaloPad_Pro）
+- ufPrevCursor: 267（startHandle=auven_ai，kept=48，walked=48，wrap=false，shardReads=2，lastKept=divade_xyz）
+- laneReads: LayerZero=true, Tape/电路=true, GIWA=true, DogeEVM=true, BTC=true, Starknet=true, 打新=true, 挖矿=false, 台子/Meme=true, GO盘=false, Elysium=true
+- silentAccounts.ran: true
+- silentAccounts.seen: 6
+- silentAccounts.sentToReview: 0
+- silentAccounts.admitted: 0
+- silentAccounts.skipped: 6
+- silentAccounts.deferredHandles: []
+- silentAccounts.lane: Starknet
+- mentionsThis: ["DogeEVM", "Starknet", "LayerZero"]
+- mentionsNext: ["Tape", "GIWA", "BTC"]
+- newThisRound: ["aquilon", "alephtape", "stoq"]
+- le2h: true（stoq 官帖 13:41 CST 称 is live；sourcebound 仍在 R2396 已通知的 ≤2h 窗内，不重推）
+- pushSha: 7d47566
+- remoteVerified: true（origin/main @ 7d475666d01e96f8fba3d58fcce35368806b061a）
+- 未买、未签、未桥、未提交交易。
+
+## 配额与分栏
+- 日额约 1000，约 08:00 CST 重置。开跑先探针 1 次（from:keystrokenft，max 10，未翻页）：remainingBefore=466（探针后 footer 465/1000），mode=pace，softCap=18，minSpend=18，silentCap=2（不计进 softCap 加总），ufAccountShard=48，resetAtCST=2026-12-04 08:00 CST。R2396 结束时 footer 为 487，开跑前共享占用约 21。
+- 硬顺序均遵守：① UF 分片 ② 必盯/≤2h ③ 薄栏独立关键词 ④ 静号补漏 ⑤ 核心栏关键词 ⑥ 薄栏 mentions ⑦ 其余 mentions。未跑 Discord Peek（discordPeekDeferred=true）。禁止砍①。未用④换③。
+- 主路径 22 次略超 softCap 18，是为保住薄栏 Watch 全读与六条独立 KW（softCap 是 pacing 不是砍栏借口）。额度够，实际 xReads=24 不低于 minSpend 18。xReadsMain=22，xReadsSilent=2，xReadsProbe=1（计入 must）。
+- 同 handle 每轮只读 1 次；无探索性读；UF 未整表全读。keystrokenft 已在开跑探针中读过，未再占后续 from: 批次。
+- UF：以 R2396 RESULT 的下一游标为准（0-based cursor 267 @auven_ai），不采用 data.json 里未更新的旧值 219。walked 48 kept 48，NF skip=0，wrap=false，下一游标 315 @HaloPad_Pro。UF 2 次查询（max_chars 提到 980，避免拆成过多 from:）。
+- 薄栏 Watch 每轮全读（5 次 from:，198 unique handles）。厚表 agentPad/bnAgent/elysium/freeMint 本轮未走，nextStart 未改（387 / 169 / 283 / 66），且未与薄栏并成一次 from:。
+- 六条薄栏独立 KW 均已跑（LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet），未并进 Elysium / BNB / Robinhood 大搜索。
+- 核心栏本轮跑 打新 / 台子/Meme / Elysium 共 3 条（补 R2396 未跑的打新与台子/Meme）；挖矿与 GO盘 因 pace 配额未跑，下轮优先补。
+- mentionsThis=["DogeEVM","Starknet","LayerZero"]（接 R2396 的 mentionsNext）；mentionsNext=["Tape","GIWA","BTC"]；另跑 mentionsRest=flap+irys+Canton+BN official cores（flapdotsh, irys_xyz, spritefun_xyz, onepumpcc, JoseOnCanton, LOLOnCanton, mopaoxyz, bnAgent_, bnagents, bulloncanton）。库内未找到 Oneswap handle，未编造、未写入查询。语法用 has:mentions (@h1 OR @h2) (mint OR launch OR live) -is:retweet。命中上限的查询未翻页。
+- 静号：silentCap=2，ran=true，lane=Starknet（全栏轮换，须传 --round 2397，禁止只搜 Elysium/BNB/Robinhood）。因无 search_users，第一枪用 searchPostsAll 作者作替代，query 用当轮 silentRotation.userQuery「Starknet mint」，未翻页。第二枪因上轮 deferredHandles=[]，按 plan 搜别人帖子里的 @（mentionQuery「has:mentions (Starknet OR Bramble) (mint OR launchpad) -is:retweet」），未再打 getUsersByUsernames。payload 在 /tmp，未提交。filter 后 seen=6，sentToReview=0，admitted=0，skipped=6：too_many_posts 为 EdrinValecrest / Revix_Analytics / misskhan；profile_unresolved 为从 Revix 帖提取的 @base / @arbitrum / @ethereum。这三家是公链官号，不是静号壳，不作为 deferredHandles 排队（deferredHandles=[]）。无 0 帖且粉丝≥500 的送审项，未标 shell_deferred。本路径不改轮次号、不改写历史卡。
+- 末次 footer 438/1000，相对算术 466-24=442，中途共享占用约 4。
+
+## 新收录与窗口
+- 新收录 3 项：meta.newThisRound == 顶层 newThisRound == round2397Added == ["aquilon","alephtape","stoq"]。均有推特链接和官网，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。Elysium 栏本轮无新卡。
+  - aquilon（@aquilon_rh，0 粉 / 1 帖，建号 2026-12-03 13:42:23 CST，xUserId 2128363980448006144）：自称用一笔 USDG 余额在 Robinhood Chain 上买任意 Pons 内盘或毕业池。官网 https://aquilonrh.trade/ HTTPS 200，标题 Aquilon · one USDG balance for every launchpad coin，页面写 Live · Pons on Robinhood Chain，并写 CA not launched yet。资料栏与官网互指。官帖 https://x.com/aquilon_rh/status/2128366716292084133（13:52:22 CST）。未给出代币 CA，不是 mint/token ≤2h 窗。已加入 userFollowWatch。
+  - alephtape（@alephtape，5 粉 / 5 帖，建号 2026-11-29 21:46:48 CST，xUserId 2127035355232976896）：自称把 ZK 协处理器做成可进化电路，构建于 TapeOut / X Layer。官网 https://alephtape.xyz/ HTTPS 200。Darwin NFT 页 https://alephtape.xyz/darwin/nft/ HTTPS 200，写限量 200 枚、每钱包 1 枚、网络 X Layer，但页面明确写「铸造尚未开放」，并有演示数据/无法获取链上报价。官帖 https://x.com/alephtape/status/2128366106301833420（13:49:57 CST）称 Darwin NFT 现已在 X Layer 主网开售，与站点冲突，以站点「铸造尚未开放」为准，不是 ≤2h mint。不标 Elysium。已加入 tapeWatch / tapeOutWatch / userFollowWatch。
+  - stoq（@launchonstoq，9 粉 / 6 帖，建号 2026-11-20 20:00:50 CST，xUserId 2123747862559248384）：自称 Solana 上的后量子、形式化验证代币化股票发行台。官帖 https://x.com/launchonstoq/status/2128364040657260702（13:41:45 CST）称 Stoq is live，给出 $STOQ CA 2N77HykHS29mfj8v6f4pVk7H2My7TS64whu71jqbiNWH。官网 https://stoqfun.xyz/ HTTPS 200。CA 未用独立 Solana RPC 核验。官帖「is live」属本轮 ≤2h 开盘公告。已加入 userFollowWatch。
+- 未收录：veyloramarket（站点 veyloramarket.xyz HTTPS 200，但账号约 14 个月 / 442 天，偏晚）；Venomski61 / whisperrem / yangning0001 / pazeka00 / ravuo_com / GREENNOODmeme / GGWPHQ 等无足够官网或过晚。已在库：ZEOSwap、SatlingsRGB、SleeperDragons、GIWAUP、NandOrRefund、zinsprotocol、namu、dex-protocol、usezhen、Tapemonkeworld（id tapemonkey）、neverflippd、vibevibe-fun、nutshell-markets、one-launchpad、sourcebound、latchedpad、argus-protocol。neverflippd 官网仍写 DEMO DATA · not real scores，未见铸造已开，仅刷新 lastChecked，不重推。UnrigProtocol 仅出现在 0xelecam 资料栏，未收录。
+- 既有窗口卡：
+  - sourcebound：仍在 R2396 已通知的 ≤2h 窗内（官帖 13:09:03 CST，窗至约 15:09 CST），不重推。官网仍 HTTPS 200，文案仍写 Token (coming soon)，同时写 Live now on pump.fun。CA 仍为 D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump。
+  - keystrokenft：robinhood-rpc.publicnode.com 块高 128751646，totalSupply()=1128/1555（R2396 为 1117，+11）。另两路官方/drpc RPC 本轮 HTTP 403。铸造仍开放，不是新的 ≤2h。TRADING IS OPEN 已在 R2395 记录，不重推。官网仍 HTTPS 200。
+  - antopia：两路 BSC RPC（块高 137137924 / 137137933）totalMinted() 仍为 6461/8888。按已结束窗口处理，不重推。
+  - zropunks：base-rpc.publicnode.com 块高 65435530，totalMinted() 仍为 10。另两路 Base RPC 本轮 HTTP 403。不重推。
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，client=zero-evm-zone/full-node/0.1.0，syncing=false，块高 44379（13:58:04 CST；R2396 为 44137 @ 13:27:04 CST）。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet / zero-mainnet / elysium.layerzero.network 仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。无新的从不可达变为可达的 public.evm.*.layerzero.network。
+  - mopao：官网 HTTPS 200。档期仍为 2026-12-03 23:00 CST，距本轮仍超过 2h，不重推。
+  - cartoon-money：官网 HTTPS 200。此前官方档期仍为约 2026-12-04，不是本轮 ≤2h，不重推。
+  - sheafcash：https://www.sheaf.cash/ 与 https://sheaf.cash/ 均 HTTP 429。此前官号称 today 登陆 Elysium，仍无精确钟点，不改列 Elysium 栏，不按 ≤2h 重推。
+  - secretwiz-rgb / cashmere-mountain / z000-fun：仅刷新 lastChecked。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：belikejose.cc / bulloncanton.cc / loloncanton.xyz / playground.token.works 均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 未买、未签、未桥、未提交交易。
