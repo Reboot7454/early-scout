@@ -100,5 +100,5 @@
 - 未把 atlas.layerzero.network 的 HTTP 405 当作新的可用公共 RPC。
 
 ## push
-- pushSha: PENDING
+- pushSha: c9fe021198bab1b464de26913153bfc6585caf97 (c9fe021)
 - docsSynced: true
