@@ -1,0 +1,29 @@
+# RESULT R2387
+
+- 时间：2026-12-03 08:14:04 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：post-reset-full（08:00 CST 重置后首轮全量补扫；R2386 为零 X 且 lastFullAfterReset=2346，本路不得连续两轮 full-after-reset，本轮是重置后第一轮）。写盘前 git pull，远程已是最新（R2386 tip 85595f4）。本路升为 R2387。
+- notify=true（官方确认 ATLAS is live + 首批 venues 开放；另真新收录 5 项）。无新进入的 ≤2h 铸造/开盘窗。antopia 官方 last-round 截止 09:56 CST 虽已进入距截止 ≤2h，但按与 keystroke 官站结束点相同口径，这是已开售窗口的截止、不是新开盘，不按 ≤2h 开盘重推。keystroke 价格下调与 Terminal（12 月 4 日）不是新开盘。sourcebound 回复所称 12pm ET 对应 2026-12-04 01:00 CST，且官网仍 coming soon、无 CA，不是已核实 ≤2h。zropunks / runin-ai 日常窗均不是新的 ≤2h。未买、未签、未桥、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与 R2336–R2386 相同，request_id 2ea6b533-2cf8-4c8c-ac20-8c7698d40337），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=1000，remainingAfter=962，remaining=962，xReads=26（xReadsMain=22，xReadsSilent=2，xReadsProbe=1，xReadsExtra=1）。mode=post-reset-full，softCap=50，minSpend=24，silentCap=2，ufAccountShard=80。实际 xReads 不低于 minSpend。footer 从 1000 落到 962，自身 26 读，其余为共享占用。08:00 CST 重置后先探测 remaining（计入 probe），再按硬顺序拉信号。08:09 CST 曾补拉 from:LayerZero_Core 遇共享 429（未扣额度）；08:13 CST 重试成功，计入 xReadsExtra=1。
+- UF：按脚本 ufAccountShard=80，从 ufCursor=2576（@probity_xyz）软刷 4 次 from: 分片（UF1 0 帖），收于 @orleagent，下一游标 ufCursor=2656 @Otto_HoodChain，wrap=false。同 handle 本轮只读 1 次。厚表 nextStart 未改（agentPad 387，bnAgent 169，elysium 283，freeMint 66）。未把 softCap 花光在厚名单上。
+- 十栏关键词：六条薄栏独立 KW 均已跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW：打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均已跑到。未把薄栏并进 Elysium/BNB/Robinhood 大搜索。
+- mentionsThis=["mining-squeek+Nutshell","BN Agent pads+STARX","Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；mentionsNext=["Tape","GIWA","BTC"]。squeek+Nutshell 本窗仅 2 帖。未与厚表并成一次 from:。
+- 静号：silentCap=2（不计进 softCap 加总），ran=true，lane=打新，userQuery="fair mint"（全栏轮换，不是只搜 Elysium/BNB/RH）。因无 search_users，第一枪用 searchPostsAll "fair mint" 作者作替代；延迟队列为空，第二枪打计划列出的 mentionQuery（未翻页）。payload 在 /tmp，未提交。filter 后 seen=69，sentToReview=0，admitted=0，skipped=69（already_in_library 11，too_many_posts 58），deferredHandles=[]。无 0 帖≥500 粉需标 shell_deferred 的送审项。本路径不改轮次号、不改写历史卡。
+- 新收录 5 项：meta.newThisRound == 顶层 newThisRound == round2387Added == ["minefi","leash","gaff","openvault","social-trading"]。均有推特链接，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中；Tape 未标 Elysium；OpenVault 未见 Elysium 部署，不进 Elysium 栏。判断为 dsFallback。
+  - minefi（@TryMineFi，4 粉，建号 2026-12-03 06:56:31 CST）：官网 https://minefi.fun/ 200，直连 Hyperliquid 的发射台；页面列 CA 4eXk…pump，$MINEFI 仍 Soon。
+  - leash（@getleashfun，26 粉，建号 2026-12-03 03:15:16 CST）：官网 https://getleash.fun/ 200，自称 Raydium 公平发射层，可见文案很少，无 CA。
+  - gaff（@GaffRun，24 粉，建号 2026-11-02 19:55:58 CST）：官网 https://gaff.run/ 200，标题 Not live yet / Pre-launch，同时列出 $GAFF pump CA（未独立核链）。
+  - openvault（@OpenVaultDotArt，408 粉，建号 2026-11-28 10:59:21 CST）：官网 https://openvault.art/ 200，全链 NFT 市场/发射，可见文案很少。
+  - social-trading（@useSocialTrade，3 粉，建号 2026-11-30 07:58:55 CST）：官网 https://socialtrading.dev/ 200，caller/tailer 分成，CA: SOON。
+- 既有窗口卡：
+  - atlas-lz / zero-chain：官方确认 ATLAS is live + 首批 venues 开放（见上）。explorer.atlas 429。公共 RPC 仍仅 33002，块高 42699 / 08:02:31 CST。metadata / defaultConfig / transfer / Stargate / Chainlist 均无新的已核实跨链路径。不重宣已知 ZRO OFT send 至 eid 33002。此为主要 notify 项。
+  - keystrokenft：官帖价格降至 0.0003 ETH，售罄后交易；Terminal 免费铸 2026-12-04 14:00 UTC、快照 08:00 UTC，仅持仓。五路 Robinhood RPC 08:00:20–23 CST totalSupply()=1060/1555（R2386 为 1056）。OpenSea 仍 Minting now。官站 /mint 结束点 08:00 CST 与链上仍在铸造并存。不是新的 ≤2h 开盘，R2370 已通知，不重推。
+  - antopia：官方 LAST mint round，截止 2026-12-03 09:56 CST（本轮已进入距截止 ≤2h）。四路 BSC RPC totalMinted() 仍 6461/8888（1rpc 超时）。按已开售窗口截止、不是新开盘处理，le2h=false，不重推。
+  - zropunks：官帖重申 Base 公售进行中；四路 Base RPC totalMinted() 仍为 10。R2369 已通知，不重推。
+  - sourcebound：官帖 “1 day to go / Available Dec 3”，回复称今夜 12pm ET（=2026-12-04 01:00 CST）。官网仍 coming soon、无 CA，不是已核实 ≤2h，不重推。
+  - runin-ai：静号路径再见日常 20:00 CST 挖矿窗说明。已过且已通知的日常窗，不重推。
+  - Canton/Glaze/TokenWorks：jose https://belikejose.cc/、bull https://www.bulloncanton.cc/、lol https://www.loloncanton.xyz/、playground https://playground.token.works/ 均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理。
+- 推送见下文。未买、未签、未桥、未提交交易。
