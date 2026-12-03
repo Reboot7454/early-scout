@@ -1,0 +1,111 @@
+{
+  "round": 2427,
+  "time": "2026-12-04 07:30 CST",
+  "timezone": "Asia/Shanghai",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSynced": true,
+  "notify": true,
+  "notifyReason": "puffoo 官方发射台第一枚代币 $PUFFOO 已于 07:00:24 CST 发出，tokenCount 0→1。属本轮新开盘/≤2h。",
+  "dsFallback": true,
+  "dsNote": "本轮零 X；开盘/站点事实由本地站点+RPC 核验后撰写。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。alert 由执行端按核验事实撰写。",
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2387,
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remainingAfter": 0,
+    "remaining": 0,
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "xReadsExtra": 0,
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "resetAtCST": "2026-12-04 08:00 CST",
+    "checkedAt": "2026-12-04 07:30 CST",
+    "eveningReserve": 0,
+    "mode": "zero-x",
+    "note": "开跑沿用 R2426 remaining=0，未打拒绝探针。resetAt 2026-12-04 08:00 CST。"
+  },
+  "ufCursor": {
+    "start": 700,
+    "startHandle": "@jiepanfun",
+    "kept": 0,
+    "next": 700,
+    "nextHandle": "@jiepanfun",
+    "wrap": false,
+    "shardReads": 0,
+    "ufCursor": 700,
+    "note": "Unread shard still starts at 700 @jiepanfun. Not brushed this zero-X round."
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreLaneReads": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "mentionsThis": [],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": "silentCap=0（zero-x），未打静号",
+    "lane": "GIWA",
+    "userQuery": "GIWA launch"
+  },
+  "newThisRound": [],
+  "le2h": [
+    "puffoo"
+  ],
+  "le2hThisRound": [
+    "puffoo"
+  ],
+  "le2hAlreadyNotified": [
+    "bunnyos-oct-window",
+    "hood-havoc-fcfs1",
+    "hood-havoc-fcfs2",
+    "hood-havoc-fcfs2-soldout",
+    "horarate-live",
+    "halfdotfamily",
+    "basedgirl",
+    "isobath-montra-live-2026-12-02",
+    "hashpad-live-2026-12-03",
+    "six-family-six-ponsv3-2026-12-03",
+    "99901-fun-2026-12-03-2130",
+    "mopao-2026-12-03-2300",
+    "shock-cat-2026-12-04-0000",
+    "cartoon-money-2026-12-04-0400",
+    "puffoo-launcher-live-2026-12-04",
+    "puffoo-first-token-puffoo-2026-12-04"
+  ],
+  "openedThisRound": [
+    "puffoo"
+  ],
+  "alertMessage": "【早期打新雷达 R2427】\npuffoo 官方发射台已发出第一枚代币：$PUFFOO（CA 0x2b0bc20e7cc73d9754d03f502ca959566c898345），tokenCount 由 0 变为 1。发射于 2026-12-04 07:00:24 CST，块 65742245，tx 0x927d5be175204df4c04433f70f26e1ec0c339721a4d799329c34d9ab23a70b8e，创建者 0xb2d8c700b05437547c2eeef189e117fdf0f4442d，创建时附带 0.05 ETH。总供给 10 亿（18 位小数）。未买未签。面板：https://reboot7454.github.io/early-scout/",
+  "pushSha": "2bc1bbad80dcfdb5c3d180fda2fa79340346ef56"
+}
