@@ -74,4 +74,4 @@
 - canton.network 与 TokenWorks playground 200、glazecorp.io 429；glaze.network 本轮跳转到域名出售页，只刷 lastChecked
 
 ## push
-- pushSha: (pending)
+- pushSha: e02809d17452b7f1213692bf9a2b2b31f907385d
