@@ -79,5 +79,5 @@
 - 未把 bundledstix 发射失败当作新的开盘/≤2h 通知。
 
 ## push
-- pushSha: PENDING
+- pushSha: 355c41c49c70240f55f3d7a7c7d89956517e6610
 - docsSynced: true
