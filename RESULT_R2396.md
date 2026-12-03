@@ -30,7 +30,8 @@
 - mentionsNext: ["DogeEVM", "Starknet", "LayerZero"]
 - newThisRound: ["argus-protocol", "latchedpad"]
 - le2h: true（sourcebound 已开盘）
-- pushSha: PENDING
+- pushSha: 2543f57
+- remoteVerified: true（origin/main @ 2543f57c47ce6d7ead3b62c106e5f6f55229f4a0）
 - 未买、未签、未桥、未提交交易。
 
 ## 配额与分栏
