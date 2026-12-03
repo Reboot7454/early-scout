@@ -1,0 +1,32 @@
+# RESULT R2390
+
+- 时间：2026-12-03 10:01:14 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：ample（不是 post-reset-full。R2387 已是 08:00 CST 重置后首轮全量补扫，lastFullAfterReset=2387，本路不得连续两轮 full-after-reset）。写盘前 git pull，远程已是最新（R2389 tip 6d211a7）。本路升为 R2390。
+- notify=true（真新收录 7 项）。无新进入的 ≤2h 铸造/开盘窗。antopia 官方 last-round 截止 09:56 CST 已过、链上仍 6461/8888，属于已开售窗口结束，不是新开盘，不按 ≤2h 开盘重推。keystroke Terminal（12 月 4 日）不是新开盘；本轮 totalSupply 从 1063 增至 1078/1555，仍不是新窗。zropunks / secretwiz / cashmere GTD / neverflippd 申请开窗均不是新的 ≤2h。R2387 已通知的 ATLAS is live 不重推。z000-fun 既有 live 卡仅刷 lastChecked，不重推。Puffoo 此前转帖「tomorrow」相对 12-03 09:09 CST，仍无具体钟点，不重推。未买、未签、未桥、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与近期轮次相同，request_id 730e69b2-8fd7-49e5-b192-1b489cc0cdbb），本轮试了 deepseek-flash（思考开启）仍失败；判断/文案为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=832，remainingAfter=809，remaining=809，xReads=23（xReadsMain=20，xReadsSilent=2，xReadsProbe=1，xReadsExtra=0）。mode=ample，softCap=28，minSpend=20，silentCap=2，ufAccountShard=50。实际 xReads 不低于 minSpend。开跑探测后 footer 为 831/1000，故 remainingBefore=832（相对 R2389 估算的 860，共享占用约 28）。本轮 23 读后末次 footer 为 809/1000（832-23=809），无额外共享占用。
+- UF：按脚本 ufAccountShard=50，从 ufCursor=2756（@zeroportlaunch）软刷 2 次 from: 分片，收于本分片末，下一游标 ufCursor=2806 @mosspadxyz，wrap=false。同 handle 本轮只读 1 次。厚表 nextStart 未改（agentPad 387，bnAgent 169，elysium 283，freeMint 66）。未把 softCap 花光在厚名单上（厚表 from: 已准备但本轮未执行）。薄栏官号优先读了一组核心官号（2 次 from:），未把薄栏全表整表全读。mustLe2h 已跑。
+- 十栏关键词：六条薄栏独立 KW 均已跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW：打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均已跑到（核心 5 次，略高于 alloc 的 4，仍在 softCap 内，为凑齐 minSpend=20）。未把薄栏并进 Elysium/BNB/Robinhood 大搜索。
+- mentionsThis=["Tape","GIWA","BTC"]；mentionsNext=["Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；另跑 mentionsRest=STARX+XLayer+flap。未与厚表并成一次 from:。
+- 静号：silentCap=2（不计进 softCap 加总），ran=true，lane=GO盘，userQuery="GO launch"（全栏轮换，不是只搜 Elysium/BNB/RH）。因无 search_users，第一枪用 searchPostsAll "GO launch" 作者作替代；上一轮 deferred 队列非空，第二枪批量解析排队 handle（Raydium、SantiagoAuFund、ama_protocol、CryptoTeca__、SparklingAI、Rayblancoeth、0xDeployer、Musefren、LeanClient、toly），未打 mentionQuery，未翻页。payload 在 /tmp，未提交。filter 后 seen=32，sentToReview=0，admitted=0，skipped=32（too_many_posts 19，already_in_library 1，no_product_signal 8，routed_to_main_path 2，already_famous 2），deferredHandles=[]。队列已解析完毕。无 0 帖≥500 粉需标 shell_deferred 的送审项。backfillcfd / Dex_Protocol 走主路径收录，不计入 silentAccounts.admitted。LeanClient 为开源 Solana 客户端，不是发射/铸造产品，未送审。本路径不改轮次号、不改写历史卡。
+- 新收录 7 项：meta.newThisRound == 顶层 newThisRound == round2390Added == ["topr","themis","qmines","backfill","dex-protocol","pioneer-elysium","outlaws-fun"]。均有推特链接，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。Elysium 栏本轮无新卡（Themis / Pioneer / Outlaws 均为自称，未独立核验部署，进台子/Meme）。
+  - topr（@usetopr，3 粉 / 3 帖，建号 2026-12-03 09:47:15 CST）：官帖称 topr is live. The launchpad that pays the top back。官网 https://topr.fun/ HTTPS 200。未见 CA、未见具体链。不是 ≤2h mint。
+  - themis（@themisxyz，0 粉 / 5 帖，建号 2026-12-03 07:37:26 CST）：Anti-snipe launchpad on Elysium，密封出价、统一清算价。官网 https://usethemis.xyz/ HTTPS 200，标题 Themis Launchpad。官帖 https://x.com/themisxyz/status/2128305457202610341。部署未链上核验，不进 Elysium 栏。
+  - qmines（@Qminepad，4 粉 / 4 帖，建号 2026-12-02 10:49:22 CST）：官帖称 QMines is live，量子随机挖矿发射台，挂 pump.fun。官网 https://www.qmines.xyz/ HTTPS 200，另指向 https://quantummines.fun/。不是独立 ≤2h 铸造钟点。
+  - backfill（@backfillcfd，0 粉 / 3 帖，建号 2026-12-02 01:29:39 CST）：StonkFun / Solana 手续费回流自有池、LP 烧毁。官网 https://backfill.cfd/ HTTPS 200，页面已有 Launch / Connect wallet。靠近 GO/xStock 叙事，产品是发射引擎，进台子/Meme。
+  - dex-protocol（@Dex_Protocol，4 粉 / 2 帖，建号 2026-12-01 03:34:06 CST）：自称在 GIWA 上做债券曲线发射与质押，$DEXPRO。官帖指向 X Article，本轮展开为登录墙。无独立官网（dexprotocol.xyz 为停放页，未用作本卡官网）。GIWA 部署未核验，进台子/Meme。
+  - pioneer-elysium（@Pioneer_Elysium，83 粉 / 10 帖，建号 2026-11-04 02:38:21 CST）：官帖称 Pioneer is live on @Enter_Elysium，$PIONEER CA 0x51d2352fe58a221b120fef0489bb71bbfab787c6。官网 https://pioneerelysium.com/ HTTPS 200，正文同时写 HyperCore / HyperEVM 与 Elysium。部署与 CA 未链上核验，不进 Elysium 栏。
+  - outlaws-fun（@Outlaws_launch，21 粉 / 1 帖，建号 2026-10-06 10:15:52 CST，本窗首发）：官宣 coming to @Enter_Elysium，自称合约已部署+验证，Launchpad CA 在标题中被截断。官网 https://outlaws.fun/ HTTPS 200，标题 Coming Soon。部署未核验，不进 Elysium 栏。不是 ≤2h。
+- 未收录：zelosfi（R2388/R2389 已因过瘦、链身份混乱 skip，本窗仍薄）；TheEyesBTC（2026-04 建号、741 帖，Coming soon 无钟点，非早期）；XCROLL（2024 旧号、约 3.7 万粉）；dozenal_game（非加密打新产品）；kajiDarmin（个人 Ammora SDK 演示，不是官方产品号）；LeanClient（开源 Solana 客户端，不是发射/铸造产品）；leanevm（R2388/R2389 已因过瘦 skip，本窗无新证据）。
+- 既有窗口卡：
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 43623（09:54:49 CST；R2389 为 43448 @ 09:15:19 CST）。另探 atlas 相关主机仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。
+  - keystrokenft：四路 Robinhood RPC 09:54:49 CST totalSupply() 为 1078/1555（R2389 为 1063）。Terminal 免费铸仍为 2026-12-04 14:00 UTC / 快照 08:00 UTC，不是 ≤2h，不重推。
+  - antopia：四路 BSC RPC totalMinted() 仍 6461/8888。官方截止 09:56 CST 已过且未售罄，按已开售窗口结束处理，le2h=false，不重推。
+  - zropunks：三路 Base RPC totalMinted() 仍为 10。不重推。
+  - secretwiz-rgb / neverflippd / cashmere-mountain / z000-fun / quivervaulthq / the-unseen-anons / bellborn / puffoo：仅刷新 lastChecked / whatsNew。均不是新的 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 推送：pushSha=PENDING，将 git push origin main。Pages 源为 main:/docs。
+- 未买、未签、未桥、未提交交易。
