@@ -950,7 +950,7 @@
       "hens",
       "gpu-game"
     ],
-    "round": 2406,
+    "round": 2407,
     "round47Added": [
       "hell-demons",
       "pixelmuse-girls",
@@ -2519,9 +2519,7 @@
     "round124Added": [
       "hoodtrons"
     ],
-    "newThisRound": [
-      "antagent"
-    ],
+    "newThisRound": [],
     "round125Added": [
       "earthlings-vittoria",
       "super-monkey",
@@ -11446,7 +11444,7 @@
       "aura-nodes",
       "ink-pixel-ghosts"
     ],
-    "updatedAt": "2026-12-03 19:16:07 CST",
+    "updatedAt": "2026-12-03 19:48:26 CST",
     "lastRun": "2026-12-02 11:43:27 CST",
     "round351Added": [
       "aao-pad",
@@ -32292,23 +32290,23 @@
     ],
     "round863Added": [],
     "xQuota": {
-      "remainingBefore": 16,
-      "remainingAfter": 6,
-      "remaining": 6,
-      "xReads": 6,
-      "xReadsMain": 6,
+      "remainingBefore": 0,
+      "remainingAfter": 0,
+      "remaining": 0,
+      "xReads": 0,
+      "xReadsMain": 0,
       "xReadsSilent": 0,
-      "xReadsProbe": 1,
+      "xReadsProbe": 0,
       "xReadsExtra": 0,
-      "softCap": 8,
-      "minSpend": 6,
+      "softCap": 0,
+      "minSpend": 0,
       "silentCap": 0,
-      "ufAccountShard": 24,
+      "ufAccountShard": 0,
       "resetAtCST": "2026-12-04 08:00 CST",
-      "checkedAt": "2026-12-03 19:16:07 CST",
+      "checkedAt": "2026-12-03 19:48:26 CST",
       "eveningReserve": 80,
-      "mode": "near-exhausted",
-      "note": "remainingBefore=16（开跑探针前；R2405 结束后 footer 42，开跑前共享占用约 26）。本轮主路径 6 次（探针 1 + UF 1 + must/le2h 3 + 新卡官号档案 1），命中 minSpend 6、未超 softCap 8。near-exhausted：薄栏独立 KW、核心栏 KW、mentions、厚表分片均顺延；silentCap=0 未打静号。结束后 remaining=6（16-6=10，中途另有共享占用约 4）。"
+      "mode": "zero-x",
+      "note": "开跑第一次 X 调用（from:99901dotfun）即被日额拒绝：daily limit 1000 已用尽，重置 2026-12-04T00:00:00.000Z = 2026-12-04 08:00 CST。remainingBefore=0，xReads=0（拒绝调用不计入成功读）。R2406 结束 footer remaining=6，开跑前共享占用已耗尽。按规则零 X：只做本地 Watch 修+推，不推进 UF 分片。R2406 将 next 记为 699 @jiepanfun，但 699 实为上一轮末号 @MineCatNGU、@jiepanfun 在 700；本轮将 ufCursor 校正为 700 @jiepanfun，未刷 700-723。"
     },
     "coverageR863": {
       "keywordsTenCols": false,
@@ -34814,24 +34812,23 @@
       "pushSha": "5273673"
     },
     "xBudgetPlan": {
-      "mode": "pace",
-      "softCap": 18,
-      "minSpend": 18,
-      "silentCap": 2,
+      "mode": "zero-x",
+      "softCap": 0,
+      "minSpend": 0,
+      "silentCap": 0,
       "alloc": {
-        "uf": 2,
-        "mustLe2h": 2,
-        "kwThin": 6,
-        "kwCore": 3,
-        "mentionsThin": 3,
-        "mentionsRest": 1,
-        "minSpend": 18,
-        "ufAccountShard": 48,
-        "silent": 2
+        "uf": 0,
+        "mustLe2h": 0,
+        "kwThin": 0,
+        "kwCore": 0,
+        "mentionsThin": 0,
+        "mentionsRest": 0,
+        "minSpend": 0,
+        "ufAccountShard": 0,
+        "silent": 0
       },
-      "ufCursor": 2296,
-      "ufCursorBefore": 2248,
-      "ufCursorHandle": "giwa_fun"
+      "ufCursor": 700,
+      "ufCursorHandle": "jiepanfun"
     },
     "round1023Added": [],
     "round1024Added": [
@@ -35208,7 +35205,7 @@
       "dsFallback": false
     },
     "round1049Added": [],
-    "ufCursor": 699,
+    "ufCursor": 700,
     "r1050WatchBugs": [
       "themutantclub → userFollowWatch (+acc)",
       "themutantclub → userFollowWatch (+cid)",
@@ -40664,10 +40661,7 @@
       "elysium-id",
       "ascendrbot"
     ],
-    "roundNAdded": [
-      "shock-cat",
-      "unswappable"
-    ],
+    "roundNAdded": [],
     "round1438Added": [
       "elyfun"
     ],
@@ -51946,7 +51940,7 @@
       "bgyc-rh",
       "shojifun"
     ],
-    "ufCursorHandle": "trippiart",
+    "ufCursorHandle": "jiepanfun",
     "ufCursorR2050": {
       "softBrush": true,
       "start": 517,
@@ -59100,7 +59094,7 @@
       "wrap": false,
       "note": "alloc.ufAccountShard=40；40 柄 from: 查询长 792，拆成 UF_S1/S2 各 20。本片无 NF skip。priority 与必盯放入 MUST1（1 次）。"
     },
-    "updatedAtCst": "2026-12-03 01:11:46 CST",
+    "updatedAtCst": "2026-12-03 19:48:26 CST",
     "coverageR2330": {
       "tenLanes": true,
       "laneReads": {
@@ -113084,7 +113078,7 @@
         "RH 链基础设施与流动性仍不成熟",
         "产品尚在 Barn Sale 阶段，代币经济未披露"
       ],
-      "whatsNew": "【R2406】官帖 18:04 CST 称 24 hours until barn mint，铸页 https://mountain.cashmere.exchange/#sale 仍可达，与既有 Founding Barn GTD 2026-12-04 18:00 CST 一致，不是 <=2h，不重推。 / 【R2397】官网 HTTPS 200。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。 / 【R2396】官网 HTTPS 200。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。 / 【R2395】官网 https://cashmere.exchange 仍 HTTPS 200。Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），距开铸仍超过 2h，不重推。 / 【R2394】官网 https://cashmere.exchange 仍 HTTPS 200。Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），距开铸仍超过 2h，不重推。 / 【R2393】官网 https://cashmere.exchange 仍 HTTPS 200。仅刷 lastChecked，不是新的 ≤2h，不重推。 / 【R2392】官网 https://cashmere.exchange 仍 HTTPS 200。仅刷 lastChecked，不是新的 ≤2h，不重推。 / 【R2390】Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），0.125 ETH / 1000 份。距开铸仍超过 2h，不重推。 / 【R2389】Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），0.125 ETH / 1000 份。距开铸仍超过 2h，不重推。 / 【R2388】转帖称 Founding Barn mint page is live，1,000 份，GTD 2026-12-04 10:00 UTC（18:00 CST）24h、0.125 ETH，随后 WL FCFS。距开铸约一天，不是 ≤2h，不重推。本窗未抓到原帖 id。 / Mountain 的 Barn Sale 创始 Barns 申请进入筛选期，WL/GTD 名单与 checker 即将公布。",
+      "whatsNew": "【R2407】铸页 mountain.cashmere.exchange 仍 HTTPS 200、标题 Mountain，仍为 Barn Checker / Founding Barn。档期仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。本轮零 X，未刷官号。 / 【R2406】官帖 18:04 CST 称 24 hours until barn mint，铸页 https://mountain.cashmere.exchange/#sale 仍可达，与既有 Founding Barn GTD 2026-12-04 18:00 CST 一致，不是 <=2h，不重推。 / 【R2397】官网 HTTPS 200。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。 / 【R2396】官网 HTTPS 200。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。 / 【R2395】官网 https://cashmere.exchange 仍 HTTPS 200。Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），距开铸仍超过 2h，不重推。 / 【R2394】官网 https://cashmere.exchange 仍 HTTPS 200。Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），距开铸仍超过 2h，不重推。 / 【R2393】官网 https://cashmere.exchange 仍 HTTPS 200。仅刷 lastChecked，不是新的 ≤2h，不重推。 / 【R2392】官网 https://cashmere.exchange 仍 HTTPS 200。仅刷 lastChecked，不是新的 ≤2h，不重推。 / 【R2390】Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），0.125 ETH / 1000 份。距开铸仍超过 2h，不重推。 / 【R2389】Founding Barn GTD 仍为 2026-12-04 10:00 UTC（18:00 CST），0.125 ETH / 1000 份。距开铸仍超过 2h，不重推。 / 【R2388】转帖称 Founding Barn mint page is live，1,000 份，GTD 2026-12-04 10:00 UTC（18:00 CST）24h、0.125 ETH，随后 WL FCFS。距开铸约一天，不是 ≤2h，不重推。本窗未抓到原帖 id。 / Mountain 的 Barn Sale 创始 Barns 申请进入筛选期，WL/GTD 名单与 checker 即将公布。",
       "summary": "Mountain 的 Barn Sale 创始 Barns 申请进入筛选期，WL/GTD 名单与 checker 即将公布。；成熟团队+明确 WL 时间窗，是三家里唯一现在就能动手的项目，优先做申请与 checker 跟进。",
       "blurb": "Cashmere Labs（Binance Labs 孵化，粉 14.2 万）在 RH 链做 Mountain：Barn Sale（创始 Barns）申请进行中 12K+，WL/GTD 筛选与 checker「Soon」；成熟团队、竞争大",
       "round": 1611,
@@ -113095,7 +113089,7 @@
       "xFollowers": 142218,
       "firstSeen": "2026-11-11 03:45 CST",
       "addedAt": "2026-11-11 03:45 CST",
-      "lastChecked": "2026-12-03 19:16:07 CST",
+      "lastChecked": "2026-12-03 19:48:26 CST",
       "zoneHint": "打新",
       "newThisRound": false,
       "earlyScore": 5.8,
@@ -113107,13 +113101,13 @@
         "le2h": false,
         "note": "【R2388】本轮见大量转帖：Founding Barn mint page is live；Supply 1,000；GTD Dec 4 10:00 UTC=2026-12-04 18:00 CST（24h）· 0.125 ETH；其后 WL FCFS。不是 ≤2h。未在本窗抓到原帖 id。",
         "source": "https://x.com/CashmereLabs/status/2120139980630594029",
-        "lastChecked": "2026-12-03 19:16:07 CST",
+        "lastChecked": "2026-12-03 19:48:26 CST",
         "opensAtUTC": "2026-12-04T10:00:00Z"
       },
       "le2h": false,
       "dsFallback": true,
       "dsReason": "DeepSeek HTTP 401 invalid api key (tail e5bb, request_id 730e69b2-8fd7-49e5-b192-1b489cc0cdbb); local admit/copy",
-      "updatedAt": "2026-12-03 14:00:02 CST"
+      "updatedAt": "2026-12-03 19:48:26 CST"
     },
     {
       "id": "tubeline",
@@ -170396,8 +170390,8 @@
         "仅有标语，无页面/合约/上线时间",
         "Elysium 主网状态未核实"
       ],
-      "whatsNew": "【R2406】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与既有官帖互证仍为今晚 21:30 CST 开盘。本窗官号无新于已记录的 15:30 CST「6 hours to go」帖。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2405】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与既有官帖互证仍为今晚 21:30 CST 开盘。本窗官号无新帖。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2404】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与官帖互证仍为今晚 21:30 CST 开盘。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2403】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与官帖互证仍为今晚 21:30 CST 开盘。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2402】平台币仍为今晚 21:30 CST（13:30 UTC）在 99901.fun 开盘，尚未进入 ≤2h。官网倒计时仍在。不单开。 / 【R2401】官帖 15:30 CST 与官网倒计时互证：平台币今晚 21:30 CST（13:30 UTC）在 99901.fun 开盘，0% 平台税。尚未进入 ≤2h，不单开通知。旧档 11-10 21:00 CST 作废。 / 【R1589】本窗无新官帖。今晚 21:00 CST liftoff，仍在不超过 2 小时窗口。",
-      "summary": "今晚 21:00 CST liftoff，约 19:00 CST 起算入窗。",
+      "whatsNew": "【R2407】已进入 ≤2h 开盘窗。官网仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与既有官帖互证仍为今晚 21:30 CST 开盘。本轮为零 X，未能复核官号新帖。 / 【R2406】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与既有官帖互证仍为今晚 21:30 CST 开盘。本窗官号无新于已记录的 15:30 CST「6 hours to go」帖。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2405】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与既有官帖互证仍为今晚 21:30 CST 开盘。本窗官号无新帖。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2404】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与官帖互证仍为今晚 21:30 CST 开盘。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2403】官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与官帖互证仍为今晚 21:30 CST 开盘。尚未进入 <=2h（约 19:30 CST 起算），不单开。 / 【R2402】平台币仍为今晚 21:30 CST（13:30 UTC）在 99901.fun 开盘，尚未进入 ≤2h。官网倒计时仍在。不单开。 / 【R2401】官帖 15:30 CST 与官网倒计时互证：平台币今晚 21:30 CST（13:30 UTC）在 99901.fun 开盘，0% 平台税。尚未进入 ≤2h，不单开通知。旧档 11-10 21:00 CST 作废。 / 【R1589】本窗无新官帖。今晚 21:00 CST liftoff，仍在不超过 2 小时窗口。",
+      "summary": "今晚 21:30 CST 在 99901.fun 开盘，已进入 ≤2h 窗；0% 平台税。",
       "blurb": "Elysium 发射台，极早期占位。",
       "round": 937,
       "focus": false,
@@ -170407,25 +170401,25 @@
       "xFollowers": null,
       "firstSeen": "2026-10-31 00:44 CST",
       "addedAt": "2026-10-31 00:44 CST",
-      "lastChecked": "2026-12-03 19:16:07 CST",
+      "lastChecked": "2026-12-03 19:48:26 CST",
       "zoneHint": "打新",
-      "updatedAt": "2026-12-03 16:51:53 CST",
-      "le2h": false,
+      "updatedAt": "2026-12-03 19:48:26 CST",
+      "le2h": true,
       "schedule": {
         "status": "announced",
         "timezone": "Asia/Shanghai",
         "opensAt": "2026-12-03 21:30 CST",
-        "note": "官帖 15:30 CST 称 The 99901 token launches Dec 3 at 13:30 UTC（今晚 21:30 CST），0% platform tax；官网 99901.fun HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z，与官帖互证。尚未进入 ≤2h。旧档 2026-11-10 21:00 CST 已过期。",
-        "le2h": false,
+        "note": "【R2407】已进入 ≤2h 开盘窗。官网 99901.fun 仍 HTTPS 200、标题 Launch Countdown，datetime=2026-12-03T13:30:00Z（今晚 21:30 CST），meta 描述仍为 Launch countdown for December 3, 2026 at 13:30 UTC。静态页倒计时数字为 hidden 占位 00，以 datetime 为准。本轮 X 日额已尽，未能复核官号是否有新于 15:30 CST「6 hours to go」的帖。旧档 2026-11-10 21:00 CST 已过期。",
+        "le2h": true,
         "source": "https://x.com/99901dotfun/status/2120048814367359354",
         "website": "https://99901.fun/",
-        "lastChecked": "2026-12-03 19:16:07 CST",
+        "lastChecked": "2026-12-03 19:48:26 CST",
         "startsAt": "2026-12-03T21:30:00+08:00",
         "officialPost": "https://x.com/99901dotfun/status/2128391284213899341",
         "officialPostAt": "2026-12-03 15:30:00 CST"
       },
       "newThisRound": false,
-      "within2h": false
+      "within2h": true
     },
     {
       "id": "txscope",
@@ -239581,7 +239575,7 @@
         ],
         "source": "Web R165",
         "note": "【R2375】零 X，仅刷新 lastChecked，无新 admit。",
-        "lastChecked": "2026-12-03 18:44:30 CST",
+        "lastChecked": "2026-12-03 19:48:26 CST",
         "checkedAt": "2026-11-19 16:12:42 CST",
         "le2h": false
       },
@@ -239602,9 +239596,9 @@
       "firstSeen": "2026-10-16T22:44:26.241781+08:00",
       "round": 96,
       "lastRefreshedAt": "2026-10-23 08:32 CST",
-      "lastChecked": "2026-12-03 18:44:30 CST",
+      "lastChecked": "2026-12-03 19:48:26 CST",
       "followers": 35666,
-      "updatedAt": "2026-12-03 16:51:53 CST",
+      "updatedAt": "2026-12-03 19:48:26 CST",
       "newThisRound": false,
       "le2h": false
     },
@@ -246924,7 +246918,7 @@
         "仅Q4目标模糊",
         "无法参与"
       ],
-      "whatsNew": "【R2406】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=0x80ea=33002，web3_clientVersion=zero-evm-zone/full-node/0.1.0，块高 45329 / 2026-12-03 19:11:13 CST（R2405 为 45261 / 18:38:52 CST），只是出块进度，不是新的可用 RPC。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。R2387 已通知 ATLAS is live，不重推。 / 【R2405】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=0x80ea=33002，web3_clientVersion=zero-evm-zone/full-node/0.1.0，块高 45261 / 2026-12-03 18:38:52 CST（R2404 为 45150 / 17:59:17 CST），只是出块进度，不是新的可用 RPC。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。R2387 已通知 ATLAS is live，不重推。 / 【R2404】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 45150 / 2026-12-03 17:59:17 CST（R2403 为 45058 / 17:28:19 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2403】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 45058 / 2026-12-03 17:28:19 CST（R2402 为 44961 / 2026-12-03 16:51:34 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2402】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 44961 / 2026-12-03 16:51:34 CST（R2401 为 44913 / 2026-12-03 16:23:13 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2401】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 44913 / 2026-12-03 16:23:13 CST（R2400 为 44846 / 2026-12-03 15:45:00 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。",
+      "whatsNew": "【R2407】https://public.evm.zero.layerzero.network 仍可达，eth_chainId=0x80ea=33002，web3_clientVersion=zero-evm-zone/full-node/0.1.0，块高 45390 / 2026-12-03 19:44:37 CST（R2406 为 45329 / 19:11:13 CST），只是出块进度。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。R2387 已通知 ATLAS is live，不重推。 / 【R2406】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=0x80ea=33002，web3_clientVersion=zero-evm-zone/full-node/0.1.0，块高 45329 / 2026-12-03 19:11:13 CST（R2405 为 45261 / 18:38:52 CST），只是出块进度，不是新的可用 RPC。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。R2387 已通知 ATLAS is live，不重推。 / 【R2405】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=0x80ea=33002，web3_clientVersion=zero-evm-zone/full-node/0.1.0，块高 45261 / 2026-12-03 18:38:52 CST（R2404 为 45150 / 17:59:17 CST），只是出块进度，不是新的可用 RPC。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。R2387 已通知 ATLAS is live，不重推。 / 【R2404】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 45150 / 2026-12-03 17:59:17 CST（R2403 为 45058 / 17:28:19 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2403】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 45058 / 2026-12-03 17:28:19 CST（R2402 为 44961 / 2026-12-03 16:51:34 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2402】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 44961 / 2026-12-03 16:51:34 CST（R2401 为 44913 / 2026-12-03 16:23:13 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。 / 【R2401】https://public.evm.zero.layerzero.network 仍可达：eth_chainId=33002，块高 44913 / 2026-12-03 16:23:13 CST（R2400 为 44846 / 2026-12-03 15:45:00 CST），只是出块进度，不是新的可用 RPC。R2387 已通知可达，不重推。",
       "scores": {
         "early": 6.0,
         "actionable": 3.0,
@@ -246935,7 +246929,7 @@
       },
       "lastRefreshedAt": "2026-10-19 00:08 CST",
       "lzVerified": true,
-      "lastChecked": "2026-12-03 19:16:07 CST",
+      "lastChecked": "2026-12-03 19:48:26 CST",
       "ecosystem": "Zero (LayerZero)",
       "schedule": {
         "status": "watching",
@@ -246952,7 +246946,7 @@
           }
         ],
         "le2h": false,
-        "lastChecked": "2026-12-03 19:16:07 CST",
+        "lastChecked": "2026-12-03 19:48:26 CST",
         "publicRpc": "https://public.evm.zero.layerzero.network",
         "chainId": 33002,
         "rpcClient": "zero-evm-zone/full-node/0.1.0",
@@ -246967,7 +246961,7 @@
         "rpcTime": "2026-12-03 15:45:00 CST"
       },
       "mintStatus": "official-window-passed; 33002 public RPC live; cross-chain/OFT not verified open",
-      "updatedAt": "2026-12-03 16:51:53 CST",
+      "updatedAt": "2026-12-03 19:48:26 CST",
       "followers": 708124,
       "xFollowers": 708124,
       "newThisRound": false,
@@ -393101,7 +393095,7 @@
         "粉丝极少、无第三方背书，可信度待验证",
         "存在抢跑与仿盘风险"
       ],
-      "whatsNew": "【R2406】本窗官号无新于已记录的 17:37 CST 帖，档期仍为今晚 23:00 CST 经 @MontraXYZ 在 Elysium 上线。官网 mopao.xyz 仍 HTTPS 200。尚未进入 <=2h（约 21:00 CST 起算），不重推。 / 【R2405】官帖 17:37 CST 再次确认 $MOPAO 今晚 23:00 CST 在 Elysium 经 @MontraXYZ 上线。官网 mopao.xyz 仍 HTTPS 200。档期与既有记录一致，尚未进入 <=2h，不重推。 / 【R2400】官网 mopao.xyz 仍 HTTPS 200。档期仍按既有 23:00 CST 处理，>2h，不重推。 / 【R2399】官网 mopao.xyz 仍 HTTPS 200。档期仍按既有 23:00 CST 处理，>2h，不重推。 / 【R2398】官网 HTTPS 200。档期仍为 2026-12-03 23:00 CST，距本轮仍超过 2h，不重推。 / 【R2397】官网 HTTPS 200。档期仍为 2026-12-03 23:00 CST，距本轮仍超过 2h，不重推。 / 【R2361】维持 2026-12-03 23:00 CST，不是 ≤2h，仅刷新 lastChecked。\n【R2360】维持 2026-12-03 23:00 CST，不是 ≤2h，仅刷新 lastChecked。\n【R2328】官帖宣布 $MOPAO 于 2026-12-03 15:00 UTC（2026-12-03 23:00 CST）在 Montra / Elysium 发射，终端已可打开。距开火约 25h，不是 ≤2h，不按预告重推。\n【R2199】MUST 再见到 21:32 CST 终端 LIVE 预告（称 $MOPAO 30 分钟后上 Flap），晚于已记录的 22:06:42 CST live 官帖。官网静态页仍未见 CA，R2197 已提醒发射预告，不重推。 【R2198】官帖称 $MOPAO is live（22:06:42 CST），官网静态页仍未见 CA，R2197 已提醒发射预告，不重推。 【R2197】新收录。官号 @mopaoxyz（显示名 Mopao | Trading Terminal）建号 2026-11-12 06:01:01 CST（14 粉 / following 3 / 34 帖，xUserId 2120636419156889600），资料栏 https://mopao.xyz/。官网 HTTPS 200，twitter:site=@mopaoxyz，站点与官号互证。官帖 2026-11-25 21:32:17 CST（https://x.com/mopaoxyz/status/2125583351906181594）称 Mopao Terminal is officially live，并称 $MOPAO launches in 30 minutes on @flapdotsh（约 22:02 CST）。本轮未再读 X、也未独立核到 Flap CA。不是免费 mint。focus=false。本号不自动 mint。",
+      "whatsNew": "【R2407】官网 mopao.xyz 仍 HTTPS 200、标题 Mopao Terminal。档期仍为今晚 23:00 CST 经 @MontraXYZ 在 Elysium 上线。尚未进入 ≤2h（约 21:00 CST 起算），不重推。 / 【R2406】本窗官号无新于已记录的 17:37 CST 帖，档期仍为今晚 23:00 CST 经 @MontraXYZ 在 Elysium 上线。官网 mopao.xyz 仍 HTTPS 200。尚未进入 <=2h（约 21:00 CST 起算），不重推。 / 【R2405】官帖 17:37 CST 再次确认 $MOPAO 今晚 23:00 CST 在 Elysium 经 @MontraXYZ 上线。官网 mopao.xyz 仍 HTTPS 200。档期与既有记录一致，尚未进入 <=2h，不重推。 / 【R2400】官网 mopao.xyz 仍 HTTPS 200。档期仍按既有 23:00 CST 处理，>2h，不重推。 / 【R2399】官网 mopao.xyz 仍 HTTPS 200。档期仍按既有 23:00 CST 处理，>2h，不重推。 / 【R2398】官网 HTTPS 200。档期仍为 2026-12-03 23:00 CST，距本轮仍超过 2h，不重推。 / 【R2397】官网 HTTPS 200。档期仍为 2026-12-03 23:00 CST，距本轮仍超过 2h，不重推。 / 【R2361】维持 2026-12-03 23:00 CST，不是 ≤2h，仅刷新 lastChecked。\n【R2360】维持 2026-12-03 23:00 CST，不是 ≤2h，仅刷新 lastChecked。\n【R2328】官帖宣布 $MOPAO 于 2026-12-03 15:00 UTC（2026-12-03 23:00 CST）在 Montra / Elysium 发射，终端已可打开。距开火约 25h，不是 ≤2h，不按预告重推。\n【R2199】MUST 再见到 21:32 CST 终端 LIVE 预告（称 $MOPAO 30 分钟后上 Flap），晚于已记录的 22:06:42 CST live 官帖。官网静态页仍未见 CA，R2197 已提醒发射预告，不重推。 【R2198】官帖称 $MOPAO is live（22:06:42 CST），官网静态页仍未见 CA，R2197 已提醒发射预告，不重推。 【R2197】新收录。官号 @mopaoxyz（显示名 Mopao | Trading Terminal）建号 2026-11-12 06:01:01 CST（14 粉 / following 3 / 34 帖，xUserId 2120636419156889600），资料栏 https://mopao.xyz/。官网 HTTPS 200，twitter:site=@mopaoxyz，站点与官号互证。官帖 2026-11-25 21:32:17 CST（https://x.com/mopaoxyz/status/2125583351906181594）称 Mopao Terminal is officially live，并称 $MOPAO launches in 30 minutes on @flapdotsh（约 22:02 CST）。本轮未再读 X、也未独立核到 Flap CA。不是免费 mint。focus=false。本号不自动 mint。",
       "mintStatus": "不是免费 mint。官帖 21:32:17 CST 称 Terminal 已 LIVE，并称 $MOPAO 30 分钟后在 @flapdotsh 发射（约 22:02 CST）。本轮未独立核到 Flap CA。",
       "siteXMutual": true,
       "siteXMutualNote": "官网 twitter:site=@mopaoxyz；资料栏 URL 为 https://mopao.xyz/。",
@@ -393134,14 +393128,14 @@
       "newThisRound": false,
       "firstSeen": "2026-11-25 22:48:42 CST",
       "addedAt": "2026-11-25 22:48:42 CST",
-      "updatedAt": "2026-12-03 15:53:55 CST",
-      "lastChecked": "2026-12-03 19:16:07 CST",
+      "updatedAt": "2026-12-03 19:48:26 CST",
+      "lastChecked": "2026-12-03 19:48:26 CST",
       "le2h": false,
       "schedule": {
         "status": "watching",
         "timezone": "Asia/Shanghai",
         "le2h": false,
-        "lastChecked": "2026-12-03 19:16:07 CST",
+        "lastChecked": "2026-12-03 19:48:26 CST",
         "officialHandle": "mopaoxyz",
         "officialPost": "https://x.com/mopaoxyz/status/2125592012934320344",
         "officialPostAt": "2026-11-25 22:06:42 CST",
@@ -415088,15 +415082,15 @@
     }
   ],
   "newThisRound": [],
-  "alertMessage": "",
+  "alertMessage": "【早期打新雷达 R2407】\n99901.fun（@99901dotfun）平台币已进入 ≤2h 开盘窗：今晚 21:30 CST（13:30 UTC）在 https://99901.fun/ 开盘，官网倒计时仍指向该时刻，0% 平台税。本轮 X 日额已用尽，未能复核官号是否有新帖。\n面板：https://reboot7454.github.io/early-scout/",
   "roundNAdded": [],
-  "updatedAt": "2026-12-03 18:00:13 CST",
-  "updated": "2026-12-03 18:00:13 CST",
+  "updatedAt": "2026-12-03 19:48:26 CST",
+  "updated": "2026-12-03 19:48:26 CST",
   "round365Added": [
     "nockd",
     "inkora"
   ],
-  "lastScout": "2026-12-03 18:00:13 CST",
+  "lastScout": "2026-12-03 19:48:26 CST",
   "round366Added": [
     "onagi",
     "lecki-cats"
@@ -415169,14 +415163,14 @@
     "launch-on-eve",
     "simpla-fun"
   ],
-  "le2h": false,
+  "le2h": true,
   "round385Added": [
     "kol-brain"
   ],
   "round386Added": [],
   "round387Added": [],
   "round390Added": [],
-  "notify": false,
+  "notify": true,
   "round395Added": [
     "feastmeme"
   ],
@@ -420711,5 +420705,6 @@
   "round2386Added": [],
   "round2403Added": [],
   "le2hCurrent": [],
-  "round2404Added": []
+  "round2404Added": [],
+  "round2407Added": []
 }
