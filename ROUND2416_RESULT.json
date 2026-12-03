@@ -1,0 +1,90 @@
+{
+  "round": 2416,
+  "time": "2026-12-04 01:05 CST",
+  "timezone": "Asia/Shanghai",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSynced": true,
+  "notify": false,
+  "notifyReason": "无新收录。shock-cat 仍在已通知的 00:00:07 CST 开盘 ≤2h 窗内（至约 02:00 CST），本轮只是成交进度。mopao 窗已过且官方 CA 未核实。其余不重推。",
+  "dsFallback": true,
+  "dsNote": "本轮零 X、无新卡筛选；开盘/站点事实由本地站点+RPC 核验后撰写。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。",
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2387,
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remaining": 0,
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "mode": "zero-x",
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "eveningReserve": 0,
+    "resetAtCST": "2026-12-04 08:00 CST"
+  },
+  "ufCursor": {
+    "start": 700,
+    "startHandle": "@jiepanfun",
+    "kept": 0,
+    "next": 700,
+    "nextHandle": "@jiepanfun",
+    "wrap": false,
+    "shardReads": 0,
+    "ufCursor": 700,
+    "note": "Unread shard still starts at 700 @jiepanfun. Not brushed this zero-X round."
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreLaneReads": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "mentionsThis": [],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": "silentCap=0 (zero-x)",
+    "lane": "Tape/电路",
+    "userQuery": "TapeOut"
+  },
+  "newThisRound": [],
+  "le2h": [
+    "shock-cat"
+  ],
+  "le2hThisRound": [],
+  "le2hAlreadyNotified": [
+    "99901-fun-2026-12-03-2130",
+    "mopao-2026-12-03-2300",
+    "shock-cat-2026-12-04-0000"
+  ],
+  "openedThisRound": [],
+  "alertMessage": null,
+  "pushSha": null
+}
