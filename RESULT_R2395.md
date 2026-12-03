@@ -1,0 +1,69 @@
+# RESULT R2395
+
+- time: 2026-12-03 12:55:19 CST（Asia/Shanghai）
+- round: 2395
+- mode: pace
+- notify: true
+- dsFallback: true
+- dsNote: DeepSeek HTTP 401 invalid api key (tail e5bb, same key as R2394); local admit/copy; did not switch to a higher-cost model
+- docsSynced: true
+- discordPeekDeferred: true
+- lastFullAfterReset: 2387
+- xReads: 24
+- remainingBefore: 569
+- remaining: 543
+- remainingAfter: 543
+- softCap: 18
+- minSpend: 18
+- silentCap: 2
+- ufCursor: 219（nextHandle=trippiart）
+- ufPrevCursor: 165（startHandle=aiarena_fun，kept=48，walked=54，wrap=false，shardReads=2）
+- laneReads: LayerZero=true, Tape/电路=true, GIWA=true, DogeEVM=true, BTC=true, Starknet=true, 打新=true, 挖矿=false, 台子/Meme=true, GO盘=false, Elysium=true
+- silentAccounts.ran: true
+- silentAccounts.seen: 17
+- silentAccounts.sentToReview: 0
+- silentAccounts.admitted: 0
+- silentAccounts.skipped: 17
+- silentAccounts.deferredHandles: ["Dogstarter"]
+- silentAccounts.lane: DogeEVM
+- mentionsThis: ["Starknet+DogeEVM", "LayerZero", "Elysium+kinetiq"]
+- mentionsNext: ["Tape", "GIWA", "BTC"]
+- newThisRound: ["onmantle", "elystocks-com", "elize-bot", "tribal-pons", "panora-nodes"]
+- le2h: true（sourcebound）
+- push: 见提交后的 pushSha
+- 未买、未签、未桥、未提交交易。
+
+## 配额与分栏
+- 日额约 1000，约 08:00 CST 重置。开跑先探针 1 次：remainingBefore=569，mode=pace，softCap=18，minSpend=18，silentCap=2（不计进 softCap 加总），ufAccountShard=48，resetAtCST=2026-12-04 08:00 CST。
+- 硬顺序均遵守：① UF 分片 ② 必盯/≤2h ③ 薄栏独立关键词 ④ 静号补漏 ⑤ 核心栏关键词 ⑥ 薄栏 mentions ⑦ 其余 mentions。未跑 Discord Peek（discordPeekDeferred=true）。禁止砍①。未用④换③。
+- 主路径 21 次略超 softCap 18，是为保住薄栏 Watch 全读与六条独立 KW（softCap 是 pacing 不是砍栏借口）。额度够，实际 xReads=24 不低于 minSpend 18。
+- 同 handle 每轮只读 1 次；无探索性读；UF 未整表全读。优先号 machinedotfun / bscaidrop / PulseLaunchpad / localbottomcom / NutshellMarkets 放入 MUST，不额外占 UF 查询。
+- UF：0-based cursor 165 @aiarena_fun 起，walked 54 kept 48，NF skip=vaultdock / cloakcapitalai / kuranto_rh / arka_fun / usejackbay / DubbllePadX（DubbllePadX 可能是误判 NF，下轮勿连刷）。wrap=false，下一游标 219 @trippiart。UF 2 次查询（第一包约 896 字符 / 第二包残余 2 个 handle）。
+- 薄栏 Watch 每轮全读（5 次 from:，191 handles）。厚表 agentPad/bnAgent/elysium/freeMint 本轮未走，nextStart 未改，且未与薄栏并成一次 from:。
+- 六条薄栏独立 KW 均已跑（LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet），未并进 Elysium / BNB / Robinhood 大搜索。
+- 核心栏本轮跑 打新 / 台子/Meme / Elysium 共 3 条；挖矿与 GO盘 因 pace 配额未跑，下轮优先补。
+- mentionsThis=["Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；mentionsNext=["Tape","GIWA","BTC"]；另跑 mentionsRest=flap+irys+OneSwap+paperbird+Canton+BN（相对 R2394 的 Starcat 组已轮换）。语法用 has:mentions (@h1 OR @h2) (mint OR launch OR live) -is:retweet。命中 25 条上限的查询未翻页。
+- 静号：silentCap=2，ran=true，lane=DogeEVM（全栏轮换，须传 --round 2395，禁止只搜 Elysium/BNB/Robinhood）。因无 search_users，用 searchPostsAll 作者作替代。第一枪 query 用当轮 silentRotation.userQuery「DogeEVM」，24h 窗 0 帖（未再为 0 帖加读；KW_DogeEVM 另由 OR DogeOS 等打到）。第二枪未翻页，payload 在 /tmp，未提交。filter 后 seen=17，sentToReview=0，admitted=0，skipped=17，deferredHandles=["Dogstarter"]（profile_unresolved，下轮在 silentCap 内解析）。无 0 帖且粉丝≥500 的送审项，未标 shell_deferred。本路径不改轮次号、不改写历史卡。
+- 末次 footer 543/1000，相对算术 569-24=545，中途共享占用约 2。
+
+## 新收录与窗口
+- 新收录 5 项：meta.newThisRound == 顶层 newThisRound == round2395Added == ["onmantle","elystocks-com","elize-bot","tribal-pons","panora-nodes"]。均有推特链接和官网，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。Elysium 栏本轮无新卡（均为自称或 CA 不明确，未独立核验 On testnet 或 Announced+明确部署，进台子/Meme）。
+  - onmantle（@mantleonelysium，2 粉 / 3 帖，建号 2026-12-02 13:17:47 CST）：自称 private Elysium hub。官网 https://onmantle.xyz HTTPS 200，页面写 Launch activated。资料栏 CA 0x15d615acf68231f5f6b5960f8082a5f2ea3a0e0b 未核。不进 Elysium 栏。不是 ≤2h mint。
+  - elystocks-com（@elystockscom，704 粉 / 66 帖，建号 2026-12-02 16:41:08 CST）：自称 Elysium 代币化股票闪兑套利。官网 https://elystocks.com 与 /docs HTTPS 200，官帖称 Best Size is live（https://elystocks.com/app）。一天内粉数偏高，需警惕买粉或改名号。与库内 R876 观察卡 elystocks-fun（@ElyStocks_fun）不是同一官号，不改写旧卡。无 CA，不进 Elysium 栏。
+  - elize-bot（@0xElizeBot，77 粉 / 126 帖，建号 2026-12-02 23:05:19 CST）：Hyperliquid 永续 AI agent desk。官网 https://elizebot.xyz HTTPS 200，Early access 已开，站点与资料栏 CA 0x0564d29215ad098ee782f0be12617412d4d20a33 一致但未上浏览器复核。主叙事在 Hyperliquid，不进 Elysium 栏。
+  - tribal-pons（@TribalPonsRBH，56 粉 / 6 帖，建号 2026-11-26 12:29:20 CST）：Robinhood Chain 石器时代部落游戏。官网 https://tribalpons.online/ HTTPS 200，页面有 Play now。无代币 CA。不是 ≤2h 开盘。
+  - panora-nodes（@panora_co，51 粉 / 12 帖，建号 2026-11-06 00:23:24 CST）：自称 Elysium 节点，1 HYPE 开通。官网 https://panoranodes.xyz HTTPS 200，写 chain 99901，同时又写 CA: soon。资料栏 CA 与页内另外两个地址不一致，未独立核验，不进 Elysium 栏。
+- 未收录：LuminariesHL（约 73 天 / 540 帖已偏晚）；BaseStonk（约 109 天已偏晚）；LexiumElysium（建号约 659 天，站点几乎无正文）；rill_fi / MILKROUNDely（无独立官网）；zelosfi 已在库（R2393）。
+- 既有窗口卡：
+  - sourcebound：官方改档，属本轮 ≤2h，已通知。官帖 12:09:33 CST（https://x.com/sourceboundHQ/status/2128340840699621733）称 1 hour until the $SOURCE fair launch，约 13:09 CST 在 pump.fun 开盘（https://pump.fun/profile/SourceBoundHQ），无预售。官网 https://sourcebound-ten.vercel.app/ 仍 HTTPS 200，文案改为 Fair launch on pump.fun · Thursday, Dec 3, 2026 · No presale，Token (coming soon)。此前 12pm ET=2026-12-04 01:00 CST 的档期作废。本轮未见代币 CA，状态改为 upcoming，不标已 LIVE。
+  - keystrokenft：五路 Robinhood RPC 12:48 CST totalSupply() 为 1110/1555（相对 R2394 的 1090 增 20）。官帖 12:05 CST（https://x.com/keystrokenft/status/2128339913632596262）宣布 OpenSea 已开盘交易，铸造仍开放（0.0001 ETH、每钱包 10）。铸造窗此前已通知，不是新的 ≤2h 倒计时。官网仍 HTTPS 200。
+  - antopia：三路 BSC RPC（块高 137128626 / 137128647 / 137128645）totalMinted() 仍 6461/8888 且 saleOpen=0。按已开售窗口结束处理，不重推。
+  - zropunks：三路 Base RPC（块高 65414698 / 65414699 / 65414700）totalMinted() 仍为 10。不重推。
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 43924（12:48:02 CST；R2394 为 43846 @ 12:03:47 CST）。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。无新的从不可达变为可达的 public.evm.*.layerzero.network。
+  - cartoon-money：官网 HTTPS 200。此前官方档期仍为明天 3pm cStarknet（2026-12-04），不是本轮 ≤2h，不重推。
+  - sheafcash：官网 HTTP 429。此前官号称 today 登陆 Elysium，仍无精确钟点，不改列 Elysium 栏，不按 ≤2h 重推。
+  - secretwiz-rgb / cashmere-mountain / z000-fun：仅刷新 lastChecked。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 未买、未签、未桥、未提交交易。

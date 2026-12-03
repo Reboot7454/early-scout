@@ -1,0 +1,81 @@
+{
+  "round": 2395,
+  "time": "2026-12-03 12:55:19 CST",
+  "mode": "pace",
+  "notify": true,
+  "dsFallback": true,
+  "dsNote": "DeepSeek HTTP 401 invalid api key (tail e5bb, same key as R2394); local admit/copy; did not switch to a higher-cost model",
+  "docsSynced": true,
+  "discordPeekDeferred": true,
+  "ufCursor": 219,
+  "ufCursorBefore": 165,
+  "ufCursorHandle": "trippiart",
+  "mentionsThis": [
+    "Starknet+DogeEVM",
+    "LayerZero",
+    "Elysium+kinetiq"
+  ],
+  "mentionsNext": [
+    "Tape",
+    "GIWA",
+    "BTC"
+  ],
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true,
+    "打新": true,
+    "挖矿": false,
+    "台子/Meme": true,
+    "GO盘": false,
+    "Elysium": true
+  },
+  "xBudget": {
+    "remainingBefore": 569,
+    "remainingAfter": 543,
+    "remaining": 543,
+    "mode": "pace",
+    "xReads": 24,
+    "xReadsMain": 21,
+    "xReadsSilent": 2,
+    "xReadsProbe": 1,
+    "xReadsExtra": 0,
+    "softCap": 18,
+    "minSpend": 18,
+    "silentCap": 2,
+    "ufAccountShard": 48,
+    "resetAtCST": "2026-12-04 08:00 CST",
+    "checkedAt": "2026-12-03 12:55:19 CST",
+    "eveningReserve": 80,
+    "note": "remainingBefore=569（含开跑探针前）。探针 1 次后 footer 568/1000。本轮主路径 21 次（UF 2 + must 1 + 薄栏 Watch 5 + 薄栏 KW 6 + 核心 KW 3 + mentions 3 + mentionsRest 1）+ silent 2 + probe 1 = 24。主路径略超 softCap 18，是为保住薄栏 Watch 全读与六条独立 KW。核心栏 挖矿/GO盘 本轮 pace 未跑。末次 footer 543/1000，相对算术 569-24=545，中途共享占用约 2。"
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 17,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 17,
+    "deferredHandles": [
+      "Dogstarter"
+    ],
+    "lane": "DogeEVM",
+    "userQuery": "DogeEVM",
+    "reads": 2,
+    "admittedIds": []
+  },
+  "newThisRound": [
+    "onmantle",
+    "elystocks-com",
+    "elize-bot",
+    "tribal-pons",
+    "panora-nodes"
+  ],
+  "le2h": true,
+  "le2hIds": [
+    "sourcebound"
+  ],
+  "lastFullAfterReset": 2387
+}
