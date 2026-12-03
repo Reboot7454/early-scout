@@ -31,5 +31,5 @@
   - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
 - docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
 - discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
-- 推送：pushSha=PENDING（首轮提交后回填），remoteVerified=PENDING。Pages 源为 main:/docs。
+- 推送：pushSha=7297f84b7de2b5b77aa23c1ded3d0e5a2edfb86b（短 7297f84），已 git push origin main，remoteVerified=true。Pages 源为 main:/docs。
 - 未买、未签、未桥、未提交交易。
