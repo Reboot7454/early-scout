@@ -1,0 +1,89 @@
+{
+  "round": 2414,
+  "time": "2026-12-03 23:52 CST",
+  "timezone": "Asia/Shanghai",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSynced": true,
+  "notify": false,
+  "notifyReason": "无真新收录。Mopao 仍在已通知的 ≤2h 窗内，仅成交进度，官方 CA 未核实。99901.fun / Zero RPC 只是出块进度。puffoo.fun 由 403 变为 200 但仍为 DEMO，档期 12-04 无钟点。alephtape supply 21→22，站点仍未开放铸造。无新的 ≤2h 窗。",
+  "dsFallback": true,
+  "dsNote": "本轮零 X、无新卡/无筛选，未调用 DeepSeek。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。",
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2387,
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remaining": 0,
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "mode": "zero-x",
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "eveningReserve": 0,
+    "resetAtCST": "2026-12-04 08:00 CST"
+  },
+  "ufCursor": {
+    "start": 700,
+    "startHandle": "@jiepanfun",
+    "kept": 0,
+    "next": 700,
+    "nextHandle": "@jiepanfun",
+    "wrap": false,
+    "shardReads": 0,
+    "ufCursor": 700,
+    "note": "Unread shard still starts at 700 @jiepanfun. Not brushed this zero-X round."
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreLaneReads": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "mentionsThis": [],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": "silentCap=0 (zero-x)",
+    "lane": "LayerZero",
+    "userQuery": "LayerZero OFT"
+  },
+  "newThisRound": [],
+  "le2h": [
+    "mopao"
+  ],
+  "le2hThisRound": [],
+  "le2hAlreadyNotified": [
+    "99901-fun-2026-12-03-2130",
+    "mopao-2026-12-03-2300"
+  ],
+  "openedThisRound": [],
+  "alertMessage": "",
+  "pushSha": "PENDING"
+}
