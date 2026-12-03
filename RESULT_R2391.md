@@ -1,0 +1,35 @@
+# RESULT R2391
+
+- 时间：2026-12-03 10:38:39 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：ample（不是 post-reset-full。R2387 已是 08:00 CST 重置后首轮全量补扫，lastFullAfterReset=2387，本路不得连续两轮 full-after-reset）。写盘前已 git pull。本路升为 R2391。
+- notify=true（真新收录 8 项）。无新进入的 ≤2h 铸造/开盘窗。Sourcebound 官方 12pm eastern 对应 2026-12-04 01:00 CST，不是 ≤2h。JokerFaceCM / cartoon-money 官帖称 Ozz Bot 明天 15:00 左右登陆 cStarknet（2026-12-04，时区未标明），不是本轮 ≤2h。Antopia 官帖称 SOLD OUT 8,888/8,888 且铸造关闭，但三路 BSC RPC 仍为 totalMinted 6461/8888 且 saleOpen=0，属于已开售窗口结束，不是新开盘，不按 ≤2h 重推。keystroke Terminal（12 月 4 日）不是新开盘；本轮 totalSupply 仍 1078/1555，无增量。zropunks 仍为 10。R2387 已通知的 ATLAS is live 不重推。z000-fun 既有 live 卡仅刷 lastChecked，不重推。未买、未签、未桥、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与近期轮次相同，request_id 316d8ed7-c7b8-440a-9b6b-bae2f23318d7），本轮试了 deepseek-flash（思考开启）仍失败；判断/文案为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=783，remainingAfter=759，remaining=759，xReads=22（xReadsMain=20，xReadsSilent=1，xReadsProbe=1，xReadsExtra=0）。mode=ample，softCap=28，minSpend=20，silentCap=2，ufAccountShard=50。实际 xReads 不低于 minSpend。开跑探测后 footer 为 782/1000，故 remainingBefore=783（相对 R2390 结束的 809，共享占用约 26）。本轮 22 读后末次 footer 为 759/1000（算术 783-22=761，约 2 次中途共享占用）。
+- UF：按脚本 ufAccountShard=50，从 ufCursor=2806（@mosspadxyz）软刷 2 次 from: 分片（第二片 24h 窗 0 帖），wrap=true，下一游标 ufCursor=15 @Agentrocksclub。同 handle 本轮只读 1 次。厚表 nextStart 未改（agentPad 387，bnAgent 169，elysium 283，freeMint 66）。未把 softCap 花光在厚名单上（厚表 from: 本轮未执行）。mustLe2h 已跑；合并 must from: 触及 25 条上限，较安静的 must 号可能被热门帖淹没，未对同一 handle 做探索性重读。
+- 十栏关键词：六条薄栏独立 KW 均已跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW：打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均已跑到（核心 5 次，略高于 alloc 的 4，仍在 softCap 内）。未把薄栏并进 Elysium/BNB/Robinhood 大搜索。
+- mentionsThis=["Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；mentionsNext=["Tape","GIWA","BTC"]；另跑 mentionsRest=flap+irys+starx+OnePump+X Layer。未与厚表并成一次 from:。
+- 静号：silentCap=2（不计进 softCap 加总），ran=true，lane=LayerZero，userQuery="LayerZero OFT"（全栏轮换，不是只搜 Elysium/BNB/RH）。因无 search_users，第一枪用 searchPostsAll "LayerZero OFT" 作者作替代（1 次 X 读）。上一轮 deferred 队列为空，第二枪按规则应打 mentionQuery；该 query 与本轮已跑的 MEN_LZ 重复，故复用 MEN_LZ payload，未再消耗 X 读、未翻页。payload 在 /tmp，未提交。filter 后 seen=30，sentToReview=0，admitted=0，skipped=30（posts_unknown 29，already_in_library 1），deferredHandles=[]。无 0 帖≥500 粉需标 shell_deferred 的送审项。本路径不改轮次号、不改写历史卡。
+- 新收录 8 项：meta.newThisRound == 顶层 newThisRound == round2391Added == ["spark","usefoundry","drift-desks","elysiumindex","pnyx","perpira","wellspring","leyora"]。均有推特链接和官网，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中（Perpira 不是 perpme）。判断为 dsFallback。Elysium 栏本轮无新卡（相关项目均为自称，未独立核验部署，进台子/Meme 或 GO盘）。
+  - spark（@onsparkpad，0 粉 / 2 帖，建号 2026-12-03 10:04:22 CST）：官帖称 spark is live，共享 bonding curve，SOL 托管，募满铸币锁 LP、未满退款。官网 https://tryspark.fun/ HTTPS 200。未见独立代币 CA。不是 ≤2h mint。
+  - usefoundry（@UseFoundryPad，1 粉 / 2 帖，建号 2026-12-03 03:42:27 CST）：自称 Elysium 首个多链曲线发射台。官网 https://usefoundry.build/ HTTPS 200，标题 Foundry, the curve launchpad，代币地址仍写 soon。与已在库的 @FoundryTape 不是同一项目。部署未核验，不进 Elysium 栏。
+  - drift-desks（@drift_desks，10 粉 / 10 帖，建号 2026-12-02 11:57:55 CST）：股票代币配对发 meme（NVDA/TSLA/SPY 等），发射在 Montra。官网 https://www.driftdesks.com/ HTTPS 200。官帖写 coming to Elysium soon，资料栏写 live，不完全一致。进 GO盘。部署未核，不进 Elysium 栏。
+  - elysiumindex（@ElysiumIndex，92 粉 / 28 帖，建号 2026-12-02 23:03:44 CST）：自称持有 $INDEX 自动赚取 Elysium 头部代币，CA 0xbdf7119c6fa191ea0576792910c8db8ca3f0e801。官网 https://elysiumindex.com/ HTTPS 200。与已在库的 index-elysium（@indexelysium）不是同一项目。CA/部署未核，不进 Elysium 栏。
+  - pnyx（@pnyx_ely，35 粉 / 21 帖，建号 2026-11-30 09:49:39 CST）：每周投票、金库买入后销毁，投票者获 HYPE。官网 https://www.pnyxely.xyz/ HTTPS 200。白名单已开，不是已确认开铸 LIVE。部署未核，不进 Elysium 栏。
+  - perpira（@perpiradex，120 粉 / 37 帖，建号 2026-12-01 13:06:10 CST）：自称 Elysium 永续终端，CA 0xa9a559460e136bc46a441f4a9f417a18b4a04fa6。官网 https://perpira.com/ HTTPS 200。不是硬排除的 perpme。CA/部署未核，不进 Elysium 栏。
+  - wellspring（@wellspring_ely，90 粉 / 37 帖，建号 2026-11-27 06:05:14 CST）：发射流动性引擎（储备金库/锁仓流动性）。官网 https://wellspring.sh/ HTTPS 200，CA 0xfbb412467908c23225aced56c1b31fb4b9971c29。部署未核，不进 Elysium 栏。
+  - leyora（@useleyora，985 粉 / 35 帖，建号 2026-11-27 23:53:40 CST）：自称 Hyperliquid 上的私有 L2，官网 https://leyora.xyz/ HTTPS 200。粉数高于典型极早期，但仍是近一周新号。部署未核，不进 Elysium 栏。
+- 未收录：usefealty（usefealty.fun 两次超时，官帖为 X 登录墙）；interlinkmeme（pump.fun 风格 CA、无独立官网、LayerZero 身份未核）；EaglyFi（2024-04 建号、1936 粉，非早期）；verdictexchange（0 帖，站点为等候名单）；Ratemarketfun（11-09 建号、59 帖，已过极早期）；luck_wire（无官网、本窗无官帖）；ascendvibes（只指向 Ascend 应用）；thelongpigmeme / ija_finance / matemousecoin（过瘦普通 meme 或无官网）。
+- 既有窗口卡：
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 43722（10:32:52 CST；R2390 约 43623 @ 09:54:49 CST）。另探 atlas 相关主机仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。
+  - keystrokenft：五路 Robinhood RPC 10:36 CST totalSupply() 仍为 1078/1555（相对 R2390 无增量）。Terminal 免费铸仍为 2026-12-04 14:00 UTC / 快照 08:00 UTC，不是 ≤2h，不重推。官网仍 HTTPS 200。
+  - antopia：官帖 https://x.com/antopia_xyz/status/2128310645363712155（10:09:34 CST）称售罄并关闭铸造、12-05 14:00 UTC 前开包。三路 BSC RPC totalMinted() 仍 6461/8888 且 saleOpen=0。按已开售窗口结束处理，le2h=false，不重推。
+  - zropunks：三路 Base RPC totalMinted() 仍为 10。不重推。
+  - sourcebound：官网仍 200，Token (coming soon)，12pm ET = 2026-12-04 01:00 CST，不是 ≤2h，不重推。
+  - cartoon-money：明天 3pm cStarknet 发射，不是本轮 ≤2h，不重推。
+  - secretwiz-rgb / cashmere-mountain / z000-fun：仅刷新 lastChecked。均不是新的 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 推送：pushSha=PENDING，将在 git push 后回写。Pages 源为 main:/docs。
+- 未买、未签、未桥、未提交交易。
