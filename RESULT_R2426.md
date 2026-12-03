@@ -2,7 +2,7 @@
 
 - time: 2026-12-04 07:01 CST（Asia/Shanghai）
 - panel: https://reboot7454.github.io/early-scout/
-- docsSynced: pending
+- docsSynced: true
 - notify: true
 - notifyReason: puffoo 官方发射台离开 DEMO，Base 主网 LAUNCHER 已上线（部署 06:16:10 CST），tokenCount=0。属本轮新开盘/≤2h。
 - dsFallback: true
@@ -104,5 +104,5 @@ puffoo 官网已离开 DEMO，官方发射台在 Base 主网已上线：LAUNCHER
 - 未把 puffoo tokenCount=0 当成已有代币发出；本轮通知的是官方发射台本身已离开 DEMO、合约已上线。
 
 ## push
-- pushSha: pending
-- docsSynced: pending
+- pushSha: feb8dcd72c2552217b2029b0fab878a751ac1062
+- docsSynced: true
