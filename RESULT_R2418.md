@@ -2,7 +2,7 @@
 
 - time: 2026-12-04 02:11 CST（Asia/Shanghai）
 - panel: https://reboot7454.github.io/early-scout/
-- docsSynced: true（push 后回填）
+- docsSynced: true
 - notify: true
 - notifyReason: 无新收录。cartoon-money 按官方较早帖 $CBUCKS Launch Day 2026-12-03 15:00 EST（约 2026-12-04 04:00 CST）进入首次 ≤2h 窗；官网仍无 CA，本轮零 X 未复核官号是否改期。cStarknet 今天 3pm 时区未标明，按 15:00 CST 则尚未进入 ≤2h。
 - dsFallback: true
@@ -87,7 +87,7 @@
 - 未把 cStarknet 未标明时区的 3pm 提前按 04:00 CST 通知；≤2h 通知只针对有明确 EST 的 $CBUCKS 解读。
 
 ## push
-- pushSha: (pending)
+- pushSha: d3ca001d4af2a321f0dced51def6e8359a72cd44
 - docsSynced: true
 
 ## alertMessage
