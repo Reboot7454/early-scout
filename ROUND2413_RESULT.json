@@ -1,0 +1,91 @@
+{
+  "round": 2413,
+  "time": "2026-12-03 23:19 CST",
+  "timezone": "Asia/Shanghai",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSynced": true,
+  "notify": true,
+  "notifyReason": "既有 Mopao（@mopaoxyz）今晚 23:00 CST 档期已到；Montra 官方代币接口已列出 3 个 $MOPAO（官方 CA 未核实）。进入 ≤2h 窗已在 R2409 通知，本轮是首次核到开盘后链上/接口出现代币，故重推。无真新收录。99901.fun 官网 RPC 仍可达、只是出块进度，可达变化已在 R2411 通知，不重推。",
+  "dsFallback": true,
+  "dsNote": "本轮零 X、无新卡/无筛选，未调用 DeepSeek；alert 为本地事实摘要。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。",
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2387,
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remaining": 0,
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "mode": "zero-x",
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "eveningReserve": 0,
+    "resetAtCST": "2026-12-04 08:00 CST"
+  },
+  "ufCursor": {
+    "start": 700,
+    "startHandle": "@jiepanfun",
+    "kept": 0,
+    "next": 700,
+    "nextHandle": "@jiepanfun",
+    "wrap": false,
+    "shardReads": 0,
+    "ufCursor": 700,
+    "note": "Unread shard still starts at 700 @jiepanfun. Not brushed this zero-X round."
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreLaneReads": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "mentionsThis": [],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": "silentCap=0 (zero-x)",
+    "lane": "GO盘",
+    "userQuery": "GO launch"
+  },
+  "newThisRound": [],
+  "le2h": [
+    "mopao"
+  ],
+  "le2hThisRound": [],
+  "le2hAlreadyNotified": [
+    "99901-fun-2026-12-03-2130",
+    "mopao-2026-12-03-2300"
+  ],
+  "openedThisRound": [
+    "mopao-montra-listed-unverified-ca"
+  ],
+  "alertMessage": "【早期打新雷达 R2413】\n盯梢的 Mopao（@mopaoxyz）今晚 23:00 CST 档期已到。Montra 官方代币接口现已列出 3 个 $MOPAO，均未经官推确认官方 CA（本轮零 X）。较活跃的一枚 0xf02ab742aebfe0e1171d0554f22c5ea5d41ac223 约 22:57 CST 上线，现约 11 持有 / 34 笔成交 / 市值约 $3.5k，最近成交约 23:15 CST。另两枚 0x74668a8bc6ca9e175067ac7a62bfed35fca555d1（23:06，0 持有）与 0x686c504dbac366b643edb47876c402d4281634d3（22:37，0 持有）更像跟风盘。官网 mopao.xyz 仍是终端页，未写 CA。面板：https://reboot7454.github.io/early-scout/",
+  "pushSha": null
+}
