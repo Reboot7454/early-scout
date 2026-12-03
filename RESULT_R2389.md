@@ -30,5 +30,5 @@
   - Canton/Glaze/TokenWorks：jose https://belikejose.cc/、bull https://www.bulloncanton.cc/、lol https://www.loloncanton.xyz/、playground https://playground.token.works/ 均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
 - docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
 - discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理。
-- 推送：pushSha=PENDING，将 git push origin main 后回填。Pages 源为 main:/docs。
+- 推送：pushSha=7e4eacdcc7d79df79da24b81e768a360a3dd2969（短 7e4eacd），已 git push origin main，remoteVerified=true。Pages 源为 main:/docs。
 - 未买、未签、未桥、未提交交易。
