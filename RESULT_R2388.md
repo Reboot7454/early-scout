@@ -1,0 +1,33 @@
+# RESULT R2388
+
+- 时间：2026-12-03 08:48:12 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：ample（不是 post-reset-full。R2387 已是 08:00 CST 重置后首轮全量补扫，lastFullAfterReset=2387，本路不得连续两轮 full-after-reset）。写盘前 git pull，远程已是最新（R2387 tip a6cb988 / 面板 b2f7991）。本路升为 R2388。
+- notify=true（真新收录 3 项；既有卡 z000-fun 由 announced 改为 live）。无新进入的 ≤2h 铸造/开盘窗。antopia 官方 last-round 截止 09:56 CST 是已开售窗口的截止、不是新开盘，不按 ≤2h 开盘重推。keystroke Terminal（12 月 4 日）不是新开盘。zropunks / secretwiz / cashmere GTD / neverflippd 申请开窗均不是新的 ≤2h。R2387 已通知的 ATLAS is live 不重推。未买、未签、未桥、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与近期轮次相同，request_id 249005da-8ca9-450f-98cf-f7e0cde9bd6e），本轮试了一次 deepseek-flash（思考开启）仍失败；判断/文案为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=943，remainingAfter=918，remaining=918，xReads=23（xReadsMain=20，xReadsSilent=2，xReadsProbe=1，xReadsExtra=0）。mode=ample，softCap=28，minSpend=20，silentCap=2，ufAccountShard=50。实际 xReads 不低于 minSpend。开跑探测后 footer 为 942/1000，故 remainingBefore=943（相对 R2387 的 962，共享占用约 19）。本轮 23 读后末次 footer 为 918/1000，自身 23，其余约 2 为共享占用。本轮无 429。
+- UF：按脚本 ufAccountShard=50，从 ufCursor=2656（@Otto_HoodChain）软刷 2 次 from: 分片，收于 @usezhen，下一游标 ufCursor=2706 @ElysiumIDxyz，wrap=false。同 handle 本轮只读 1 次。厚表 nextStart 未改（agentPad 387，bnAgent 169，elysium 283，freeMint 66）。未把 softCap 花光在厚名单上。薄栏官号优先读了一组核心官号（2 次 from:），未把 188 个合并薄栏全表整表全读。
+- 十栏关键词：六条薄栏独立 KW 均已跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW：打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均已跑到（核心 5 次，略高于 alloc 的 4，仍在 softCap 内）。未把薄栏并进 Elysium/BNB/Robinhood 大搜索。
+- mentionsThis=["Tape","GIWA","BTC"]；mentionsNext=["Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；另跑 mentionsRest=mining-squeek+Nutshell。未与厚表并成一次 from:。
+- 静号：silentCap=2（不计进 softCap 加总），ran=true，lane=挖矿，userQuery="GPU mine"（全栏轮换，不是只搜 Elysium/BNB/RH）。因无 search_users，第一枪用 searchPostsAll "GPU mine" 作者作替代；延迟队列为空，第二枪打计划列出的 mentionQuery（未翻页）。payload 在 /tmp，未提交。filter 后 seen=32，sentToReview=0，admitted=0，skipped=32（too_many_posts 31，already_in_library 1），deferredHandles=[]。无 0 帖≥500 粉需标 shell_deferred 的送审项。本路径不改轮次号、不改写历史卡。
+- 新收录 3 项：meta.newThisRound == 顶层 newThisRound == round2388Added == ["paypacket","bellborn","chok-market"]。均有推特链接，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。
+  - paypacket（@paypacketelysi，0 粉 / 1 帖，建号 2026-12-02 10:57:33 CST）：自称 Montra 持仓工资报价 web demo。官帖 https://x.com/paypacketelysi/status/2128288053416562922。无官网。自称 Elysium 生态但未见 On testnet 或明确部署，不进 Elysium 栏。
+  - bellborn（@BellBornRH，535 粉 / 203 帖，建号 2026-11-23 02:22:48 CST）：Robinhood 4444 免费铸 Coming soon，走 OpenSea。本窗见官方转帖，无官网无 CA，铸造未开。
+  - chok-market（@CHOK_MARKET，191 粉 / 154 帖，建号 2026-09-30 17:39:42 CST）：GIWA 预测市场。官网 https://chok.market/ HTTPS 200，Preseason 已有盘口与成交量。补漏收录，不是极早期新号。
+- 未收录：Computium（@Computiuum）官网 https://getcomputium.xyz/ 标题 Computium is closed；leanevm 过瘦无官网；TheEyesBTC / neuralyzeer / ZenoraNetwork / DragonXchain / pinksheetdotfun 非极早期或旧项目。
+- 既有窗口卡：
+  - z000-fun：官帖 2026-12-03 07:02:31 CST 宣布 LIVE（https://x.com/z000fun/status/2128263571683639796），同窗帖称 Atlas is live 且 z000 is live。官网 https://z000.fun/ HTTPS 200，标题 The Meme Playground for Zero Chain & ATLAS。本卡由 announced 改为 live。explorer venues 仍 429。这是主要既有 notify 项。不是独立 ≤2h mint 窗。
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 43269（08:43:26 CST；R2387 为 42699 @ 08:02:31 CST）。另探 atlas / atlas-mainnet / zeroatlas / rpc.atlas 均为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。
+  - keystrokenft：四路 Robinhood RPC 08:43:26 CST totalSupply()=1063/1555（R2387 为 1060）。Terminal 免费铸仍为 2026-12-04 14:00 UTC / 快照 08:00 UTC，不是 ≤2h，R2370 已通知，不重推。
+  - antopia：四路 BSC RPC totalMinted() 仍 6461/8888。官方截止 09:56 CST 按已开售窗口截止处理，le2h=false，不重推。
+  - zropunks：三路 Base RPC totalMinted() 仍为 10。R2369 已通知，不重推。
+  - secretwiz-rgb：官帖称 Fewer than 1,000 left to mint；secretwiz.xyz 与 MASKED 页均为 HTTPS 200，仍无法独立核链上进度。R2365 已通知，不重推。
+  - neverflippd：官网 https://www.neverflippd.site/ 现已 200，申请已开（本窗见转帖 Applications are live），铸造未开，不是 ≤2h。
+  - quivervaulthq：官帖 $QGOV is live（https://x.com/quivervaultHQ/status/2128272346620604855），随后称 Ca live on website。不是新的 ≤2h mint，不重推开盘。
+  - cashmere-mountain：转帖称 Founding Barn mint page is live，GTD 2026-12-04 10:00 UTC=18:00 CST，0.125 ETH，supply 1000。不是 ≤2h。
+  - the-unseen-anons：官网 https://theunseenanons.online/ 200，2222 份 100% 免费铸、OpenSea Drop on Robinhood Chain，档期 Dec 14，Whitelist open。已把 chain 更正为 Robinhood Chain（此前误标 Elysium）。不是 ≤2h。
+  - Canton/Glaze/TokenWorks：jose https://belikejose.cc/、bull https://www.bulloncanton.cc/、lol https://www.loloncanton.xyz/、playground https://playground.token.works/ 均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理。
+- 推送：pushSha=99a9f714d0b177a7d214a45f0354c7d2afac1a98（短 99a9f71），已 git push origin main，remoteVerified=true。Pages 源为 main:/docs。
+- 未买、未签、未桥、未提交交易。
