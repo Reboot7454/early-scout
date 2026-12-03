@@ -70,4 +70,4 @@
 - Canton launch.supanova.app 200、TokenWorks playground 200、Glaze 429，只刷 lastChecked
 
 ## push
-- pushSha: (pending)
+- pushSha: ce03948794c4da61865a0fe4a57610dc418a581b
