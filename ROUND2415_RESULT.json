@@ -1,0 +1,94 @@
+{
+  "round": 2415,
+  "time": "2026-12-04 00:28 CST",
+  "timezone": "Asia/Shanghai",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSynced": true,
+  "notify": true,
+  "notifyReason": "Shock Cat 官网本轮首次给出官方 CA 并写 LIVE ON MONTRA，已在 Elysium 99901 核到 ShockCat/SHOCK；Montra 约 00:00:07 CST 上线，开盘 ≤2h 窗至约 02:00 CST。不是新收录。Mopao 仍在已通知窗内且无新事实，不重推。",
+  "dsFallback": true,
+  "dsNote": "本轮零 X、无新卡筛选；开盘事实与 alert 由本地站点+Elysium RPC 核验后撰写。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。",
+  "discordPeekDeferred": true,
+  "lastFullAfterReset": 2387,
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
+  "xQuota": {
+    "remainingBefore": 0,
+    "remaining": 0,
+    "xReads": 0,
+    "xReadsMain": 0,
+    "xReadsSilent": 0,
+    "xReadsProbe": 0,
+    "mode": "zero-x",
+    "softCap": 0,
+    "minSpend": 0,
+    "silentCap": 0,
+    "ufAccountShard": 0,
+    "eveningReserve": 0,
+    "resetAtCST": "2026-12-04 08:00 CST"
+  },
+  "ufCursor": {
+    "start": 700,
+    "startHandle": "@jiepanfun",
+    "kept": 0,
+    "next": 700,
+    "nextHandle": "@jiepanfun",
+    "wrap": false,
+    "shardReads": 0,
+    "ufCursor": 700,
+    "note": "Unread shard still starts at 700 @jiepanfun. Not brushed this zero-X round."
+  },
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreLaneReads": {
+    "打新": false,
+    "挖矿": false,
+    "台子/Meme": false,
+    "GO盘": false,
+    "Elysium": false
+  },
+  "mentionsThis": [],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": "silentCap=0 (zero-x)",
+    "lane": "Elysium",
+    "userQuery": "Elysium mint"
+  },
+  "newThisRound": [],
+  "le2h": [
+    "shock-cat",
+    "mopao"
+  ],
+  "le2hThisRound": [
+    "shock-cat"
+  ],
+  "le2hAlreadyNotified": [
+    "99901-fun-2026-12-03-2130",
+    "mopao-2026-12-03-2300"
+  ],
+  "openedThisRound": [
+    "shock-cat"
+  ],
+  "alertMessage": "【早期打新雷达 R2415】\n盯梢的 Shock Cat（@ShockCatELY）官网现已给出官方 CA，并写 LIVE ON MONTRA / TRADE NOW。此前页写 NOT TRADING YET、未见 CA。\n官方 CA 0xa77c020f4b7c10560f38bff6d425564ca2981708；官网按钮指向 https://montramarkets.xyz/token/0xa77c020f4b7c10560f38bff6d425564ca2981708 。Montra 元数据回链 @ShockCatELY 与 shockcat.xyz。\n已在 Elysium 99901（eth_chainId=0x1863d）独立核到合约：name=ShockCat、symbol=SHOCK、decimals=18，eth_getCode 存在。Montra 约 2026-12-04 00:00:07 CST 上线（launchTx 0x769a2f26533eb631e6b02b6f97adaa52d2e9352b103abfa690c62113e1a46539，块 16345872），现约 4 持有 / 8 笔成交 / 市值约 $3.0k，最近成交约 00:06:57 CST。开盘 ≤2h 窗至约 02:00 CST。\n未买、未签、未桥。雷达通知不是挂狙或买入授权。\n面板：https://reboot7454.github.io/early-scout/",
+  "pushSha": ""
+}
