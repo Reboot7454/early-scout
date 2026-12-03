@@ -3,8 +3,8 @@
 - 时间：2026-12-03 15:08:31 CST（Asia/Shanghai）
 - 仓库：Reboot7454/early-scout
 - 面板：https://reboot7454.github.io/early-scout/
-- pushSha：pending
-- remoteVerified：pending
+- pushSha：2ff9e1fbbf5b6babb2f0cdc89e1ca6e681f413b2（short 2ff9e1f）
+- remoteVerified：true（origin/main 1074085..2ff9e1f）
 - notify：true（1 张新卡 + 2 项已收录卡的首次开盘/应用开放，均在 ≤2h）
 - docsSynced：true
 - discordPeekDeferred：true（本 runner 无浏览器，沿用延期，不催登录）
