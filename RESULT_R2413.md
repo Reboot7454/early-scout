@@ -73,5 +73,5 @@
 - 3 个 $MOPAO 未作为新卡收录（已有 mopao 卡；官方 CA 未核实，不新建跟风盘卡）。
 
 ## push
-- pushSha: PENDING
+- pushSha: 1cb69d15139bb9a2beccb481a6246ec451457484
 - docsSynced: true
