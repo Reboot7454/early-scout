@@ -1,0 +1,35 @@
+# RESULT R2392
+
+- 时间：2026-12-03 11:09:01 CST（Asia/Shanghai）
+- 仓库：Reboot7454/early-scout，面板 https://reboot7454.github.io/early-scout/
+- 模式：ample（不是 post-reset-full。R2387 已是 08:00 CST 重置后首轮全量补扫，lastFullAfterReset=2387，本路不得连续两轮 full-after-reset）。写盘前已 git pull。本路升为 R2392。
+- notify=true（真新收录 7 项）。无新进入的 ≤2h 铸造/开盘窗。Sourcebound 官方 12pm eastern 对应 2026-12-04 01:00 CST，不是 ≤2h。JokerFaceCM / cartoon-money 官帖仍称 Ozz Bot 明天 15:00 左右登陆 cStarknet（2026-12-04，时区未标明），不是本轮 ≤2h。Antopia 官帖仍称售罄并关铸，三路 BSC RPC 仍为 totalMinted 6461/8888 且 saleOpen=0，属于已开售窗口结束，不是新开盘，不按 ≤2h 重推。keystroke Terminal（12 月 4 日）不是新开盘；本轮 totalSupply 从 1078 增至 1085/1555，只是进度。zropunks 仍为 10。R2387 已通知的 ATLAS is live 不重推。z000-fun 既有 live 卡仅刷 lastChecked，不重推。AgenX 开铸 2026-12-06 16:00 UTC=2026-12-07 00:00 CST，不是本轮 ≤2h。未买、未签、未桥、未提交交易。
+- DeepSeek：HTTP 401 invalid api key（密钥尾 e5bb，与近期轮次相同，request_id 033d9dce-564a-4586-a0ab-74b891d4e6cc），本轮试了 deepseek-flash（思考开启）仍失败；判断/文案为本地兜底（dsFallback=true），未改用高成本模型。
+- X 额度：remainingBefore=739，remainingAfter=701，remaining=701，xReads=30（xReadsMain=27，xReadsSilent=2，xReadsProbe=1，xReadsExtra=4）。mode=ample，softCap=28，minSpend=20，silentCap=2，ufAccountShard=50。开跑探测后 footer 为 738/1000，故 remainingBefore=739。有效主路径 23 次（UF 2 + 薄栏 Watch 5 + must 1 + 薄栏 KW 6 + 核心 KW 5 + mentions 4）不低于 minSpend。另 4 次 mentions: 算子不被当前 X 产品支持，已计入 xReadsExtra/xReadsMain，并按既有 has:mentions/@handle 语法重打成功。末次 footer 为 701/1000（算术 739-30=709，约 8 次中途共享占用）。
+- UF：按脚本 ufAccountShard=50，从 ufCursor=15（@Agentrocksclub）软刷 2 次 from: 分片（第一片 24h 窗触及 25 条上限；第二片 7 帖），wrap=false，下一游标 ufCursor=65 @heirpad。同 handle 本轮只读 1 次（含探针已读的 @GIWA_by_Upbit，以及本片内的 @TapeFractal，薄栏 Watch 未再读）。厚表 nextStart 未改（agentPad 387，bnAgent 169，elysium 283，freeMint 66）。未把 softCap 花光在厚名单上（厚表 from: 本轮未执行）。
+- 必盯 / 薄栏 Watch / ≤2h：薄栏 Watch 全读，与厚表分开，UF/探针去重后 190 个号，分 5 次 from:（Starknet+BTC+DogeEVM / LayerZero / Tape / GIWA×2）。mustLe2h 1 次合并窗口官号 from:（12 个未在前面读过的号，含 sourceboundHQ / keystrokenft / antopia_xyz / JokerFaceCM 等），触及 25 条上限，较安静的 must 号可能被热门帖淹没，未对同一 handle 做探索性重读。部分厚打包的 Watch 查询也触及 25 条上限，已在 RESULT 注明。
+- 十栏关键词：六条薄栏独立 KW 均已跑到（laneReads：LayerZero=true，Tape/电路=true，GIWA=true，DogeEVM=true，BTC=true，Starknet=true）。核心栏 KW：打新 / 挖矿 / 台子/Meme / GO盘 / Elysium 均已跑到（核心 5 次，略高于 alloc 的 4，仍在 softCap 内）。未把薄栏并进 Elysium/BNB/Robinhood 大搜索。
+- mentionsThis=["Tape","GIWA","BTC"]；mentionsNext=["Starknet+DogeEVM","LayerZero","Elysium+kinetiq"]；另跑 mentionsRest=OneSwap+paperbird+BN agent+Canton。未与厚表并成一次 from:。
+- 静号：silentCap=2（不计进 softCap 加总），ran=true，lane=Elysium，userQuery="Elysium mint"（全栏轮换，rotation 用 2392）。因无 search_users，第一枪用 searchPostsAll "Elysium mint" 作者作替代（1 次 X 读）。上一轮 deferred 队列为空，第二枪按规则实打 mentionQuery=has:mentions (Elysium OR Enter_Elysium) (mint OR launch) -is:retweet，与本轮 mentionsThis 不重复，未翻页。payload 在 /tmp，未提交。filter 后 seen=67，sentToReview=1（@MeshiumDotFun），admitted=1（meshium），skipped=66（too_many_posts 28，already_in_library 20，profile_unresolved 10，deferred_overflow 8），deferredHandles=["sinatestlp","perptools","SaddamHodlssein","Gorev111","hero1nfatherr","Diffparttern","Ratemarketfun","corpus_protocol","yourfavjeeters","Kinetiq_xyz"]。无 0 帖≥500 粉需标 shell_deferred 的送审项。本路径不改轮次号、不改写历史卡。
+- 新收录 7 项：meta.newThisRound == 顶层 newThisRound == round2392Added == ["honeycomb","meshium","ordisium","agenx","elys","signetguard","burncoin"]。均有推特链接和官网，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。Elysium 栏本轮无新卡（相关项目均为自称，未独立核验部署，进台子/Meme 或打新）。
+  - honeycomb（@UseHoneycombApp，0 粉 / 1 帖，建号 2026-12-03 04:33:09 CST）：自称 Montra 上的 cell/seal 发射层。官网 https://usehoneycomb.lol/ HTTPS 200。未见独立代币 CA。不是 ≤2h mint。部署未核，不进 Elysium 栏。
+  - meshium（@MeshiumDotFun，7 粉 / 2 帖，建号 2026-12-03 03:03:38 CST）：自称用 HYPE 生成游戏向 3D 资产，官称 live on Elysium，给出 CA 0x97e8e97532e14330f0e38f37652d6616062eaf8d。官网 https://www.meshium.fun/ HTTPS 200。CA/部署未核，不进 Elysium 栏。静号送审后收录。
+  - ordisium（@Ordisium，45 粉 / 13 帖，建号 2026-12-01 09:34:43 CST）：自称在 Elysium 重做铭文，无铸造价只要 gas。官网 https://ordisium.xyz/ HTTPS 200。资料栏 CA 0xaa89b82172a7c75adb50666306232e0860431422 未核。不把已在进行的铭文当新的 ≤2h 开盘，不进 Elysium 栏。
+  - agenx（@agenxbnb，7 粉 / 26 帖，建号 2026-11-29 22:39:49 CST）：BNB Chain 上面向 .ai Agent ID 的公平铸。官网 https://agenx.app/ HTTPS 200，开铸 2026-12-06 16:00 UTC=2026-12-07 00:00 CST，不是本轮 ≤2h。
+  - elys（@elysdotxyz，13 粉 / 4 帖，建号 2026-11-11 13:45:51 CST）：自称 Montra+Volta 发射界面，官帖称 is now Live。官网 https://elysapp.xyz/ HTTPS 200。部署未核，不进 Elysium 栏。
+  - signetguard（@signetguard，1 粉 / 7 帖，建号 2026-11-10 18:37:50 CST）：X Layer / TapeOut 网站封印与签名护栏。官网 https://signetguard.xyz/ HTTPS 200。页面合约 0x73153e5fd2Acac604D49d6ca9fea27b750718F22 未核。标签电路/TapeOut，不标 Elysium。
+  - burncoin（@BurnCoinEly，121 粉 / 40 帖，建号 2026-12-02 02:40:57 CST）：燃烧税代币兼发射台，官称 pairing live。官网 https://burncoin.online/ HTTPS 200。未见已核 CA。不进 Elysium 栏。
+- 未收录：Computiuum（官网标题与正文均为 Computium is closed）；MILKROUNDely（无独立官网）；UnswappableHQ（仅 GitHub，无独立产品站）；butterflysolely（Coming Soon，无官网）；ija_finance（仍无官网，R2391 已过瘦未收）；以及无官网或非项目号（nancyguyen86、rayday1211、jiju8ef、JoanBlackwmkvs、hermans1lg、rkbramblewrites 等）。
+- 既有窗口卡：
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 43768（10:58:49 CST；R2391 为 43722 @ 10:32:52 CST）。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet.layerzero.network 仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。
+  - keystrokenft：五路 Robinhood RPC 11:00 CST totalSupply() 为 1085/1555（相对 R2391 的 1078 增 7）。Terminal 免费铸仍为 2026-12-04 14:00 UTC / 快照 08:00 UTC，不是 ≤2h，不重推。官网仍 HTTPS 200。
+  - antopia：官帖仍为 https://x.com/antopia_xyz/status/2128310645363712155（10:09:34 CST）称售罄并关闭铸造。三路 BSC RPC totalMinted() 仍 6461/8888 且 saleOpen=0。按已开售窗口结束处理，le2h=false，不重推。
+  - zropunks：三路 Base RPC totalMinted() 仍为 10。不重推。
+  - sourcebound：官网仍 200，Token coming soon 语境仍在，12pm ET = 2026-12-04 01:00 CST，不是 ≤2h，不重推。
+  - cartoon-money：官帖仍称明天 3pm cStarknet 发射，不是本轮 ≤2h，不重推。
+  - secretwiz-rgb / cashmere-mountain / z000-fun：仅刷新 lastChecked。均不是新的 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 推送：pushSha=PENDING（首轮提交后回填），remoteVerified=PENDING。Pages 源为 main:/docs。
+- 未买、未签、未桥、未提交交易。
