@@ -1,0 +1,66 @@
+# RESULT R2396
+
+- time: 2026-12-03 13:29:39 CST（Asia/Shanghai）
+- round: 2396
+- mode: pace
+- notify: true
+- dsFallback: true
+- dsNote: DeepSeek HTTP 401 invalid api key (tail e5bb, same key as R2394/R2395); local admit/copy; did not switch to a higher-cost model
+- docsSynced: true
+- discordPeekDeferred: true
+- lastFullAfterReset: 2387
+- xReads: 25
+- remainingBefore: 514
+- remaining: 487
+- remainingAfter: 487
+- softCap: 18
+- minSpend: 18
+- silentCap: 2
+- ufCursor: 267（nextHandle=auven_ai）
+- ufPrevCursor: 219（startHandle=trippiart，kept=48，walked=48，wrap=false，shardReads=2）
+- laneReads: LayerZero=true, Tape/电路=true, GIWA=true, DogeEVM=true, BTC=true, Starknet=true, 打新=false, 挖矿=true, 台子/Meme=false, GO盘=true, Elysium=true
+- silentAccounts.ran: true
+- silentAccounts.seen: 19
+- silentAccounts.sentToReview: 0
+- silentAccounts.admitted: 0
+- silentAccounts.skipped: 19
+- silentAccounts.deferredHandles: []
+- silentAccounts.lane: BTC
+- mentionsThis: ["Tape", "GIWA", "BTC"]
+- mentionsNext: ["DogeEVM", "Starknet", "LayerZero"]
+- newThisRound: ["argus-protocol", "latchedpad"]
+- le2h: true（sourcebound 已开盘）
+- pushSha: PENDING
+- 未买、未签、未桥、未提交交易。
+
+## 配额与分栏
+- 日额约 1000，约 08:00 CST 重置。开跑先探针 1 次：remainingBefore=514，mode=pace，softCap=18，minSpend=18，silentCap=2（不计进 softCap 加总），ufAccountShard=48，resetAtCST=2026-12-04 08:00 CST。R2395 结束时 footer 为 543，开跑前共享占用约 29。
+- 硬顺序均遵守：① UF 分片 ② 必盯/≤2h ③ 薄栏独立关键词 ④ 静号补漏 ⑤ 核心栏关键词 ⑥ 薄栏 mentions ⑦ 其余 mentions。未跑 Discord Peek（discordPeekDeferred=true）。禁止砍①。未用④换③。
+- 主路径 22 次略超 softCap 18，是为保住薄栏 Watch 全读、六条独立 KW，以及补完被 @keystrokenft 占满 25 条上限后挤掉的必盯号（softCap 是 pacing 不是砍栏借口）。额度够，实际 xReads=25 不低于 minSpend 18。
+- 同 handle 每轮只读 1 次；无探索性读；UF 未整表全读。sourceboundHQ 已在开跑探针中读过，未再占必盯查询。优先号 keystrokenft / machinedotfun / bscaidrop / PulseLaunchpad / localbottomcom / NutshellMarkets 放入 MUST。
+- UF：以 R2395 RESULT 的下一游标为准（0-based cursor 219 @trippiart），不采用 data.json 里未更新的旧值 2576。walked 48 kept 48，NF skip=0，wrap=false，下一游标 267 @auven_ai。UF 2 次查询。
+- 薄栏 Watch 每轮全读（5 次 from:，198 unique handles）。厚表 agentPad/bnAgent/elysium/freeMint 本轮未走，nextStart 未改，且未与薄栏并成一次 from:。
+- 六条薄栏独立 KW 均已跑（LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet），未并进 Elysium / BNB / Robinhood 大搜索。
+- 核心栏本轮跑 挖矿 / GO盘 / Elysium 共 3 条（补 R2395 未跑的挖矿与 GO盘）；打新与台子/Meme 因 pace 配额未跑，下轮优先补。
+- mentionsThis=["Tape","GIWA","BTC"]（接 R2395 的 mentionsNext）；mentionsNext=["DogeEVM","Starknet","LayerZero"]；另跑 mentionsRest=Starcat+Ninetails+Pons+gang+pipfun（相对 R2395 的 flap+irys+OneSwap+paperbird+Canton+BN 已轮换）。语法用 has:mentions (@h1 OR @h2) (mint OR launch OR live) -is:retweet。命中 25 条上限的查询未翻页。
+- 静号：silentCap=2，ran=true，lane=BTC（全栏轮换，须传 --round 2396，禁止只搜 Elysium/BNB/Robinhood）。因无 search_users，第一枪用 searchPostsAll 作者作替代，query 用当轮 silentRotation.userQuery「Ordinals mint」，24h 窗 20 帖未翻页。第二枪因上轮队列非空，按 plan 用 getUsersByUsernames 一次解析 @Dogstarter：该号已 suspended，不再送审、不再排队。payload 在 /tmp，未提交。filter 后 seen=19（18 名作者 + Dogstarter），sentToReview=0，admitted=0，skipped=19，deferredHandles=[]。无 0 帖且粉丝≥500 的送审项，未标 shell_deferred。本路径不改轮次号、不改写历史卡。
+- 末次 footer 487/1000，相对算术 514-25=489，中途共享占用约 2。
+
+## 新收录与窗口
+- 新收录 2 项：meta.newThisRound == 顶层 newThisRound == round2396Added == ["argus-protocol","latchedpad"]。均有推特链接和官网，均未标 focus:true。硬排除名单（perpme/branchpoint/outrive）未命中。判断为 dsFallback。Elysium 栏本轮无新卡（均为官网自称主网/99901，未用独立 Elysium RPC 核验 On testnet 或 Announced+明确部署，进台子/Meme）。
+  - argus-protocol（@argusprotocolio，157 粉 / 41 帖，建号 2026-12-02 21:25:41 CST）：自称 Elysium 主网 Uniswap v4 路由。官网 https://argus-protocol.io HTTPS 200，标题写 live on Elysium mainnet，页面写 chain 99901，并给出 $ARGUS CA 0x2d822DBcd885c487Ddc34Bd5644C9CC17889C382。与库内 argusfun（@argusfun）和 argus-elysium（@ArgusOnElysium）不是同一官号，不改写旧卡。不进 Elysium 栏。不是 ≤2h mint。
+  - latchedpad（@LatchedPad，112 粉 / 32 帖，建号 2026-12-02 05:04:28 CST）：自称 Elysium 可编程代币规则台。官网 https://latchedpad.com/ HTTPS 200，页面写 Elysium / 99901、Transfers at the latch · live。资料栏 CA 0x6940e31950470d61731a79bd0c9aa556b4aa8ef4。与库内 dozelatch / thelatchfun / okblatch 不是同一官号，不改写旧卡。页面多项计数仍显示 Reading Elysium…。不进 Elysium 栏。不是 ≤2h mint。
+- 未收录：ZenoraNetwork（约 2.5 个月、4.2 万粉，矿工页已显示 127.1K Miners，偏晚）；TheEyesBTC（建号 2026-04，免费铸仍 Coming soon，偏晚）；winsfixyz（无官网，2 粉 / 3 帖）；UnswappableHQ（无资料栏网站，3 粉 / 6 帖）；Guinssociety（0 帖、无官网）；DeadOrdinals（建号 2023，铸造排到 2027-01-03）；troyaagent（约 23 天、795 帖，已非极早期）。nand-or-refund / namu / dex-protocol / elycheck / asphodelnft / margio / lean-evm 等已在库。
+- 既有窗口卡：
+  - sourcebound：本轮 ≤2h 新开盘，已通知。官帖 13:09:03 CST（https://x.com/sourceboundHQ/status/2128355814243016978）称 Sourcebound is live，给出 CA D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump，Fair launch. No presale。pump.fun 币页 https://pump.fun/coin/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump HTTPS 200。官网 https://sourcebound-ten.vercel.app/ 仍 HTTPS 200，但文案仍写 Token (coming soon)，站点落后于官帖。状态已改为 live。未买、未签。
+  - keystrokenft：三路 Robinhood RPC 13:26 CST totalSupply() 为 1117/1555（相对 R2395 的 1110 增 7）。铸造仍开放，不是新的 ≤2h 倒计时。官帖另说 Terminal 快照 2026-12-04 08:00 UTC=16:00 CST，免费铸 14:00 UTC=22:00 CST，均非本轮 ≤2h。官网仍 HTTPS 200。
+  - antopia：两路 BSC RPC（块高 137133784 / 137133795）totalMinted() 仍 6461/8888。按已开售窗口结束处理，不重推。
+  - zropunks：三路 Base RPC（块高 65426450 / 65426451 / 65426452）totalMinted() 仍为 10。不重推。
+  - zero-chain / ATLAS：R2387 已通知 is live，不重推。https://public.evm.zero.layerzero.network 仍可达，chainId=33002，块高 44137（13:27:04 CST；R2395 为 43924 @ 12:48:02 CST）。另探 public.evm.atlas / zeroatlas / zerointerop / interop / mainnet / zero-mainnet / elysium.layerzero.network 仍为 SSL UNEXPECTED_EOF。不重宣已知 ZRO OFT send 至 eid 33002。无新的从不可达变为可达的 public.evm.*.layerzero.network。
+  - cartoon-money：官网 HTTPS 200。此前官方档期仍为 2026-12-04 15:00 CST，不是本轮 ≤2h，不重推。
+  - sheafcash：官网 HTTP 429。此前官号称 today 登陆 Elysium，仍无精确钟点，不改列 Elysium 栏，不按 ≤2h 重推。
+  - secretwiz-rgb / cashmere-mountain / z000-fun：仅刷新 lastChecked。Cashmere Founding Barn GTD 仍为 2026-12-04 18:00 CST，不是 ≤2h，不重推。
+  - Canton/Glaze/TokenWorks：jose / bull / lol / playground 官网均为 HTTPS 200；glazecorp.io 仍 429。仅刷 lastChecked。
+- docsSynced=true。已 bash scripts/sync_docs_panel.sh，data.json 与 docs/data.json 一并提交 main。
+- discordPeekDeferred=true（本轮未跑 Discord Peek）。若需立刻补 Peek，交给父代理；按近期惯例可不催登录。
+- 未买、未签、未桥、未提交交易。
