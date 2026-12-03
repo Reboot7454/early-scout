@@ -91,5 +91,5 @@
 - 未把 shock-cat 成交进度当作新的开盘通知。
 
 ## push
-- pushSha: PENDING
+- pushSha: ad752bfd21e9be3b76fda50ccdde67c0d52fc82d (ad752bf)
 - docsSynced: true

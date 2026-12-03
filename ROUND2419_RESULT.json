@@ -10,7 +10,12 @@
   "dsNote": "本轮零 X、无新卡筛选；开盘/站点事实由本地站点+RPC 核验后撰写。DeepSeek HTTP 401 invalid api key 自 R2394 起持续失败，避免重复 401，也未升昂贵模型。",
   "discordPeekDeferred": true,
   "lastFullAfterReset": 2387,
-  "fatCursors": {"agentPad": 387, "bnAgent": 169, "elysium": 283, "freeMint": 66},
+  "fatCursors": {
+    "agentPad": 387,
+    "bnAgent": 169,
+    "elysium": 283,
+    "freeMint": 66
+  },
   "xQuota": {
     "remainingBefore": 0,
     "remaining": 0,
@@ -53,7 +58,11 @@
     "Elysium": false
   },
   "mentionsThis": [],
-  "mentionsNext": ["Starknet", "LayerZero", "Tape"],
+  "mentionsNext": [
+    "Starknet",
+    "LayerZero",
+    "Tape"
+  ],
   "silentAccounts": {
     "ran": false,
     "seen": 0,
@@ -66,8 +75,12 @@
     "userQuery": "Starknet mint"
   },
   "newThisRound": [],
-  "le2h": ["cartoon-money"],
-  "le2hThisRound": ["cartoon-money"],
+  "le2h": [
+    "cartoon-money"
+  ],
+  "le2hThisRound": [
+    "cartoon-money"
+  ],
   "le2hAlreadyNotified": [
     "bunnyos-oct-window",
     "hood-havoc-fcfs1",
@@ -86,5 +99,5 @@
   ],
   "openedThisRound": [],
   "alertMessage": null,
-  "pushSha": null
+  "pushSha": "ad752bfd21e9be3b76fda50ccdde67c0d52fc82d"
 }
