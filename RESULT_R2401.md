@@ -4,8 +4,8 @@
 - repo: Reboot7454/early-scout
 - panel: https://reboot7454.github.io/early-scout/
 - docsSynced: true
-- pushSha: PENDING
-- remoteVerified: PENDING
+- pushSha: cea2acefe4e65b6b0d56a0cf7ac3babaec7b1def (first main push; this follow-up records sha + forcePanelIds 99901-fun)
+- remoteVerified: true（raw.githubusercontent.com/Reboot7454/early-scout/main/docs/data.json 已是 R2401 且含 Hashpad CA；GitHub Pages 核验当时仍缓存 R2400，属部署延迟）
 - notify: true
 - dsFallback: true
 - discordPeekDeferred: true

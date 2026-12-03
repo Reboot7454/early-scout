@@ -8,8 +8,8 @@
   "newThisRound": [],
   "round2401Added": [],
   "docsSynced": true,
-  "pushSha": "PENDING",
-  "remoteVerified": false,
+  "pushSha": "cea2acefe4e65b6b0d56a0cf7ac3babaec7b1def",
+  "remoteVerified": true,
   "dsFallback": true,
   "dsReason": "DeepSeek HTTP 401 invalid api key (tail e5bb, same key as R2394–R2400); local admit/copy; did not switch to a higher-cost model",
   "discordPeekDeferred": true,
@@ -113,5 +113,10 @@
       "ts": "2026-12-03 16:23:13 CST"
     }
   },
-  "boughtOrSigned": false
+  "boughtOrSigned": false,
+  "pushShaShort": "cea2ace",
+  "remoteVerifiedNote": "raw main:/docs is R2401 with Hashpad CA; Pages still showed R2400 at first check (deploy lag). Follow-up commit adds 99901-fun to forcePanelIds so tonight 21:30 CST appears on slim panel.",
+  "forcePanelIdsAdded": [
+    "99901-fun"
+  ]
 }
