@@ -30,7 +30,7 @@
 - mentionsNext: ["Tape", "GIWA", "BTC"]
 - newThisRound: ["onmantle", "elystocks-com", "elize-bot", "tribal-pons", "panora-nodes"]
 - le2h: true（sourcebound）
-- push: 见提交后的 pushSha
+- pushSha: be2e8bbc1b34bf4724cc2a66bfbf68bd0108bd0b（短 be2e8bb），remoteVerified=true。已 git push origin main。Pages 源为 main:/docs。
 - 未买、未签、未桥、未提交交易。
 
 ## 配额与分栏
