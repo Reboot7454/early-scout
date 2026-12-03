@@ -77,5 +77,5 @@
 - 未把跟风盘 $MOPAO 或 puffoo DEMO 页作为新卡收录。
 
 ## push
-- pushSha: PENDING
+- pushSha: 0c54350996f36c73bd2cccca1c0c2097a9f25c8e
 - docsSynced: true
