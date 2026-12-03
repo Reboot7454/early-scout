@@ -73,5 +73,5 @@
 - mopao 仍在已通知的 ≤2h 窗，档期未见提前，不重推。
 
 ## push
-- pushSha: PENDING
+- pushSha: 1bbad184be7d81cef6697656d5dd1a57a0abdc7f
 - docsSynced: true
