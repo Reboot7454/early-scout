@@ -28,6 +28,7 @@
 - sharedOccupancyDuring: 0
 - xReads breakdown: probe 1 + UF 1 + must_rest 1 + thin Watch 5 + thin KW 6 + thin mentions 2 + silent 1 = 17
 - candidateCount: 5490（新增 1）
+- pushSha: c32a733e4e16824342e783e92243bef3c6ac9334
 
 ## 新收录
 1. **GiwAgent**（id: giwagent，@usegiwagent）— GIWA。资料栏自称 First Agentic Launchpad On Giwa Network。官帖 https://x.com/usegiwagent/status/2128772318226976858 于 2026-12-04 16:44:05 CST 称 Building in public、Open To Public，Coming Soon To @GIWA_by_Upbit 与 @RobinhoodApp。账号 2026-12-04 16:06:33 CST 开号，3 粉 / 2 帖。资料栏无网站，本轮常见域名无法解析，未见可核验官网与 CA。focus=false。不是 ≤2h。
