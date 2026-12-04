@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=3 sentToReview=0 admitted=0 skipped=3 deferredHandles=（空） lane=挖矿 userQuery="GPU mine"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: PENDING
+- pushSha: 6e3ab31b6a2b414b18a2ec8f9206b921658b9036
 
 ## 新收录
 1. **ipad-pump** @iPadonsolana — https://ipadpump.fun/ — 台子/Meme。Solana 发射台，给别人的邮箱/电话发 pump.fun 币，手续费打到 Apple Cash。站点 HTTPS 200，标题 iPad — The launchpad that pays someone else，写 Live 与 CA Soon。账号 2026-12-04 08:48 CST 开号。不是 ≤2h。
@@ -41,6 +41,6 @@
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: 6e3ab31b6a2b414b18a2ec8f9206b921658b9036
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
