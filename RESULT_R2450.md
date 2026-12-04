@@ -28,6 +28,7 @@
 - sharedOccupancyDuring: 2
 - xReads breakdown: probe/must 合查 1 + UF 1 + thin Watch 5 + thin KW 6 + thin mentions 2 + silent 1 = 16
 - candidateCount: 5493（本轮 X 雷达新增 0；R2449 Discord 已收录 3）
+- pushSha: 9ac0eb0d4bc9565ecabb9cf6e7af5c347c5e469a
 - note: 本火原计划为 R2449，但同期 Discord alpha 补漏已于 18:04 CST 占用 R2449 并推送 3 枚新卡，故本 X 雷达记为 R2450，保留那 3 枚卡，不覆盖 RESULT_R2449。
 
 ## 新收录
