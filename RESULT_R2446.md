@@ -45,8 +45,8 @@
 - sharedOccupancyBeforeProbe: 24 (上轮结束后 236 → 开跑前 212)
 - sharedOccupancyDuring: 2 (算术 212-24=188，footer 186)
 - candidateCount: 5484 (相对 origin R2445 的 5481 新增 3)
-- pushSha: 2a53612ce3401c594e13b895bc17fba1a918256a
-- push: 2a53612 (`2a53612ce3401c594e13b895bc17fba1a918256a`) origin/main
+- pushSha: 371a26072ed922b32041834e8e3b54b2a578db0f
+- push: 371a260 (`371a26072ed922b32041834e8e3b54b2a578db0f`) origin/main
 - panel: https://reboot7454.github.io/early-scout/
 
 ## 新收录
