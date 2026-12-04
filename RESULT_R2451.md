@@ -29,7 +29,7 @@
 - xReads breakdown: probe 1 + must 1 + UF 1 + thin Watch 5 + thin KW 6 + thin mentions 2 + silent 1 = 17
 - mentionsThis: LayerZero / Starknet（下一轮轮换 BTC / Tape）
 - candidateCount: 5493（本轮新增 0）
-- pushSha: pending
+- pushSha: 8293e7a1bec4e06c051f739ccb02495edf58bafb
 - note: tight 轮为保住薄栏 Watch 全读与六条独立 KW，主路径 16 次高于 softCap 10，不低于 minSpend 10。核心栏 KW 与其余 mentions 已按 tight 砍掉。
 
 ## 新收录
