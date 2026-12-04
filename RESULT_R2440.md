@@ -23,7 +23,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=43 sentToReview=0 admitted=0 skipped=43 deferredHandles=TheEyesBTC,MakkuOnChain,notacaptain_,unvault,Spaces_MediaLLC,multisea_io,ord_net,jonjondefi,virginwhale0,MrBlack4384 lane=BTC index=9 userQuery="Ordinals mint"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: pending
+- pushSha: 9774d74212d496a38a98f875789d144aaa77cdd8
 
 ## 新收录
 1. **pi-mint** @Dogeojrw — https://mintagent.meme/ — 打新。官网 HTTPS 200，标题 Pi · 份额锻造，页面回链 @Dogeojrw。规则写明锻造窗 **2026-12-04 21:00:00 至 2026-12-07 21:00:00 CST**（称写死在合约、不能提前）；每份 0.003 BNB，共 10,000 份（满额 30 BNB），单笔 1–10 份，身份基础额度 10 份，需币安 Agent ID 钱包。官帖 https://x.com/Dogeojrw/status/2128720293762085300 于 2026-12-04 13:17:22 CST 写 Tonight at 20:00，与官网 21:00 冲突，本轮以官网为准。锻造合约 0x6ff16Bf9b4287aeC26F07857535D4BbfBBb9bd20，代币合约 0x5E172E5fb15aEeA2BaD05841CBC85d9F8FA4cfF1；本轮 bsc.publicnode.com 返回 403，字节码未核成，caUnverified=true。窗口尚未开始，不是 ≤2h（约 19:00 CST 起算）。账号 2026-11-28 17:48:51 CST 开号，159 粉 / 50 帖。
@@ -60,6 +60,6 @@ Canton https://www.canton.network/ 仍 HTTPS 200，标题 Canton Network | The P
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: pending
+- pushSha: 9774d74212d496a38a98f875789d144aaa77cdd8
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
