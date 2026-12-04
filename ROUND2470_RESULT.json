@@ -75,8 +75,9 @@
   "sharedOccupancyBeforeProbe": 0,
   "sharedOccupancyDuring": 0,
   "candidateCount": 5551,
-  "pushSha": "PENDING",
+  "pushSha": "82e322b",
   "siteChecksAt": "2026-12-05 01:28 CST",
   "note": "开跑时沿用 R2462 remainingAfter=0（22:36 CST 已确认耗尽），R2463–R2469 亦为零 X（其中 R2469 为 Discord 补漏，X 仍为 0）；现为 2026-12-05 01:29 CST，距 2026-12-05 08:00 CST 重置仍约 6.5 小时。按规则未做 X probe（zero-x 不为查额再打 X）。x_budget.py 0 于 2026-12-05 01:26 CST 确认 remaining=0、mode=zero-x、softCap=0、minSpend=0、silentCap=0。只做本地 Watch 修+官网复核+推送，不为凑 minSpend 打 X。",
-  "discordPeekNote": "R2469 Discord alpha 补漏于 01:14 CST 完成并推送（lastSeen alpha-1 00:45 CST）。本轮距其约 15 分钟，按近轮先例（R2467/R2462）不重复排队，discordPeekDeferred=false。本轮安静，不要把这次零 X 复核发给用户。"
-}\n
+  "discordPeekNote": "R2469 Discord alpha 补漏于 01:14 CST 完成并推送（lastSeen alpha-1 00:45 CST）。本轮距其约 15 分钟，按近轮先例（R2467/R2462）不重复排队，discordPeekDeferred=false。本轮安静，不要把这次零 X 复核发给用户。",
+  "pushShaFull": "82e322b87f599ae1bb683197fcec5b1c27db527d"
+}
