@@ -33,7 +33,7 @@
 - xReads breakdown: zero-x，未打 X；must/UF/KW/mentions/silent 均未打
 - mentionsThis: （延后；下一轮额度回升后仍轮换 BTC / Tape）
 - candidateCount: 5543（本轮新增 0）
-- pushSha: PENDING
+- pushSha: 745f48f (745f48f4d8c128e0e1aa2757faf41b85d1460596)
 - note: 开跑时沿用 R2462 remainingAfter=0（22:36 CST 已确认耗尽），R2463–R2466 亦为零 X；现为 2026-12-05 00:22 CST，距 2026-12-05 08:00 CST 重置仍约 7.6 小时。按规则未做 X probe（zero-x 不为查额再打 X）。x_budget.py 0 于 2026-12-05 00:22 CST 确认 remaining=0、mode=zero-x、softCap=0、minSpend=0、silentCap=0。只做本地 Watch 修+官网复核+推送，不为凑 minSpend 打 X。
 
 ## 新收录
