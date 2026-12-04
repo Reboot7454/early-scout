@@ -1,0 +1,81 @@
+{
+  "round": 2431,
+  "lastScout": "2026-12-04 09:49:22 CST",
+  "notify": true,
+  "docsSynced": true,
+  "dsFallback": true,
+  "discordPeekDeferred": true,
+  "pushSha": null,
+  "newThisRound": [
+    "intalio",
+    "ordvibe"
+  ],
+  "le2hCurrent": [
+    "starkchy"
+  ],
+  "xReads": 30,
+  "xReadsMain": 28,
+  "xReadsSilent": 2,
+  "xReadsProbe": 1,
+  "remainingBefore": 862,
+  "remaining": 831,
+  "remainingAfter": 831,
+  "mode": "ample",
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "ufCursor": 850,
+  "ufCursorR2431": {
+    "start": 800,
+    "startHandle": "@bnbcatgames",
+    "kept": 50,
+    "firstKept": "@bnbcatgames",
+    "lastKept": "@patchagentbnb",
+    "next": 850,
+    "nextHandle": "@Agentspunks",
+    "wrap": false,
+    "shardReads": 2
+  },
+  "fatCursors": {
+    "agentPad": 423,
+    "bnAgent": 205,
+    "elysium": 319,
+    "freeMint": 102
+  },
+  "laneReads": {
+    "layerZero": true,
+    "tape": true,
+    "giwa": true,
+    "dogeEvm": true,
+    "btc": true,
+    "starknet": true
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 28,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 28,
+    "deferredHandles": [
+      "contextgraphart",
+      "bluepoint_021",
+      "PONEGLYPHSTRADE"
+    ],
+    "skipReasons": {
+      "too_many_posts": 19,
+      "already_in_library": 6,
+      "profile_unresolved": 3
+    },
+    "lane": "打新",
+    "userQuery": "fair mint",
+    "reads": 2,
+    "note": "当前 X 连接器无 search_users，第一枪用 search_posts_all 跑当轮 userQuery「fair mint」；第二枪因上一轮 deferredHandles 为空，按计划跑 mentionQuery，未翻页。sentToReview=0。"
+  },
+  "lastFullAfterReset": 2387,
+  "notes": [
+    "DeepSeek HTTP 401（密钥 ****e5bb 无效），admit/score/alert 走本地兜底，dsFallback=true。",
+    "新收录 intalio、ordvibe；starkchy 官宣 live 且双链 CA 已核，相对 08:54:37 CST 仍 ≤2h。",
+    "fundkit 已公布 Elysium CA 并解码 FUNDKIT，改入 Elysium 栏，不按本轮 ≤2h 重推。",
+    "本轮未跑 Discord Peek，discordPeekDeferred=true。"
+  ]
+}
