@@ -239,12 +239,13 @@
     "alpha-1": "2026-12-04 21:03"
   },
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": true,
+    "sha": "a366c0b97b425fb21f8985ee7a38d241571b5336"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2458：Discord alpha 补收 trade-web,orthex,heronaiapp,chunkhound,arthera；清 无前轮 newThisRound 标记；lastSeen→2026-12-04 21:03；lastChecked→2026-12-04 21:13 CST；读卡 53 / unique 44 处理后落地 5；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2457.json",
   "admissions": [
     {
@@ -277,5 +278,6 @@
       "category": "台子/Meme",
       "name": "arthera"
     }
-  ]
+  ],
+  "pushSha": "a366c0b97b425fb21f8985ee7a38d241571b5336"
 }
