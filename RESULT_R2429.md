@@ -77,3 +77,8 @@
 本轮新收录 3 个：@1024hash（Solana 1024 PFP，只挖不买，官宣免费铸/挖矿白名单，站点 1024hash.com，未见 CA/开铸钟点）；@LeafyRH（Robinhood Chain 预售/早鸟，12-03 17:07 官宣 12h 白名单，窗已于今日 05:07 CST 结束，leafy.cash/wl 任务仍在，未见铸时/CA）；@tourbillon_app（官网写明 Elysium 永不到期期权，CA 0xdbbc6e0f56765d228cc2a2d05fd59250312aa692，本轮 99901 RPC 403 未核代码）。
 puffoo 首枚代币 ≤2h 窗约至 09:00:24 CST，R2427 已通知，不重推。
 面板：https://reboot7454.github.io/early-scout/
+
+## push
+- pushSha: ea84e67169eacfe2129d03920e12ea558bd05b88
+- branch: main
+- Pages: https://reboot7454.github.io/early-scout/
