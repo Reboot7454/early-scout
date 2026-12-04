@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=34 sentToReview=0 admitted=0 skipped=34 deferredHandles=perptools,unvault,ATC_Markets,multisea_io,Spaces_MediaLLC,ali_alizeh72722,tenitoka_eth,Samkiannn,Cantonnetwork,Solana lane=LayerZero index=4 userQuery="LayerZero OFT"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: PENDING
+- pushSha: ba83909e95a266a6ff3a617dfb54e2c912bf5364
 
 ## 新收录
 1. **gobzpunk** @GobzPunk — https://gobzpunks.xyz/ — 打新（Robinhood）。官网 HTTPS 200，标题 GobzPunks | Free mint on Robinhood Chain，写明 2,500 goblins、0 ETH、Whitelist is open，站点回链 @GobzPunk。官帖 https://x.com/GobzPunk/status/2128519749995008211。未见官方开铸倒计时，不是 ≤2h。与已在库 Gobz.Org（@GobzORG / gobzorg.xyz，已售罄）不是同一项目。勿标 Elysium。
@@ -54,6 +54,6 @@ Canton https://www.canton.network/ 仍 HTTPS 200。https://playground.token.work
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: ba83909e95a266a6ff3a617dfb54e2c912bf5364
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
