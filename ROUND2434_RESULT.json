@@ -1,0 +1,79 @@
+{
+  "round": 2434,
+  "time": "2026-12-04 11:37:31 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "docsSynced": true,
+  "dsFallback": true,
+  "dsFallbackReason": "DeepSeek HTTP 401 Authentication Fails, api key invalid",
+  "discordPeekDeferred": true,
+  "newThisRound": [
+    "chapter2",
+    "qstart"
+  ],
+  "le2hCurrent": [],
+  "xReads": 30,
+  "xReadsMain": 28,
+  "xReadsSilent": 2,
+  "xReadsProbe": 1,
+  "remainingBefore": 690,
+  "remaining": 652,
+  "remainingAfter": 652,
+  "mode": "ample",
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "ufCursor": 1000,
+  "ufCursorDetail": {
+    "start": 950,
+    "startHandle": "@trynovusagent",
+    "kept": 47,
+    "firstKept": "@trynovusagent",
+    "lastKept": "@BnbCache",
+    "next": 1000,
+    "nextHandle": "@UseZPadX",
+    "wrap": false,
+    "skipped_nf": [
+      "LostGodsOnRH",
+      "topaaafun",
+      "ripstackfun"
+    ],
+    "shardReads": 2,
+    "at": "2026-12-04 11:37:31 CST",
+    "note": "UF 分片 950–999 两次 from: 合查（cursor N = accounts[N+1]）；3 个已知 NF 未读（LostGodsOnRH / topaaafun / ripstackfun），kept 47，cursor 前进到 1000 @UseZPadX（已知 NF，下轮跳过该号但不跳过 cursor）。"
+  },
+  "fatCursors": {
+    "agentPad": 459,
+    "bnAgent": 241,
+    "elysium": 355,
+    "freeMint": 138
+  },
+  "laneReads": {
+    "layerZero": true,
+    "tape": true,
+    "giwa": true,
+    "dogeEvm": true,
+    "btc": true,
+    "starknet": true
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0,
+    "deferredHandles": [],
+    "skipReasons": {},
+    "lane": "GO盘",
+    "index": 3,
+    "userQuery": "GO launch",
+    "mentionQuery": "has:mentions (\"GO launch\" OR \"AR launch\") -is:retweet",
+    "reads": 2,
+    "searchUsersFallback": "search_posts_all",
+    "note": "当前 X 连接器无 search_users，第一枪用 search_posts_all 跑当轮 userQuery「GO launch」（本轮静号栏轮换为 GO盘 / index 3，不是 launchpad，也不是只搜 Elysium/BNB/RH），未翻页；这些帖（多为 QikLaunch 广告、GTA、题外）进入主路径筛选，不记入 silent seen。第二枪因上一轮 deferredHandles 为空，按计划跑 mentionQuery has:mentions (\"GO launch\" OR \"AR launch\") -is:retweet，未翻页；命中多为英文习语噪音，puffoo 已在库。人工复核无应送审项，admitted=0。原始 mention 载荷在上下文中断前未落盘，filter 按空 mentions 计数 seen=0（与 R2433 有完整 mention 载荷不同），不编造 seen 数。不改轮次号、不改写历史卡。"
+  },
+  "lastFullAfterReset": 2387,
+  "pushSha": null,
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "alertMessage": "【早期打新雷达 R2434】\n新收录 2 个：\n1. Chapter 2（@chapter2pad）https://chapter2.fun/ — 站点已开，标题 Chapter 2: ten memes get their sequel。官帖 11:09:53 CST 称 Chapter 2 is live：十条经典 meme 各出一个续作，手续费一半买 OG 分给持仓、一半回购销毁。站点仍写 No Chapter 2 released yet。官网未写明链。不是 ≤2h。\n2. Qstart（@useQstart）https://qstart.fun/ — 自称量子安全创业发射台，站点 HTTPS 200，标题 Qstart · Start a quantum-safe company，并给出官方 CA Qos3wnLK38G9TpReeZjxHPWqsgyqkA25bZP4DVD9Wkg。账号今天 07:25:59 CST 开号，0 粉 / 4 帖，极早期。本轮未独立核验 CA。不是 ≤2h。\ncashmere-mountain GTD 仍为 2026-12-04 18:00 CST，尚未进入 ≤2h。keystrokenft 快照 16:00 / 开铸 22:00 CST，不是 ≤2h。Starkchy 开盘窗已过，R2431 已通知，不重推。\n未买未签未桥。面板：https://reboot7454.github.io/early-scout/"
+}
