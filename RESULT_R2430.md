@@ -82,6 +82,6 @@ puffoo 首枚代币 ≤2h 窗已于 09:00:24 CST 结束，tokenCount 仍为 1，
 面板：https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: 917fd83d01301629e24004b415288cbafb38bc78
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
