@@ -323,13 +323,14 @@
     "alpha-1": "2026-12-04 22:03"
   },
   "push": {
-    "attempted": false,
-    "ok": false,
-    "sha": null
+    "attempted": true,
+    "ok": true,
+    "sha": "6a8835f949c886e2fc9f8a896263dc03ef53ce45",
+    "commit": "6a8835f949c886e2fc9f8a896263dc03ef53ce45"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2461：Discord alpha 补收 yorakustudios,cowhoo-rh,neonnightgc,feralfelines,robinbatsclub,hopburrow,vantageinrh,gimme-dog,usesessward,hashfortvault,mortisevault；清 无前轮 newThisRound 标记；lastSeen→2026-12-04 22:04；lastChecked→2026-12-04 22:22 CST；读卡 60 / unique 56 处理后落地 11；本窗四频道均 passedCutoff，无新缺口；backup 本窗无新卡（newest 仍等于 cutoff 20:30）；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2460.json",
   "admissions": [
     {
@@ -399,5 +400,6 @@
       "name": "Mortise"
     }
   ],
-  "candidateCount": 5522
+  "candidateCount": 5522,
+  "pushSha": "6a8835f949c886e2fc9f8a896263dc03ef53ce45"
 }
