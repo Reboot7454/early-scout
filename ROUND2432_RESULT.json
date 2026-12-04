@@ -1,0 +1,74 @@
+{
+  "round": 2432,
+  "lastScout": "2026-12-04 10:19:37 CST",
+  "notify": true,
+  "docsSynced": true,
+  "dsFallback": true,
+  "discordPeekDeferred": true,
+  "pushSha": "PENDING",
+  "newThisRound": [
+    "ipad-pump",
+    "etp"
+  ],
+  "le2hCurrent": [
+    "starkchy"
+  ],
+  "xReads": 30,
+  "xReadsMain": 28,
+  "xReadsSilent": 2,
+  "xReadsProbe": 1,
+  "remainingBefore": 806,
+  "remaining": 773,
+  "remainingAfter": 773,
+  "mode": "ample",
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "ufCursor": 900,
+  "ufCursorR2432": {
+    "start": 850,
+    "startHandle": "@Agentspunks",
+    "kept": 50,
+    "firstKept": "@Agentspunks",
+    "lastKept": "@arcpump_",
+    "next": 900,
+    "nextHandle": "@rekt_elysium",
+    "wrap": false,
+    "shardReads": 2
+  },
+  "fatCursors": {
+    "agentPad": 435,
+    "bnAgent": 217,
+    "elysium": 331,
+    "freeMint": 114
+  },
+  "laneReads": {
+    "layerZero": true,
+    "tape": true,
+    "giwa": true,
+    "dogeEvm": true,
+    "btc": true,
+    "starknet": true
+  },
+  "silentAccounts": {
+    "ran": true,
+    "seen": 3,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 3,
+    "deferredHandles": [],
+    "skipReasons": {
+      "too_many_posts": 3
+    },
+    "lane": "挖矿",
+    "userQuery": "GPU mine",
+    "reads": 2,
+    "note": "当前 X 连接器无 search_users，第一枪用 search_posts_all 跑当轮 userQuery「GPU mine」；第二枪批量解析上一轮 deferredHandles，三个都 too_many_posts，sentToReview=0。"
+  },
+  "lastFullAfterReset": 2387,
+  "notes": [
+    "DeepSeek HTTP 401（密钥 ****e5bb 无效），admit/score/alert 走本地兜底，dsFallback=true。",
+    "新收录 ipad-pump、etp；starkchy 相对 08:54:37 CST 仍 ≤2h，R2431 已通知不重推。",
+    "本轮未跑 Discord Peek，discordPeekDeferred=true。"
+  ]
+}
