@@ -30,7 +30,7 @@
 - xReads breakdown: probe 1 + must/≤2h 1 + UF 1 = 3
 - mentionsThis: （延后；R2451 预告的下一轮 BTC / Tape 未跑，仍待额度回升后轮换）
 - candidateCount: 5493（本轮新增 0）
-- pushSha: PENDING
+- pushSha: 06db251487b56b1b3a8a4fb0d446b8f087d3b8a8
 - note: near-exhausted 只跑 UF 分片与必盯/≤2h。主路径 3 次低于 minSpend 6，因日额开跑仅余 20、距 08:00 CST 重置约 25 轮，未为凑次数加探索读或提前跑已延后的 KW/mentions/静号。
 
 ## 新收录
