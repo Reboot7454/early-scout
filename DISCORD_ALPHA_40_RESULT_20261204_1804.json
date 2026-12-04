@@ -156,12 +156,14 @@
     "alpha-1": "2026-12-04 17:35"
   },
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": true,
+    "sha": "adee1d88b7c752554209fd17517235eb17d79dbe",
+    "commit": "adee1d88b7c752554209fd17517235eb17d79dbe"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2449：Discord alpha 补收 checkersduel,verblyx,gettotality；voiddex_fun 与已有 void-giwa/@void_dex 为同一项目迁号，未再收；清 giwagent；lastSeen→2026-12-04 17:54；lastChecked→2026-12-04 18:04 CST；读卡 40 / unique 37 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2449.json",
   "admissions": [
     {
@@ -182,5 +184,6 @@
       "category": "台子/Meme",
       "name": "Totality Ai"
     }
-  ]
+  ],
+  "pushSha": "adee1d88b7c752554209fd17517235eb17d79dbe"
 }
