@@ -167,12 +167,14 @@
     "alpha-1": "2026-12-04 19:32"
   },
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": true,
+    "sha": "e4dc2d918272b6b4443beaf447ba4ca041f95634",
+    "commit": "e4dc2d918272b6b4443beaf447ba4ca041f95634"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2455：Discord alpha 补收 scarlettpuu6ay,wizpawfun,usewnstra,qday-rh；清 无前轮 newThisRound 标记；lastSeen→2026-12-04 19:56；lastChecked→2026-12-04 20:06 CST；读卡 37 / unique 33 处理后落地 4；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2455.json",
   "admissions": [
     {
@@ -200,5 +202,6 @@
       "name": "Q/DAY"
     }
   ],
-  "wizpawLe2h": true
+  "wizpawLe2h": true,
+  "pushSha": "e4dc2d918272b6b4443beaf447ba4ca041f95634"
 }
