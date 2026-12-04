@@ -351,13 +351,14 @@
     "alpha-1": "2026-12-05 00:45"
   },
   "push": {
-    "attempted": false,
-    "ok": false,
-    "sha": null
+    "attempted": true,
+    "ok": true,
+    "sha": "bdaf4b6",
+    "full": "bdaf4b63759014ea841774abc98d0649a405d698"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2469：Discord alpha 补收 qdaynft,koiosagent,keystone-rh,humanechoesrb,primalsrh,sphinxonchain,techfunhq,dvnitypantheon；清上一轮 newThisRound 无；lastSeen→2026-12-05 01:04；lastChecked→2026-12-05 01:14 CST；读卡 68 / unique 63 处理后落地 8；本窗四频道均 passedCutoff，无新缺口；backup 本窗有新卡（newest 00:45）；Spidey 仍在 alpha-1 发卡；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2468.json",
   "admissions": [
     {
@@ -418,5 +419,6 @@
     }
   ],
   "candidateCount": 5551,
-  "xReadsUsed": "getUsersByUsernames + getUsersPosts + getPostsById this run (shared connector)"
+  "xReadsUsed": "getUsersByUsernames + getUsersPosts + getPostsById this run (shared connector)",
+  "pushSha": "bdaf4b6"
 }
