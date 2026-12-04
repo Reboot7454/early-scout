@@ -115,8 +115,9 @@
   "loginOk": true,
   "xReads": 0,
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": true,
+    "sha": "b4f64f151ec1c024788051cf26a91eb149c63335"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2477：Discord alpha 补收 citizens-rh,qubertxyz；清 usedyne,meowshellnft；lastSeen→2026-12-05 04:00；lastChecked→2026-12-05 04:12 CST；读卡 43 / unique 40 处理后落地 2；本窗四频道均 passedCutoff，无新缺口；backup 本窗有新卡（newest 03:45）；smart 本窗 0 张新卡（newest 仍 01:14）；Spidey 仍在 alpha-1 发卡；11-28 追赶缺口与 11-23 及更早积压仍未补。",
@@ -202,5 +203,7 @@
     "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)"
   },
   "candidateCount": 5558,
-  "focusForcedFalse": true
+  "focusForcedFalse": true,
+  "pushSha": "b4f64f1",
+  "pushShaFull": "b4f64f151ec1c024788051cf26a91eb149c63335"
 }
