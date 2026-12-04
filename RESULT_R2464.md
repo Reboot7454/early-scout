@@ -18,3 +18,4 @@
 - 面板：https://reboot7454.github.io/early-scout/
 - DeepSeek：DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model
 - lastSeenByChannel：{"alpha-3-new-accounts": "2026-12-04 23:04", "alpha-1-backup": "2026-12-04 20:30", "smart-accounts-tracker": "2026-12-04 22:48", "alpha-1": "2026-12-04 23:07"}
+- pushSha：ce0a70f（ce0a70f7625feb18afa0d4fb2623515f34f6329b）

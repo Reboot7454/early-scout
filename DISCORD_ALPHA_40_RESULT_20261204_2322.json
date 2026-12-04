@@ -316,13 +316,14 @@
     "alpha-1": "2026-12-04 23:07"
   },
   "push": {
-    "attempted": false,
-    "ok": false,
-    "sha": null
+    "attempted": true,
+    "ok": true,
+    "sha": "ce0a70f7625feb18afa0d4fb2623515f34f6329b",
+    "commit": "ce0a70f"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2464：Discord alpha 补收 theuncommonsnft,captivez-club,gremlinz-co,corruptedpunks,nomisignals,kerniqxyz,rhdawards-ft,quantumfrogrh,recuperrh,tethadev,esvorn；清上一轮 newThisRound 无；lastSeen→2026-12-04 23:07；lastChecked→2026-12-04 23:22 CST；读卡 83 / unique 75 处理后落地 11；本窗四频道均 passedCutoff，无新缺口；backup 本窗无新卡（newest 仍等于 cutoff 20:30）；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2463.json",
   "admissions": [
     {
@@ -404,5 +405,6 @@
     }
   ],
   "candidateCount": 5533,
-  "xReadsUsed": "getUsersByUsernames + getUsersPosts + getPostsByIds this run (shared connector; not the other agent's exhausted shard)"
+  "xReadsUsed": "getUsersByUsernames + getUsersPosts + getPostsByIds this run (shared connector; not the other agent's exhausted shard)",
+  "pushSha": "ce0a70f"
 }
