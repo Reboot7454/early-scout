@@ -32,7 +32,7 @@
 - xReads breakdown: zero-x，探针被日额拒绝且未计入成功读；must/UF/KW/mentions/silent 均未打
 - mentionsThis: （延后；R2451 预告的下一轮 BTC / Tape 仍待额度回升后轮换）
 - candidateCount: 5506（本轮新增 0；R2455 已把库扩到 5506）
-- pushSha: PENDING
+- pushSha: 256a3415fec14ec2585a5604ba0b1f3ff31f1beb
 - note: 开跑时日额已耗尽。search_posts_all 探针返回 X read limit reached (daily limit)，重置于 2026-12-05 08:00 CST。按规则只做本地 Watch 修+官网复核+推送，不为凑 minSpend 打 X。
 
 ## 新收录
