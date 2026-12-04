@@ -1,0 +1,186 @@
+{
+  "round": 2449,
+  "mode": "discord-alpha-40",
+  "completedAt": "2026-12-04 18:04 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "notifyReason": "new_admits",
+  "alertMessage": "DC补漏R2449新收3（台子/Meme 3）：CheckersDuel（@CheckersDuel，台子/Meme）、Verblyx（@verblyx，台子/Meme）、Totality Ai（@getTotality，台子/Meme）；面板 https://reboot7454.github.io/early-scout/",
+  "alert": "DC补漏R2449新收3（台子/Meme 3）：CheckersDuel（@CheckersDuel，台子/Meme）、Verblyx（@verblyx，台子/Meme）、Totality Ai（@getTotality，台子/Meme）；面板 https://reboot7454.github.io/early-scout/",
+  "newAdmits": [
+    "checkersduel",
+    "verblyx",
+    "gettotality"
+  ],
+  "newCount": 3,
+  "newIds": [
+    "checkersduel",
+    "verblyx",
+    "gettotality"
+  ],
+  "skipped": [
+    {
+      "id": "voiddex-fun",
+      "handle": "@voiddex_fun",
+      "reason": "same project as existing void-giwa / @void_dex (account migration)"
+    }
+  ],
+  "cardsAfterLastSeen": 40,
+  "uniqueHandles": 37,
+  "keepForAdmit": 30,
+  "alreadyHave": [
+    "usegiwagent",
+    "neverflippd"
+  ],
+  "preRejectHighFol": [
+    {
+      "handle": "@kylecerminarafg",
+      "reason": "高粉(15494)个人/KOL"
+    },
+    {
+      "handle": "@burningbush_eth",
+      "reason": "高粉(7664)个人/KOL"
+    },
+    {
+      "handle": "@reind33r1",
+      "reason": "高粉(4067)个人/KOL"
+    },
+    {
+      "handle": "@justinsunyt",
+      "reason": "高粉(9821)个人/KOL"
+    },
+    {
+      "handle": "@h00dr00st",
+      "reason": "高粉(5494)个人/KOL"
+    }
+  ],
+  "clearedPrevNewThisRound": true,
+  "prevNewThisRoundCleared": [
+    "giwagent"
+  ],
+  "candidateFlagsCleared": 1,
+  "topNewThisRoundCleared": [
+    "giwagent"
+  ],
+  "discordPeekDeferred": false,
+  "loginOk": true,
+  "spideyPosting": true,
+  "dsFallback": true,
+  "dsUsage": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model",
+  "coverage": "discord-alpha incremental #alpha-3-new-accounts #alpha-1-backup #smart-accounts-tracker #alpha-1",
+  "discordAlphaPeek": {
+    "deferred": false,
+    "lastSeen": "2026-12-04 17:54",
+    "lastChecked": "2026-12-04 18:04 CST",
+    "newestCardTime": "2026-12-04 17:54",
+    "cardsAfterCutoff": 40,
+    "note": "R2449：Discord alpha 补收 checkersduel,verblyx,gettotality；voiddex_fun 与已有 void-giwa/@void_dex 为同一项目迁号，未再收；清 giwagent；lastSeen→2026-12-04 17:54；lastChecked→2026-12-04 18:04 CST；读卡 40 / unique 37 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
+    "lastRound": 2449,
+    "discordPeekDeferred": false,
+    "didNotOpenBrowser": false,
+    "loginOk": true,
+    "loginWall": false,
+    "channelsPeeked": [
+      "alpha-3-new-accounts",
+      "alpha-1-backup",
+      "smart-accounts-tracker",
+      "alpha-1"
+    ],
+    "spideyPosting": true,
+    "gapIncomplete": false,
+    "lastSeenByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 17:54",
+      "alpha-1-backup": "2026-12-04 17:44",
+      "smart-accounts-tracker": "2026-12-04 17:38",
+      "alpha-1": "2026-12-04 17:35"
+    },
+    "lastSeenUnchanged": false,
+    "cardsRead": 95,
+    "channels": [
+      "alpha-3-new-accounts",
+      "alpha-1-backup",
+      "smart-accounts-tracker",
+      "alpha-1"
+    ],
+    "incremental": true,
+    "didNotFillBacklog": true,
+    "didNotFill11_23Backlog": true,
+    "priorUnfilledRangesOutOfScope": true,
+    "spideyResumedAlpha1": true,
+    "dsFallback": true,
+    "dsUsage": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model",
+    "scannedAtCST": "2026-12-04 18:00",
+    "newestByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 17:54",
+      "alpha-1-backup": "2026-12-04 17:44",
+      "smart-accounts-tracker": "2026-12-04 17:38",
+      "alpha-1": "2026-12-04 17:35"
+    },
+    "oldestReachedByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 16:42",
+      "alpha-1-backup": "2026-12-04 09:15",
+      "smart-accounts-tracker": "2026-12-04 14:59",
+      "alpha-1": "2026-12-04 14:57"
+    },
+    "cappedByChannel": {
+      "alpha-3-new-accounts": false,
+      "alpha-1-backup": false,
+      "smart-accounts-tracker": false,
+      "alpha-1": false
+    },
+    "passedCutoffByChannel": {
+      "alpha-3-new-accounts": true,
+      "alpha-1-backup": true,
+      "smart-accounts-tracker": true,
+      "alpha-1": true
+    },
+    "countsByChannel": {
+      "alpha-3-new-accounts": 29,
+      "alpha-1-backup": 3,
+      "smart-accounts-tracker": 4,
+      "alpha-1": 4
+    },
+    "cardsReadApprox": 95,
+    "lastSeenByChannelCutoff": {
+      "alpha-3-new-accounts": "2026-12-04 16:58",
+      "alpha-1-backup": "2026-12-04 16:45",
+      "smart-accounts-tracker": "2026-12-04 17:00",
+      "alpha-1": "2026-12-04 16:53"
+    },
+    "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)"
+  },
+  "lastSeenByChannel": {
+    "alpha-3-new-accounts": "2026-12-04 17:54",
+    "alpha-1-backup": "2026-12-04 17:44",
+    "smart-accounts-tracker": "2026-12-04 17:38",
+    "alpha-1": "2026-12-04 17:35"
+  },
+  "push": {
+    "attempted": false,
+    "ok": false
+  },
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "summary": "R2449：Discord alpha 补收 checkersduel,verblyx,gettotality；voiddex_fun 与已有 void-giwa/@void_dex 为同一项目迁号，未再收；清 giwagent；lastSeen→2026-12-04 17:54；lastChecked→2026-12-04 18:04 CST；读卡 40 / unique 37 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
+  "remoteVerified": false,
+  "cardsFile": "dc40_cards_r2449.json",
+  "admissions": [
+    {
+      "id": "checkersduel",
+      "handle": "@CheckersDuel",
+      "category": "台子/Meme",
+      "name": "CheckersDuel"
+    },
+    {
+      "id": "verblyx",
+      "handle": "@verblyx",
+      "category": "台子/Meme",
+      "name": "Verblyx"
+    },
+    {
+      "id": "gettotality",
+      "handle": "@getTotality",
+      "category": "台子/Meme",
+      "name": "Totality Ai"
+    }
+  ]
+}
