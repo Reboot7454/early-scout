@@ -181,12 +181,14 @@
     "alpha-1": "2026-12-04 19:07"
   },
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": true,
+    "sha": "b59cbfe38e120e4722d868fda72b0d1ff5104254",
+    "commit": "b59cbfe38e120e4722d868fda72b0d1ff5104254"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2453：Discord alpha 补收 chibirealm,ql1bnbchain,eavyn,gildmind,sellstorm,noodlejelly,napcatlive,retakerace,quantumpadtech；清 无前轮 newThisRound 标记；lastSeen→2026-12-04 19:07；lastChecked→2026-12-04 19:17 CST；读卡 43 / unique 38 处理后落地 9；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-  "remoteVerified": false,
+  "remoteVerified": true,
   "cardsFile": "dc40_cards_r2452.json",
   "admissions": [
     {
@@ -243,5 +245,6 @@
       "category": "台子/Meme",
       "name": "QuantumPad"
     }
-  ]
+  ],
+  "pushSha": "b59cbfe38e120e4722d868fda72b0d1ff5104254"
 }
