@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=47 sentToReview=0 admitted=0 skipped=47 deferredHandles=（空） lane=台子/Meme userQuery="launchpad"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: PENDING
+- pushSha: 315a58ee379e3a37696c2dfb46ecfe42e4264f5d
 
 ## 新收录
 1. **qtonk** @QTonkLaunchpad — https://qtonk.lol/ — 台子/Meme（Solana）。量子发射台，站点 HTTPS 200 且写 Now open on Solana，仍 0 tokens launched。官方 CA EQvJ6b3bg6hvCuTGJ5gJm9o6ucroRTGbFk94qdfDpump。账号 2026-12-04 10:37 CST 开号。不是 ≤2h。勿标 Elysium。
@@ -47,6 +47,6 @@ Canton https://www.canton.network/ 仍 HTTPS 200，标题 Canton Network | The P
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: 315a58ee379e3a37696c2dfb46ecfe42e4264f5d
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
