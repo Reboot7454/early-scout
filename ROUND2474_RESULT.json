@@ -89,7 +89,7 @@
   "xReads": 0,
   "push": {
     "attempted": true,
-    "ok": false,
+    "ok": true,
     "sha": "4a2b51337041ea80860c35bc798ecf151add627c"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
@@ -176,5 +176,7 @@
     "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)"
   },
   "candidateCount": 5556,
-  "focusForcedFalse": true
+  "focusForcedFalse": true,
+  "pushSha": "4a2b513",
+  "pushShaFull": "4a2b51337041ea80860c35bc798ecf151add627c"
 }
