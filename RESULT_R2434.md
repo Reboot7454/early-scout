@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=0 sentToReview=0 admitted=0 skipped=0 deferredHandles=（空） lane=GO盘 index=3 userQuery="GO launch"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: PENDING
+- pushSha: fb755a279b86ca5738a2c21451e3449e9c6d7701
 
 ## 新收录
 1. **chapter2** @chapter2pad — https://chapter2.fun/ — 台子/Meme。官网 HTTPS 200，标题 Chapter 2: ten memes get their sequel。官帖 2026-12-04 11:09:53 CST 称 Chapter 2 is live：十条经典 meme 各出一个续作，手续费一半买对应 OG 分给持仓、一半回购销毁。站点仍写 No Chapter 2 released yet。官网未写明链。不是 ≤2h。勿标 Elysium。
@@ -47,6 +47,6 @@ Canton https://www.canton.network/ 仍 HTTPS 200，标题 Canton Network | The P
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: fb755a279b86ca5738a2c21451e3449e9c6d7701
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
