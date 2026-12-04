@@ -1,0 +1,184 @@
+{
+  "round": 2447,
+  "mode": "discord-alpha-40",
+  "completedAt": "2026-12-04 17:11 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "notifyReason": "new_admits",
+  "alertMessage": "DC补漏R2447新收5（打新 2 + 台子/Meme 3）：ACES 1942（@arcade_1942，打新）、The Hood Gang（@EyesInTheHood，打新）、Granary（@usegranary，台子/Meme）、Phasewall（@phasewall，台子/Meme）、Kervan（@kapitan_usdt，台子/Meme）；面板 https://reboot7454.github.io/early-scout/",
+  "newAdmits": [
+    "aces-1942",
+    "hood-gang",
+    "granary",
+    "phasewall",
+    "kervan"
+  ],
+  "newCount": 5,
+  "newIds": [
+    "aces-1942",
+    "hood-gang",
+    "granary",
+    "phasewall",
+    "kervan"
+  ],
+  "skipped": [],
+  "cardsAfterLastSeen": 42,
+  "uniqueHandles": 38,
+  "keepForAdmit": 33,
+  "clearedPrevNewThisRound": true,
+  "prevNewThisRoundCleared": [
+    "vampoor",
+    "ml-kem",
+    "miami-nights"
+  ],
+  "candidateFlagsCleared": 3,
+  "topNewThisRoundCleared": [
+    "vampoor",
+    "ml-kem",
+    "miami-nights"
+  ],
+  "discordPeekDeferred": false,
+  "loginOk": true,
+  "spideyPosting": true,
+  "dsFallback": true,
+  "dsUsage": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model",
+  "coverage": "discord-alpha incremental #alpha-3-new-accounts #alpha-1-backup #smart-accounts-tracker #alpha-1",
+  "discordAlphaPeek": {
+    "deferred": false,
+    "discordPeekDeferred": false,
+    "didNotOpenBrowser": false,
+    "loginOk": true,
+    "loginWall": false,
+    "channelsPeeked": [
+      "alpha-3-new-accounts",
+      "alpha-1-backup",
+      "smart-accounts-tracker",
+      "alpha-1"
+    ],
+    "spideyPosting": true,
+    "gapIncomplete": false,
+    "lastSeen": "2026-12-04 17:00",
+    "lastSeenByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 16:58",
+      "alpha-1-backup": "2026-12-04 16:45",
+      "smart-accounts-tracker": "2026-12-04 17:00",
+      "alpha-1": "2026-12-04 16:53"
+    },
+    "lastSeenUnchanged": false,
+    "lastChecked": "2026-12-04 17:11 CST",
+    "newestCardTime": "2026-12-04 17:00",
+    "cardsAfterCutoff": 42,
+    "cardsRead": 94,
+    "note": "R2447：Discord alpha 补收 aces-1942,hood-gang,granary,phasewall,kervan；清 vampoor,ml-kem,miami-nights；lastSeen→2026-12-04 17:00；lastChecked→2026-12-04 17:11 CST；读卡 42 / unique 38 处理后落地 5；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
+    "lastRound": 2447,
+    "channels": [
+      "alpha-3-new-accounts",
+      "alpha-1-backup",
+      "smart-accounts-tracker",
+      "alpha-1"
+    ],
+    "backlogGaps": [
+      {
+        "channel": "alpha-3-new-accounts",
+        "from": "2026-11-23 22:55",
+        "to": "2026-11-27 05:20",
+        "reason": "leftover from R2277 HARDCAP 250; still out of scope this incremental catch-up"
+      },
+      {
+        "channel": "smart-accounts-tracker",
+        "from": "2026-11-23 22:56",
+        "to": "2026-11-25 00:25",
+        "reason": "leftover from R2277 HARDCAP 250; still out of scope this incremental catch-up"
+      },
+      {
+        "channel": "alpha-1",
+        "from": "2026-11-23 22:19",
+        "to": "2026-11-25 20:50",
+        "reason": "leftover from R2277 HARDCAP 250; still out of scope this incremental catch-up"
+      },
+      {
+        "channel": "alpha-3-new-accounts",
+        "from": "2026-11-28 22:54",
+        "to": "2026-12-04 04:47",
+        "reason": "R2439 HARDCAP 250 incremental catch-up started at present and stopped at oldestReached; did not newly cover this range"
+      },
+      {
+        "channel": "smart-accounts-tracker",
+        "from": "2026-11-28 22:23",
+        "to": "2026-12-02 14:47",
+        "reason": "R2439 HARDCAP 250 incremental catch-up started at present and stopped at oldestReached; did not newly cover this range"
+      },
+      {
+        "channel": "alpha-1",
+        "from": "2026-11-28 22:55",
+        "to": "2026-12-02 10:57",
+        "reason": "R2439 HARDCAP 250 incremental catch-up started at present and stopped at oldestReached; did not newly cover this range"
+      }
+    ],
+    "scannedAtCST": "2026-12-04 17:05",
+    "dsFallback": true,
+    "dsUsage": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model",
+    "incremental": true,
+    "didNotFillBacklog": true,
+    "priorUnfilledRangesOutOfScope": [
+      "alpha-3 2026-11-15 03:22→2026-11-20 02:20",
+      "backup 2026-11-15 02:04→2026-11-15 14:04",
+      "smart 2026-11-15 03:26→2026-11-18 12:38",
+      "alpha-1 2026-11-15 02:59→2026-11-18 05:37"
+    ],
+    "spideyResumedAlpha1": true,
+    "didNotFill11_23Backlog": true,
+    "hardcap": 250,
+    "cappedByChannel": {
+      "alpha-3-new-accounts": false,
+      "alpha-1-backup": false,
+      "smart-accounts-tracker": false,
+      "alpha-1": false
+    },
+    "passedCutoffByChannel": {
+      "alpha-3-new-accounts": true,
+      "alpha-1-backup": true,
+      "smart-accounts-tracker": true,
+      "alpha-1": true
+    },
+    "oldestReachedByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 15:53",
+      "alpha-1-backup": "2026-12-04 04:14",
+      "smart-accounts-tracker": "2026-12-04 14:29",
+      "alpha-1": "2026-12-04 14:00"
+    },
+    "newestByChannel": {
+      "alpha-3-new-accounts": "2026-12-04 16:58",
+      "alpha-1-backup": "2026-12-04 16:45",
+      "smart-accounts-tracker": "2026-12-04 17:00",
+      "alpha-1": "2026-12-04 16:53"
+    },
+    "countsByChannel": {
+      "alpha-3-new-accounts": 33,
+      "alpha-1-backup": 1,
+      "smart-accounts-tracker": 3,
+      "alpha-1": 5
+    },
+    "cardsReadApprox": 94,
+    "lastSeenByChannelCutoff": {
+      "alpha-3-new-accounts": "2026-12-04 16:00",
+      "alpha-1-backup": "2026-12-04 15:30",
+      "smart-accounts-tracker": "2026-12-04 15:43",
+      "alpha-1": "2026-12-04 15:16"
+    },
+    "noteR2278": "R2278 为 X 雷达轮。同一时段 R2277 已完成 Discord alpha 补漏（loginOk=true，四频道 Peek，新收 26 项已通知），本轮未再打开浏览器。R2277 26 张新卡当时未挂任何 Watch，本轮已补进 userFollowWatch 及对应栏 Watch，不当作新收录重推。积压缺口仍在：alpha-3 11-23 22:55→11-27 05:20；smart 11-23 22:56→11-25 00:25；alpha-1 11-23 22:19→11-25 20:50。下一轮小时 DC 补扫继续翻，不必立刻再弹登录表。",
+    "noteR2283": "R2283 为 X 雷达轮。写盘前远程已被相邻 Discord 小时补漏占用 R2282（loginOk=true，四频道增量 Peek，新收 NODERA 已通知），本轮未再打开浏览器，不重推 NODERA。积压缺口仍在：alpha-3 11-23 22:55→11-27 05:20；smart 11-23 22:56→11-25 00:25；alpha-1 11-23 22:19→11-25 20:50。backup 已追上。下一轮小时 DC 补扫继续翻，不必立刻再弹登录表。"
+  },
+  "push": {
+    "attempted": true,
+    "ok": false,
+    "sha": "1d0334c3517f2409afb0c613c49a9c9bab1a7aca",
+    "short": "1d0334c",
+    "note": "commit created, push follows"
+  },
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "summary": "R2447：Discord alpha 补收 aces-1942,hood-gang,granary,phasewall,kervan；清 vampoor,ml-kem,miami-nights；lastSeen→2026-12-04 17:00；lastChecked→2026-12-04 17:11 CST；读卡 42 / unique 38 处理后落地 5；本窗四频道均 passedCutoff，无新缺口；backup 已追上；11-28 追赶缺口与 11-23 及更早积压仍未补。",
+  "remoteVerified": false,
+  "cardsFile": "dc40_cards_r2447.json",
+  "priorRoundNote": "R2446 cleared ['vampoor', 'ml-kem', 'miami-nights']; cardsAfterCutoff=42"
+}
