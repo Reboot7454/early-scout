@@ -100,5 +100,5 @@
 - 未把 atlas.layerzero.network 的 GET 200 / ATLAS Builder Portal 当作新的可用公共 RPC（JSON-RPC 仍 405）。
 
 ## push
-- pushSha: pending
+- pushSha: 2c7ac927819c2b512dc3b34368ff9b3f0ac09749
 - docsSynced: true
