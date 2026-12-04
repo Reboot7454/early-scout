@@ -34,7 +34,7 @@
 - xReads breakdown: zero-x，未打 X；must/UF/KW/mentions/silent 均未打
 - mentionsThis: （延后；下一轮额度回升后仍轮换 BTC / Tape）
 - candidateCount: 5562（本轮新增 0；R2483 Discord 补漏已收 3）
-- pushSha: PENDING
+- pushSha: 9ec7345 (9ec734599c7c8b0ee1f48059d5c045fcbd6b58dc)
 - note: 开跑时沿用 R2462 remainingAfter=0（22:36 CST 已确认耗尽），R2463–R2482 亦为零 X（其中 R2469、R2472、R2474、R2477、R2480 为 Discord 补漏，X 预算仍为 0；R2480 曾用 Grok Bot 公共 X 核 @Lanternhood，未动 early-scout 日额）。开跑前本地还停留在 R2482，但 origin/main 在本轮推送窗口内已先落入 R2483 Discord alpha 补漏（07:15 CST，新收 undeadordinals / quamingeth / tacpadfun，已通知），因此本轮例行改为 R2484，保留这三张卡且不重推。现为 2026-12-05 07:18 CST，距 2026-12-05 08:00 CST 重置仍约 0.7 小时。按规则未做 X probe（zero-x 不为查额再打 X）。x_budget.py 0 于 2026-12-05 07:15 CST 确认 remaining=0、mode=zero-x、softCap=0、minSpend=0、silentCap=0。只做本地 Watch 修+官网复核+推送，不为凑 minSpend 打 X。本轮核到 ordvibe Foundry 公售仍为售罄（150/150，Public 标 Sold out）；已通知过开盘翻转，不重推。
 
 ## 新收录
