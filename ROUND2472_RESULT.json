@@ -56,8 +56,9 @@
   "dsUsage": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail 437d); local fallback; no high-cost model",
   "loginOk": true,
   "push": {
-    "attempted": false,
-    "ok": false
+    "attempted": true,
+    "ok": false,
+    "sha": "92e08a1766f8b65c27d991b6f95e266d13b41372"
   },
   "panel": "https://reboot7454.github.io/early-scout/",
   "summary": "R2472：Discord alpha 补收 qelid,qunfutech,qucidfun；清上一轮 newThisRound 无；lastSeen→2026-12-05 02:04；lastChecked→2026-12-05 02:20 CST；读卡 56 / unique 53 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；backup 本窗有新卡（newest 01:59）；Spidey 仍在 alpha-1 发卡；11-28 追赶缺口与 11-23 及更早积压仍未补。",
@@ -143,5 +144,6 @@
     "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)"
   },
   "candidateCount": 5554,
-  "focusForcedFalse": true
+  "focusForcedFalse": true,
+  "pushSha": "92e08a1766f8b65c27d991b6f95e266d13b41372"
 }
