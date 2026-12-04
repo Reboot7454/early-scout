@@ -16,7 +16,7 @@
 - spideyPosting: true
 - xReads: 2（仅 Grok Bot 公共 X 接口核 @Lanternhood 官号与置顶帖；未动 early-scout x_budget，该额度仍为零 X，至 08:00 CST 重置）
 - candidateCount: 5559（本轮新增 1）
-- pushSha: （pending）
+- pushSha: a02c482 (a02c48216113ed3b03e37884a679410ba8c7867c)
 - note: R2480：Discord alpha 补收 lanternhood；无待清本轮新旗标；lastSeen→2026-12-05 04:58；lastChecked→2026-12-05 05:10 CST；读卡 21 / unique 20 处理后落地 1；本窗四频道均 passedCutoff，无新缺口；backup、smart 本窗 0 张新卡（newest 仍 03:45 / 01:14）；Spidey 仍在 alpha-1 发卡；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
