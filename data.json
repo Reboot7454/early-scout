@@ -37386,7 +37386,7 @@
       "discordPeekDeferred": true,
       "pushSha": "e5eb3b1b1a76a821da958d815fcf9fcd23656c76"
     },
-    "pushSha": "cea2acefe4e65b6b0d56a0cf7ac3babaec7b1def",
+    "pushSha": "f3e22a05ad67859be6aecda9c2994fd0e9fa7f15",
     "round1158Added": [
       "digital-bomb",
       "elysianpad",
@@ -62581,7 +62581,8 @@
       "searchUsersFallback": "search_posts_all",
       "secondGun": "search_posts_all 跑 mentionQuery（上一轮 deferredHandles 为空，按计划搜别人帖子里的 @），未翻页，未改打 get_users_by_usernames。",
       "note": "当前 X 连接器无 search_users，第一枪用 search_posts_all 跑当轮 userQuery「TapeOut」（本轮静号栏轮换为 Tape/电路 / index 6，不是只搜 Elysium/BNB/RH 的固定停驻），未翻页；这些帖进入主路径筛选，不记入 silent seen。第二枪因上一轮 deferredHandles 为空，按计划搜别人帖子里的 @（mentionQuery）。filter 计 seen=34、sentToReview=0、admitted=0、skipped=34（too_many_posts 17 / already_in_library 1 / profile_unresolved 10 / deferred_overflow 6），deferredHandles 排队 10 个待下轮 silentCap 内一次批量解析。主路径由此收录 onelith / oblyx / hedge / nubcat，不计入 silentAccounts.admitted。不改轮次号、不改写历史卡。"
-    }
+    },
+    "pushShaR2437": "f3e22a05ad67859be6aecda9c2994fd0e9fa7f15"
   },
   "candidates": [
     {

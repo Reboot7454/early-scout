@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=34 sentToReview=0 admitted=0 skipped=34 deferredHandles=Blonskr,bitcoin2themars,xiaozhanyangx,Robiul3X,ufobtc27,taiyang555,LatifureMd,Rahatirtaza,Xerexx4,spongemochi lane=Tape/电路 index=6 userQuery="TapeOut"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: PENDING
+- pushSha: f3e22a05ad67859be6aecda9c2994fd0e9fa7f15
 
 ## 新收录
 1. **onelith** @onelith_elysium — https://www.onelith.site/ — Elysium生态。官网 HTTPS 200，标题 Onelith — One token. Every band.，og 写 Single-sided, banded liquidity on Elysium testnet，JSON-LD sameAs 回链 @onelith_elysium。按官网明确测试网部署进 Elysium 栏。官帖 https://x.com/onelith_elysium/status/2128717895308136839 于 2026-12-04 13:07:50 CST。本轮未见官方 CA。账号 2026-12-04 00:18:12 CST 开号，0 粉 / 4 帖。不是 ≤2h。
@@ -54,6 +54,6 @@ Canton https://www.canton.network/ 仍 HTTPS 200，标题 Canton Network | The P
 https://reboot7454.github.io/early-scout/
 
 ## push
-- pushSha: PENDING
+- pushSha: f3e22a05ad67859be6aecda9c2994fd0e9fa7f15
 - branch: main
 - Pages: https://reboot7454.github.io/early-scout/
