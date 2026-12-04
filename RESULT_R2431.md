@@ -22,7 +22,7 @@
 - laneReads: layerZero=true tape=true giwa=true dogeEvm=true btc=true starknet=true
 - silentAccounts: ran=true seen=28 sentToReview=0 admitted=0 skipped=28 deferredHandles=contextgraphart,bluepoint_021,PONEGLYPHSTRADE lane=打新 userQuery="fair mint"
 - lastFullAfterReset: 2387（本轮不是重置后首轮全量补扫）
-- pushSha: （推送后回填）
+- pushSha: 02c206fa7d42afb256e5705d5292b59e0e159f20
 
 ## 新收录
 1. **intalio** @intaliospace — https://intalio.space/ — Elysium生态。官网写明在 Elysium 创建交易密钥。99901.fun/rpc 上 0xba4e64d0065d6e8803bdfc573c3602dd07ff66f7 已解码 INTALIO。不是 ≤2h。
@@ -39,3 +39,8 @@
 
 ## 面板
 https://reboot7454.github.io/early-scout/
+
+## push
+- pushSha: 02c206fa7d42afb256e5705d5292b59e0e159f20
+- branch: main
+- Pages: https://reboot7454.github.io/early-scout/
