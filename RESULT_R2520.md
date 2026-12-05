@@ -20,7 +20,7 @@
 - candidateCount: 5606（本轮新增 3）
 - focus: 新卡 focus=false
 - watches: 3 张新卡已挂 userFollowWatch；pallasquantum 另挂 miningWatch
-- pushSha: （pending）
+- pushSha: 6eef42e
 - note: R2520：Discord alpha 补漏新收3（挖矿：pallasquantum；台子/Meme：qualiboat、platonone_）；清掉上一轮 newThisRound 无（R2519 已清 puniclub69/pigeguard/btcqproof）；lastSeen→2026-12-05 20:56/20:45/21:00/21:04；lastChecked→2026-12-05 21:12 CST；读卡 54 / unique 50 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡；sleeveETH 因站点本轮无法打开且 0 推未收；HoodratRH_CTO 因 $HOODRAT 已交易多月、非极早期未收；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
