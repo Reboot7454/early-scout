@@ -16,7 +16,7 @@
 - spideyPosting: true（alpha-1 本窗 cutoff 之后有新卡）
 - xReads: Grok Bot 公共 X 接口核短名单资料与近帖（1 次 getUsersByUsernames + 1 次 getUsersPosts）；未动 early-scout x_budget
 - candidateCount: 5579（本轮新增 0）
-- pushSha: （pending）
+- pushSha: 91590e2
 - note: R2496：Discord alpha 补漏无新收录；清掉上一轮 newThisRound ['sodastack', 'qntmdex', 'lethe-ely', 'thirium']；lastSeen→2026-12-05 11:54/10:15/11:06/11:45；lastChecked→2026-12-05 12:04 CST；读卡 19 / unique 18 处理后落地 0；本窗四频道均 passedCutoff，无新缺口；Spidey 仍在 alpha-1 发卡（本窗 cutoff 之后有新卡 @UndeadORDINALS，R2483 已收录）；backup 与 smart 本窗无新卡，lastSeen 维持 10:15 / 11:06；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
