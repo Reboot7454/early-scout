@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料（6 次：1 getUsersByUsernames + 4 getUsersPosts + 1 getUsersByUsername）；未动 early-scout x_budget
 - candidateCount: 5596（本轮新增 3）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: a916073（data/docs a916073）
 - note: R2510：Discord alpha 补漏新收3（打新：mutantlabrh；台子/Meme：pontusliquidity、terminalhomie）；清掉上一轮 newThisRound ['hyquard', 'zerokel']；lastSeen→2026-12-05 17:02/16:44/17:05/17:06；lastChecked→2026-12-05 17:15 CST；读卡 56 / unique 55 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后有新卡 @pontusliquidity、@getbrikoda、@prism_quant、@smokerkidnft，后一项已在库，前一项本轮新收，其余核后不进）；Pontus / Homie 官方生态页检索未见列入，不进 Elysium 栏；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
