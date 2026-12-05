@@ -15,7 +15,7 @@
 - clearedPrevNewThisRound: coverlinefi_
 - newThisRound: []
 - 未买未签未桥
-- pushSha: PENDING
+- pushSha: 707a78a9346a7a4e4f8f06b76e3025b49ce970df
 - remainingBefore: 281
 - remaining: 259
 - remainingAfter: 259
