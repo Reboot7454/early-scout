@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料（5 次：1 getUsersByUsernames + 4 getUsersPosts）；未动 early-scout x_budget
 - candidateCount: {len(cands)}（本轮新增 3）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: 2decee9（data/docs 2decee9）
 - note: R2516：Discord alpha 补漏新收3（台子/Meme：quantrigg、keycovevault、quanthereum_）；清掉上一轮 newThisRound 无；lastSeen→2026-12-05 19:00/17:30/18:36/17:45；lastChecked→2026-12-05 19:11 CST；读卡 45 / unique 39 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后无新卡，可见窗口仍有 Spidey/Twitter Follow Monitor 卡）；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
