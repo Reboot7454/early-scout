@@ -17,7 +17,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料与近帖（1 次 getUsersByUsernames + 4 次 getUsersPosts + 1 次 getPostsById）；未动 early-scout x_budget
 - candidateCount: 5584（本轮新增 2）
 - focus: 两张新卡均为 false
-- pushSha: （pending）
+- pushSha: 80faf1c
 - note: R2500：Discord alpha 补漏新收2（台子/Meme：kurvoxyz、qed-bsc）；清掉上一轮 newThisRound 无；lastSeen→2026-12-05 12:58/12:15/13:03/12:09；lastChecked→2026-12-05 13:15 CST；读卡 58 / unique 55 处理后落地 2；本窗四频道均 passedCutoff，无新缺口；Spidey 仍在 alpha-1 发卡（本窗 cutoff 之后有新卡 @skellCali87，个人号未收）；官方生态页未见 Kurvo，未进 Elysium 栏；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
