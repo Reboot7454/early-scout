@@ -16,7 +16,7 @@
 - spideyPosting: true（alpha-1 本窗 cutoff 之后有新卡）
 - xReads: Grok Bot 公共 X 接口核短名单资料与官帖；未动 early-scout x_budget
 - candidateCount: 5569（本轮新增 2）
-- pushSha: （pending）
+- pushSha: b92423a
 - note: R2488：Discord alpha 补收 qloudislands、printormint；清掉上一轮 newThisRound ['elysio', 'theeyesbtc']；lastSeen→2026-12-05 08:58/09:00/07:32/09:05；lastChecked→2026-12-05 09:12 CST；读卡 28 / unique 24 处理后落地 2；本窗四频道均 passedCutoff，无新缺口；Spidey 仍在 alpha-1 发卡（本窗 cutoff 之后有新卡，含已收录 @UndeadORDINALS）；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
