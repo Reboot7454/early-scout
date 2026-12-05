@@ -89,4 +89,4 @@
 
 ## 推送
 - docsSynced: true（bash scripts/sync_docs_panel.sh）
-- pushSha: pending
+- pushSha: ba730b1
