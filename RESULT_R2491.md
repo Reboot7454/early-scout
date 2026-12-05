@@ -16,7 +16,7 @@
 - spideyPosting: true（alpha-1 本窗 cutoff 之后有新卡）
 - xReads: Grok Bot 公共 X 接口核短名单资料与官帖；未动 early-scout x_budget
 - candidateCount: 5572（本轮新增 0）
-- pushSha: （pending）
+- pushSha: 83162a9
 - note: R2491：Discord alpha 补漏无新收录；清掉上一轮 newThisRound ['herd']；lastSeen→2026-12-05 09:52/09:00/07:32/09:55；lastChecked→2026-12-05 10:05 CST；读卡 22 / unique 21 处理后落地 0；本窗四频道均 passedCutoff，无新缺口；Spidey 仍在 alpha-1 发卡（本窗 cutoff 之后有新卡，含已收录 @CITIZENS_RH）；扫完 alpha-1 后 10:01 又出现 @HomerCarbone，未写入本轮 JSON，lastSeen 留在 09:55 供下轮增量收；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
