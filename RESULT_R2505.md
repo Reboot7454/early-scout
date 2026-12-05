@@ -16,7 +16,7 @@
 - spideyPosting: true（alpha-1 本窗 cutoff 之后有新卡 @TacPadfun、@tacitfi，均已在库）
 - xReads: Grok Bot 公共 X 接口核短名单资料（1 次 getUsersByUsernames：kenjiwardhq、Errainium）；未动 early-scout x_budget
 - candidateCount: 5587（本轮新增 0）
-- pushSha: （pending）
+- pushSha: bfab06a (bfab06a0f88a18b9d0fcb7af76bb27d28f2bd714)
 - note: R2505：Discord alpha 补漏无新收录；清掉上一轮 newThisRound ['poidfun']；lastSeen→2026-12-05 15:00/12:15/14:21/14:08；lastChecked→2026-12-05 15:10 CST；读卡 27 / unique 26 处理后落地 0；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后有新卡 @TacPadfun、@tacitfi，均已在库）；backup 本窗无新卡，lastSeen 维持 12:15；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
