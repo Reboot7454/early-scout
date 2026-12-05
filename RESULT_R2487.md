@@ -28,7 +28,7 @@
 - lastFullAfterReset: 2387
 - candidateCount: 5567（本轮新增 2）
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: c7d152d (c7d152d7bf3a357256e5f280c739d12e76c8a49e)
 - note: R2487 为 08:00 CST 重置后首轮 X 预算扫描（08:25 开火，mode=ample 而非 post-reset-full）。主路径 28 次打满 softCap，静号 2 次在 cap 外。共享占用 4。无新 ≤2h。未买未签未桥。
 
 ## 新收录
