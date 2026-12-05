@@ -88,4 +88,4 @@
 
 ## 推送
 - docsSynced: true
-- pushSha: PENDING
+- pushSha: bf0e9cc
