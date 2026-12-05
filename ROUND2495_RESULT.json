@@ -1,0 +1,95 @@
+{
+  "round": 2495,
+  "timeCST": "2026-12-05 11:29 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": true,
+  "notifyReason": "new_admits",
+  "newThisRound": [
+    "sodastack",
+    "qntmdex",
+    "lethe-ely",
+    "thirium"
+  ],
+  "dsFallback": true,
+  "dsRequestId": "1466cc47-30c7-479b-8fdf-420992dd3ff2",
+  "dsNote": "DeepSeek HTTP 401, invalid api key (tail e5bb); not re-probed this fire; reused same-day R2492/R2493 probe; local fallback; key invalid since R2394",
+  "discordPeekDeferred": false,
+  "discordPeekNote": "R2494 peeked at 11:12 CST; this fire is X-only",
+  "docsSynced": true,
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "candidateCount": 5579,
+  "lastFullAfterReset": 2387,
+  "liveFlips": [],
+  "le2hCurrent": [
+    "cashmere-mountain"
+  ],
+  "le2hDoNotRepush": true,
+  "xReads": 31,
+  "xReadsMain": 28,
+  "xReadsSilent": 2,
+  "xReadsProbe": 1,
+  "xReadsExtra": 1,
+  "remainingBefore": 688,
+  "remaining": 655,
+  "remainingAfter": 655,
+  "mode": "ample",
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "ufAccountShard": 50,
+  "ufCursor": 1886,
+  "ufNextHandle": "justheadzhq",
+  "fatCursors": {
+    "agentPad": 702,
+    "bnAgent": 115,
+    "elysium": 142,
+    "freeMint": 404
+  },
+  "checkedAt": "2026-12-05 11:21 CST",
+  "resetAtCST": "2026-12-06 08:00 CST",
+  "sharedOccupancyBeforeProbe": 24,
+  "sharedOccupancyDuring": 2,
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true
+  },
+  "mentionsThis": [
+    "LayerZero",
+    "BTC",
+    "Starknet"
+  ],
+  "mentionsRest": "挖矿",
+  "mentionsNext": [
+    "Tape/电路",
+    "GIWA",
+    "DogeEVM"
+  ],
+  "silentAccounts": {
+    "ran": true,
+    "seen": 43,
+    "sentToReview": 1,
+    "admitted": 1,
+    "admittedIds": [
+      "sodastack"
+    ],
+    "skipped": 42,
+    "skippedBreakdown": {
+      "already_in_library": 6,
+      "posts_unknown": 2,
+      "too_many_posts": 34
+    },
+    "deferredHandles": [],
+    "lane": "BTC",
+    "index": 9,
+    "userQuery": "Ordinals mint",
+    "searchUsersFallback": "search_posts_all",
+    "secondGun": "queue empty; search_posts_all has:mentions (Ordinals OR CRC20 OR ShieldedNaka) (mint OR launch) -is:retweet",
+    "note": "official filter ran after data.json admit, counting sodastack as already_in_library; reconstructed sentToReview=1 / admitted=1 for pre-admit silent official @sodastack (0 posts, site confirmed). qntmdex/lethe-ely/thirium admitted on main path."
+  },
+  "pushSha": "pending",
+  "didNotBuySignOrBridge": true
+}
