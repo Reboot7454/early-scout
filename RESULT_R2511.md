@@ -13,7 +13,7 @@
 - candidateCount: 5596
 - lastFullAfterReset: 2387
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: 9cfcf17（data/docs 9cfcf17）
 
 ## X 配额
 - remainingBefore: 183（探测 from:squeekchain start 2026-12-04T09:14:00Z，0 命中，footer 182/1000）
