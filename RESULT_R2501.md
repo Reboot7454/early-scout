@@ -14,7 +14,7 @@
 - le2hCurrent: cashmere-mountain（GTD 至 2026-12-05 18:00 CST，此前已通知，不重推）
 - clearedPrevNewThisRound: kurvoxyz, qed-bsc
 - 未买未签未桥
-- pushSha: (pending)
+- pushSha: 7129355f09a3bf72da7e783b274726342d33680b
 - remainingBefore: 475
 - remaining: 453
 - remainingAfter: 453
