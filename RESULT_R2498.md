@@ -13,7 +13,7 @@
 - liveFlips: none
 - le2hCurrent: cashmere-mountain（GTD 至 2026-12-05 18:00 CST，此前已通知，不重推）
 - 未买未签未桥
-- pushSha: PENDING
+- pushSha: 96c73f1
 - remainingBefore: 573
 - remaining: 547
 - remainingAfter: 547
