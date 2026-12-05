@@ -12,7 +12,7 @@
 - candidateCount: 5611（本轮新增 0）
 - lastFullAfterReset: 2387
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: 2bab0ac（data/docs 2bab0ac）
 
 ## alertMessage
 【早期打新雷达 R2527】
