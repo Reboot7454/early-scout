@@ -12,7 +12,7 @@
 - candidateCount: 5611（本轮新增 0）
 - lastFullAfterReset: 2387
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: d0df2ed（data/docs d0df2ed）
 
 ## X 配额
 - remainingBefore: 0（x_budget.py 按上一轮 X 雷达 R2519 已用尽的日额给出 0；日额重置 2026-12-06 08:00 CST。本轮未再打 X 探测）
