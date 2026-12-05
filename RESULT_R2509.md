@@ -15,7 +15,7 @@
 - clearedPrevNewThisRound: []
 - newThisRound: hyquard, zerokel
 - 未买未签未桥
-- pushSha: PENDING
+- pushSha: ded29915ffe8c518ea7562b85150ce229ff4c016
 - remainingBefore: 235
 - remaining: 211
 - remainingAfter: 211
