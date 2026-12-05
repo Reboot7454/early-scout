@@ -15,7 +15,7 @@
 - clearedPrevNewThisRound: []（poidfun 已在 R2505 清掉）
 - newThisRound: kairo, equinox, perptera
 - 未买未签未桥
-- pushSha: 55dd3aa8b28aa84fc12d52b3258975048de58f83
+- pushSha: b1a2e87dd004cedc50c97719302a96294f738336
 - remainingBefore: 327
 - remaining: 303
 - remainingAfter: 303
