@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料（3 次：1 getUsersByUsernames + 2 getUsersPosts）；未动 early-scout x_budget
 - candidateCount: 5597（本轮新增 1）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: 18d9d56
 - note: R2513：Discord alpha 补漏新收1（台子/Meme：orlantavault）；清掉上一轮 newThisRound 无；lastSeen→2026-12-05 18:00/17:30/17:35/17:45；lastChecked→2026-12-05 18:13 CST；读卡 44 / unique 41 处理后落地 1；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后有新卡 @BullSheetHQ，已在库）；无官网：orlanta.com 为无关通用站，未当作官网；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
