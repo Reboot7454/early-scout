@@ -20,7 +20,7 @@
 - candidateCount: 5611（本轮新增 2）
 - focus: 新卡 focus=false
 - watches: 2 张新卡已挂 userFollowWatch；未挂 miningWatch
-- pushSha: （pending）
+- pushSha: b41f1e2e63c72b9607e62207fa377a5421d365b9
 - note: R2525：Discord alpha 补漏新收2（打新：kitsusocietyrh；台子/Meme：qshift100）；清掉上一轮 newThisRound 无（打开时远端已是 R2524 zero-x 站点复核 435655a / data 72a135a，R2523 的 quantriumlab/noticraai/actuallytandem 已被清）；lastSeen→2026-12-05 22:56/21:30/22:45/22:58；lastChecked→2026-12-05 23:07 CST；读卡 66 / unique 61 处理后落地 2；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡；未收 @VeilVault_PQ（无官网、0 推，仅 bio 自称 GIWA 后量子隐私永续，且同名是无关安卓密码箱）；未收 @sentry_exchange（无官网无官方 CA，仍在对接 Toly Percolator / More soon，Binance Wallet 同名 pump 盘不能当本项目合约）；未收 @HeyBuildAI（Telegram 机器人/代建，非六栏加密打新）；未收 @turnstone_ai / @aryanvij02（YC AI 助手，非加密项目）；未收 @zepwatcher（资讯/行情号）；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
