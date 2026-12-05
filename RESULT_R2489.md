@@ -28,7 +28,7 @@
 - lastFullAfterReset: 2387
 - candidateCount: 5571（本轮新增 2；R2488 Discord 已收 2 仍保留）
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: pending
+- pushSha: f3945a3 (f3945a3a564896ee6b564398af513b5970c129cd)
 - note: 例行 X 扫描于 09:06 CST 开火时本拟用 R2488，但 Discord alpha 补漏已先占用并推送 R2488（qloudislands、printormint），故本轮记为 R2489，未改写 R2488 历史卡。mode=ample（非 post-reset-full，首轮全量补扫已是 R2487）。主路径 28 次打满 softCap，静号 2 次在 cap 外。共享占用 2。无新 ≤2h。未买未签未桥。
 
 ## 新收录
