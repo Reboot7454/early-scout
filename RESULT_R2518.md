@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料（3 次：1 getUsersByUsernames + 2 getUsersPosts）；未动 early-scout x_budget
 - candidateCount: 5603（本轮新增 3）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: 10fced0
 - note: R2518：Discord alpha 补漏新收3（打新：puniclub69；台子/Meme：pigeguard；挖矿：btcqproof）；清掉上一轮 newThisRound 无；lastSeen→2026-12-05 19:52/19:15/19:37/19:56；lastChecked→2026-12-05 20:06 CST；读卡 42 / unique 39 处理后落地 3；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后可见 KenomicAI/WatcherGuru/Reind33r1/Mimicreation_ 等卡）；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
