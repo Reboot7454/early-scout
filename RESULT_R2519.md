@@ -12,7 +12,7 @@
 - candidateCount: 5603（本轮新增 0）
 - lastFullAfterReset: 2387
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: ac051cd（data/docs ac051cd）
 
 ## X 配额
 - remainingBefore: 0（探测 from:squeekchain start 2026-12-05T12:00:00Z 被拒绝：X daily 1000 已用尽，reset 2026-12-06 08:00 CST）
