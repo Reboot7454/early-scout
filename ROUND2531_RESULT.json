@@ -1,0 +1,78 @@
+{
+  "round": 2531,
+  "completedAt": "2026-12-06 02:05:59 CST",
+  "mode": "zero-x",
+  "notify": true,
+  "notifyReason": "zero-x local site recheck; no new admits. First confirmation that Hopburrow / $HOPBR is listed on Pons bonding curve (at least 3 same-name tokens). Official site hopburrow.xyz still has no A/AAAA so the official CA cannot be verified from the website; no official posts pulled this round (zero-x). Closest-to-official-open-clock candidate is 0x71585c958a31a173d379aef5da2180bab7b07896 (created 2026-12-06 00:02:30 CST, Pons buy page 200, stage=curve, not graduated, 10 trades / ~$826 volume / ~$2246 mcap at check). Two earlier same-name tokens from 2026-12-04 also spoof official socials. Open clock was already notified in R2524; this notify is for first confirmed Pons listing (same precedent as quantrigg CA-live in R2527). Not a first-time <=2h window (open clock already passed; satlings/agenx still 2026-12-07 00:00 CST; universalcapy 22:00 CST today).",
+  "newThisRound": [],
+  "clearedPrevNewThisRound": [],
+  "dsFallback": true,
+  "dsNote": "本轮零 X；开盘/站点事实由独立 HTTP / DoH 站点核验后撰写。DeepSeek 密钥仍为自 R2394 起无效，本轮未再打以免重复 401；本地兜底文案，未改用高成本模型。",
+  "docsSynced": true,
+  "discordPeekDeferred": false,
+  "candidateCount": 5611,
+  "lastFullAfterReset": 2387,
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "pushSha": "PENDING",
+  "xReads": 0,
+  "xReadsMain": 0,
+  "xReadsSilent": 0,
+  "xReadsProbe": 0,
+  "remainingBefore": 0,
+  "remaining": 0,
+  "remainingAfter": 0,
+  "softCap": 0,
+  "minSpend": 0,
+  "silentCap": 0,
+  "ufAccountShard": 0,
+  "eveningReserve": 0,
+  "resetAtCST": "2026-12-06 08:00 CST",
+  "ufCursor": 2505,
+  "ufCursorHandle": "@AgentDragons09",
+  "fatCursors": {
+    "agentPad": 743,
+    "bnAgent": 175,
+    "elysium": 183,
+    "freeMint": 444
+  },
+  "fatCursorsFrozen": true,
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreKwDeferred": true,
+  "mentionsDeferred": true,
+  "mentionsNext": [
+    "LayerZero",
+    "BTC",
+    "Starknet"
+  ],
+  "mentionsNextRest": [
+    "台子/Meme"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0
+  },
+  "watchBugsFixed": [],
+  "tenLanes": false,
+  "le2h": [],
+  "firstTimeLe2h": [],
+  "hopburrowPons": {
+    "listed": true,
+    "primaryCa": "0x71585c958a31a173d379aef5da2180bab7b07896",
+    "copycatCas": [
+      "0x171edfceab56ebeff9341a1323f07ce47c689205",
+      "0xc911a1b215c338dc82904c189aadd72dae22eba9"
+    ],
+    "officialSiteDns": false,
+    "officialCaVerified": false
+  }
+}
