@@ -1,0 +1,114 @@
+{
+  "round": 2515,
+  "mode": "tight",
+  "completedAt": "2026-12-05 19:03:34 CST",
+  "timezone": "Asia/Shanghai",
+  "notify": false,
+  "notifyReason": "no new admits; no new <=2h window; cashmere public-sale clock arrived but no newer official post than 18:02, already notified in R2514, do not re-alert",
+  "alertMessage": "",
+  "newThisRound": [],
+  "newAdmits": [],
+  "newCount": 0,
+  "clearedPrevNewThisRound": [],
+  "dsFallback": true,
+  "dsUsage": "DeepSeek key invalid since R2394 (tail e5bb); no key retry; local fallback; no high-cost model",
+  "docsSynced": true,
+  "docsSlimCands": 607,
+  "discordPeekDeferred": false,
+  "candidateCount": 5597,
+  "lastFullAfterReset": 2387,
+  "remainingBefore": 61,
+  "remaining": 43,
+  "remainingAfter": 43,
+  "xReads": 14,
+  "xReadsMain": 13,
+  "xReadsSilent": 1,
+  "xReadsProbe": 1,
+  "softCap": 10,
+  "minSpend": 10,
+  "silentCap": 1,
+  "ufAccountShard": 40,
+  "eveningReserve": 80,
+  "resetAtCST": "2026-12-06 08:00 CST",
+  "sharedOccupancyBeforeProbe": 30,
+  "sharedOccupancyDuring": 4,
+  "ufCursor": 2480,
+  "ufNextHandle": "@elyaxisx",
+  "ufShard": {
+    "start": 2440,
+    "startHandle": "@usePrivMine",
+    "end": 2479,
+    "endHandle": "@UMUL_GIWA",
+    "unique": 40,
+    "wrap": false
+  },
+  "fatCursors": {
+    "agentPad": 743,
+    "bnAgent": 175,
+    "elysium": 183,
+    "freeMint": 444
+  },
+  "laneReads": {
+    "LayerZero": true,
+    "Tape/电路": true,
+    "GIWA": true,
+    "DogeEVM": true,
+    "BTC": true,
+    "Starknet": true
+  },
+  "laneHits": {
+    "LayerZero": 24,
+    "Tape/电路": 25,
+    "GIWA": 25,
+    "DogeEVM": 0,
+    "BTC": 25,
+    "Starknet": 1
+  },
+  "coreKwDeferred": [
+    "GO盘",
+    "挖矿",
+    "打新",
+    "Elysium",
+    "台子/Meme"
+  ],
+  "mentionsDeferred": true,
+  "mentionsNext": [
+    "LayerZero",
+    "BTC",
+    "Starknet"
+  ],
+  "mentionsNextRest": [
+    "台子/Meme"
+  ],
+  "silentAccounts": {
+    "ran": true,
+    "seen": 25,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 25,
+    "deferredHandles": [
+      "Creators_Core",
+      "Ord_Dropz",
+      "Senfaruq02",
+      "iammattiex",
+      "itsdonnyok",
+      "RGKnft"
+    ],
+    "skipReasons": {
+      "too_many_posts": 18,
+      "already_in_library": 1,
+      "profile_unresolved": 6
+    },
+    "lane": "打新",
+    "index": 0,
+    "userQuery": "fair mint",
+    "mentionQuery": null,
+    "admittedIds": [],
+    "searchUsersFallback": "search_posts_all",
+    "reviewedRejected": [],
+    "note": "连续轮换接 R2514 index 10；fallback search_posts_all；silentCap=1 无第二枪；sentToReview=0"
+  },
+  "pushSha": "PENDING",
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "docsSyncedNote": "bash scripts/sync_docs_panel.sh; slim cands=607"
+}
