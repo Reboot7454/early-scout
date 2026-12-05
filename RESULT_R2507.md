@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料（2 次 getUsersByUsernames）；未动 early-scout x_budget
 - candidateCount: 5591（本轮新增 1）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: 109bce9（data/docs 109bce9）
 - note: R2507：Discord alpha 补漏新收1（台子/Meme：coverlinefi_）；清掉上一轮 newThisRound ['kairo', 'equinox', 'perptera']；lastSeen→2026-12-05 15:58/15:45/15:56/15:48；lastChecked→2026-12-05 16:09 CST；读卡 28 / unique 26 处理后落地 1；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡（本窗 cutoff 之后有新卡 @KyleCerminaraFG、@LawrenceGS、@camelhoodwtf，后一项已在库，前两项为高粉个人号）；文档所列官推 @coverlinefi 本轮已 suspended，现号 @Coverlinefi_ 为今日新建且站点尚未回链；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
