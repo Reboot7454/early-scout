@@ -18,7 +18,7 @@
 - xReads: Grok Bot 公共 X 接口核短名单资料与近帖（1 次 getUsersByUsernames + 5 次 getUsersPosts + 1 次 getPostsById）；未动 early-scout x_budget
 - candidateCount: 5585（本轮新增 1）
 - focus: 新卡 focus=false
-- pushSha: （pending）
+- pushSha: f6830fd (verified on origin/main)
 - note: R2502：Discord alpha 补漏新收1（台子/Meme：wrenagentapp）；清掉上一轮 newThisRound 无；lastSeen→2026-12-05 14:01/12:15/14:04/12:09；lastChecked→2026-12-05 14:12 CST；读卡 25 / unique 23 处理后落地 1；本窗四频道均 passedCutoff，无新缺口；Spidey 仍在 alpha-1 发卡（本窗 cutoff 之后无新过线卡，最新可见仍为 12:09）；官帖所称 Elysium/HyperEVM 在应用内为只读，官方生态页本轮 429，未进 Elysium 栏；11-28 追赶缺口与 11-23 及更早积压仍未补。
 
 ## 新收录
