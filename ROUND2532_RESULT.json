@@ -1,0 +1,99 @@
+{
+  "round": 2532,
+  "completedAt": "2026-12-06 02:38:48 CST",
+  "mode": "zero-x",
+  "notify": false,
+  "notifyReason": "zero-x local site recheck; no new admits; no first-time <=2h mint/open window. hopburrow official site still has no A/AAAA; Pons primary candidate 0x71585c958a31a173d379aef5da2180bab7b07896 still tradeCount=10 / lastTradeAt 2026-12-06 00:16:27 CST (no new trades vs R2531). Open and first Pons listing already notified in R2524/R2531; not re-notified. satlings/agenx still 2026-12-07 00:00 CST; universalcapy 22:00 CST today. pixel-puffins OpenSea collection page now 200 (was CF 403 in R2531) but only ~1 item / 1 owner and no drop stages, mint not confirmed live. noroshi OpenSea mintStatus=MINTING 60/1000, public window ends 2026-12-06 04:21 CST; open was 12-02, do not re-notify a close.",
+  "newThisRound": [],
+  "clearedPrevNewThisRound": [],
+  "dsFallback": true,
+  "dsNote": "本轮零 X；开盘/站点事实由独立 HTTP / DoH 站点核验后撰写。DeepSeek 密钥仍为自 R2394 起无效，本轮未再打以免重复 401；本地兜底文案，未改用高成本模型。",
+  "docsSynced": true,
+  "discordPeekDeferred": false,
+  "candidateCount": 5611,
+  "lastFullAfterReset": 2387,
+  "panel": "https://reboot7454.github.io/early-scout/",
+  "pushSha": "PENDING",
+  "xReads": 0,
+  "xReadsMain": 0,
+  "xReadsSilent": 0,
+  "xReadsProbe": 0,
+  "remainingBefore": 0,
+  "remaining": 0,
+  "remainingAfter": 0,
+  "softCap": 0,
+  "minSpend": 0,
+  "silentCap": 0,
+  "ufAccountShard": 0,
+  "eveningReserve": 0,
+  "resetAtCST": "2026-12-06 08:00 CST",
+  "ufCursor": 2505,
+  "ufCursorHandle": "@AgentDragons09",
+  "fatCursors": {
+    "agentPad": 743,
+    "bnAgent": 175,
+    "elysium": 183,
+    "freeMint": 444
+  },
+  "fatCursorsFrozen": true,
+  "laneReads": {
+    "LayerZero": false,
+    "Tape/电路": false,
+    "GIWA": false,
+    "DogeEVM": false,
+    "BTC": false,
+    "Starknet": false
+  },
+  "coreKwDeferred": true,
+  "mentionsDeferred": true,
+  "mentionsNext": [
+    "LayerZero",
+    "BTC",
+    "Starknet"
+  ],
+  "mentionsNextRest": [
+    "台子/Meme"
+  ],
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0
+  },
+  "watchBugsFixed": [],
+  "tenLanes": false,
+  "le2h": [],
+  "firstTimeLe2h": [],
+  "hopburrowPons": {
+    "listed": true,
+    "primaryCa": "0x71585c958a31a173d379aef5da2180bab7b07896",
+    "tradeCount": 10,
+    "lastTradeAtCST": "2026-12-06 00:16:27 CST",
+    "volumeUsd": 808.0303574284133,
+    "marketCapUsd": 2198.623879497429,
+    "copycatCas": [
+      "0x171edfceab56ebeff9341a1323f07ce47c689205",
+      "0xc911a1b215c338dc82904c189aadd72dae22eba9"
+    ],
+    "officialSiteDns": false,
+    "officialCaVerified": false,
+    "newTradesSinceR2531": false
+  },
+  "pixelPuffinsOpensea": {
+    "status": 200,
+    "title": "Pixel Puffins - Collection | OpenSea",
+    "totalSupply": 1,
+    "ownerCount": 1,
+    "mintConfirmed": false
+  },
+  "noroshi": {
+    "site": 200,
+    "openseaMintStatus": "MINTING",
+    "totalSupply": 60,
+    "maxSupply": 1000,
+    "ownerCount": 4,
+    "publicEndsAtCST": "2026-12-06 04:21 CST",
+    "reNotifyClose": false
+  }
+}
