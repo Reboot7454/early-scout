@@ -29,7 +29,7 @@
 - newThisRound: []
 - candidateCount: 5633
 - tenLanes: 打新｜挖矿｜台子/Meme｜GO盘｜LayerZero｜Elysium生态｜Tape/电路｜GIWA｜DogeEVM plus BTC/Starknet
-- pushSha: PENDING
+- pushSha: b96e776
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 48 unique, wrapped at end of 2987-account table)
