@@ -28,7 +28,7 @@
 - notify: true
 - newThisRound: ["elypedia", "encrypted-finance", "talos-markets", "aegis-report"]
 - candidateCount: 5628
-- pushSha: PENDING
+- pushSha: a5738a9
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 50 unique)
