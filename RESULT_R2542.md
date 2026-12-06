@@ -27,5 +27,5 @@
 - lastFullAfterReset: 2387（本轮为重置后首轮 X 扫描，但开跑已过 08:25，x_budget 给 ample 而非 post-reset-full）
 - candidateCount: 5619（本轮新增 8）
 - panel: https://reboot7454.github.io/early-scout/
-- pushSha: PENDING
+- pushSha: 1332238 (1332238fdf7d5c4f288e7396d36a6a6f1796cdea)
 - note: R2542 为 08:00 CST 重置后本配额日第一轮 X 雷达。探针后 remaining=974/1000（开跑前约 975，共享占用约 25）。主路径打满 softCap 28，另静号 2 次在 softCap 之外。未砍①，未用④换③。六条薄栏独立 KW 均已跑。新收 8 张卡均有官推与站点，focus=false。encore-elysium（@encoreElysium / useencore.xyz）与库内已有 BNB EncoreCards（id=encore）不是同一项目。
