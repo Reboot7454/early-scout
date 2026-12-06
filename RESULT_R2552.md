@@ -29,7 +29,7 @@
 - newThisRound: ["ingothook"]
 - candidateCount: 5634
 - tenLanes: 打新｜挖矿｜台子/Meme｜GO盘｜LayerZero｜Elysium生态｜Tape/电路｜GIWA｜DogeEVM plus BTC/Starknet
-- pushSha: pending
+- pushSha: 83ce3c2
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 48 unique, 38 @satcap_ → 96 @pearsdotfamily, wrap=false)
