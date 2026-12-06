@@ -28,7 +28,7 @@
 - notify: true
 - newThisRound: ["quantumsafe"]
 - candidateCount: 5624
-- pushSha: PENDING
+- pushSha: 5288c2e
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 50 unique)
