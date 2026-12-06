@@ -28,7 +28,7 @@
 - le2h: []
 - newThisRound: nylum
 - candidateCount: 5623
-- pushSha: pending
+- pushSha: 09c072d (09c072d8d3d2ed0c892f0834cf9bb4404bcd761f)
 - panel: https://reboot7454.github.io/early-scout/
 
 ## laneReads
