@@ -157,7 +157,13 @@ def load_remaining(explicit: int | None) -> int:
 
 
 def allocate(mode: str, soft_cap: int) -> dict:
-    """API-call budget. Thin-lane KW is reserved first (except zero-x / near-exhausted)."""
+    """API-call budget. Thin-lane KW is reserved first (except zero-x / near-exhausted).
+
+    2026-12-06: tight / near-exhausted must not zero kwCore (打新). Overflow may
+    shrink kwCore but never below 1 while some remaining exists; take the extra
+    from mentionsRest / mentionsThin. Never cut kwThin to fund this. zero-x
+    still returns all zeros.
+    """
     empty = {
         "uf": 0,
         "mustLe2h": 0,
@@ -171,6 +177,23 @@ def allocate(mode: str, soft_cap: int) -> dict:
     if mode == "zero-x":
         return empty
     if mode == "near-exhausted":
+        # softCap≥6：UF + ≤2h + 1×打新 kwCore。再小则只保 UF+≤2h。
+        if soft_cap >= 6:
+            kw_core = 1
+            must = min(2, soft_cap - 2)  # leave ≥1 uf + 1 kwCore
+            must = max(1, must)
+            uf = max(1, soft_cap - must - kw_core)
+            # Prefer ~uf=4–5, must=2, kwCore=1 when soft_cap≈8
+            if uf + must + kw_core > soft_cap:
+                uf = max(1, soft_cap - must - kw_core)
+            return {
+                **empty,
+                "uf": uf,
+                "mustLe2h": must,
+                "kwCore": kw_core,
+                "minSpend": min(soft_cap, max(6, uf + must + kw_core)),
+                "ufAccountShard": 24,
+            }
         return {
             **empty,
             "uf": min(5, soft_cap),
@@ -233,15 +256,44 @@ def allocate(mode: str, soft_cap: int) -> dict:
         + plan["mentionsRest"]
     )
     if used > soft_cap:
-        # never cut kwThin first; trim UF/core mentions if the cap is tight
+        # never cut kwThin first; never trim the last 打新/kwCore slot to 0;
+        # uf / mustLe2h floor 1; extra overflow comes from mentions*
         overflow = used - soft_cap
+        floors = {
+            "mentionsRest": 0,
+            "kwCore": 1,  # keep ≥1 打新 even in tight overflow
+            "uf": 1,
+            "mustLe2h": 1,
+            "mentionsThin": 0,
+        }
         for key in ("mentionsRest", "kwCore", "uf", "mustLe2h", "mentionsThin"):
-            take = min(overflow, max(0, plan[key] - (1 if key in ("uf", "mustLe2h") else 0)))
+            take = min(overflow, max(0, plan[key] - floors[key]))
             plan[key] -= take
             overflow -= take
             if overflow <= 0:
                 break
-    plan["minSpend"] = min(soft_cap, max(plan["minSpend"], plan["kwThin"] + plan["uf"] + plan["mustLe2h"]))
+        # If somehow still over (should not with soft_cap≥10), steal more mentions only
+        if overflow > 0:
+            for key in ("mentionsRest", "mentionsThin"):
+                take = min(overflow, plan[key])
+                plan[key] -= take
+                overflow -= take
+                if overflow <= 0:
+                    break
+        # Absolute guard: never ship kwCore=0 in tight/pace/ample/post-reset-full
+        if plan["kwCore"] < 1:
+            need = 1 - plan["kwCore"]
+            for key in ("mentionsRest", "mentionsThin"):
+                take = min(need, plan[key])
+                plan[key] -= take
+                plan["kwCore"] += take
+                need -= take
+                if need <= 0:
+                    break
+    plan["minSpend"] = min(
+        soft_cap,
+        max(plan["minSpend"], plan["kwThin"] + plan["uf"] + plan["mustLe2h"] + max(0, min(1, plan["kwCore"]))),
+    )
     return plan
 
 
@@ -342,7 +394,7 @@ def plan(remaining: int, now: datetime | None = None) -> dict:
             "禁止把 LayerZero / Tape / GIWA / DogeEVM / BTC / Starknet 的关键词或官号 mentions 并进 Elysium / BNB / Robinhood 的大搜索",
             "除 zero-x 与 near-exhausted 外，六个薄栏每轮各至少 1 次独立关键词搜索",
             "厚 Watch（agentPad/bnAgent/elysium/freeMint/UF）必须分片；薄 Watch 名单短，每轮全读，且不得与厚表并成一次 from:",
-            "额度紧(<200) 仍保留薄栏独立 KW；仅近耗尽(<50) 才延后关键词/mentions",
+            "额度紧(<200) 仍保留薄栏独立 KW，且 overflow 后 kwCore(打新)≥1；近耗尽(<50) 在 softCap≥6 时仍留 1×打新 kwCore，勿整段停打新；zero-x 仍全 0",
             "remaining=0→08:00：零 X；重置后仅首轮全量补扫",
             "额度够时不得远低于 minSpend 收工；softCap 是 pacing 不是砍栏借口",
             "静号补漏走 alloc.silent / silentCap，不从 softCap 扣，不靠少跑 userFollowWatch 或六条薄栏 KW 来腾次数；silentCap=0 时本路径 ran=false，禁止改记到主扫上",

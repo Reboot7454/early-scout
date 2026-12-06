@@ -7,12 +7,13 @@
 - 硬顺序：① userFollowWatch 分片 ② 必盯/≤2h ③ 薄栏独立关键词 ④ 静号补漏（本仓自有，不依赖 Discord）⑤ 核心栏关键词 ⑥ 薄栏 mentions ⑦ 其余 mentions ⑧ Discord Peek（可选补漏，不是④的前提）。禁止砍①。禁止用④去换③，也禁止把④的次数记进 softCap。
 - 同 handle 每轮只读 1 次（跨 UF+各 Watch 去重）；禁探索性读（闲逛/重复确认/NF 连刷）。
 - UF 分片软刷（≤2h/LIVE/点名优先，其余轮转）；禁止整表全读。单轮 UF 按脚本 ufAccountShard，不得把 softCap 花光在厚名单上。
-- 禁止把 LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet 的关键词或官号 mentions 并进 Elysium / BNB / Robinhood 的大搜索。除 remaining<50 或零 X 外，这六栏每轮各至少 1 次独立关键词搜索。
+- 禁止把 LayerZero / Tape/电路 / GIWA / DogeEVM / BTC / Starknet 的关键词或官号 mentions 并进 Elysium / BNB / Robinhood 的大搜索。除 remaining<50 或零 X 外，这六栏每轮各至少 1 次独立关键词搜索。remaining<50 且 softCap≥6 时仍要跑 1×打新核心关键词（薄栏 KW 可延后）。
 - 薄栏 Watch 名单短，每轮全读；agentPad / bnAgent / elysium / freeMint 等厚表必须分片，且不得与薄栏并成一次 from:。
 - remaining=0→08:00：零 X，只本地 Watch 修+推；重置后仅首轮全量补扫（勿连续两轮 full-after-reset）。
-- <200：仍保留薄栏独立 KW；mentions 优先薄栏再轮换其余。<50：只 UF+≤2h。
+- <200：仍保留薄栏独立 KW；overflow 后 `kwCore`(打新) 不得裁到 0（多裁 mentionsRest/mentionsThin，勿砍 uf/mustLe2h 低于 1，勿砍六条 kwThin）。mentions 优先薄栏再轮换其余。<50：UF+≤2h；softCap≥6 时再留 1×打新 kwCore（勿整段停打新）；薄栏 KW/mentions 仍延后。zero-x 仍全 0。
 - 额度够时实际 xReads 不得远低于 minSpend 收工。softCap 是撑过一天的 pacing，不是砍栏借口。
 - RESULT 必写 xReads / remainingBefore / remaining / mode / softCap / minSpend / ufCursor / laneReads（每个薄栏独立 KW 是否跑到），以及 silentAccounts.ran / seen / sentToReview / admitted / skipped。
+- **打新不停（2026-12-06）**：当 `alloc.kwCore >= 1` 时，本轮核心栏实际查询必须包含打新（`KW_CORE["打新"]` / fair mint OR WL mint OR free mint…）。不要把多轮「打新仍延后」的轮换欠账带进 tight 或 near-exhausted；若本轮只有 1 个 kwCore 名额，就花在打新上。remaining=0 仍不能搜。
 
 ## 静号补漏（④，Discord 挂了也要跑）
 对象：帖少或 0 帖、资料栏有网站或 bio 有明确产品、且不在 data.json 的新项目号。推文关键词搜不到 0 帖官号。开跑看 `python3 scripts/x_budget.py` 的 silentCap（在 softCap 之外）。silentCap=0（zero-x / near-exhausted / remaining 盖不住 softCap）就不要调用 X，RESULT 写 `silentAccounts.ran=false` 且四个计数为 0。

@@ -128,7 +128,7 @@ Jafar 是打新玩家：目标尽量不漏可操作机会，不是固定赛道�
 运行注意（与零漏捕并存，**不**用省 X 当借口偏科砍栏）：
 
 1. **少开额外 X 查询**；同一 handle 每轮只读一次（**跨 UF + 各 Watch 去重**）；勿重复确认 / 闲逛 / 同号多刷 / Not Found 连刷。
-2. **开跑先查 remaining**，并跑 `python3 scripts/x_budget.py` 取本轮 `softCap`/`mode`（写入 RESULT 的 xQuota）。额度紧（约 `<200`）时优先：UF → 必盯 → 合并关键词；mentions 改为轮换子集（勿每轮全链全扫）。
+2. **开跑先查 remaining**，并跑 `python3 scripts/x_budget.py` 取本轮 `softCap`/`mode`（写入 RESULT 的 xQuota）。额度紧（约 `<200`）时优先：UF → 必盯 → 薄栏独立 KW → **至少 1×打新核心关键词**；mentions 改为轮换子集（勿每轮全链全扫）。**禁止**因 tight overflow 把 `kwCore` 裁成 0。
 3. **日额 0** 至约 **08:00 CST** 重置：本阶段 **零 X**；只做本地 Watch 修 + 推送；重置后**仅首轮**全量补扫（UF+必盯+合并关键词+官号 mentions），**勿连续两轮 full-after-reset**。
 4. **额度够时仍不得偏科砍栏**（Grok 够用 ≠ 乱烧 X；十栏/挂靠/盲捞仍要跑，但禁止无效重复查询）。`softCap` 是日配额 pacing，**不是**砍栏借口。
 
@@ -139,8 +139,8 @@ Jafar 是打新玩家：目标尽量不漏可操作机会，不是固定赛道�
 | remaining | mode | softCap 指引 | 读序 |
 |---|---|---|---|
 | 0→08:00 | zero-x | 0 | 只本地 Watch 修+推+DC |
-| <50 | near-exhausted | ≤8 | **仅** UF 优先片 + ≤2h；关键词/mentions 延后 |
-| <200 | tight | ≤18 | UF→必盯/≤2h→合并关键词；mentions 轮换 1–3 链；禁探索读 |
+| <50 | near-exhausted | ≤8 | UF 优先片 + ≤2h；**softCap≥6 时再留 1×打新 kwCore**（勿整段停打新）；薄栏 KW / mentions 仍延后；softCap<6 才只 UF+≤2h |
+| <200 | tight | ≤18 | UF→必盯/≤2h→薄栏独立 KW→**核心栏至少含 1×打新**；overflow 后 `kwCore` 不得裁到 0（多裁 mentions）；mentions 轮换；禁探索读 |
 | 200–599 | pace | ≤28 | 十栏仍跑；UF 分片；合并 KW；mentions 轮换 |
 | ≥600 | ample | ≤40 | 全覆盖；仍去重+禁闲逛 |
 | 08:00 后首轮（rem≥950） | post-reset-full | ≤50 | **仅一轮**全量补扫 |
@@ -149,6 +149,7 @@ Jafar 是打新玩家：目标尽量不漏可操作机会，不是固定赛道�
 - **UF 优先且分片**：≤2h / LIVE / 用户点名 / 本轮新 必读；其余按 `meta.userFollowWatch.cursor`（或 round%N）轮转。单轮 UF 按 `x_budget.py` 的 `ufAccountShard`（约 40–50 号，1–2 次查询），**不得再按 softCap 的 40–60% 把额度堆在厚名单上**。腾出的额度给薄栏独立 KW / mentions。
 - **20:00 CST 前预留 ~80** 给晚高峰（脚本 `eveningReserve`）。
 - RESULT 必写：`xReads` / `remainingBefore` / `remaining` / `mode` / `softCap`。
+- **打新 kwCore 不停（2026-12-06）**：`alloc.kwCore ≥ 1` 时，本轮核心栏实际查询**必须**包含打新（`KW_CORE["打新"]`）。tight / near-exhausted **不得**把「打新仍延后」的多轮轮换欠账继续拖下去；若本轮只有 1 个 kwCore 名额，就把它花在打新上。`remaining=0`（zero-x）仍不能搜。根因：旧 overflow 裁剪顺序会把 `kwCore` 裁到 0（R2555 remaining=191 起整段停打新）。
 
 硬规则：
 - **在库但不在任何 Watch = 监控 bug**，本轮必须补进对应 Watch 或 `userFollowWatch`。
@@ -245,7 +246,7 @@ Pages source = main:/docs。每轮改完 data.json 后必须：
 落地（2026-11-11 22:35 CST 起）：
 - `scripts/x_budget.py` 输出 `minSpend`、`alloc`、`kwThinQueries`。除 zero-x / near-exhausted 外，**LayerZero、Tape/电路、GIWA、DogeEVM、BTC、Starknet 每轮各至少 1 次独立关键词搜索**，禁止并进 Elysium / BNB / RH 大搜索。
 - 薄栏 Watch 每轮全读；厚表（UF / agentPad / bnAgent / elysium / freeMint）分片，且不得与薄栏并成一次 `from:`。
-- tight（<200）仍保留薄栏独立 KW；仅 <50 才延后盲捞。
+- tight（<200）仍保留薄栏独立 KW，且 `kwCore`(打新) overflow 后仍 ≥1；near-exhausted（<50）在 softCap≥6 时仍留 1×打新，薄栏 KW/mentions 才延后。
 - 额度够时不得远低于 `minSpend` 收工。RESULT 必写 `minSpend` + `laneReads`（每薄栏独立 KW 是否跑到），不得只用 `tenLanes=true` 交差。
 - 2026-11-12 起，薄栏 KW 之后多一步静号补漏（`silentCap`，不占这里的 softCap）。六条薄栏 KW 的配额不变，见文末。
 
