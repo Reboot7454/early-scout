@@ -29,7 +29,7 @@
 - newThisRound: ["coinop-tape", "pandabuck"]
 - candidateCount: 5632
 - tenLanes: 打新｜挖矿｜台子/Meme｜GO盘｜LayerZero｜Elysium生态｜Tape/电路｜GIWA｜DogeEVM plus BTC/Starknet
-- pushSha: PENDING
+- pushSha: 19eff55
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 50 unique)
