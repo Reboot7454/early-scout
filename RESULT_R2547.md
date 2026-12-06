@@ -28,7 +28,7 @@
 - notify: true
 - newThisRound: ["souffle-launch", "quantumpeg"]
 - candidateCount: 5630
-- pushSha: PENDING
+- pushSha: 30c2da8
 
 ## laneReads
 - userFollowWatch shard: ran (2 queries, 50 unique)
