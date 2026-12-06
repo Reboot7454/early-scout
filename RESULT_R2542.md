@@ -1,0 +1,31 @@
+# 早期打新雷达 R2542 RESULT
+
+- time: 2026-12-06 08:37:10 CST（Asia/Shanghai）
+- notify: true
+- notifyReason: new_admits（本轮新收 8：stonkclub、corehook、qryptum、encore-elysium、fairbackers、wreckd、payslip、oftfun）
+- docsSynced: true
+- dsFallback: true（DeepSeek 密钥自 R2394 起无效；本轮未再打密钥以免重复 401，本地兜底文案，未改用高成本模型）
+- discordPeekDeferred: false（R2525 已于 23:07 CST 完成 Discord Peek，本轮 X 雷达未再开浏览器）
+- newThisRound: stonkclub, corehook, qryptum, encore-elysium, fairbackers, wreckd, payslip, oftfun
+- clearedPrevNewThisRound: （空，R2541 无新收）
+- mode: ample
+- xReads: 30
+- xReadsMain: 28
+- xReadsSilent: 2
+- xReadsProbe: 1
+- remainingBefore: 975
+- remaining: 939
+- softCap: 28
+- minSpend: 20
+- silentCap: 2
+- ufCursor: 2555 @motemarkets（本轮分片 2505 @AgentDragons09 起 50 个，wrap=false）
+- fatCursors: agentPad 773 @PonkeAgent / bnAgent 209 @bschoneybear / elysium 214 @Skyhooksol / freeMint 476 @ZeroFrens（本轮均已前进；bnAgent 因部分 NF 从 175 跳到 209）
+- laneReads: LayerZero=true, Tape/电路=true, GIWA=true, DogeEVM=true, BTC=true, Starknet=true（DogeEVM / 核心栏「挖矿」独立 KW 0 命中仍计已跑）
+- mentionsThis: LayerZero, BTC, Starknet；mentionsRest=台子/Meme；mentionsNext=Tape/电路, GIWA, DogeEVM；mentionsNextRest=GO盘
+- silentAccounts: ran=true, seen=26, sentToReview=0, admitted=0, skipped=26（too_many_posts 25，already_in_library 1）；deferredHandles=[]；lane=挖矿；index=1；userQuery="GPU mine"；searchUsersFallback=search_posts_all；第二枪因队列为空打 mentions 搜索
+- le2hCurrent: 无。Pixel Puffins 新官宣 2026-12-06 22:45 CST（14:45 UTC）OpenSea 免费铸，核验时尚未进入 ≤2h，不提前通知。satlings 仍为 2026-12-07 00:00 CST；universalcapy 仍为 22:00 CST；theeyes 仍为 12 月 8 日；qubyt 昨日称 today 上线，官网仍写主网未部署。noroshi 售罄不重推。
+- lastFullAfterReset: 2387（本轮为重置后首轮 X 扫描，但开跑已过 08:25，x_budget 给 ample 而非 post-reset-full）
+- candidateCount: 5619（本轮新增 8）
+- panel: https://reboot7454.github.io/early-scout/
+- pushSha: PENDING
+- note: R2542 为 08:00 CST 重置后本配额日第一轮 X 雷达。探针后 remaining=974/1000（开跑前约 975，共享占用约 25）。主路径打满 softCap 28，另静号 2 次在 softCap 之外。未砍①，未用④换③。六条薄栏独立 KW 均已跑。新收 8 张卡均有官推与站点，focus=false。encore-elysium（@encoreElysium / useencore.xyz）与库内已有 BNB EncoreCards（id=encore）不是同一项目。
