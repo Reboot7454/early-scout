@@ -61,6 +61,6 @@
 - NF_skip 新增：MouthyProtocol、KeeperOnElysium、pxviks、Duckslife9。
 
 ## push
-- pushSha: （见下方补记）
+- pushSha: e65056c（R2621 GetXAPI scout, no new admits）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
