@@ -64,6 +64,6 @@
 - NF_skip 新增：pizzaxone、pickhash_bnb、JustGivingPad、boostockxyz、Puppet_pro、DividingSpoils、ShinobRH。
 
 ## push
-- pushSha: pending
+- pushSha: fb0ba47（R2622: GetXAPI scout, no new admits）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
