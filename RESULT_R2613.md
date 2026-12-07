@@ -57,5 +57,6 @@
 - 刷新：quantum-punks:live public mint continued; progress API stale/429; le2h=false (window already notified); bibi-ai:HTTPS 200 title='BIBIAI · AI MEME 开放式发射平台'; runin-ai:HTTPS 200 title='RuninAI · $RMINE Mining'; pi-mint:HTTPS 200 title='Pi · 份额锻造'; coffee-agents:HTTPS 200 title='Coffee Agents — Mint'; jumak-sanjeok:HTTPS 200 title='JUMAK'; coinop-tape:HTTPS 200 title='tape://'; hatchpad:HTTPS 200 title='HATCHPAD'
 
 ## push
-- docsSynced: true（待本提交）
+- pushSha: 4f535884f028d67567fc90f0c03246bbb33470b2
+- docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
