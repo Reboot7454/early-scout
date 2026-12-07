@@ -69,6 +69,6 @@
 - NF_skip 新增：elysiumverse、GTAFiPad、pillowbookRH、PepeCodeCracker、omenpad、PunchInBNB、BuildNBuild_ai。
 
 ## push
-- pushSha: （推送后回填）
+- pushSha: 8cfd7b8（R2623: GetXAPI scout, no new admits）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
