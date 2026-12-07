@@ -58,6 +58,6 @@
 - NF_skip 新增：elybirds、eloffgrid、elPumpTAO（UF 分片 404）、aone_agent、Elytypess（厚表抽样 404），均未连刷。squeekchain 本轮 GetXAPI 再 404，属焦点官号，未写入 NF_skip。
 
 ## push
-- pushSha: PENDING
+- pushSha: 2ebc2a7bc3313d58fe8ff58a25f2e841e86633b3
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
