@@ -77,5 +77,7 @@
 - @BIBIAI_MEME 已是 bibi-ai 的 xAlt，不另建新卡。
 
 ## push
-- pushSha: (pending)
+- pushSha: d69f2ea8c70b1ed39d21c63033c95d0cb49b88a5
+- dataCommit: d69f2ea R2596: admit HORANG, BIBIAI new mint window, watchlist refresh
+- remote: origin/main 已推送 (224ba51..d69f2ea)
 - 面板：https://reboot7454.github.io/early-scout/
