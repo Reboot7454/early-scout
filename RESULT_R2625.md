@@ -69,6 +69,6 @@
 - NF_skip 新增：Motherlode_fun、dozelatch、dogstarter、ElysiaSealed、volume_live、agentpandaonbnb、HoodTurtleRH。
 
 ## push
-- pushSha: PENDING
+- pushSha: f27016a（R2625: GetXAPI scout, no new admits）；后续补记提交见 git log
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
