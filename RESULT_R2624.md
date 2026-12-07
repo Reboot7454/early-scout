@@ -68,6 +68,6 @@
 - NF_skip 新增：Hedgepad、StinkyPenguinL0、hotlaunchpad、crimsondotfun、ElysiumAgent。
 
 ## push
-- pushSha: PENDING
+- pushSha: decab81（R2624: GetXAPI scout, no new admits）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
