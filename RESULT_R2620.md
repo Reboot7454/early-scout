@@ -60,6 +60,6 @@
 - NF_skip 新增：agent_raise、Orbyt3d（UF 子集 404）。squeekchain 与 nibblewage 404 属焦点官号，未写入 NF_skip。
 
 ## push
-- pushSha: （见下方提交后补记）
+- pushSha: 947a8e8（R2620 GetXAPI scout, new admit QLOCK）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
