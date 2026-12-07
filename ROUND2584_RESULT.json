@@ -1,0 +1,163 @@
+{
+  "round": 2584,
+  "time": "2026-12-07 09:11 CST",
+  "timezone": "Asia/Shanghai",
+  "mode": "ample",
+  "remainingBefore": 910,
+  "remaining": 871,
+  "xReads": 33,
+  "xReadsMain": 30,
+  "xReadsSilent": 2,
+  "xReadsProbe": 1,
+  "xReadsExtra": 0,
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "ufCursor": 568,
+  "ufCursorHandle": "elysiuminu",
+  "ufShard": {
+    "start": 509,
+    "startHandle": "bububullfun",
+    "end": 567,
+    "endHandle": "goPitLane",
+    "next": 568,
+    "nextHandle": "elysiuminu",
+    "unique": 50,
+    "wrap": false,
+    "skippedNF": [
+      "bububullfun",
+      "robinhoodhormuz",
+      "lanternfield",
+      "streamlitmaker",
+      "trycortano",
+      "hook404rh",
+      "agentpunkai",
+      "stockcatsfun",
+      "Volitionxyz"
+    ]
+  },
+  "fatCursors": {
+    "agentPad": 476,
+    "bnAgent": 184,
+    "elysium": 268,
+    "freeMint": 520
+  },
+  "fatShard": {
+    "agentPad": {
+      "start": 444,
+      "startHandle": "abtc_agent",
+      "next": 476,
+      "nextHandle": "fistagent_bnb",
+      "n": 26,
+      "wrap": false
+    },
+    "bnAgent": {
+      "start": 147,
+      "startHandle": "shibagentid",
+      "next": 184,
+      "nextHandle": "dotBots_ai",
+      "n": 25,
+      "wrap": false
+    },
+    "elysium": {
+      "start": 243,
+      "startHandle": "nouns_elysium",
+      "next": 268,
+      "nextHandle": "elythoria",
+      "n": 25,
+      "wrap": false
+    },
+    "freeMint": {
+      "start": 491,
+      "startHandle": "kangozro",
+      "next": 520,
+      "nextHandle": "symphonyopus",
+      "n": 25,
+      "wrap": false,
+      "note": "kangozro already reserved by thinWatch, cursor still advanced from 491"
+    }
+  },
+  "mentionsThis": [
+    "BTC",
+    "Starknet",
+    "LayerZero"
+  ],
+  "mentionsNext": [
+    "Tape/电路",
+    "GIWA",
+    "DogeEVM"
+  ],
+  "mentionsNextRest": [
+    "挖矿"
+  ],
+  "coreKwThis": [
+    "打新",
+    "挖矿",
+    "台子/Meme",
+    "GO盘"
+  ],
+  "coreKwDeferred": [
+    "Elysium"
+  ],
+  "docsSynced": true,
+  "dsFallback": true,
+  "dsOk": false,
+  "dsReason": "DeepSeek key invalid since R2394; local admit/copy, no high-cost model",
+  "discordPeekDeferred": true,
+  "notify": true,
+  "notifyReason": "2 new admits (qcats-starknet live mint, stark-goblin); no first-time <=2h; Satlings public sale 12:00 CST not yet <=2h; R2583 admits and already-notified windows not re-announced",
+  "alertMessage": "【早期打新雷达 R2584】\n本轮新收 2 个：Starknet 上 Quantum Cats（@QCatsnft / strkquantumcats.com）铸造已开，总量 10,000、每只 16 STRK；Stark Goblin（@StarkGoblin / starkgoblin.fun）为当天开号的 Launchy 行情台，官网已开并与官推互证。无新的首次 ≤2h 开窗。Satlings 公售 12:00 CST 尚未进入 ≤2h，不提前通知。面板：https://reboot7454.github.io/early-scout/",
+  "newThisRound": [
+    "qcats-starknet",
+    "stark-goblin"
+  ],
+  "le2h": [],
+  "openedThisRound": [],
+  "candidateCount": 5650,
+  "focusBanRespected": true,
+  "pushSha": "41d6700647ab531a303d81da12323a7c2781bdde",
+  "tenLanes": "打新｜挖矿｜台子/Meme｜GO盘｜LayerZero｜Elysium生态｜Tape/电路｜GIWA｜DogeEVM plus BTC/Starknet",
+  "startTime": "2026-12-07T00:20:00Z",
+  "silentAccounts": {
+    "ran": true,
+    "seen": 51,
+    "sentToReview": 1,
+    "admitted": 1,
+    "skipped": 50,
+    "deferredHandles": [],
+    "skipReasons": {
+      "too_many_posts": 41,
+      "no_product_signal": 2,
+      "already_in_library": 7
+    },
+    "lane": "Starknet",
+    "index": 10,
+    "userQuery": "Starknet mint",
+    "mentionQuery": "has:mentions (Starknet OR Bramble) (mint OR launchpad) -is:retweet",
+    "searchUsersFallback": "search_posts_all",
+    "secondGun": "search_posts_all",
+    "admittedIds": [
+      "stark-goblin"
+    ],
+    "reviewedRejected": [],
+    "reads": 2
+  },
+  "laneReads": {
+    "userFollowWatch": true,
+    "mustLe2h": true,
+    "thinWatch": true,
+    "thinKW:LayerZero": true,
+    "thinKW:Tape/电路": true,
+    "thinKW:GIWA": true,
+    "thinKW:DogeEVM": true,
+    "thinKW:BTC": true,
+    "thinKW:Starknet": true,
+    "fat": true,
+    "coreKW:打新": true,
+    "coreKW:挖矿": true,
+    "coreKW:台子/Meme": true,
+    "coreKW:GO盘": true,
+    "mentionsThin": true,
+    "mentionsRest": true
+  }
+}
