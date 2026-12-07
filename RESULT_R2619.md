@@ -60,6 +60,6 @@
 - NF_skip 新增：FreeMemeApp、bagnotary（UF 子集 404）、Ambrosiadotcom（freeMint 抽样 404）。squeekchain 与 nibblewage 本轮 GetXAPI 404，属焦点官号，未写入 NF_skip。
 
 ## push
-- pushSha: pending
+- pushSha: 04c31ffa03ca42c64ac6c9572470d3d4d7bb029a
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
