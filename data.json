@@ -5,7 +5,7 @@
     "timezone": "Asia/Shanghai",
     "disclaimer": "高风险·非投资建议",
     "source": "x-radar",
-    "lastScout": "2026-12-08 01:20 CST",
+    "lastScout": "2026-12-08 01:33 CST",
     "round3Added": [
       "standard-launchpad",
       "standyfun",
@@ -959,7 +959,7 @@
       "hens",
       "gpu-game"
     ],
-    "round": 2612,
+    "round": 2613,
     "round47Added": [
       "hell-demons",
       "pixelmuse-girls",
@@ -5906,7 +5906,7 @@
       "zec-nodes",
       "boys-in-hood"
     ],
-    "alertMessage": "【早期打新雷达 R2612】\n无新收录，无需推送。\n面板：https://reboot7454.github.io/early-scout/",
+    "alertMessage": "【早期打新雷达 R2613】\n无新收录，无需推送。\n面板：https://reboot7454.github.io/early-scout/",
     "dsSummary": "R2582 2026-12-07 07:43 CST：零 X，无新收录。日额已用尽（R2580 收工 remaining=0，06:39 CST）。Quantum Punks 官网钟点仍为 20:00/21:00 CST，尚未 <=2h，阶段仍为 Not started；本轮未再见到 Demo mode 文案，不重推。PixelPuffins 仍 22:45 CST（开铸钟点已过约 8.97 小时，已不在待通知窗，不重推），AGENX 既有钟点仍记 12-07 00:00 CST（已过约 7.72 小时；官网仍写 Mint opens / Loading the mint，不改 live，不重推），Satlings 既有钟点仍记 12-07 00:00 CST（已过约 7.72 小时；官网未见明确已开铸文案，WL checker 仍写 sunday 16:00 utc，不改 live，不重推），Quantum Punks 官网钟点仍为白名单铸 12-07 20:00 CST / 公开铸 21:00 CST（距白名单铸约 12.28 小时，尚未 <=2h；倒计时未水合，阶段仍为 Not started；本轮未再见到 Demo mode 文案，不改 live，不重推）。Qubyt 不重推。静号 ran=false。Discord peek 推迟。DeepSeek 密钥仍无效，本地兜底。",
     "round270Added": [
       "avatarpad"
@@ -33319,23 +33319,26 @@
     ],
     "round863Added": [],
     "xQuota": {
-      "remainingBefore": 0,
-      "remainingAfterProbe": 0,
-      "remainingAfter": 0,
-      "remaining": 0,
-      "xReads": 0,
-      "xReadsMain": 0,
+      "provider": "getxapi",
+      "sharedRemaining": 0,
+      "sharedResetAtCST": "2026-12-08 08:00 CST",
+      "remainingBefore": 40140,
+      "remaining": 40110,
+      "remainingAfter": 40110,
+      "balance_total_before": 40.14,
+      "balance_total_after": 40.11,
+      "xReads": 26,
+      "xReadsMain": 25,
       "xReadsSilent": 0,
       "xReadsProbe": 0,
       "xReadsExtra": 0,
-      "softCap": 0,
-      "minSpend": 0,
-      "silentCap": 0,
-      "ufAccountShard": 0,
+      "softCap": 40,
+      "minSpend": 20,
+      "silentCap": 2,
+      "ufAccountShard": 50,
       "resetAtCST": "2026-12-08 08:00 CST",
-      "checkedAt": "2026-12-08 01:20 CST",
-      "mode": "zero-x",
-      "startTime": "2026-12-07T06:00:00Z",
+      "checkedAt": "2026-12-08 01:33 CST",
+      "mode": "ample-getxapi",
       "laneReads": {
         "LayerZero": false,
         "Tape/电路": false,
@@ -33345,7 +33348,9 @@
         "Starknet": false,
         "kwCore打新": false
       },
-      "note": "R2612 为重置后本配额日后续轮（R2583 已做 post-reset-full，勿再全量补扫）。R2611 开跑探针 from:Enter_Elysium 已被日额拒绝：日额 1000 已用尽，remaining=0，重置 2026-12-08 00:00 UTC = 2026-12-08 08:00 CST；工具写明勿在重置前再调 X 工具。本轮开跑约 2026-12-08 01:13 CST，距重置仍约 6.8 小时，未再打 X 探针（不计 xReadsProbe），继承 R2611 已确认的 remaining=0。mode=zero-x。按硬规则零 X：只做本地 Watch 修 + 独立 HTTP 官网/进度/链上复核 + 推送。未跑 ① UF 分片（cursor 冻结在 R2599 终点 1354 @zolva_agent）、② 必盯/≤2h 的 X 读取、薄栏独立 KW、核心栏 KW、mentions、厚表分片与静号。六条薄栏独立 KW 均未跑（zero-x 规则允许延后，不是偏科砍栏）。mentions 上轮预告的 Tape/电路、GIWA、DogeEVM 与其余 打新 一并推迟，下轮 mentionsNext 仍为这三条薄栏。本轮 zero-x，即使 tight/near-exhausted 须保留 1×打新 kwCore，zero-x 仍全 0，未跑打新关键词。silentCap=0，静号 ran=false，silentRotation 指针未推进，仍停在 R2598 / index=2 / 台子/Meme / launchpad。收工 remaining=0/1000。主路径 0，不为凑 minSpend 再打 X。未砍①（①因 zero-x 按规定不读），未用④换③（③④本轮按规定不跑）。"
+      "laneReadsNote": "六条薄栏独立 KW + 核心栏 KW 因 GetXAPI advanced_search 持续 429/503 本轮 deferred；薄栏覆盖改由 must/thin user_tweets 官号软刷（Enter_Elysium/TapeAI/GIWA/DogeOS/ShieldedNaka/Starknet/LZ 等已读）。",
+      "spendUsdEst": 0.025,
+      "note": "R2613 使用 GetXAPI，不占用共享 1000。关键词搜索 lane 延期。未改 evening_reserve=250。"
     },
     "coverageR863": {
       "keywordsTenCols": false,
@@ -35851,20 +35856,12 @@
       "pushSha": "5273673"
     },
     "xBudgetPlan": {
-      "mode": "zero-x",
-      "softCap": 0,
-      "minSpend": 0,
-      "silentCap": 0,
-      "ufAccountShard": 0,
-      "alloc": {
-        "uf": 0,
-        "mustLe2h": 0,
-        "kwThin": 0,
-        "kwCore": 0,
-        "mentionsThin": 0,
-        "mentionsRest": 0,
-        "silent": 0
-      }
+      "mode": "ample-getxapi",
+      "softCap": 40,
+      "minSpend": 20,
+      "silentCap": 2,
+      "ufAccountShard": 50,
+      "note": "shared 1000 remaining=0 until 08:00 CST; GetXAPI used as live quota; evening_reserve not raised to 250"
     },
     "round1023Added": [],
     "round1024Added": [
@@ -36248,18 +36245,19 @@
     },
     "round1049Added": [],
     "ufCursor": {
-      "start": 1329,
-      "startHandle": "oxano_io",
-      "kept": 24,
-      "next": 1354,
-      "nextHandle": "zolva_agent",
+      "start": 1354,
+      "startHandle": "zolva_agent",
+      "kept": 50,
+      "next": 1404,
+      "nextHandle": "EmblemOnBSC",
       "wrap": false,
       "nfSkip": 0,
       "nf": [],
-      "at": "2026-12-08 01:20 CST",
+      "at": "2026-12-08 01:33 CST",
       "UF_LEN": 3014,
-      "frozen": true,
-      "note": "zero-x：本轮未读 UF 分片；cursor 冻结在 R2599 终点 1354 @zolva_agent。"
+      "frozen": false,
+      "note": "R2613 GetXAPI：UF 分片计划 50，因 search 429 仅对分片前部做 user/tweets；cursor 前进到计划 next，避免下轮重读同一片。",
+      "tweetsReadSubset": true
     },
     "r1050WatchBugs": [
       "themutantclub → userFollowWatch (+acc)",
@@ -36976,7 +36974,7 @@
       "BTC"
     ],
     "ufCursorR1070": "284→300",
-    "alert": "【早期打新雷达 R2592】\n本轮无新收录。\nQuantum Layer（@Quantum_insc）估时收官窗（约 13:24 CST）已过，本轮未见关闭官帖，已在 R2589 通知，不重复推送。\nSatlings（@SatlingsRGB）13:15 CST 官宣官方 Telegram 群已开，开售与售罄已分别在 R2586 / R2590 通知，不重推。\nQuantum Punks（@quantum_punks）白名单铸仍约今日 20:00 CST（核验时约 6.33 小时），尚未 ≤2h。\n面板：https://reboot7454.github.io/early-scout/",
+    "alert": false,
     "round1071Added": [],
     "ufCursorR1072": "320→336",
     "r1072WatchBugs": [
@@ -37293,7 +37291,7 @@
     },
     "xRemainingBefore": 0,
     "r1091SoftDebt": true,
-    "actualRound": 2504,
+    "actualRound": 2613,
     "plannedRound": 1464,
     "ufCursorR1092": {
       "from": 648,
@@ -41710,7 +41708,9 @@
       "elysium-id",
       "ascendrbot"
     ],
-    "roundNAdded": [],
+    "roundNAdded": {
+      "2613": []
+    },
     "round1438Added": [
       "elyfun"
     ],
@@ -43798,10 +43798,8 @@
       "sentToReview": 0,
       "admitted": 0,
       "skipped": 0,
-      "admittedIds": [],
-      "reason": "silentCap=0 (zero-x)",
-      "reads": 0,
-      "secondGun": false
+      "reason": "user/search 亦 429/400；本轮 silentCap 未执行",
+      "reads": 0
     },
     "round1681Added": [
       "oryvn",
@@ -47066,9 +47064,9 @@
       "note": "在库且 round≥1790 的卡在修补后均已在至少一个 Watch（handle 或 id）。新卡 cashed 已进 userFollowWatch。puppet-pro 原只在 userFollowWatch，本轮按 RH/Pons 发射补进 agentPadWatch。未把历史大量无 Watch 旧卡当作本轮漏挂补挂。"
     },
     "mentionsNext": [
-      "Tape/电路",
-      "GIWA",
-      "DogeEVM"
+      "LayerZero",
+      "BTC",
+      "Starknet"
     ],
     "coverageR1826": "独立例行 pace 2026-11-15 01:14 CST：xReads 20（main 19+silent 1），remaining 288→268；开跑 x_budget 曾报 388，以首读工具回包 remaining 287（UF1 后）为准记 remainingBefore=288。UF 262→321 skip 11 NF，优先折入 machinedotfun/bscaidrop/PulseLaunchpad/localbottomcom/NutshellMarkets；十栏 KW 全跑；mentions Tape / GIWA / BTC / Starknet+DogeEVM；silent 打新 mention-only 20 hits。新收录 cashed。在库 Agent World 免费 LIVE、Puppet CA 落地。notify=true。",
     "round1827Added": [
@@ -61216,7 +61214,7 @@
     "round2376Added": [],
     "round2377Added": [],
     "round2379Added": [],
-    "checkedAt": "2026-12-05 14:54:59 CST",
+    "checkedAt": "2026-12-08 01:33 CST",
     "round2380Added": [],
     "round2381Added": [],
     "round2382Added": [],
@@ -62424,17 +62422,21 @@
       "notifyReason": "hashpad official CA inside still-open ≤2h window"
     },
     "fatCursors": {
-      "agentPad": 870,
-      "bnAgent": 273,
-      "elysium": 182,
-      "freeMint": 370,
-      "agentPadHandle": "@CrawlersAgent",
-      "bnAgentHandle": "@baseddenim402",
-      "elysiumHandle": "@usecarryfield",
-      "freeMintHandle": "@hokiseries",
-      "frozen": true,
-      "note": "zero-x: 未刷厚表分片与薄栏 Watch；cursor 仍为 R2598/R2599 冻结终点",
-      "at": "2026-12-08 01:20 CST"
+      "agentPad": 900,
+      "agentPadHandle": "@zecpumpcash",
+      "agentPadWrap": false,
+      "bnAgent": 303,
+      "bnAgentHandle": "@Fistagent_",
+      "bnAgentWrap": false,
+      "elysium": 212,
+      "elysiumHandle": "@ArgusOnElysium",
+      "elysiumWrap": false,
+      "freeMint": 400,
+      "freeMintHandle": "@PonkeAgent",
+      "freeMintWrap": false,
+      "frozen": false,
+      "at": "2026-12-08 01:33 CST",
+      "note": "R2613 GetXAPI user/tweets 路径下厚表仅抽样；cursor 按原分片终点推进记录。"
     },
     "pushShaR2401": "cea2acefe4e65b6b0d56a0cf7ac3babaec7b1def",
     "round2402Added": [
@@ -65126,7 +65128,7 @@
       "note": "pace 轮 ufAccountShard=48，两次 from: 合查 24+24，未翻页。从 cursor 1936 @bawspad 起，kept 48 至 @GetTroopers，cursor 前进到 1984 @ZeroPunksNFT。"
     },
     "mentionsNextRest": [
-      "打新"
+      "挖矿"
     ],
     "coreKwThis": [],
     "coreKwDeferred": [
@@ -70712,7 +70714,31 @@
       "mentionsThin_GIWA": false,
       "mentionsThin_DogeEVM": false,
       "mentionsRest_打新": false
-    }
+    },
+    "provider": "getxapi",
+    "getxapi": {
+      "used": true,
+      "calls": 26,
+      "spendUsdEst": 0.025,
+      "balance_total_before": 40.14,
+      "balance_total_after": 40.11,
+      "plan_credits_remaining": 39.963,
+      "credits_remaining": 0.147,
+      "kwDeferred": true,
+      "kwDeferredReason": "advanced_search / user_search 持续 429/503；本轮停掉关键词重试，改记 deferred",
+      "primaryPath": "user/tweets + official HTTP",
+      "at": "2026-12-08 01:33 CST"
+    },
+    "updatesR2613": [
+      "quantum-punks: live public mint continued; progress API stale/429; le2h=false (window already notified)",
+      "bibi-ai: HTTPS 200 title='BIBIAI · AI MEME 开放式发射平台'",
+      "runin-ai: HTTPS 200 title='RuninAI · $RMINE Mining'",
+      "pi-mint: HTTPS 200 title='Pi · 份额锻造'",
+      "coffee-agents: HTTPS 200 title='Coffee Agents — Mint'",
+      "jumak-sanjeok: HTTPS 200 title='JUMAK'",
+      "coinop-tape: HTTPS 200 title='tape://'",
+      "hatchpad: HTTPS 200 title='HATCHPAD'"
+    ]
   },
   "candidates": [
     {
@@ -77976,8 +78002,8 @@
       "le2h": false,
       "firstSeen": "2026-12-04 14:29:12 CST",
       "addedAt": "2026-12-04 14:29:12 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
       "chain": "BNB Chain",
       "category": "打新",
       "zone": "打新",
@@ -78050,8 +78076,8 @@
         "endAt": "2026-12-07 21:00:00 CST",
         "ca": "0x6ff16Bf9b4287aeC26F07857535D4BbfBBb9bd20",
         "token": "0x5E172E5fb15aEeA2BaD05841CBC85d9F8FA4cfF1",
-        "lastChecked": "2026-12-08 01:20:32 CST",
-        "note": "【R2612】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2611 仍为 0/0）。已通知开窗，不重推。 / 【R2611】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2610 仍为 0/0）。已通知开窗，不重推。 / 【R2610】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2609 仍为 0/0）。已通知开窗，不重推。 / 【R2609】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2608 仍为 0/0）。已通知开窗，不重推。 / 【R2608】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2607 仍为 0/0）。已通知开窗，不重推。 / 【R2607】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2606 仍为 0/0）。已通知开窗，不重推。 / 【R2606】窗已到点结束（timeLeft=0），尚未 finalize（isSuccess=false，lpAdded=false）。官方接口 currentShares=0、minterCount=0（相对 R2605 的 10/1）。已通知开窗，不重推。 / 【R2605】窗已到点结束（timeLeft=0），尚未 finalize。currentShares=10、minterCount=1。已通知开窗，不重推。 / 【R2604】/api/progress 仍 currentShares=10、minterCount=1，窗约 0.42 小时到期。已通知开窗，不重推。 / 【R2582】零 X 未拉官号。官网 mintagent.meme 仍 HTTPS 200，标题 Pi · 份额锻造；/api/progress 现为 currentShares=10、minter…",
+        "lastChecked": "2026-12-08 01:33 CST",
+        "note": "【R2613】HTTPS 200 title='Pi · 份额锻造'；api/progress={\"ok\": true, \"blockNumber\": \"137995445\", \"blockTimestamp\": \"1796664784\", \"blockTag\": \"0x839a4b5\", \"blockHash\": \"0x5ae8c1948657ded755a5e4509be7300e1d2a86b9e454691abfd3bde732df9443\", \"checkedAtMs\": 1796664785228, \"registry。窗已结束仍未 finalize 则续报不重推。",
         "officialPost2": "https://x.com/Dogeojrw/status/2128730285294669952",
         "officialPost2At": "2026-12-04 13:57:04 CST",
         "siteCheckedAt": "2026-12-08 01:20:32 CST",
@@ -78075,7 +78101,68 @@
           "windowEnded": true,
           "checkedAt": "2026-12-08 01:20:32 CST"
         },
-        "minterCount": "0"
+        "minterCount": "0",
+        "officialProgress": {
+          "ok": true,
+          "blockNumber": "137995445",
+          "blockTimestamp": "1796664784",
+          "blockTag": "0x839a4b5",
+          "blockHash": "0x5ae8c1948657ded755a5e4509be7300e1d2a86b9e454691abfd3bde732df9443",
+          "checkedAtMs": 1796664785228,
+          "registry": "0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F",
+          "treasury": "0x30f2f765d624d5078e58042B901A135Af009F0A9",
+          "token": "0x5E172E5fb15aEeA2BaD05841CBC85d9F8FA4cfF1",
+          "startTime": "1796389200",
+          "endTime": "1796648400",
+          "deadlineEnabled": true,
+          "currentShares": "0",
+          "GLOBAL_CAP": "10000",
+          "SHARE_PRICE": "3000000000000000",
+          "MIN_SHARES_PER_TX": "1",
+          "MAX_SHARES_PER_TX": "10",
+          "BASE_MAX_SHARES": "10",
+          "REFERRAL_BONUS": "2",
+          "isFinalized": false,
+          "isSuccess": false,
+          "lpAdded": false,
+          "lpLocked": false,
+          "tokensLocked": true,
+          "lpTokensMinted": "0",
+          "treasuryOwed": "0",
+          "openTime": "0",
+          "minterCount": "0",
+          "DURATION": "259200",
+          "tokenPerShare": "1050000000000000000000",
+          "TOTAL_SUPPLY": "21000000000000000000000000",
+          "started": true,
+          "timeUntilStart": "0",
+          "timeLeft": "0",
+          "pair": "0x098Fd99fbc9818C28Aa1D9aA18456eF29296f69D",
+          "REFUND_BPS": "8000",
+          "token_totalSupply": "21000000000000000000000000",
+          "token_decimals": "18",
+          "token_transfersLocked": true,
+          "token_name": "Pi",
+          "token_symbol": "Pi",
+          "token_forge": "0x6ff16Bf9b4287aeC26F07857535D4BbfBBb9bd20",
+          "token_pair": "0x098Fd99fbc9818C28Aa1D9aA18456eF29296f69D",
+          "token_currentSellTax": "600",
+          "token_BUY_TAX_BPS": "200",
+          "token_SELL_TAX_BPS_PHASE1": "600",
+          "token_SELL_TAX_BPS_PHASE2": "400",
+          "token_SELL_TAX_BPS_LATE": "200",
+          "token_PHASE1_DURATION": "300",
+          "token_PHASE2_END": "900",
+          "token_BUYBACK_INTERVAL": "30",
+          "token_nextTaxBuybackIn": "0",
+          "token_openTime": "0",
+          "token_treasury": "0x30f2f765d624d5078e58042B901A135Af009F0A9",
+          "token_priceGuard": "0xcD8d5AD49227ceC1fBfCA44eA84B6C405bAA3fcC",
+          "totalSupply": "21000000000000000000000000",
+          "decimals": "18",
+          "transfersLocked": true,
+          "via": "server"
+        }
       },
       "updated": "2026-12-04 23:46:48 CST",
       "touch_site": true
@@ -80296,7 +80383,7 @@
       "handle": "OrdVibeHQ",
       "focus": false,
       "round": 2431,
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "le2h": false,
       "status": "live",
       "chain": "Bitcoin",
@@ -83869,7 +83956,7 @@
       "newThisRound": false,
       "firstSeen": "2026-12-02 10:03:25 CST",
       "addedAt": "2026-12-02 10:03:25 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "dsFallback": true,
       "dsReason": "DeepSeek HTTP 401 invalid api key (tail e5bb)；判断/文案/打分为本地兜底（dsFallback），未改用高成本模型。",
@@ -169151,7 +169238,7 @@
         "risk": 80,
         "overall": 60
       },
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "twitter": "@voiddex_fun",
       "handle": "@voiddex_fun",
       "followers": 93,
@@ -177517,8 +177604,8 @@
       "followers": 49,
       "firstSeen": "2026-11-02 01:49 CST",
       "addedAt": "2026-11-02 01:49 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "note": "DS admit+score64；免费LIVE须notify；config X=Tablivip121370 NF改用@RuninAI_com；本雷达不执行mint",
       "mintProgress": "freeClaimed=4444满 sold≈170",
       "onchain": {
@@ -177537,11 +177624,11 @@
       "le2h": false,
       "xFollowers": 49,
       "schedule": {
-        "lastChecked": "2026-12-08 01:20:32 CST",
+        "lastChecked": "2026-12-08 01:33 CST",
         "le2h": false,
         "timezone": "Asia/Shanghai",
         "source": "https://x.com/RuninAI_com/status/2125813709276934470",
-        "note": "【R2612】昨日日常 20:00 CST 窗已过，下一档约今日 20:00 CST，不按首次 ≤2h 重推。官网仍 200。 / 【R2611】昨日日常 20:00 CST 窗已过，下一档约今日 20:00 CST，不按首次 ≤2h 重推。官网仍 200。 / 【R2610】昨日日常 20:00 CST 窗已过，下一档约今日 20:00 CST，不按首次 ≤2h 重推。官网本轮恢复 200。 / 【R2609】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。本轮站点 TLS eof，未改判下线。 / 【R2608】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。本轮站点 TLS eof，未改判下线。 / 【R2607】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。本轮站点 TLS eof，未改判下线。 / 【R2606】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。官网仍 200。 / 【R2605】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。本轮站点 TLS eof，未改判下线。 / 【R2604】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。官网仍 200。 / 【R2603】日常 20:00 CST 窗到点也不按首次 ≤2h 重推。官网本轮恢复 200。 / 【R2602】日常 20:00 CST 窗即使临近也不按首次 ≤2h 重推。本轮站点 TLS eof，未改判下线。 / 【R2601】日常 20:00 CST 窗即使临近也不按首次 ≤2h 重推。官网仍 200。 / 【R2600】日常 20:00 CST 窗即使临近也不按首次 ≤2h 重推。官网仍 200。 / 【R2599】日常 20:00 CST 窗未到 ≤2h；官网本轮恢复 200。不重推。 / 【R2387】静号路径再见 @RuninAI_com 讨论 fair-mint 机制，并重申 $RMINE 自 11 月 25 日起 PoW 挖矿、每日 20:00 CST 窗口。官网 https://runinai.com/ 上轮已 200。这是已 LIVE 并已通知的日常窗，本轮复核时窗口已过，不是新的 ≤2h 开盘，不重推。本号不自动铸造/挖矿。",
+        "note": "【R2613】HTTPS 200 title='RuninAI · $RMINE Mining'。日常窗约今日 20:00 CST，非首次≤2h，不重推。GetXAPI 见官号 fair-mint 一键发射即将上线（非本轮新开窗）。",
         "site": 200,
         "checkedAt": "2026-11-21 07:33 CST",
         "latestPost": "https://x.com/RuninAI_com/status/2129863398745845816",
@@ -236868,9 +236955,9 @@
         "status": "live",
         "timezone": "Asia/Shanghai",
         "mintStatus": "new phase live",
-        "note": "【R2612】官网仍 200。已通知窗口已过约 9.61 小时，不重推。 / 【R2611】官网仍 200。已通知窗口已过约 8.88 小时，不重推。 / 【R2610】官网仍 200。已通知窗口已过约 8.49 小时，不重推。 / 【R2609】官网仍 200。已通知窗口已过约 7.78 小时，不重推。 / 【R2608】官网仍 200。已通知窗口已过约 7.22 小时，不重推。 / 【R2607】官网仍 200。已通知窗口已过约 6.68 小时，不重推。 / 【R2606】官网仍 200。已通知窗口已过约 6.14 小时，不重推。 / 【R2605】官网仍 200。已通知窗口已过约 5.41 小时，不重推。 / 【R2604】官网仍 200。已通知窗口已过约 4.84 小时，不重推。 / 【R2603】官网仍 200、「铸造已开启」。已过 ≤2h，不重推。 / 【R2602】官网仍 200、「铸造已开启」。已过 ≤2h，不重推。 / 【R2601】官网仍 200、「铸造已开启」。已过 ≤2h，不重推。 / 【R2600】官网仍 200、「铸造已开启」。已过 ≤2h，不重推。 / 【R2599】同帖续报，官网仍 200。仍 ≤2h，已通知，不重推。 / 【R2598】官号续称 FAIR MINT IS NOW LIVE（15:44 CST 同帖）。官网 bibiai.meme 仍 HTTPS 200，页上写「铸造已开启」。距开窗约 83 分钟，仍 ≤2h，但已在 R2596 首次通知，不重推。",
+        "note": "【R2613】HTTPS 200 title='BIBIAI · AI MEME 开放式发射平台'。已通知窗口已过，不重推。",
         "source": "https://x.com/bibiainft",
-        "lastChecked": "2026-12-08 01:20:32 CST",
+        "lastChecked": "2026-12-08 01:33 CST",
         "le2h": false,
         "siteCheckedAt": "2026-12-08 01:20:32 CST",
         "site": 200,
@@ -236901,7 +236988,7 @@
       "round": 372,
       "addedAt": "2026-10-23 04:36 CST",
       "firstSeen": "2026-10-23 04:36 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "lastRefreshedAt": "2026-10-23 04:36 CST",
       "scores": {
         "early": 92,
@@ -236929,7 +237016,7 @@
       "focus": false,
       "alert": true,
       "source": "X+DS R372",
-      "updatedAt": "2026-12-08 01:20:32 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
       "altHandle": "BIBIAI_MEME",
       "xFollowers": 1480,
       "newThisRound": false,
@@ -304584,10 +304671,10 @@
         "status": "watching",
         "timezone": "Asia/Shanghai",
         "mintStatus": "daily_results",
-        "note": "【R2612】上一档 2026-12-07 20:30 CST 已过，下一档约 2026-12-08 20:30 CST，不是当前 ≤2h，不按新窗推送。 / 【R2611】上一档 2026-12-07 20:30 CST 已过，下一档约 2026-12-08 20:30 CST，不是当前 ≤2h，不按新窗推送。 / 【R2610】上一档 2026-12-07 20:30 CST 已过，下一档约 2026-12-08 20:30 CST，不是当前 ≤2h，不按新窗推送。 / 【R2609】今日 20:30 CST 每日结果档已过，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2608】今日 20:30 CST 每日结果档已过，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2607】今日 20:30 CST 每日结果档已过，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2606】今日 20:30 CST 每日结果档已过，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2605】今日 20:30 CST 每日结果档已过，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2604】今日 20:30 CST 每日结果档到点，零 X 未核官帖，不按新窗推送。下一档约 2026-12-08 20:30 CST。 / 【R2582】零 X 未拉官号。既有记录仍为每日结果 12:30 UTC。上一档 2026-12-06 20:30 CST 核验时已过约 11.22 小时；下一档约为 2026-12-07 20:30 CST，核验时距该档约 12.78 小时，尚未进入 <=2h。属每日节奏，不是新的铸造窗，不按新窗推送。",
+        "note": "【R2613】HTTPS 200 title='JUMAK'",
         "openAt": "2026-10-21 20:30",
         "source": "https://x.com/Jumak_app/status/2121196387706753415",
-        "lastChecked": "2026-12-08 01:20:32 CST",
+        "lastChecked": "2026-12-08 01:33 CST",
         "le2h": false,
         "resultsAt": "2026-12-07 20:30 CST",
         "resultsAtISO": "2026-11-13T20:30:00+08:00",
@@ -304599,7 +304686,7 @@
       "riskScore": 72,
       "addedAt": "2026-10-20 21:15 CST",
       "firstSeen": "2026-10-20 21:15 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "scores": {
         "early": 82,
         "actionable": 78,
@@ -304630,7 +304717,7 @@
         "note": "本轮日常续更，只刷 lastChecked。",
         "lastChecked": "2026-11-12 11:07:46 CST"
       },
-      "updatedAt": "2026-12-08 01:20:32 CST"
+      "updatedAt": "2026-12-08 01:33 CST"
     },
     {
       "id": "ammora",
@@ -355900,7 +355987,7 @@
       "firstSeen": "2026-11-05 17:25 CST",
       "discoveredAt": "2026-11-05 17:25 CST",
       "admittedAt": "2026-11-05 17:25 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "dsAdmitReason": "Robinhood 链原生 OpenSea 的 FREE mint（supply 3333），尚未开铸且正在发放 WL/GTD，属于极早期打新窗口",
       "summary": "Robinhood 链 cozy cat care 游戏 NFT；FREE mint 3333；官推+官网；WL/GTD 进行中。",
       "whatsNew": "【R2612】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2611】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2610】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2609】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2608】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2607】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2606】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2605】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2604】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2603】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2602】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2601】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。未见新的铸造钟点，不是当前 ≤2h，不重推。 / 【R2600】官网 kitzyclubz.xyz 仍 HTTPS 200，标题 Kitzyclubz — Small paws. Big adventures.。免费铸造仍为 12 月 9 日，不是当前 ≤2h，不重推。 / 【R2599】官网 kitzyclubz.xyz 仍 HTTPS 200。免费铸造仍为 12 月 9 日，不是当前 ≤2h，不重推。 / 【R2598】官网 kitzyclubz.xyz 仍 HTTPS 200。免费铸造仍为 12 月 9 日，不是当前 ≤2h，不重推。 / 【R2597】15:01 CST 官帖确认 12 月 9 日免费铸造，reveal 为当天 17:00 UTC（12-10 01:00 CST）。官网仍 200。不是 ≤2h，不重推。 / 【R2493】官帖 https://x.com/Kitzyclubz/status/2128876048964284656（2026-12-04 23:36 CST）宣布 December 9 is mint day，免费铸造，并称 OpenSea eligibility checker 已上线。官网 https://kitzyclubz.xyz 于 2026…",
@@ -408002,14 +408089,14 @@
       "newThisRound": false,
       "firstSeen": "2026-11-25 10:48:11 CST",
       "addedAt": "2026-11-25 10:48:11 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "le2h": false,
       "schedule": {
         "status": "live",
         "timezone": "Asia/Shanghai",
         "le2h": false,
-        "lastChecked": "2026-12-08 01:20:32 CST",
+        "lastChecked": "2026-12-08 01:33 CST",
         "officialHandle": "@thecoffeeagents",
         "officialPost": "https://x.com/thecoffeeagents/status/2125415972916084906",
         "officialPostAt": "2026-11-25 10:27:00 CST",
@@ -408037,7 +408124,7 @@
         "revealAtCST": "2026-12-09",
         "officialPost7": "https://x.com/thecoffeeagents/status/2129733751139860846",
         "officialPost7At": "2026-12-07 08:24:29 CST",
-        "note": "【R2612】官网仍 200。官方免费截止 2026-12-07 20:00 CST 已过约 5.34 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2611】官网仍 200。官方免费截止 2026-12-07 20:00 CST 已过约 4.61 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2610】官网仍 200。官方免费截止 2026-12-07 20:00 CST 已过约 4.22 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2609】官网仍 200。官方免费截止 20:00 CST 已过约 3.51 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2608】官网仍 200。官方免费截止 20:00 CST 已过约 2.96 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2607】官网仍 200。官方免费截止 20:00 CST 已过约 2.42 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2606】官网仍 200。官方免费截止 20:00 CST 已过约 1.87 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2605】官网仍 200。官方免费截止 20:00 CST 已过约 1.14 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。 / 【R2604】官网仍 200。官方免费截止 20:00 CST 已过约 0.58 小时，静态页无实时进度，零 X 未核官帖，不改判、不重推。",
+        "note": "【R2613】HTTPS 200 title='Coffee Agents — Mint'。GetXAPI 官帖：free mint closes Dec 7 19:00 WIB，约 205/1500 claimed；截止已过，不重推。",
         "siteCheckedAt": "2026-12-08 01:20:32 CST",
         "site": 200,
         "siteTitle": "Coffee Agents — Mint",
@@ -441167,7 +441254,7 @@
       "round": 2543,
       "firstSeen": "2026-12-06 09:02:21 CST",
       "addedAt": "2026-12-06 09:02:21 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "id": "starkpad-fun",
       "name": "STARKPad",
@@ -442135,8 +442222,8 @@
       "round": 2548,
       "firstSeen": "2026-12-06 12:04:49 CST",
       "addedAt": "2026-12-06 12:04:49 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
       "id": "coinop-tape",
       "name": "COIN-OP",
       "handle": "@coinop_tape",
@@ -442193,8 +442280,8 @@
         "distinctFrom": "coinopdotfun / @coinopdotfun / coinopdot.fun",
         "freeLIVE": false,
         "freeMintLIVE": false,
-        "lastChecked": "2026-12-08 01:20:32 CST",
-        "note": "【R2612】锦标赛报名截止 2026-12-07 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2611】锦标赛报名截止 2026-12-07 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2610】锦标赛报名截止 2026-12-07 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2609】锦标赛报名截止 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2608】锦标赛报名截止 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2607】锦标赛报名截止 22:00 CST 已过，不是 mint/开盘窗，不重推。 / 【R2606】锦标赛报名截止 22:00 CST，不是 mint/开盘窗，不重推。 / 【R2605】锦标赛报名截止 22:00 CST，不是 mint/开盘窗，不重推。 / 【R2604】锦标赛报名截止 22:00 CST，不是 mint/开盘窗，不重推。 / 【R2594】锦标赛报名截止 22:00 CST，不是 mint/开盘窗。",
+        "lastChecked": "2026-12-08 01:33 CST",
+        "note": "【R2613】HTTPS 200 title='tape://'",
         "officialPostR2594": "https://x.com/coinop_tape/status/2129822250367099273",
         "officialPostR2594At": "2026-12-07 14:16 CST",
         "tournament3ClosesAtCST": "2026-12-07 22:00 CST"
@@ -442514,7 +442601,7 @@
       "round": 2553,
       "firstSeen": "2026-12-06 14:49 CST",
       "addedAt": "2026-12-06 14:49 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "id": "tapefomo",
       "name": "TapeFomo",
@@ -442785,8 +442872,8 @@
       "round": 2555,
       "firstSeen": "2026-12-06 16:03 CST",
       "addedAt": "2026-12-06 16:03 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
       "id": "quantum-punks",
       "name": "Quantum Punks",
       "handle": "@quantum_punks",
@@ -442840,7 +442927,7 @@
         "chain": "Bitcoin",
         "freeLIVE": false,
         "freeMintLIVE": false,
-        "lastChecked": "2026-12-08 01:20:32 CST",
+        "lastChecked": "2026-12-08 01:33 CST",
         "note": "【R2612】公售仍 live。官方进度接口本轮返回 HTTP 429，不采信、不改写上次有效官方快照887/10000 phase=public（2026-12-07 22:19:48 CST）。独立链上（mempool.space 与 blockstream.info 均 200，stats 一致）tx_count=1124（相对 R2611 的 1123，本轮为 1124），内存池约 36 笔（相对约 34 笔）。本轮新见确认块 979171（2026-12-08 01:01:00 CST，本页 0 笔）、979172（2026-12-08 01:15:58 CST，本页 1 笔）。链尖高度 979172。公售已开约 4.34 小时，开后 2 小时窗已过，le2h=false。R2600/R2603/R2605 已通知或续报，不重推。 / 【R2611】公售仍 live。官方进度接口本轮返回 HTTP 429，不采信、不改写上次有效官方快照887/10000 phase=public（2026-12-07 22:19:48 CST）。独立链上（mempool.space 与 blockstream.info 均 200，stats 一致）tx_count=1123（相对 R2610 仍为 1123），内存池约 34 笔（相对约 31 笔）。本轮未见新确认块，链尖仍为 979170。公售已开约 3.61 小时，开后 2 小时窗已过，le2h=false。R2600/R2603/R2605 已通知或续报，不重推。 / 【R2610】公售仍 live。官方进度接口本轮返回 HTTP 429，不采信、不改写上次有效官方快照887/10000 phase=public（2026-12-07 22:19:48 CST）。独立链上（blockstream，mempool.space 本轮 TLS eof）tx_count=1123（相对 1105），内存池约 31 笔。本轮新确认块 979168 / 979169 / 979170（2026-12-07 23:45:06 CST）。公售已开约 3.22 小时，开后 2 小时窗已过，le2h=false。R2600/R2603/R2605 已通知或续报，不重推。 / 【R2609】公售仍 live。官方进度接口本轮返回 HTTP 429，不采信、不改写上次有效官方快照887/10000 phase=public（2026-12-07 22:19:48 CST）。独立链上 tx_count=1105（相对 1101），内存池约 41 笔。本轮新确认块 979167（23:09:16 CST）。公售已开约 2.51 小时，开后 2 小时窗已过，le2h=false。R2600/R2603/R2605 已通知或续报，不重推…",
         "opensAt": "2026-12-07 20:00:00 CST",
         "opensAtUTC": "2026-12-07T12:00:00Z",
@@ -442894,7 +442981,8 @@
           979171,
           979172
         ],
-        "addressSource": "mempool.space+blockstream.info"
+        "addressSource": "mempool.space+blockstream.info",
+        "officialProgressNote": "R2613 progress API unavailable: {'error': 'HTTPError:HTTP Error 429: Too Many Requests'}"
       },
       "highlights": [
         "官网已开并回链 @quantum_punks，10,000 份 Bitcoin L1 Ordinals，白名单免费铸只付网络费",
@@ -443271,7 +443359,7 @@
       "round": 2583,
       "firstSeen": "2026-12-07 08:27 CST",
       "addedAt": "2026-12-07 08:27 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "id": "hermes-liquid",
       "name": "Hermes Liquid",
@@ -444339,7 +444427,7 @@
       "round": 2588,
       "firstSeen": "2026-12-07 11:24 CST",
       "addedAt": "2026-12-07 11:24 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "id": "qwoop",
       "name": "Qwoop",
@@ -444616,7 +444704,7 @@
       "round": 2595,
       "firstSeen": "2026-12-07 15:34 CST",
       "addedAt": "2026-12-07 15:34 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
       "updatedAt": "2026-12-08 01:20:32 CST",
       "id": "montra-bot",
       "name": "Montrabot",
@@ -444799,8 +444887,8 @@
       "round": 2598,
       "firstSeen": "2026-12-07 17:07 CST",
       "addedAt": "2026-12-07 17:07 CST",
-      "lastChecked": "2026-12-08 01:20:32 CST",
-      "updatedAt": "2026-12-08 01:20:32 CST",
+      "lastChecked": "2026-12-08 01:33 CST",
+      "updatedAt": "2026-12-08 01:33 CST",
       "id": "hatchpad",
       "name": "HATCHPAD",
       "handle": "@4chanonchain",
@@ -444880,8 +444968,8 @@
         "feeVault": "D4aMDEeNeiLvBL59MqxojZvUXd5cDpLJF2Tmc6WiTsX",
         "chain": "Solana",
         "platform": "pump.fun frontend",
-        "lastChecked": "2026-12-08 01:20:32 CST",
-        "note": "【R2612】站点状态与上轮一致，不重推。 / 【R2611】站点状态与上轮一致，不重推。 / 【R2610】站点状态与上轮一致，不重推。 / 【R2609】站点状态与上轮一致，不重推。 / 【R2608】站点状态与上轮一致，不重推。 / 【R2607】站点状态与上轮一致，不重推。 / 【R2606】站点状态与上轮一致，不重推。 / 【R2605】站点状态与上轮一致，不重推。 / 【R2604】站点状态与上轮一致，不重推。 / 【R2603】站点状态与上轮一致，不重推。 / 【R2602】站点状态与上轮一致，不重推。 / 【R2601】站点状态与上轮一致，不重推。 / 【R2600】站点状态与上轮一致，不重推。 / 【R2599】站点状态与收录时一致，不重推。 / 【R2598】发币前端已上线，主网尚无 HATCHPAD 币。不是免费 mint，不按开窗重推以外的规则通知（本轮因新收录通知一次）。"
+        "lastChecked": "2026-12-08 01:33 CST",
+        "note": "【R2613】HTTPS 200 title='HATCHPAD'"
       }
     }
   ],
