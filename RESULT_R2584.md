@@ -34,7 +34,7 @@
 - openedThisRound: []
 - candidateCount: 5650
 - tenLanes: 打新｜挖矿｜台子/Meme｜GO盘｜LayerZero｜Elysium生态｜Tape/电路｜GIWA｜DogeEVM plus BTC/Starknet
-- pushSha: 41d6700647ab531a303d81da12323a7c2781bdde
+- pushSha: 6ca2ef8e4f385b725b229ccde2359514c87f4f7c
 - focusBanRespected: true
 
 ## laneReads
