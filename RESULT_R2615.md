@@ -62,6 +62,6 @@ QuantomGrid（@quantumgrid21）白名单/GTD 铸造刚开：官帖 01:39:31 CST 
 - NF_skip 新增：EmblemOnBSC、alliensmc（UF 分片 user/tweets 404，未连刷）。squeekchain 本轮 GetXAPI 亦 404，但属焦点官号，未写入 NF_skip。
 
 ## push
-- pushSha: (pending)
+- pushSha: 72c3aa32f45549573f2092043c9ed124b32af7a0
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
