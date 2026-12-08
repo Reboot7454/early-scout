@@ -38,6 +38,6 @@
 
 true — 真新收录 Resolve、Melting Face。
 
-- pushSha: （推送后补）
+- pushSha: 70e6e6e
 - docsSynced: true
 - discordPeekDeferred: true（无浏览器）
