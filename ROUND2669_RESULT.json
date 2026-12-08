@@ -1,0 +1,137 @@
+{
+ "round": 2669,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛 admit=[]，复核 finalAdmit=[]）；≤2h 窗口 Quantum Koala WL 12-09 05:00 CST 已开闸（官号 05:03 CST “whitelist mint is LIVE”，无改期；R2664 已通知）、Public 12-09 07:00 CST 与 The Eyes 官方 mint 12-09 06:00 CST（官号 05:00 CST “1 HOUR UNTIL MINT”；R2665 已通知）均无改期 → 不重复通知。",
+ "alertMessage": "【早期打新雷达 R2669】\n无新收录。\n≤2h 窗口：Quantum Koala WL 12-09 05:00 CST（已过 11 分，官号 05:03 CST 帖确认 “whitelist mint is LIVE”，无改期）、Public 12-09 07:00 CST（距约 1 小时 49 分）；The Eyes 官方 mint 12-09 06:00 CST（距约 0 小时 49 分，官号 05:00 CST 帖 “1 HOUR UNTIL MINT”，无改期）。均已通知过（R2664 / R2665），不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.028,
+  "balanceDeltaUsd": 0.028,
+  "balance_total": 38.978,
+  "balanceBefore": 39.006
+ },
+ "sharedRemaining": 19,
+ "xReads": 28,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 28,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "450 @Vaelorns -> 500 @Asciidogs",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 450-499)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + 3 user/tweets (@Quantum_koala01, @TheEyesBTC, @Kitzyclubz known window checks)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi (429 x1, ok on 2nd attempt)",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "挖矿 (getxapi)",
+  "silent": "GIWA (getxapi silent user/search “GIWA launch” ok 1st attempt, 1 user @VordaLaunch in-lib; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "reads": 2,
+  "plannedLane": "GIWA",
+  "userQueryRan": "GIWA launch (GetXAPI user/search, ok 1st attempt, 1 user @VordaLaunch already in library, 0 posts)",
+  "mentionQueryRan": "has:mentions (GIWA OR GIWA_by_Upbit) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 个栏位读成功（kwCore Elysium 前 1 次 429，第 2 次成功）。另 3 次 user/tweets（@Quantum_koala01、@TheEyesBTC、@Kitzyclubz）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 347 条近期帖，返回可解析 JSON：admit = []；le2h = [The Eyes 06:00 CST, Quantum Koala Public 07:00 CST]。DS 思考开启复核：finalAdmit = []，三个 ≤2h 窗口均已通知且无改期，notify=false。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@leptonpad",
+   "reason": "仅第三方小号称 Starknet 新发射台，未见官号帖，12-12 上线未能官方核实"
+  },
+  {
+   "handle": "@giwapunk",
+   "reason": "仅库内 @GIWAUP 联盟送 10 个免费 mint 名额，无官方 mint 时间或合约"
+  },
+  {
+   "handle": "@TecnoCoin",
+   "reason": "$TEC 早期 RandomX CPU PoW，仅第三方发现贴，缺官方推特"
+  },
+  {
+   "handle": "@MADANG",
+   "reason": "仅第三方称将独家上线 GIWA 主网，无官方帖、无时间、无合约"
+  },
+  {
+   "handle": "@CrawlScan_",
+   "reason": "03:37 CST “DEEP SCAN IS NOW LIVE ON ELYSIUM”，扫描工具功能更新，非代币打新"
+  },
+  {
+   "handle": "@stox_xyz / @getgatewright / @Pairdfamily / @corpus_protocol",
+   "reason": "与 R2668 相同，无新证据，维持不收"
+  }
+ ],
+ "windows": {
+  "quantum-koala": "官号 12-09 05:03 CST 新帖 “The alarm worked this time. Quantum Koala whitelist mint is LIVE. FREE MINT … Public opens in 2 hours, at 6 PM EST.” → WL 12-09 05:00 CST 已按时开闸，Public 12-09 07:00 CST，无改期；R2664 已通知（含 WL 与 Public），本轮不重复。",
+  "the-eyes": "官号 12-09 05:00 CST 新帖 “1 HOUR UNTIL MINT … The official mint link will be released across our official channels at 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST，无改期；R2665 已通知，本轮不重复。",
+  "kitzyclubz": "官号：免费 mint 12-09 GTD 14:00 UTC=22:00 CST / FCFS 23:00 CST / Public 12-10 00:00 CST，不在 ≤2h。"
+ },
+ "watches": {
+  "canton": "HTTP 200",
+  "glaze": "HTTP 429",
+  "tokenWorks": "HTTP 200"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "挖矿"
+ ],
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "pushSha": null
+}
