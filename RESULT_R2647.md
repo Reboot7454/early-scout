@@ -55,4 +55,4 @@
 
 false — 无真新收录；Ape Den ≤2h 已在 R2642 通知；Octopus 仅第三方钟点，不推。
 
-- pushSha: 64fe69c
+- pushSha: 7894cdf（R2647 数据提交 64fe69c；本提交修正 DS/额度记录并补 ROUND2647_RESULT.json）
