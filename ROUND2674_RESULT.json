@@ -1,0 +1,108 @@
+{
+ "round": 2674,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛 admit=[@quantumlogxyz] 为库内旧卡 quantumlogs R2443 重复，复核 finalAdmit=[]）；≤2h 仅 Quantum Koala Public 07:00 CST（R2664 已通知，无改期）；The Eyes Public 12-09 09:00 CST 在 06:56 CST 时尚未进入 ≤2h。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.026,
+  "balanceDeltaUsd": 0.026,
+  "balance_total": 38.832,
+  "balanceBefore": 38.858
+ },
+ "sharedRemaining": 19,
+ "xReads": 26,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 26,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "700 @bubbletradin -> 750 @XiangHao91647",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 700-749)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@Quantum_koala01, @TheEyesBTC)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "挖矿 (getxapi silent user/search “GPU mine” 429 x5 -> deferred; silent mentions ok 20 posts)"
+ },
+ "kwDeferred": [
+  "silent user/search 挖矿 “GPU mine” (HTTP 429 x5)"
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 22,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 22,
+  "userSearchDeferred": true
+ },
+ "le2h": [
+  {
+   "project": "Quantum Koala Public",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true
+  }
+ ],
+ "le2hNearMiss": [
+  {
+   "project": "The Eyes Public",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": false,
+   "note": "官号最新仍 12-09 06:14 CST；06:00 CST 帖写 Public 5PM PST / 8PM EST；06:56 CST 时距约 2 小时 4 分，07:00 CST 起进入 ≤2h"
+  }
+ ],
+ "watchNotAdmit": [
+  "@quantumlogxyz (=库内 quantumlogs R2443 重复)",
+  "@mezzanine_fi (12-10 22:00 CST 第二市场，非 mint)",
+  "@Pairdfamily",
+  "@corpus_protocol",
+  "@mutual_sol",
+  "@usekrisis",
+  "@tecnocoin",
+  "AnewOneFun"
+ ],
+ "dsFirstPassAdmit": [
+  "@quantumlogxyz"
+ ],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": ""
+}
