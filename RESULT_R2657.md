@@ -2,6 +2,7 @@
 
 - 时间：2026-12-09 01:23 CST（Asia/Shanghai）
 - provider: getxapi（共享 X 未调用；开跑 scripts/x_budget.py 读到共享 remaining 19，near-exhausted，按用户 22:22 CST 规则全部栏位走付费 GetXAPI，按 ample 力度扫）
+- pushSha: 338c74b
 - xBlocked: false
 - 共享 X：0 次；remainingBefore 19 → remaining 19（未动）
 - GetXAPI：25 次栏位读成功（UF 4 + 必盯/薄栏 Watch 4 + 六薄栏独立 KW 6 + 静号 user/search 1 + 静号 mentions 1 + 核心栏 5 含打新 + 薄栏 mentions 3 + 其余 mentions 1）；静号 user/search “TapeOut” 首次 429，重试成功。spendUsdEst ≈ $0.025，balance_total 39.297（开跑 39.322）
