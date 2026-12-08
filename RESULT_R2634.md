@@ -16,6 +16,7 @@
 - fatCursors: agentPad 3→19 @Ptahtrade；bnAgent 316→331 @TriForgeAgent；elysium 225→240 @MonchiesNFT；freeMint 423→438 @Hood_Bitz
 - dsFallback: true（DeepSeek deepseek-flash 401 Authentication Fails，密钥无效；本地筛选）
 - docsSynced: true
+- pushSha: c7e63a7
 - discordPeekDeferred: true（沿用此前补 Peek 撞 Discord 登录墙；本轮未开浏览器）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore 含打新。Elysium / GO盘 核心关键词本轮未单列，alloc.kwCore=3 用在 打新、挖矿、台子/Meme）
 
