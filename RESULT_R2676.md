@@ -44,4 +44,4 @@ false — 无新收录；≤2h 仅 The Eyes Public 09:00 CST（R2675 已通知�
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2676）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: 见 ROUND2676_RESULT.json（推送后回填）
+- pushSha: 6298cda
