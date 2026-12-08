@@ -1,0 +1,72 @@
+{
+  "round": 2633,
+  "at": "2026-12-08 16:28 CST",
+  "notify": false,
+  "notifyReason": "无本轮新收录；District 49 17:00 CST FREE mint 距约 0.5 小时仍在 ≤2h，但 R2632 已首次通知，同窗不重推；QuantomGrid Public 已开，R2628 已通知；Quantum Punks 官帖称今晚 20:00 CST 关窗（关窗非开铸），不推。",
+  "alertMessage": "",
+  "newThisRound": [],
+  "firstTimeLe2h": [],
+  "provider": "shared-x",
+  "xBlocked": true,
+  "blockedReason": "shared X connector approval card expired before anyone answered; not retried this run",
+  "getxapiUsed": false,
+  "getxapi": {
+    "used": false,
+    "reason": "08:00 CST 后例行 scout 不烧 GetXAPI；仅共享 1000 用尽后才作后备，共享未被证明用尽"
+  },
+  "sharedRemaining": null,
+  "xReads": 0,
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "mode": "ample",
+  "eveningReserve": 80,
+  "kwDeferred": true,
+  "laneReads": {
+    "userFollowWatch": false,
+    "mustLe2h": false,
+    "thinWatch": false,
+    "kwThin_LayerZero": false,
+    "kwThin_Tape/电路": false,
+    "kwThin_GIWA": false,
+    "kwThin_DogeEVM": false,
+    "kwThin_BTC": false,
+    "kwThin_Starknet": false,
+    "fat_agentPad": false,
+    "fat_bnAgent": false,
+    "fat_elysium": false,
+    "fat_freeMint": false,
+    "kwCore_打新": false,
+    "kwCore_挖矿": false,
+    "kwCore_Elysium": false,
+    "kwCore_台子/Meme": false,
+    "kwCore_GO盘": false,
+    "mentionsThin": false,
+    "mentionsRest": false
+  },
+  "publicTimelineReads": {
+    "source": "api.fxtwitter.com public timelines",
+    "ok": 198,
+    "attempted": 272,
+    "ufShard": "35/50"
+  },
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0
+  },
+  "ufCursor": "1814 @radiance_meme (frozen)",
+  "dsFallback": true,
+  "dsNote": "DeepSeek deepseek-flash（思考开启）本轮试一次即 401 Authentication Fails",
+  "discordPeekDeferred": true,
+  "docsSynced": true,
+  "updates": {
+    "district-49": "官帖未变；资料帖数 142→143 但公开时间线 500 读不到内容；/api/mint 503，preview-status mintEnabled=false；≤2h 内，R2632 已通知",
+    "quantomgrid": "config post 仍 14:57:38 CST 官帖；minted 266→332",
+    "quantum-punks": "13:43 CST 官帖 Mint closes tonight at 12:00 UTC（=20:00 CST），关窗非开铸",
+    "qlock": "最新为转发 pqsbcats 二级市场交易开放，非新 mint"
+  },
+  "panel": "https://reboot7454.github.io/early-scout/"
+}
