@@ -1,0 +1,127 @@
+{
+ "round": 2663,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无新收录；无新的 ≤2h 官方窗口（The Eyes 官方 12-09 06:00 CST，距本轮约 2h43m）",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balanceDeltaUsd": 0.025,
+  "balance_total": 39.142,
+  "balanceBefore": 39.167
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "150 @beepboopmeme -> 200 @Wheelpadfun",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 150-199)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "打新 (getxapi)",
+  "silent": "挖矿 (getxapi silent user/search “GPU mine” ok 1st attempt; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 22,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 22,
+  "reads": 2,
+  "plannedLane": "挖矿",
+  "userQueryRan": "GPU mine (GetXAPI user/search; ok on 1st attempt, 20 users)",
+  "mentionQueryRan": "has:mentions (\"GPU mine\" OR \"NFT miner\" OR \"PoW mine\") -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 次 GetXAPI 栏位读首次成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1 + mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 330 条近期帖，返回可解析 JSON：admit = []；le2h 列 The Eyes 06:00 CST（超出 ≤2h）。独立证据整理后 DS 思考开启复核：finalAdmit = []，le2h = []。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@TRYDdotFUN",
+   "reason": "仅第三方 @iwasiceking 03:08 CST 推荐（发射台“1 coin per meta”，附 CA 7R1ynf…TRYD），无项目官号帖、无开盘时间；库内无；DS 首筛/复核 watch"
+  },
+  {
+   "handle": "@Proof_Of_Grind / @piglets_hq / @chippiesnfts / @yorakustudios",
+   "reason": "第三方 WL/免费 mint 推荐帖，无官号开铸时间；维持观察"
+  },
+  {
+   "handle": "$MADANG",
+   "reason": "第三方 @0xMysthend 称 “NOT live yet”，将独家上线 GIWA 主网，无时间；维持观察"
+  },
+  {
+   "handle": "@mori_robinhood / @TosheezNFT / @TheTiredFun",
+   "reason": "第三方推荐，库内已有"
+  },
+  {
+   "handle": "@giwapunk / @leptonpad / @qpadstarknet / @SlayOnStarknet",
+   "reason": "本轮无新官帖，维持观察"
+  }
+ ],
+ "windows": {
+  "the-eyes": "官帖 12-09 03:00 CST “ONE FINAL REMINDER. 3 HOURS TO GO … The hunt begins today at 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST，距本轮约 2h43m，不在 ≤2h",
+  "district-49": "官帖 03:00 CST 游戏内 gold party 23:00 UTC（= 07:00 CST），非 mint/开盘"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "打新"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "挖矿"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "",
+ "pushSha": null
+}
