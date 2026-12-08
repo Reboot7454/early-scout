@@ -1,0 +1,124 @@
+{
+ "round": 2653,
+ "notify": true,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "旧卡 Hushkin 新的官方阶段窗口：官号 00:00 CST 帖 “GTD mint is live… FCFS starts at 5 PM UTC” = FCFS 12-09 01:00 CST（≤2h），此前未就此官方窗口通知过",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.024,
+  "balance_total": 39.396,
+  "balanceBefore": 39.42
+ },
+ "sharedRemaining": 19,
+ "xReads": 24,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 24,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2681 @bronkxbank26 -> 2731 @emorningxyz",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2681-2730)",
+  "mustLe2h": "getxapi (thin watch 55 incl. zetchfun, 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, LayerZero, Tape/电路 (getxapi)",
+  "mentionsRest": "打新 (getxapi)",
+  "silent": "台子/Meme (getxapi mentions ok 20 posts; user/search 429 x5 → deferred)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 27,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 27,
+  "reads": 1,
+  "plannedLane": "台子/Meme",
+  "userQueryRan": "launchpad (GetXAPI user/search) — HTTP 429 on all 5 attempts (backoff 5/15/30/60s) → deferred",
+  "mentionQueryRan": "has:mentions (launchpad OR \"bonding curve\" OR SocialFi … OR \"prediction market\") -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "UF 4 批、必盯 4 批、六薄栏独立 KW、核心栏 5（含打新）、薄栏 mentions 3、其余 mentions 1、静号 mentions 全部一次成功；仅静号 user/search “launchpad” HTTP 429 ×5（5/15/30/60s 退避）→ 该子栏 deferred。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 393 条近期帖，返回可解析 JSON：admit = []；watch_not_admit 含 @Piglets_hq、@CircusLaunchpad、@MontraXYZ、@DiogenesElysium、@leptonpad、@qpadstarknet 等；le2h = Hushkin FCFS 2026-12-09 01:00 CST official=true。文案 alert 亦由 deepseek-flash 生成（短提示，reasoning 0）。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@Piglets_hq",
+   "reason": "Kingdom of Mudmere 1,111 Piglets freemint 开 WL（pigletcomics.xyz/apply），但本轮只有两条同文案第三方推广，未见官号帖与时间"
+  },
+  {
+   "handle": "@CircusLaunchpad",
+   "reason": "自述首发失败、筹备 V2 重启，无产品入口与时间表"
+  },
+  {
+   "handle": "@leptonpad / @qpadstarknet",
+   "reason": "Starknet 发射台仅第三方刷量喊单，无官号确认窗口；前轮已判不收，维持"
+  },
+  {
+   "handle": "@MontraXYZ",
+   "reason": "Elysium 主力发射台，规模已大非早期（库内）"
+  },
+  {
+   "handle": "@DiogenesElysium / @ElyportHQ",
+   "reason": "Elysium 已上线 meme/币，库内或仅转述，追高风险"
+  },
+  {
+   "handle": "@GenLayer / @qwcoin / @looplabsmeme / @perptools / @TecnoCoin",
+   "reason": "前轮已判不收，维持"
+  }
+ ],
+ "windows": {
+  "hushkin": "官号 12-09 00:00 CST “GTD mint is live… FCFS starts at 5 PM UTC” → 官方 FCFS 12-09 01:00 CST，≤2h，此前未就此官方窗口通知 → 本轮首次通知",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（≤2h），R2642 已通知，不重推",
+  "octopus": "官号 12-09 00:00 CST “GTD MINT LIVE...” 已开铸，不按开铸前 ≤2h 推",
+  "the-eyes": "官号 12-09 00:00 CST “6 HOURS” → 官方约 12-09 06:00 CST，不在 ≤2h",
+  "yorukai": "23:37 CST Just 111 left，剩余量提示，非新窗口"
+ },
+ "mentionsNext": [
+  "GIWA",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "挖矿"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2653】本轮无新收录。旧卡 Hushkin（@hushkinrh，Robinhood Chain 股票配对 NFT）官号首次明确阶段窗口：GTD 已于 12-09 00:00 CST 开放，FCFS 于 12-09 01:00 CST 开始，1 per wallet，0.0018 ETH（付费），OpenSea 链接见官帖。此前未就此官方 FCFS 窗口通知过。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
