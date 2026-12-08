@@ -54,3 +54,5 @@
 ## notify
 
 false — 无真新收录；Ape Den ≤2h 已在 R2642 通知；Octopus 仅第三方钟点，不推。
+
+- pushSha: 23c2a9b
