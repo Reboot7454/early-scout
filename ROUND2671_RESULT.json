@@ -1,0 +1,115 @@
+{
+ "round": 2671,
+ "notify": true,
+ "newThisRound": [
+  "quantummap"
+ ],
+ "newAdmits": [
+  {
+   "id": "quantummap",
+   "name": "QuantumMap",
+   "handle": "@Quantummapx",
+   "lane": "打新（BTC Ordinals）",
+   "x": "https://x.com/Quantummapx",
+   "focus": false,
+   "evidence": "官号 12-07 21:49 CST “QuantumMap is LIVE … 777cells. One map. Every cell can be minted exactly once.”；12-09 05:47 CST “The first QuantumMap have collapsed on Bitcoin”；官网 quantummaps.trade 回链官推"
+  }
+ ],
+ "notifyReason": "真新收录 QuantumMap（@Quantummapx，打新/BTC Ordinals）；≤2h 窗口 The Eyes 06:00 CST（R2665 已通知）、Quantum Koala Public 07:00 CST（R2664 已通知）无改期。",
+ "alertMessage": "【早期打新雷达 R2671】\n新收录：QuantumMap（@Quantummapx，打新 / BTC Ordinals）— 777 格地图每格仅 mint 一次，每钱包同时 1 格、保留 2 小时，需先在 X 发帖 tag 官号解锁；官号 12-07 21:49 CST “QuantumMap is LIVE”，12-09 05:47 CST 再推 “The first QuantumMap have collapsed on Bitcoin”；官网 quantummaps.trade 回链官推。\n≤2h 窗口：The Eyes 官方 mint 12-09 06:00 CST（已过 6 分，官号 05:45 CST “15 minutes.”，无改期）；Quantum Koala Public 12-09 07:00 CST（距约 0 小时 54 分，无改期）。均已通知过（R2665 / R2664），不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.029,
+  "balanceDeltaUsd": 0.029,
+  "balance_total": 38.915,
+  "balanceBefore": 38.944
+ },
+ "sharedRemaining": 19,
+ "xReads": 29,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 29,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "550 @hook404rh -> 600 @mochi_agent",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 550-599)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @Quantum_koala01, @JangdokFi, @Quantummapx)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "GO盘 (getxapi)",
+  "silent": "BTC (getxapi silent user/search “Ordinals mint” 429 x1 then ok on retry, 20 users; silent mentions ok 20 posts)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 43,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 43
+ },
+ "le2h": [
+  {
+   "project": "The Eyes",
+   "timeCST": "2026-12-09 06:00",
+   "official": true,
+   "alreadyNotified": true
+  },
+  {
+   "project": "Quantum Koala Public",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true
+  }
+ ],
+ "watchNotAdmit": [
+  "@JangdokFi",
+  "@quarkpad",
+  "AnewOneFun",
+  "@Ordcraft_World",
+  "@modelosfinance",
+  "@Pairdfamily"
+ ],
+ "dsFirstPassAdmit": [
+  "@Quantummapx",
+  "@quantumlogxyz"
+ ],
+ "dsReviewFinalAdmit": [
+  "@Quantummapx"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "pushSha": ""
+}
