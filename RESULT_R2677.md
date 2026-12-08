@@ -55,4 +55,4 @@ true — 新收录 CodeMen（@CodemenTech）。
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2677，含 codemen）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: PENDING
+- pushSha: ed3120d
