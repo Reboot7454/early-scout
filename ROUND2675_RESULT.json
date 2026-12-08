@@ -1,0 +1,120 @@
+{
+ "round": 2675,
+ "notify": true,
+ "newThisRound": [
+  "glass-launchpad"
+ ],
+ "newAdmits": [
+  {
+   "id": "glass-launchpad",
+   "handle": "@glasslaunch",
+   "lane": "台子/Meme",
+   "chain": "Solana",
+   "highlight": "Solana memecoin 发射台（Meteora DBC），官网 glasslaunch.xyz 与官推双向互链，$GLASS 12-10 01:00 CST fair launch，CA 未公布"
+  }
+ ],
+ "notifyReason": "真新收录 Glass Launchpad（DS 首筛与复核均 admit）+ The Eyes Public 12-09 09:00 CST 首次进入 ≤2h（此前未通知）。",
+ "alertMessage": "【早期打新雷达 R2675】\n新收录：Glass Launchpad（@glasslaunch，台子/Meme，Solana meme 发射台）；官网 glasslaunch.xyz 与官推双向互链，$GLASS 12-09 12:00 ET = 12-10 01:00 CST 与公共发射同日 fair launch，CA 未公布。\n≤2h：The Eyes（@TheEyesBTC）Public 免费 mint 12-09 09:00 CST（距约 1 小时 51 分，此前未通知）；Quantum Koala Public 已于 07:00 CST 开闸（R2664 已通知，不重复）。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.026,
+  "balanceDeltaUsd": 0.026,
+  "balance_total": 38.806,
+  "balanceBefore": 38.832
+ },
+ "sharedRemaining": 19,
+ "xReads": 26,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 26,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "750 @XiangHao91647 -> 800 @Variant_nft",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 750-799)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@Quantum_koala01, @TheEyesBTC)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "GO盘 (getxapi)",
+  "silent": "台子/Meme (getxapi silent user/search “launchpad” 429 x5 -> deferred; silent mentions ok 20 posts)"
+ },
+ "kwDeferred": [
+  "silent user/search 台子/Meme “launchpad” (HTTP 429 x5)"
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 30,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 30,
+  "userSearchDeferred": true
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": false,
+   "notifiedThisRound": true
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "note": "官号 07:01 CST “Public mint is LIVE”，已开闸"
+  }
+ ],
+ "watchNotAdmit": [
+  "@pecunfinance (migrating to Elysium, 无钟点)",
+  "@leptonpad",
+  "@giwapunk",
+  "@Kairos_Elysium",
+  "@MossAI_Official",
+  "@starkpad",
+  "@Sidoorxyz"
+ ],
+ "dsFirstPassAdmit": [
+  "@glasslaunch"
+ ],
+ "dsReviewFinalAdmit": [
+  "@glasslaunch"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "pushSha": ""
+}
