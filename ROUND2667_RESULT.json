@@ -1,0 +1,133 @@
+{
+ "round": 2667,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛 admit=[Paird/@Pairdfamily]，复核 finalAdmit=[]）；≤2h 窗口 Quantum Koala WL 12-09 05:00 CST（R2664 已通知）与 The Eyes 官方 mint 12-09 06:00 CST（R2665 已通知）官号时间线均无改期 → 不重复通知。",
+ "alertMessage": "【早期打新雷达 R2667】\n无新收录。\n≤2h 窗口：Quantum Koala WL 12-09 05:00 CST（距约 0 小时 23 分）、The Eyes 官方 mint 12-09 06:00 CST（距约 1 小时 23 分），均已通知过且官号无改期，不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.027,
+  "balanceDeltaUsd": 0.027,
+  "balance_total": 39.035,
+  "balanceBefore": 39.062
+ },
+ "sharedRemaining": 19,
+ "xReads": 27,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 27,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "350 @Fox3RH -> 400 @HoodiesRH",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 350-399)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + 2 user/tweets (@Quantum_koala01, @TheEyesBTC known window checks) + 1 user/tweets (@Pairdfamily candidate check)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "Elysium (getxapi silent user/search “Elysium mint” 429 x5 → deferred; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 29,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 29,
+  "reads": 1,
+  "plannedLane": "Elysium",
+  "userQueryRan": "deferred: Elysium mint (GetXAPI user/search 429 x5)",
+  "mentionQueryRan": "has:mentions (Elysium OR Enter_Elysium) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": true,
+ "kwDeferredNote": "24/25 个栏位读成功；静号 user/search “Elysium mint” 连续 429 五次（5s/15s/30s/60s 退避）→ 该静号 user/search deferred，静号 mentions 成功。另 3 次 user/tweets（@Quantum_koala01、@TheEyesBTC、@Pairdfamily）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 344 条近期帖，返回可解析 JSON：admit = [@Pairdfamily / Paird Protocol]；le2h = [Quantum Koala 05:00 CST, The Eyes 06:00 CST]。独立证据（Paird 官号时间线、资料栏网站为空、paird.family 仅 Private preview 访问码页、库内 R2394 “无独立官网，不收录”）后 DS 思考开启复核：finalAdmit = []，notify=false。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@Pairdfamily",
+   "reason": "官号 12-09 04:18 CST “Paird Protocol and token go live tomorrow on @Enter_Elysium”；无合约/具体钟点/可回链官网（资料栏网站空，paird.family 仅 Private preview 访问码页）；不满足 Elysium Announced+明确部署；库内 R2394 曾记不收录；DS 首筛 admit、复核 watch"
+  },
+  {
+   "handle": "@qpadstarknet",
+   "reason": "仅第三方喊单称 Starknet launchpad，$QPAD 已有市值；无官号帖"
+  },
+  {
+   "handle": "@rottoaiagent",
+   "reason": "rotto.com 产品发布后评论区送免费访问，非代币打新"
+  },
+  {
+   "handle": "@gollge（HERD）",
+   "reason": "HERD 免费铸造申请约 16 小时后截止；HERD 库内已有"
+  },
+  {
+   "handle": "@leptonpad / @giwapunk / @0xMysthend（$MADANG） / @abliondotai",
+   "reason": "DS 首筛 watch：仅第三方提及或已上线，无官号窗口"
+  }
+ ],
+ "windows": {
+  "quantum-koala": "官号时间线（GetXAPI user/tweets）最新仍为 12-08 22:16 CST 转发自己 12-08 02:30 CST 推迟帖，无改期 → WL 12-09 05:00 CST，Public 12-09 07:00 CST；R2664 已通知，本轮不重复。",
+  "the-eyes": "官号时间线最新 12-09 04:12 CST “We're not creating art for a 24-hour mint…”（无时间）；此前 12-09 03:00 CST “ONE FINAL REMINDER. 3 HOURS TO GO … 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST，无改期；R2665 已通知，本轮不重复。",
+  "paird": "官号 12-09 04:18 CST “go live tomorrow on @Enter_Elysium”，无钟点，不在 ≤2h。"
+ },
+ "watches": {
+  "canton": "HTTP 200",
+  "glaze": "HTTP 429",
+  "tokenWorks": "HTTP 200"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "Elysium"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "打新"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "pushSha": null
+}
