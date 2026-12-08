@@ -33357,9 +33357,9 @@
     "round863Added": [],
     "xQuota": {
       "provider": "shared-x",
-      "sharedRemaining": 43,
-      "sharedRemainingBefore": 54,
-      "sharedRemainingNote": "Before first call ~54 (first UF call footer 53/1000; R2646 ended ~61). Parallel call footers 52..44/1000. 11 shared-X calls: main 10 (UF 1 + thin watch 1 + kwThin 6 + kwCore 打新 1 + mentionsThin Tape 1) + silent 1 (GIWA mentions). No 429, no approval block. GetXAPI not used.",
+      "sharedRemaining": 32,
+      "sharedRemainingBefore": 43,
+      "sharedRemainingNote": "Before first successful call ~43 (UF call footer 42/1000 after it). Last call footer 32/1000. 11 successful shared-X calls: main 10 (UF 1 + thin watch 1 + kwThin 6 + kwCore 打新 1 + mentionsThin Tape 1) + silent 1 (GIWA mentions). One earlier UF attempt hit the shared-X per-minute limit (HTTP 429) and returned no data / used no read; retried after 22:12:31 CST. GetXAPI not used.",
       "sharedResetAtCST": "2026-12-09 08:00 CST",
       "xReads": 11,
       "xReadsMain": 10,
@@ -38682,7 +38682,7 @@
         "ciowworld"
       ]
     },
-    "dsNote": "DeepSeek deepseek-flash 返回 401 Authentication Fails（密钥无效），与 R2637 相同；dsFallback 本地筛选，未改用高成本模型。",
+    "dsNote": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "r1169WatchAdds": [
       "alpha-pad→agentPadWatch+UF"
     ],
@@ -40985,7 +40985,7 @@
         "onbeatfun"
       ]
     },
-    "dsUsage": "DeepSeek key invalid since R2394 (HTTP 401); not retried; local fallback; no high-cost model",
+    "dsUsage": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "tenLanesCoverage": {
       "打新": true,
       "挖矿": true,
@@ -50048,7 +50048,7 @@
     "coverageR1876": "tight：薄栏 6 条独立 KW 全跑（LZ/Tape/GIWA/DogeEVM/BTC/Starknet）；核心栏 KW 延后；mentionsThin=mining-squeek+Nutshell / BN Agent pads+STARX；THIN official 本轮无额度未读；UF 0-based 972 VelixoMarket 起 kept 25，NF_skip 2（topaaafun、ripstackfun），next 999 NullaryXYZ。",
     "mentionsCoverageR1876": "mining-squeek+Nutshell / BN Agent pads+STARX；下一轮 Tape / GIWA / BTC / Starknet+DogeEVM。",
     "round1877Added": [],
-    "dsFallbackReason": "DeepSeek HTTP 401 Authentication Fails, invalid api key (tail e5bb); probed once this run, still 401 (request_id cfe8bcd0-f6f1-40a8-9c2a-1ea3a33c2aba); local fallback; no high-cost model; key invalid since R2394",
+    "dsFallbackReason": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "coverageR1877": "tight：薄栏 6 条独立 KW 全跑（LZ/Tape/GIWA/DogeEVM/BTC/Starknet）；核心栏 KW 延后；mentionsThin=Tape / GIWA；THIN official 本轮无额度未读；UF 0-based 999 NullaryXYZ 起 kept 25，NF_skip 4（UseZPadX、agenticsocial、dyorcash、404Naroba），next 1028 IgniteDotFun。",
     "mentionsCoverageR1877": "Tape / GIWA；下一轮 BTC / Starknet+DogeEVM。",
     "round1878Added": [],
@@ -50505,7 +50505,7 @@
     "round1918Added": [
       "eggfactory"
     ],
-    "dsFallbackNote": "DeepSeek 密钥自 R2394 起无效，本轮未再打以免重复 401；本地兜底文案，未改用高成本模型",
+    "dsFallbackNote": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "ufCursorR1919": {
       "from": 1715,
       "startHandle": "Cyra_Dex",
@@ -56895,7 +56895,7 @@
       "rubykit"
     ],
     "mentionsCoverageR2228": "R2228 mentions 轮换：DogeEVM / BTC / Starknet / pads+squeek+STARX（MEN_DOGE=3，MEN_BTC=24，MEN_STARK=2，MEN_PADS=18）。下轮：GIWA / Tape / LayerZero / Elysium。",
-    "dsError": "HTTP 401 invalid api key (tail e5bb); not retried this round",
+    "dsError": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "ufCursorR2229": {
       "start": 947,
       "startHandle": "FlywheelAgent",
@@ -58989,7 +58989,7 @@
       }
     ],
     "round2289Added": [],
-    "dsReason": "DeepSeek key invalid since R2394; local admit/copy, no high-cost model",
+    "dsReason": "R2647：deepseek-flash 新密钥可用。关闭思考 + JSON 输出模式后返回可解析 JSON（思考开启时也曾解析出 JSON），dsFallback=false。DeepSeek 建议收录 @looplabsmeme 等，但其中含库内已有或前轮已判不收的号；本地复核后无确认新收录，LOOP 仅记为观察。",
     "coverageR2290": {
       "thinKw30": {
         "LayerZero": 1,

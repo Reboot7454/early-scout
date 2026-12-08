@@ -2,16 +2,16 @@
 
 - 时间：2026-12-08 22:16 CST（Asia/Shanghai）
 - provider: shared-x
-- xBlocked: false（共享 X 全部成功，无 429、无审批拦截）
+- xBlocked: false（首次 UF 尝试遇共享 X 分钟限流 HTTP 429，未返回数据、未计费；22:12:31 CST 后重试成功，此后无拦截）
 - GetXAPI: 未使用（共享 remaining 未读到 0）
 - xReads: 11（主扫 10 = UF 1 条合并 from: + 薄栏 Watch 1 + 薄栏独立 KW 6 + kwCore 打新 1 + mentionsThin Tape/电路 1；静号 1 不占 softCap）
-- remainingBefore: 约 54（首次 UF 调用后旁注 53/1000；R2646 结束约 61）
-- remaining: 约 43（并行调用旁注 52…44/1000，按 11 次计约 43）
+- remainingBefore: 约 43（首次成功 UF 调用后旁注 42/1000；R2646 结束约 61）
+- remaining: 约 32（最后一次调用旁注 32/1000）
 - mode: tight（remaining<200）
 - softCap: 10 / minSpend: 10 / silentCap: 1 / eveningReserve: 0
 - ufCursor: 2393 @symphonyopus → 2433 @CheomaYield_xyz（40 号，1 条合并 from:）
 - fatCursors: 未读（tight），保持不变
-- dsFallback: false（deepseek-flash 思考开启，返回可解析 JSON）
+- dsFallback: false（deepseek-flash 新密钥可用；关闭思考 + JSON 输出模式后返回可解析 JSON，思考开启时也解析出 JSON）
 - docsSynced: true
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false
@@ -25,6 +25,8 @@
 - @giwapunk（GIWAPUNK x GIWAUP 2,222 Tilekeepers，计划 GIWA 主网首日 mint）：GIWAUP 已在库，主网日期未公布，不另建卡（同 R2646 前判断）。
 - @Ordcraft_World：仅第三方 @EDKbtc_ 预告，价格与日期 TBA，不收。
 - @QWCoin、@vectorwaveX 等前轮已判不收的再次出现，仍不收。
+- @TapeHub（建在 TapeOut 上：用 BEM/BNB/USD1 铸 NAND，5 NAND 合成 1 矿机）：仅第三方 @arifnasrin48 21:59 CST 介绍，未见官方号，不收。
+- @UNASSEMBLED000（Robinhood Chain 888 个免费 1/1，freemint soon）：仅 12-02 第三方 watchlist，不收。
 
 ## 旧卡
 
