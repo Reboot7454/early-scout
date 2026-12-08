@@ -1,0 +1,104 @@
+{
+ "round": 2676,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无新收录；≤2h 仅 The Eyes Public 12-09 09:00 CST（R2675 已通知，官号无改期），无新进入 ≤2h 的窗口。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.033,
+  "balanceDeltaUsd": 0.033,
+  "balance_total": 38.773,
+  "balanceBefore": 38.806
+ },
+ "sharedRemaining": 19,
+ "xReads": 33,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 33,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "800 @Variant_nft -> 850 @Oddwings_",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 800-849)",
+  "mustLe2h": "getxapi (4 queries) + user/tweets (@TheEyesBTC, @Quantum_koala01, @KitzyClubz, @glasslaunch)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "GO盘 (user/search 429 x1 then ok; mentions ok)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi) + extra stale-script Starknet/Tape电路/GIWA",
+  "mentionsRest": "Elysium (getxapi) + extra stale-script GO盘"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 23,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 23,
+  "userSearchDeferred": false
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2664,
+   "status": "live"
+  }
+ ],
+ "watchNotAdmit": [
+  "@Dosa_coin (mint 已结束，仅第三方)",
+  "@UseCoinbarrel (产品升级，仅第三方)",
+  "@pecunfinance",
+  "@Pairdfamily",
+  "@ZeroKnownHQ",
+  "@corpus_protocol"
+ ],
+ "dsFirstPassAdmit": [],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": null
+}
