@@ -1,0 +1,168 @@
+{
+ "round": 2658,
+ "notify": true,
+ "newThisRound": [
+  "integral"
+ ],
+ "newAdmits": [
+  {
+   "id": "integral",
+   "name": "Integral",
+   "handle": "@integral_fi",
+   "lane": "Elysium 生态",
+   "x": "https://x.com/integral_fi",
+   "website": "https://tradeintegr.al/",
+   "ca": "factory 0x2f827C18aa3DaFF21CCdfc626CB944eAf0418997 (hook 0xECf4C03a38c1EfA6423f926FCD67e6a13020a0cC)",
+   "evidence": "官号 12-09 01:26 CST “Integral tech has landed on @Enter_Elysium”；官网 200 回链官推；前端部署清单 production / Elysium / chainId 99901 / startBlock 20030927 (2026-12-08 19:49 CST)；Elysium 主网 RPC factory(代理)/hook/locker/registry/tokenDeployer 均有代码"
+  }
+ ],
+ "notifyReason": "真新收录 Integral（@integral_fi，Elysium 生态，多池指数工厂）",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balance_total": 39.272,
+  "balanceBefore": 39.297
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2931 @MiamiNightsXYZ -> 2981 @TheMazeOS",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2931-2980)",
+  "mustLe2h": "getxapi (must/thin watch 54; TheEyesBTC covered by UF shard; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "打新 (getxapi)",
+  "silent": "GIWA (getxapi user/search “GIWA launch” 429 x5 in main pass, ok on separate retry, 1 user; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 19,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 19,
+  "reads": 2,
+  "plannedLane": "GIWA",
+  "userQueryRan": "GIWA launch (GetXAPI user/search; 429 x5 in main pass then DEFERRED; separate retry ok, 1 user @VordaLaunch already in library)",
+  "mentionQueryRan": "has:mentions (GIWA OR GIWA_by_Upbit) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "25 次 GetXAPI 栏位读全部成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1（主批次 429×5 延后，单独重试第 2 次成功，返回 1 用户）、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 383 条近期帖，返回可解析 JSON：admit = [@integral_fi]；le2h = []。补充独立复核（官网 200 回链官推、前端部署清单 chainId 99901、链上合约有代码；dacc.pw / elysiumcity.io 官网）后 DS 思考开启复核：finalAdmit = [@integral_fi]，@daccfinance / @elysiumcityio watch。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@daccfinance",
+   "reason": "新出现：官号 12-09 01:19 CST “DeFi Accelerator is preparing to launch $DACC on Elysium”；账号 12-09 00:49 CST 开号、30 粉；官网 dacc.pw 200 回链官推但写 “$DACC CA: to be announced”、“accelerator contract goes live next”；链上资料栏地址 0x85e5…c65 为 EIP-1167 克隆，symbol=DACC；DS 首筛与复核均 watch"
+  },
+  {
+   "handle": "@elysiumcityio",
+   "reason": "新出现：官帖 “$ECITY is live … trading on @MontraXYZ”，1 粉；官网 /ecity 仍写 “Launching soon”，口径矛盾；DS watch"
+  },
+  {
+   "handle": "@trypilotlight",
+   "reason": "官网仍 402 DEPLOYMENT_DISABLED，无新证据，维持"
+  },
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "官网 ulmarae.xyz 200 仍 token-soon；维持"
+  },
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "本轮无新帖；维持"
+  },
+  {
+   "handle": "@ParachuteHL / @acropolusagent / @Erinaaeth / @quantumguys / @dac_chain",
+   "reason": "本轮无新证据，维持"
+  },
+  {
+   "handle": "@HoHoCoin_",
+   "reason": "本轮无新帖，维持"
+  },
+  {
+   "handle": "@pupil_nft",
+   "reason": "仅第三方列举；维持 reject"
+  },
+  {
+   "handle": "@clanker_world",
+   "reason": "部署用户代币，非自身发行；维持 reject"
+  },
+  {
+   "handle": "@giwapunk",
+   "reason": "前轮已判不收（主网日期未公布）；本轮仅 GIWAUP 抽奖提及；reject"
+  },
+  {
+   "handle": "@QuBnbShibas",
+   "reason": "仅第三方返佣喊单；reject"
+  },
+  {
+   "handle": "@Proof_Of_Grind",
+   "reason": "多条雷同刷量文本的社交任务 SBT 免费 mint；reject"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST 已开始（至 6 PM UTC=02:00 CST），01:10 CST 官帖供应削减至 1,323；R2653 已首次通知，不重推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST，R2642 已通知，不重推",
+  "octopus": "官号 01:07 CST “Public live”，已开铸，不推",
+  "the-eyes": "官号 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；01:15 CST “whitelist is closed”；不在 ≤2h"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "打新"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "挖矿"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2658】\n本轮新收录 1 个：Integral，官推 @integral_fi（https://x.com/integral_fi），Elysium 生态栏。官号 12-09 01:26 CST 发帖 “Integral tech has landed on @Enter_Elysium”；官网 tradeintegr.al 200 且回链官推，前端部署清单为 Elysium 主网（chainId 99901，startBlock 20030927 = 12-08 19:49 CST），链上 factory/hook/locker/registry/tokenDeployer 均有代码。定位为 Elysium 上的无需许可多池指数工厂：一个 index 代币可同时对 1–5 个资产建 Uniswap v4 池，1% 手续费。风险：官网 Explore 暂无指数（No indexes found），官推 83 粉。\n无新的、此前未通知的 ≤2h 官方窗口（Hushkin / The Ape Den FCFS 01:00 CST 已通知过；Mutant Octopus 已开 public；The Eyes 官方约 06:00 CST）。\nhttps://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
