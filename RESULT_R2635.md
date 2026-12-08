@@ -16,7 +16,7 @@
 - fatCursors: agentPad 19→27 @yap2mint；bnAgent 331→337 @Agx_bsc；elysium 240→246 @useedgedotfun；freeMint 438→458 @8bitshood（438–450 与本轮 UF 分片重复、451 aone_agent NF）
 - dsFallback: true（开跑再试 scripts/deepseek_chat.py 仍 401 Authentication Fails，密钥无效；本地短兜底筛选）
 - docsSynced: true
-- pushSha: （见下方补记）
+- pushSha: 70088bb
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore=3 = 打新 + Elysium + GO盘，补上 R2634 延后的 Elysium / GO盘）
 
