@@ -55,6 +55,6 @@ QuantomGrid（@quantumgrid21）Public 公售 14:27 CST 开（06:27 UTC），距�
 - Canton/Glaze/TokenWorks 软债已刷 lastChecked。
 
 ## push
-- pushSha: (pending)
+- pushSha: 55c0b98
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
