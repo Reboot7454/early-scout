@@ -35,5 +35,6 @@
 
 true — 真新收录 Elpida。
 
+- pushSha: 3289841
 - docsSynced: true
 - discordPeekDeferred: true（无浏览器）
