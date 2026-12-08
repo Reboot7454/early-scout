@@ -1,0 +1,151 @@
+{
+ "round": 2666,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录；≤2h 窗口 Quantum Koala WL 12-09 05:00 CST（R2664 已通知）与 The Eyes 官方 mint 12-09 06:00 CST（R2665 已通知）官号时间线均无改期 → 不重复通知。",
+ "alertMessage": "【早期打新雷达 R2666】\n无新收录。\n≤2h 窗口：Quantum Koala WL 12-09 05:00 CST（距约 0 小时 47 分）、The Eyes 官方 mint 12-09 06:00 CST（距约 1 小时 47 分），均已通知过且官号无改期，不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.027,
+  "balanceDeltaUsd": 0.027,
+  "balance_total": 39.062,
+  "balanceBefore": 39.089
+ },
+ "sharedRemaining": 19,
+ "xReads": 27,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 27,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "300 @hahastage -> 350 @Fox3RH",
+ "ufCursorNote": "meta.userFollowWatch.cursor=1354 为旧字段，与近轮 RESULT 分片索引不一致；本轮按近轮 RESULT（R2665 next 300 @hahastage）定位，从 index 300 起 50 号（300-349）。meta.ufCursor 已写 start 300 / next 350。",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 300-349)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + 2 user/tweets (@Quantum_koala01, @TheEyesBTC known window checks)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "GO盘 (getxapi)",
+  "silent": "LayerZero (getxapi silent user/search “LayerZero OFT” 429 x3 then ok on 4th attempt, 11 users; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 11,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 11,
+  "reads": 2,
+  "plannedLane": "LayerZero",
+  "userQueryRan": "LayerZero OFT (GetXAPI user/search; 429 x3, ok on 4th attempt, 11 users)",
+  "mentionQueryRan": "has:mentions (LayerZero OR OFT) (mint OR launch OR launchpad) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 个栏位读成功（silent user/search 连续 429 三次，第 4 次成功）+ 2 次 user/tweets（@Quantum_koala01、@TheEyesBTC）核对已知窗口。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 297 条近期帖，返回可解析 JSON：admit = []；le2h = [Quantum Koala 05:00 CST, The Eyes 06:00 CST]。独立证据整理（ElysiumDaily 日报提及、@xwickD、两已知窗口官号时间线）后 DS 思考开启复核：finalAdmit = []，notify=false。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@elyscope_ai",
+   "reason": "仅 ElysiumDaily 04:00 CST 日报罗列（$ESCOPE AI agent），无官号帖/窗口；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@ArcaIndex",
+   "reason": "日报称 tokenised stocks/RWA 已在 Elysium 上线，无官方公告、无打新窗口；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@Sonar_Trade / @unseendotmoney / @motiondotxyz",
+   "reason": "仅第三方 Elysium 日报罗列，无官号帖/窗口；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@xwickD / @gu_labs",
+   "reason": "个人号（bio “building stuff for @gu_labs”，网站 gu.exchange）04:02 CST 讲 Elysium index/multipool，非项目官号；DS 复核 watch"
+  },
+  {
+   "handle": "@NecroLockDotFun",
+   "reason": "03:55 CST “Necrolock now launches on 6 chains … Elysium (beta)”；库内已有"
+  },
+  {
+   "handle": "@Lucywwwai",
+   "reason": "订阅制上线倒计时 12 小时，非代币打新"
+  },
+  {
+   "handle": "solslot.com (via @MatthewSHintz)",
+   "reason": "个人号预告约一周后开放购买，无项目官方 X"
+  },
+  {
+   "handle": "@ZeroKnownHQ / @T0dotfun T888",
+   "reason": "仅他人评论提及构想 / 个人部署 ZRC20（T0 库内）"
+  },
+  {
+   "handle": "@CrawlScan_ / @Ordcraft_World / @mutual_sol / @TecnoCoin 等",
+   "reason": "维持观察，无官方新信号"
+  }
+ ],
+ "windows": {
+  "quantum-koala": "官号时间线（GetXAPI user/tweets）最新仍为 12-08 22:16 CST 转发自己 12-08 02:30 CST 推迟帖，无改期/开闸新变化 → WL 12-09 05:00 CST（距本轮约 0 小时 46 分），Public 12-09 07:00 CST；R2664 已通知，本轮不重复。",
+  "the-eyes": "官号时间线最新仍 12-09 03:00 CST “ONE FINAL REMINDER. 3 HOURS TO GO … 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST（距本轮约 1 小时 46 分），无改期；R2665 已通知，本轮不重复。",
+  "gekko": "官帖 03:45 CST “GEKKO IS COMING TO SOLANA. The launchpad is on the roadmap.”，无时间"
+ },
+ "watches": {
+  "canton": "HTTP 200",
+  "glaze": "HTTP 429",
+  "tokenWorks": "HTTP 200",
+  "elysiumEcosystem": "HTTP 429"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "GO盘"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "pushSha": ""
+}
