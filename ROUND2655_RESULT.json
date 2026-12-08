@@ -1,0 +1,142 @@
+{
+ "round": 2655,
+ "notify": true,
+ "newThisRound": [
+  "asper"
+ ],
+ "newAdmits": [
+  {
+   "id": "asper",
+   "name": "Asper（ΛSPER）",
+   "handle": "@asperpad",
+   "lane": "台子/Meme（Starknet）",
+   "reason": "官推 @asperpad（显示名 Asper Launchpad，2026-12-08 21:12 CST 注册，2 粉，1 帖）12-09 00:02 CST 发 ΛSPER 机制长帖：Starknet 无 bonding curve 发币台，开盘即约 $3.5K 市值上 Ekubo，100% 供应进池、流动性永久锁定；官网 www.asperpad.xyz HTTP 200 底部回链 x.com/asperpad（互链），app.js 配置 Starknet mainnet；库内此前无；DS 首筛列 watch（账号极新、无启动时间），补充官网互链/主网配置证据后 DS 思考开启复核判 admit"
+  }
+ ],
+ "notifyReason": "真新收录 Asper（ΛSPER，@asperpad，台子/Meme·Starknet）。≤2h 窗口 Hushkin / The Ape Den FCFS 12-09 01:00 CST 均已通知过，不重推。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balance_total": 39.346,
+  "balanceBefore": 39.371
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2781 @Vx16zResearch -> 2831 @runtensorgrid",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2781-2830)",
+  "mustLe2h": "getxapi (thin watch 56 incl. zetchfun, nyxenpadxyz; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "台子/Meme (getxapi)",
+  "silent": "LayerZero (getxapi user/search “LayerZero OFT” 429x2 then ok, 11 users; mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 7,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 7,
+  "reads": 2,
+  "plannedLane": "LayerZero",
+  "userQueryRan": "LayerZero OFT (GetXAPI user/search) — 429 x2, ok on 3rd attempt, 11 users",
+  "mentionQueryRan": "has:mentions (LayerZero OR OFT) (mint OR launch OR launchpad) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "25 次 GetXAPI 栏位读全部成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1 + mentions 1、核心栏 5、薄栏 mentions 3、其余 mentions 1）；仅静号 user/search “LayerZero OFT” HTTP 429 ×2，按 5s/15s 退避后第 3 次成功（11 users），无 deferred。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 375 条近期帖，返回可解析 JSON：admit = []，watch_not_admit 含 @UlmaraeEly、@asperpad、@StarknetQuanta、@ParachuteHL、@acropolusagent、@trypilotlight 等；le2h = Hushkin FCFS 2026-12-09 01:00 CST official=true。补充官网证据后 DS 思考开启复核：@asperpad admit（Starknet 发币台，官网互链官推、app.js Starknet mainnet，极早期）；@UlmaraeEly watch（官网 token-soon 与官帖 live 矛盾、官网无回链）；@StarknetQuanta watch（官网 Preview mode）；@ParachuteHL reject；@acropolusagent reject。卡片与 alert 文案亦由 deepseek-flash 生成。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "Ulmarae：Elysium 上 Montra 发射终端，官帖 12-09 00:43 CST 称代币 live 并给 CA 0x3aed…4a99；官网 200、chain 99901，但官网仍 meta token-soon=1 / “Ulmarae token · Soon”，且官网无回链官推（单向）；DS 复核判 watch"
+  },
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "StarkQuanta：官帖称 permissionless NFT launchpad LIVE on Mainnet，但官网仍 Preview mode、factoryAddress 未配置、Genesis “Launching Soon”；DS 复核判 watch"
+  },
+  {
+   "handle": "@ParachuteHL",
+   "reason": "Parachute：$CHUTE 已发币并给 CA，属上线后代币喊单；官网无 X 回链、0 粉；DS 判 reject"
+  },
+  {
+   "handle": "@acropolusagent",
+   "reason": "Acropolus：Elysium 审计/安全工具，无代币、无 mint 或开盘窗口；DS 判 reject"
+  },
+  {
+   "handle": "@trypilotlight",
+   "reason": "Pilotlight：官网 pilotlight.fun 仍 402，无新证据，维持 R2654 观察"
+  },
+  {
+   "handle": "@Erinaaeth",
+   "reason": "个人用 Ammora SDK 搭的 ReikaPad，非独立项目官号；维持"
+  },
+  {
+   "handle": "@quantumguys",
+   "reason": "Ordinals 抗量子，无 mint 时间；维持"
+  },
+  {
+   "handle": "@dac_chain",
+   "reason": "launch codes 引流，非 mint 窗口；维持"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST（≤2h），R2653 已首次通知，不重推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（≤2h），R2642 已通知，不重推",
+  "octopus": "官号 00:00 CST “GTD MINT LIVE...” 已开铸",
+  "the-eyes": "官号 00:00 CST “6 HOURS” → 官方约 12-09 06:00 CST，不在 ≤2h",
+  "motes": "Genesis raffle 12-11 14:00 UTC（22:00 CST），仅第三方转述，不在 ≤2h"
+ },
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2655】新收录 Asper（ΛSPER）：Starknet 无曲线发币台，开盘即约 $3.5K 市值上 Ekubo，100% 供应进池、流动性永久锁定，税率 0–3%、手续费销毁可分持币者，前 5 分钟单钱包限 2.5% 防狙击。注意：官号当天新建仅 2 粉 1 帖，官方 $ASPER 未上线、公开发币无时间表，锁仓声明无第三方验证，DYOR。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
