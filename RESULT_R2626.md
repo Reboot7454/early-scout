@@ -53,5 +53,6 @@
 - Canton/Glaze/TokenWorks 软债已刷 lastChecked。
 
 ## push
+- pushSha: 26ff823（R2626: shared-X blocked by expired approval, local refresh only, no new admits）
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
