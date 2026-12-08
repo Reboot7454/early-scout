@@ -1,0 +1,102 @@
+{
+ "round": 2672,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛 admit=[]，复核 finalAdmit=[]）；≤2h 仅 Quantum Koala Public 07:00 CST（R2664 已通知，无改期/提前）；The Eyes WL 06:00 CST 已过（R2665 已通知），其 Public 12-09 09:00 CST 不在 ≤2h。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.03,
+  "balanceDeltaUsd": 0.03,
+  "balance_total": 38.885,
+  "balanceBefore": 38.915
+ },
+ "sharedRemaining": 19,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "600 @mochi_agent -> 650 @DropMinters",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 600-649)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@Quantum_koala01, @TheEyesBTC, @JangdokFi, @Quantummapx, @quarkpad)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "Starknet (getxapi silent user/search “Starknet mint” 429 x1 then ok on retry, 13 users; silent mentions ok 20 posts)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 26,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 26
+ },
+ "le2h": [
+  {
+   "project": "Quantum Koala Public",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true
+  }
+ ],
+ "le2hNearMiss": [
+  {
+   "project": "The Eyes Public",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "note": "官号 12-09 06:00 CST “Public mint opens at 5PM PST / 8PM EST, or earlier if the first 10,000 Eyes mint out”；距约 2 小时 40 分，不在 ≤2h"
+  }
+ ],
+ "watchNotAdmit": [
+  "@JangdokFi",
+  "@quarkpad",
+  "AnewOneFun",
+  "@Ordcraft_World",
+  "@modelosfinance",
+  "@Pairdfamily",
+  "@trade_nyx",
+  "@trench_warrior3 (Safe Zone on Starknet)"
+ ],
+ "dsFirstPassAdmit": [],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": ""
+}
