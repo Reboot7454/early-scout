@@ -38,6 +38,6 @@
 - Canton/Glaze/TokenWorks 软债已刷 lastChecked。
 
 ## push
-- pushSha: PENDING
+- pushSha: fbee790
 - docsSynced: true
 - 面板：https://reboot7454.github.io/early-scout/
