@@ -2,6 +2,7 @@
 
 - 时间：2026-12-09 00:04 CST（Asia/Shanghai）
 - provider: getxapi（共享 X 未调用；开跑共享 remaining 19，near-exhausted，按用户 22:22 CST 规则全部栏位走付费 GetXAPI，按 ample 力度扫）
+- pushSha: 9d1d936
 - xBlocked: false
 - 共享 X：0 次；remainingBefore 19 → remaining 19（未动）
 - GetXAPI：25 次栏位读全部一次成功（UF 4 + 必盯/薄栏 Watch 4 + 六薄栏独立 KW 6 + 静号 user/search 1 + 静号 mentions 1 + 核心栏 5 + 薄栏 mentions 3 + 其余 mentions 1）+ Zetch 核验 2（user/info 1、user/tweets 1）。spendUsdEst ≈ $0.027，balance_total 39.42（开跑 39.447）
