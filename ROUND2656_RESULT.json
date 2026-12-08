@@ -1,0 +1,144 @@
+{
+ "round": 2656,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录；≤2h 窗口 Hushkin / The Ape Den 官方 FCFS 12-09 01:00 CST 均已通知过（R2653 / R2642），不重推；无新的、此前未通知的 ≤2h 官方窗口",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.024,
+  "balance_total": 39.322,
+  "balanceBefore": 39.346
+ },
+ "sharedRemaining": 19,
+ "xReads": 24,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 24,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2831 @runtensorgrid -> 2881 @Buzquitos",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2831-2880)",
+  "mustLe2h": "getxapi (must/thin watch 57 incl. zetchfun, nyxenpadxyz, asperpad; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "GO盘 (getxapi)",
+  "silent": "Elysium (getxapi user/search “Elysium mint” 429 x10 deferred; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 34,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 34,
+  "reads": 1,
+  "plannedLane": "Elysium",
+  "userQueryRan": "Elysium mint (GetXAPI user/search) — HTTP 429 x10 (5 retries x 2 attempts) → deferred",
+  "mentionQueryRan": "has:mentions (Elysium OR Enter_Elysium) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "24 次 GetXAPI 栏位读成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）；仅静号 user/search “Elysium mint” HTTP 429 ×10（两次各 5 次退避重试）→ 该子栏 deferred（静号 mentions 已跑）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 345 条近期帖，返回可解析 JSON：admit = [@trypilotlight]；watch_not_admit 含 @clanker_world、@GetImpulsePro、@HoHoCoin_、@pupil_nft、@harmwork_、@Ordcraft_World、@DeadOrdinals、@unseendotmoney；le2h = Hushkin 公开轮 02:00 CST official=false、The Ape Den 公开轮 03:00 CST official=false（均第三方日历）。补充独立官网复核（pilotlight.fun 402 DEPLOYMENT_DISABLED）后 DS 思考开启复核：@trypilotlight watch、@HoHoCoin_ reject、@pupil_nft reject、@clanker_world reject；newLe2hNotNotified = []。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trypilotlight",
+   "reason": "DS 首筛 admit（$PILOT 已在 Montra live）；独立复核 pilotlight.fun / www / /pilot 均 HTTP 402 DEPLOYMENT_DISABLED，无法核官网回链官推；R2654/R2655 已观察未收，无新证据；DS 复核判 watch 维持"
+  },
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "官网 ulmarae.xyz 200 仍 meta token-soon，官网无回链官推；维持"
+  },
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "官网仍 Preview mode、Genesis Launching Soon；维持"
+  },
+  {
+   "handle": "@ParachuteHL",
+   "reason": "$CHUTE 已发币喊单，官网无 X 回链，0 粉；维持 reject"
+  },
+  {
+   "handle": "@acropolusagent",
+   "reason": "Elysium 审计/安全工具，无代币或 mint 窗口；维持 reject"
+  },
+  {
+   "handle": "@Erinaaeth / @quantumguys / @dac_chain",
+   "reason": "前轮已判不收，维持"
+  },
+  {
+   "handle": "@HoHoCoin_",
+   "reason": "仅第三方 @f3llon 称 12-09 17:00 UTC（12-10 01:00 CST）上线，未见官号帖、规则与合约；DS 复核 reject"
+  },
+  {
+   "handle": "@pupil_nft",
+   "reason": "仅 1 粉第三方列举免费 mint，未见官号与时间；DS 复核 reject"
+  },
+  {
+   "handle": "@clanker_world",
+   "reason": "回复用户并部署用户代币 Agent Stone 到 Elysium，非项目方自身发行；DS 复核 reject"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST（≤2h），R2653 已首次通知，不重推；本轮官号 00:00 CST 后仅回复互动。第三方日历 Public 18:00 UTC（02:00 CST）非官帖，不推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（≤2h），R2642 已通知，不重推；本轮仅 00:40 CST 回复互动。第三方日历 Public 19:00 UTC（03:00 CST）非官帖，不推",
+  "octopus": "官号 00:00 CST “GTD MINT LIVE...” 已开铸；本轮无新官帖",
+  "the-eyes": "官号 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST，无变化，不在 ≤2h",
+  "motes": "Genesis raffle 12-11 14:00 UTC（22:00 CST），第三方转述，不在 ≤2h"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "GO盘"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "",
+ "pushSha": ""
+}
