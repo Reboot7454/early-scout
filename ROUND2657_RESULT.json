@@ -1,0 +1,148 @@
+{
+ "round": 2657,
+ "notify": true,
+ "newThisRound": [
+  "heimdall"
+ ],
+ "newAdmits": [
+  {
+   "id": "heimdall",
+   "name": "Heimdall（$HEIM）",
+   "handle": "@HeimdallFund",
+   "lane": "Elysium 生态",
+   "x": "https://x.com/HeimdallFund",
+   "website": "https://heimdall.fund/",
+   "ca": "0xe93566d6ae6c60972c8f2e41f59aa14caa93471e",
+   "evidence": "官号 12-08 21:34 CST “$HEIM is live on @Enter_Elysium”，Montra 发射；官网 200 回链官推；Elysium 主网 99901 链上 symbol=HEIM、totalSupply 1e9"
+  }
+ ],
+ "notifyReason": "真新收录 Heimdall（$HEIM，@HeimdallFund，Elysium 生态）",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balance_total": 39.297,
+  "balanceBefore": 39.322
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2881 @Buzquitos -> 2931 @MiamiNightsXYZ",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2881-2930)",
+  "mustLe2h": "getxapi (must/thin watch 55; Starkchypad/everytradepays covered by UF shard; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "Tape/电路 (getxapi user/search “TapeOut” ok after 1 retry on 429; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 31,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 31,
+  "reads": 2,
+  "plannedLane": "Tape/电路",
+  "userQueryRan": "TapeOut (GetXAPI user/search, 20 users; 429 once then ok)",
+  "mentionQueryRan": "has:mentions (TapeOut OR TapeAI OR bitcointapes) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "25 次 GetXAPI 栏位读全部成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1（429 一次后重试成功）、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）。静号 Tape/电路 mentions 与薄栏 mentions Tape/电路 为同一 query，各跑了一次。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 376 条近期帖，返回可解析 JSON：admit = [@trypilotlight, @HeimdallFund]；watch_not_admit 含 @meetmotes、@clanker_world、@leptonpad、@qpadstarknet、@GenLayer、@looplabsmeme、@r_a_b_z；le2h = []。补充独立复核（Heimdall 官网 200 回链官推、链上 Elysium 主网 symbol=HEIM；pilotlight.fun 402）后 DS 思考开启复核：finalAdmit = [@HeimdallFund]，@trypilotlight watch，@pupil_nft / @clanker_world reject。alertMessage 由 DS 思考开启撰写。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trypilotlight",
+   "reason": "DS 首筛再列 admit（00:30 CST “$PILOT is live on Montra”）；独立复核 pilotlight.fun / www / /pilot 均 HTTP 402 DEPLOYMENT_DISABLED；R2654–R2656 已观察未收，无新证据；DS 复核判 watch，维持"
+  },
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "官网 ulmarae.xyz 200 仍 token-soon；维持"
+  },
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "前轮官网 Preview mode / Launching Soon；本轮无新帖；维持"
+  },
+  {
+   "handle": "@ParachuteHL / @acropolusagent / @Erinaaeth / @quantumguys / @dac_chain",
+   "reason": "本轮无新帖，维持"
+  },
+  {
+   "handle": "@HoHoCoin_",
+   "reason": "本轮无新帖，维持"
+  },
+  {
+   "handle": "@pupil_nft",
+   "reason": "仅第三方列举免费 mint；DS 复核 reject"
+  },
+  {
+   "handle": "@clanker_world",
+   "reason": "部署用户代币 Agent Stone 到 Elysium，非项目方自身发行；DS 复核 reject"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST 已开始（官帖 01:00 CST “FCFS is now live… until 6 PM UTC”=02:00 CST），01:10 CST 官帖供应削减至 1,323；R2653 已首次通知，不重推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（官帖 01:00 CST “FCFS is live”），R2642 已通知，不重推",
+  "octopus": "官号 01:07 CST “Public live”，已开铸（00:00 CST GTD MINT LIVE），不推",
+  "the-eyes": "官号 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；01:15 CST “whitelist is closed”；不在 ≤2h"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "Elysium"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "打新"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2657】\n本轮新收录 1 个：Heimdall（$HEIM），官推 @HeimdallFund（https://x.com/HeimdallFund），Elysium 生态栏。官号 12-08 21:34 CST 发帖 “$HEIM is live on @Enter_Elysium”，经 Montra 发射，CA 0xe93566d6ae6c60972c8f2e41f59aa14caa93471e；官网 heimdall.fund 200 且回链官推；链上 Elysium 主网（99901）核实 symbol=HEIM、总量 10 亿。定位为 AI agent 签名前交易校验的 guardian layer（Elysium + Robinhood Chain）。风险：市值约 $2.5k、持币 5 个，体量极小。\n无新的、此前未通知的 ≤2h 官方窗口（Hushkin / The Ape Den FCFS 01:00 CST 已通知过；Mutant Octopus 已开 public；The Eyes 官方约 06:00 CST）。\nhttps://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
