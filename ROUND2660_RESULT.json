@@ -1,0 +1,165 @@
+{
+ "round": 2660,
+ "notify": true,
+ "newThisRound": [
+  "cosmine",
+  "deadorinals"
+ ],
+ "newAdmits": [
+  {
+   "id": "cosmine",
+   "name": "Cosmine ($COSM)",
+   "handle": "@cosmine_xyz",
+   "lane": "Elysium 生态",
+   "x": "https://x.com/cosmine_xyz",
+   "website": "https://cosmine.xyz/",
+   "ca": "0x6194f38e3bc208f8ce3327e0bc0ec66ef6eda821 (Elysium 99901, EIP-1167 proxy, Montra)",
+   "evidence": "官号 12-09 02:02 CST “$COSM is live on Elysium CA: 0x6194…a821 Launched on @MontraXYZ”；官网 cosmine.xyz 200 回链 x.com/cosmine_xyz；Montra 代币页元数据 twitter=x.com/cosmine_xyz、website=cosmine.xyz；Elysium 主网 RPC symbol=COSM、name=COSMINE、totalSupply 1e9"
+  },
+  {
+   "id": "deadorinals",
+   "name": "Dead Ordinals – CABITULATION",
+   "handle": "@DeadOrdinals",
+   "lane": "打新 / BTC",
+   "x": "https://x.com/DeadOrdinals",
+   "website": "https://dead.global",
+   "mintSite": "https://cabitulation.xyz",
+   "evidence": "官号 12-08 23:30 CST “CABITULATION DEMO+WL December 27 / MINT January 3”，12-09 02:00 CST “Free demo Dec 27. Mint Jan 3.”；dead.global 200 回链 x.com/DeadOrdinals；cabitulation.xyz 200 “MINT JANUARY 3RD” 回链 x.com/deadordinals；R2652/R2656 观察未收（无明确时间），本轮有新证据"
+  }
+ ],
+ "notifyReason": "真新收录 2：Cosmine（@cosmine_xyz，Elysium 生态）、Dead Ordinals – CABITULATION（@DeadOrdinals，打新/BTC）",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.024,
+  "balance_total": 39.223,
+  "balanceBefore": 39.247
+ },
+ "sharedRemaining": 19,
+ "xReads": 24,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 24,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "0 @RAF_BTC -> 50 @PlayMooLand",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 0-49)",
+  "mustLe2h": "getxapi (must/thin watch 45 after dedupe vs UF shard, incl. integral_fi + QDayCheck; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "台子/Meme (getxapi)",
+  "silent": "BTC (getxapi silent mentions ok 20 posts; user/search “Ordinals mint” 429 x main + 3 retries → deferred)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 42,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 42,
+  "reads": 1,
+  "plannedLane": "BTC",
+  "userQueryRan": "Ordinals mint (GetXAPI user/search; HTTP 429 on main pass and 3 separate retries → deferred)",
+  "mentionQueryRan": "has:mentions (Ordinals OR CRC20 OR ShieldedNaka) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": true,
+ "kwDeferredNote": "24/25 次 GetXAPI 栏位读成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）；静号 user/search “Ordinals mint” 主轮 + 3 次单独重试均 HTTP 429，deferred。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 360 条近期帖，返回可解析 JSON：admit = [@cosmine_xyz, @DeadOrdinals]；le2h = []。补充独立复核（cosmine.xyz 200 回链官推、Montra 页元数据一致、Elysium 主网 CA 代理 symbol=COSM；dead.global / cabitulation.xyz 200 回链官推）后 DS 思考开启复核：finalAdmit = [@cosmine_xyz, @DeadOrdinals]。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trypilotlight",
+   "reason": "官网 pilotlight.fun 仍 HTTP 402 DEPLOYMENT_DISABLED，无法核官网回链；无新证据；维持"
+  },
+  {
+   "handle": "@daccfinance",
+   "reason": "官网 dacc.pw 仍 “$DACC CA: to be announced”；DS 首筛/复核 watch，维持"
+  },
+  {
+   "handle": "@elysiumcityio",
+   "reason": "官网 /ecity 本轮 curl 429（Vercel Security Checkpoint），未能复核；无新证据，维持"
+  },
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "官网 ulmarae.xyz 200 仍 token-soon；维持"
+  },
+  {
+   "handle": "@LexiumElysium",
+   "reason": "库内旧卡；00:43 CST “The $LXM Token is coming!”，fair launch 全部供应进 Montra 池，但无具体日期；DS 复核 watch"
+  },
+  {
+   "handle": "@abliondotai",
+   "reason": "仅第三方（me8_x1782）与 ElysiumDaily 互关点名，无官号发行信息；维持"
+  },
+  {
+   "handle": "@giwapunk / @leptonpad / @qpadstarknet / @clanker_world",
+   "reason": "无新证据；维持"
+  },
+  {
+   "handle": "@looplabsmeme / @TecnoCoin / @ratsonchain / @harmwork_ / @Ordcraft_World / @GenLayer / @AiDevsdotfun / @ZeroKnownHQ / @Canopix_xyz / @0nefarmer / @RetiumChain",
+   "reason": "DS 首筛 watch：第三方提及、无日期/价格或非自身发行；维持"
+  }
+ ],
+ "windows": {
+  "hushkin": "官号 02:00 CST “Public mint is live”（供应降至 1,323，0.0018 ETH）；FCFS 01:00 CST R2653 已通知，不重推",
+  "the-ape-den": "官号 02:06 CST “SOLD OUT!”；FCFS 01:00 CST R2642 已通知，不重推",
+  "octopus": "官号 01:07 CST “Public live”，已开铸，不推",
+  "the-eyes": "官号 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；不在 ≤2h",
+  "deadordinals": "Demo+WL 12-27，Mint 2027-01-03，不在 ≤2h"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "台子/Meme"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2660】\n本轮新收录 2 个：\n1) Cosmine（$COSM），官推 @cosmine_xyz（https://x.com/cosmine_xyz），Elysium 生态栏。Elysium 上的链上小行星挖矿游戏；官号 12-09 02:02 CST 发帖 “$COSM is live on Elysium”，公布合约 0x6194f38e3bc208f8ce3327e0bc0ec66ef6eda821（经 Montra 发射）。官网 cosmine.xyz 200 且回链官推；Elysium 主网链上该 CA 为 EIP-1167 代理，symbol=COSM、总量 10 亿。风险：官推 16 粉，官网静态页仍写 “Contract Not launched yet”。\n2) Dead Ordinals – CABITULATION，官推 @DeadOrdinals（https://x.com/DeadOrdinals），打新/BTC 栏。官号 12-08 23:30 CST 与 12-09 02:00 CST 公布：12-27 免费 Demo + WL，2027-01-03 正式 mint，ordinal 即游戏可玩角色。dead.global 与 cabitulation.xyz 200 且回链官推。R2652/R2656 曾观察未收（当时无明确时间），本轮有新证据。\n无新的、此前未通知的 ≤2h 官方窗口（Hushkin 02:00 CST 已开 public、The Ape Den 02:06 CST SOLD OUT，均已通知过；The Eyes 官方约 06:00 CST）。\nhttps://reboot7454.github.io/early-scout/",
+ "pushSha": null
+}
