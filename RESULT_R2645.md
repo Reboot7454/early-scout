@@ -54,3 +54,5 @@
 ## notify
 
 false — 无真新收录；Ape Den ≤2h 已在 R2642 通知；无新 ≤2h 窗口。
+
+- pushSha: 0675828
