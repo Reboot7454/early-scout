@@ -1,0 +1,140 @@
+{
+ "round": 2662,
+ "notify": true,
+ "newThisRound": [
+  "holdpadfun"
+ ],
+ "newAdmits": [
+  {
+   "id": "holdpadfun",
+   "name": "Holdpad ($HOLDPAD)",
+   "handle": "@Holdpadfun",
+   "lane": "台子/Meme",
+   "chain": "Solana",
+   "highlight": "官号 12-09 02:47 CST 预告 “Tomorrow is the day - $HOLDPAD is launching!”；Solana 发射台，按真实净买入迁移、迁移后 LP 销毁、交易者返现；未给 CA/官网/钟点"
+  }
+ ],
+ "notifyReason": "真新收录 1：Holdpad（@Holdpadfun，台子/Meme，Solana），DS 首筛与独立复核均判 admit。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balanceDeltaUsd": 0.032,
+  "balance_total": 39.167,
+  "balanceBefore": 39.199
+ },
+ "sharedRemaining": 19,
+ "xReads": 29,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 29,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "100 @Banditdotbot -> 150 @beepboopmeme",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 100-149)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard, incl. integral_fi + QDayCheck; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "打新 (getxapi silent user/search “fair mint” ok on 5th attempt after 4x 429; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 12,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 12,
+  "reads": 2,
+  "plannedLane": "打新",
+  "userQueryRan": "fair mint (GetXAPI user/search; 4x HTTP 429 then ok on 5th attempt, 20 users)",
+  "mentionQueryRan": "has:mentions has:links (\"fair mint\" OR \"free mint\" OR whitelist OR beetleai.fun OR beetleai) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 次 GetXAPI 栏位读成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1 + mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）；静号 user/search “fair mint” 前 4 次 HTTP 429，第 5 次成功。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 322 条近期帖，返回可解析 JSON：admit = [@Holdpadfun]；le2h = []。独立证据整理后 DS 思考开启复核：finalAdmit = [@Holdpadfun]，le2h = []。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@Dosa_coin",
+   "reason": "DOSA: Fragments of the Demon（Hedera NFT，SentX）仅发射台官号 @SentX_io 02:30 CST 代宣：持有人 5:15 PM EST（= 06:15 CST）起、WL 06:15 PM EST、public 07:15 PM EST；未见项目官号自述；DS 首筛/复核 watch"
+  },
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "本轮 curl 02:55 CST 官网仍 Preview mode / Genesis “Launching Soon”，无开铸时间；无新证据，维持观察"
+  },
+  {
+   "handle": "@rottoaiagent",
+   "reason": "仍仅创始人回复送免费 access，AI 应用，无代币/mint 证据；维持"
+  },
+  {
+   "handle": "@chippiesnfts / @piglets_hq / @GobzPunk / @yorakustudios",
+   "reason": "静号 mentions 中的 WL/免费 mint 推荐帖；Chippies、GobzPunk、Yoraku 库内已有，Piglets 为批量 WL 邀请、无官号开铸时间；静号过滤送审 0"
+  },
+  {
+   "handle": "@AINFTcom / @abliondotai / @clanker_world / @Ordcraft_World / @0nefarmer / @TecnoCoin",
+   "reason": "DS 首筛 watch：第三方推广/部署用户代币/日期 TBA/已上线无新窗口；维持"
+  }
+ ],
+ "windows": {
+  "the-eyes": "本轮未返回 @TheEyesBTC 新官帖，最新仍 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；仅第三方 @MrBlack4384 02:39 CST “mint soon!”（非官方）；不在 ≤2h",
+  "dosa": "仅 SentX 发射台代宣：持有人 06:15 CST 起；非项目官号，不在 ≤2h",
+  "hushkin": "02:00 CST 已开 public；R2653 已通知，不重推",
+  "the-ape-den": "02:06 CST SOLD OUT；R2642 已通知，不重推"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "Elysium"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "打新"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2662】新收录 1：Holdpad（@Holdpadfun，台子/Meme，Solana 发射台）——官号 12-09 02:47 CST 预告 “Tomorrow is the day - $HOLDPAD is launching!”，未给 CA/官网/钟点；注意 pump.fun 同名小币疑似仿盘，勿与库内 @theholdpad / @holdpadonray 混淆。无新的 ≤2h 官方窗口（The Eyes 约 06:00 CST）。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": null
+}
