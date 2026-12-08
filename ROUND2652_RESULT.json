@@ -1,0 +1,136 @@
+{
+ "round": 2652,
+ "notify": true,
+ "newThisRound": [
+  "zetch"
+ ],
+ "newAdmits": [
+  {
+   "id": "zetch",
+   "name": "Zetch（首币 $Zetch）",
+   "handle": "@zetchfun",
+   "lane": "台子/Meme",
+   "reason": "官号 @zetchfun 23:52 CST 官帖 “$Zetch is live, and it's the first coin launched on Zetch”：Solana 上 pump.fun 以 ZEC 为报价币发射，币的身份用 Winternitz 一次性签名（SHA-256）签名并封装进 Zcash Ironwood shielded memo；23:54 CST 公布 Official CA HEyPVj…pump；官网 zetch.fun 200 顶部公示同一 CA，官推资料栏网站 = zetch.fun（官网未回链官推）；库内此前无"
+  }
+ ],
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.027,
+  "balance_total": 39.42,
+  "balanceBefore": 39.447
+ },
+ "sharedRemaining": 19,
+ "xReads": 27,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 27,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2631 @RatedoHood -> 2681 @bronkxbank26",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2631-2680)",
+  "mustLe2h": "getxapi (thin watch 54 incl. elymarketsfun, 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "GIWA, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "Elysium (getxapi)",
+  "silent": "挖矿 (getxapi user/search ok 20 users; mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 26,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 26,
+  "reads": 2,
+  "plannedLane": "挖矿",
+  "userQueryRan": "GPU mine (GetXAPI user/search) — ok, 20 users, all 0-follower/0-post shells",
+  "mentionQueryRan": "has:mentions (\"GPU mine\" OR \"NFT miner\" OR \"PoW mine\") -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "六薄栏独立 KW、核心栏（含打新）KW、薄栏/其余 mentions、静号 user/search + mentions 全部一次成功；UF 4 批、必盯 4 批全部一次成功。无延后。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 307 条近期帖，返回可解析 JSON：admit = @zetchfun（Zetch，台子/Meme）；watch_not_admit 含 @trenchtownpf、@GenLayer、@DeadOrdinals、@Lotryfuns、@ElysiumSanta 等；le2h 为空。本地复核 Zetch：官推时间线 5 条今日帖（23:52–00:02 CST），资料栏网站 zetch.fun，官网 200 公示 Official $Zetch CA，官推链接到官网（官网未回链）→ 收录。卡片文案与 alert 由 deepseek-flash 思考开启生成，JSON 可解析。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trenchtownpf",
+   "reason": "Trenchtown Solana P2E 挖矿游戏，今日 22:47 CST 新建号、15 粉；与库内 R667 Trenchtown（@Trenchtownfun 发射台）同名，关系不明；DS 判观察"
+  },
+  {
+   "handle": "@GenLayer",
+   "reason": "已具规模 AI 共识网络，本轮仅 Ammora 合作任务刷量"
+  },
+  {
+   "handle": "@DeadOrdinals",
+   "reason": "预告 Ordinals mint，无独立官号与明确时间"
+  },
+  {
+   "handle": "@Lotryfuns / @ElysiumSanta",
+   "reason": "Elysium meme 新小号（3/13 粉），无产品"
+  },
+  {
+   "handle": "@xona_agent / @CrawlScan_",
+   "reason": "仅第三方提及"
+  },
+  {
+   "handle": "@harmwork_",
+   "reason": "pump.fun 已上线 meme 自推"
+  },
+  {
+   "handle": "@qwcoin/@rodoslabs/@looplabsmeme/@perptools",
+   "reason": "前轮已判不收，维持"
+  }
+ ],
+ "windows": {
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（≤2h），R2642 已通知，不重推",
+  "octopus": "第三方 12-09 00:00 CST 非官帖；官网仍白名单页，不按 ≤2h 推",
+  "the-eyes": "仍无官方钟点；第三方 12-09 06:00 CST，不在 ≤2h",
+  "yorukai": "23:37 CST Just 111 left，剩余量提示，非新窗口"
+ },
+ "mentionsNext": [
+  "Starknet",
+  "LayerZero",
+  "Tape/电路"
+ ],
+ "mentionsNextRest": [
+  "打新"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2652】新收录 Zetch（$Zetch，@zetchfun）｜台子/Meme：Solana 上 pump.fun 以 ZEC 报价发射首币，身份哈希用 Winternitz 签名并排队封装进 Zcash Ironwood shielded memo，官网称不收费；注意 Zcash 封装尚未完成、官网未回链官推，官号为 2022 年老号今日改名启用（2220 粉）。CA：HEyPVj…pump。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
