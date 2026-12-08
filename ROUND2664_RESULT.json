@@ -1,0 +1,120 @@
+{
+ "round": 2664,
+ "notify": true,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "旧卡 Quantum Koala（@Quantum_koala01）WL 12-09 05:00 CST 首次进入 ≤2h（距约 1 小时 28 分），R2634 收录时写“未到 ≤2h”，此后各轮未就此 WL 窗口通知；无新收录。",
+ "alertMessage": "【早期打新雷达 R2664】\nQuantum Koala（@Quantum_koala01，Bitcoin 免费铸 5,000）白名单首次进入 ≤2h：官帖 “New time: tomorrow, Tue Dec 8. FREE MINT Whitelist: 4 PM EST Public: 6 PM EST” → WL 12-09 05:00 CST，距现在约 1 小时 28 分；Public 12-09 07:00 CST。R2634 收录时写明“未到 ≤2h”，此后各轮未就此 WL 窗口通知过。WL 需先解官网 5 道谜题并转发回复官帖。\nThe Eyes 官方 06:00 CST，尚未进入 ≤2h。本轮无新收录。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.026,
+  "balanceDeltaUsd": 0.026,
+  "balance_total": 39.116,
+  "balanceBefore": 39.142
+ },
+ "sharedRemaining": 19,
+ "xReads": 26,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 26,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "200 @Wheelpadfun -> 250 @GIWAForge",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 200-249)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + 1 user/tweets @Quantum_koala01 (known WL window check)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "挖矿 (getxapi)",
+  "silent": "台子/Meme (getxapi silent user/search “launchpad” 429 then ok on retry; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 38,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 38,
+  "reads": 2,
+  "plannedLane": "台子/Meme",
+  "userQueryRan": "launchpad (GetXAPI user/search; 429 on 1st attempt, ok on retry, 20 users)",
+  "mentionQueryRan": "has:mentions (launchpad OR \"bonding curve\" OR SocialFi OR ...) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 个栏位读成功（silent user/search 首次 429，退避后第 2 次成功）+ 1 次 user/tweets @Quantum_koala01 核对已知 WL 窗口。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 299 条近期帖，返回可解析 JSON：admit = []；le2h 列 The Eyes 06:00 CST（超出 ≤2h）。独立证据整理（含 Quantum Koala 官号时间线）后 DS 思考开启复核：finalAdmit = []，le2h = [Quantum Koala WL 05:00 CST，alreadyNotified=false]，notify=true。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@emergeen",
+   "reason": "仅发射台 @Ord_Dropz 03:11 CST 代宣 “New mint on OrdDropz Launchpad! RIOT BLOOM by @emergeen 3,500 sats”（付费 Ordinals mint），无项目官号帖；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@MossAI_Official",
+   "reason": "仅第三方 @0xMamareza 03:15 CST 晒 Private Beta 邀请，无官号发行/时间；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@TRYDdotFUN / @mori_robinhood / @Ordcraft_World / @TecnoCoin / @abliondotai / @morfimarkets / @StarknetQuanta",
+   "reason": "维持观察，无官方新信号"
+  }
+ ],
+ "windows": {
+  "quantum-koala": "官号时间线最新为 12-08 22:16 CST 转发自己 12-08 02:30 CST 推迟帖 “No mint today. New time: tomorrow, Tue Dec 8. FREE MINT Whitelist: 4 PM EST Public: 6 PM EST”，无再改期 → WL 12-09 05:00 CST，距本轮约 1 小时 28 分，首次进入 ≤2h；Public 12-09 07:00 CST",
+  "the-eyes": "官帖最新仍 12-09 03:00 CST “ONE FINAL REMINDER. 3 HOURS TO GO … 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST，距本轮约 2 小时 28 分，不在 ≤2h",
+  "district-49": "官帖 03:20 CST 游戏技能介绍，非 mint/开盘"
+ },
+ "mentionsThisRound": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsRestThisRound": [
+  "挖矿"
+ ],
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "pushSha": null
+}
