@@ -1,0 +1,139 @@
+{
+ "round": 2677,
+ "notify": true,
+ "newThisRound": [
+  "codemen"
+ ],
+ "newAdmits": [
+  {
+   "id": "codemen",
+   "name": "CodeMen",
+   "handle": "@CodemenTech",
+   "lane": "台子/Meme",
+   "chain": "Robinhood Chain",
+   "links.x": "https://x.com/CodemenTech",
+   "evidence": "官号 12-09 07:29 CST 原帖 https://x.com/CodemenTech/status/2130444656630718530 “RWA Launches are live on CodeMen. Launch a token backed by a basket of tokenized stocks on Robinhood Chain.”；官网 https://codemen.fun/ 200 回链 x.com/CodemenTech；库内此前无此项目。注意：CodeMen 为 2026-06 建号的已有台子，本次是新增 RWA Launches 功能上线。"
+  }
+ ],
+ "notifyReason": "新收录 CodeMen（@CodemenTech，台子/Meme/Robinhood Chain），DS 首筛与复核均判 admit；≤2h 内仅 The Eyes Public 12-09 09:00 CST（R2675 已通知，官号无改期）。",
+ "alertMessage": "【早期打新雷达 R2677】\n新收录 CodeMen（@CodemenTech，台子/Meme / Robinhood Chain）：官号 12-09 07:29 CST 官宣 “RWA Launches are live on CodeMen”，可发行由 7 种代币化股票篮子背书的新币；费用 50% 进篮子背书、35% 归创作者、10% 回购销毁 $CODEMEN、5% 进金库。官网 https://codemen.fun/ 回链官推。\n≤2h：The Eyes Public 12-09 09:00 CST（R2675 已通知，无改期）。\n面板：https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.029,
+  "balanceDeltaUsd": 0.029,
+  "balance_total": 38.744,
+  "balanceBefore": 38.773
+ },
+ "sharedRemaining": 19,
+ "xReads": 29,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 29,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "850 @Oddwings_ -> 900 @ditherglyphs",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 850-899)",
+  "mustLe2h": "getxapi (4 queries) + user/tweets (@TheEyesBTC, @Quantum_koala01, @KitzyClubz, @glasslaunch)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "LayerZero (user/search 429 x3 then ok on 4th; mentions ok)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi; planned rotation)",
+  "mentionsRest": "GO盘 (getxapi; planned rotation)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 12,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 12,
+  "userSearchDeferred": false,
+  "lane": "LayerZero",
+  "skipReasons": {
+   "already_in_library": 3,
+   "profile_unresolved": 9
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2664,
+   "status": "live"
+  }
+ ],
+ "watchNotAdmit": [
+  "@qpadstarknet (Starknet 发币台，官网 LIVE·MAINNET，官号多为回复，无钟点)",
+  "@CoffrDotFun (官网 Coming soon，Solana 测试网开发中)",
+  "@trench_warrior3 (Safe Zone 将登陆 Starknet，仅 Soon，非项目主号)",
+  "@Dosa_coin",
+  "@UseCoinbarrel",
+  "@pecunfinance",
+  "@Pairdfamily",
+  "@ZeroKnownHQ",
+  "@corpus_protocol",
+  "@giwapunk (仅 @GIWAUP 转述)"
+ ],
+ "dsFirstPassAdmit": [
+  "@CodemenTech"
+ ],
+ "dsReviewFinalAdmit": [
+  "@CodemenTech"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "rest": [
+   "GO盘"
+  ]
+ },
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "pushSha": ""
+}
