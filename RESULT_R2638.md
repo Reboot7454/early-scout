@@ -16,7 +16,7 @@
 - fatCursors: agentPad 41→49 @FLAPAIonbsc；bnAgent 349→352→回绕 0 @BuildNBuild_ai；elysium 258→265 @Elysium_Dots；freeMint 480→491 @BGYC_RH（480 SpadesNFTs 等 4 号与本轮 UF 分片重复，已跳过）
 - dsFallback: true（deepseek-flash 仍 401 Authentication Fails，密钥无效；本地短兜底筛选）
 - docsSynced: true
-- pushSha: 见下
+- pushSha: 7c063c9
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore=3 = 打新 + Elysium + GO盘，含打新）
 
