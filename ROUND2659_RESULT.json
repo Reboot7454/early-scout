@@ -1,0 +1,157 @@
+{
+ "round": 2659,
+ "notify": true,
+ "newThisRound": [
+  "qdaycheck"
+ ],
+ "newAdmits": [
+  {
+   "id": "qdaycheck",
+   "name": "Q-Day",
+   "handle": "@QDayCheck",
+   "lane": "台子/Meme",
+   "x": "https://x.com/QDayCheck",
+   "website": "https://qdaycheck.app",
+   "ca": "2677SgbLZyDm9U7Z46FkGK9ccMDHDx6WTZPhbRSVpump (Solana Token-2022, pump.fun)",
+   "evidence": "官号 12-09 01:47 CST “the Q-Day launchpad — launch on pump.fun and lock the rug out before it starts”；官网 qdaycheck.app 200 回链 x.com/QDayCheck；pump.fun 元数据 twitter=x.com/QDayCheck、website=qdaycheck.app；Solana RPC mint owner=Token-2022，metadata name=Q-Day、symbol=QDAY"
+  }
+ ],
+ "notifyReason": "真新收录 Q-Day（@QDayCheck，台子/Meme，Solana 量子暴露检查 + pump.fun 抗撤池发射台）",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balance_total": 39.247,
+  "balanceBefore": 39.272
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2981 @TheMazeOS -> 0 @RAF_BTC (wrap)",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2981-3030)",
+  "mustLe2h": "getxapi (must/thin watch 49 after dedupe vs UF shard; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "挖矿 (getxapi)",
+  "silent": "DogeEVM (getxapi user/search “DogeEVM” ok 2 users; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 37,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 37,
+  "reads": 2,
+  "plannedLane": "DogeEVM",
+  "userQueryRan": "DogeEVM (GetXAPI user/search; ok first attempt, 2 users @DogeEvmos / @DogeevMurad, unrelated)",
+  "mentionQueryRan": "has:mentions (DogeEVM OR DogeOS) (mint OR launch) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "25 次 GetXAPI 栏位读全部一次成功，无 429/503（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 370 条近期帖，返回可解析 JSON：admit = [@trypilotlight]；le2h = []。补充独立复核（pilotlight.fun 仍 402；Q-Day 官网 200 回链官推、Solana Token-2022 mint QDAY）后 DS 思考开启复核：finalAdmit = [@QDayCheck]，@trypilotlight watch 维持。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trypilotlight",
+   "reason": "DS 首筛列 admit（00:30 CST “$PILOT is live on Montra”，本轮无新帖）；独立复核 pilotlight.fun / www / /pilot 仍 HTTP 402 DEPLOYMENT_DISABLED，无法核官网回链官推；链上 Elysium 主网 CA 0x21390cfc…94b 为 EIP-1167 代理，symbol=PILOT；R2654–R2658 已观察未收，无新证据；DS 复核判 watch，维持"
+  },
+  {
+   "handle": "@daccfinance",
+   "reason": "官网 dacc.pw 仍 “$DACC CA: to be announced”、“accelerator contract goes live next”；DS 复核 watch，维持"
+  },
+  {
+   "handle": "@elysiumcityio",
+   "reason": "官网 /ecity 仍 “$ECITY Launching soon”；DS 复核 watch，维持"
+  },
+  {
+   "handle": "@UlmaraeEly",
+   "reason": "官网 ulmarae.xyz 200 仍 token-soon；维持"
+  },
+  {
+   "handle": "@ArcaIndex / @Obelisk_Vault / @Driftless_trade / @motiondotxyz / @abliondotai / @Monara_Bank / @elytreeagent / @perponascend",
+   "reason": "仅 ElysiumDaily 01:51 CST 互关致谢列表点名，库内无，无发行/合约/时间信息；DS watch"
+  },
+  {
+   "handle": "@Lenium_Capital",
+   "reason": "01:44 CST “Lenium opens Friday at 11 PM ET”（= 12-12 周六 12:00 CST），预测市场 prop firm 等候名单，不在 ≤2h；DS reject"
+  },
+  {
+   "handle": "@giwapunk",
+   "reason": "仍仅 GIWAUP 抽奖提及，主网日期未公布；维持 reject"
+  },
+  {
+   "handle": "@leptonpad / @qpadstarknet",
+   "reason": "仍仅第三方喊单；维持"
+  },
+  {
+   "handle": "@clanker_world",
+   "reason": "部署用户代币，非自身发行；维持 reject"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST 已开始（至 6 PM UTC=02:00 CST）；本轮最新官号 01:41 CST 回复互动，无新官帖；R2653 已首次通知，不重推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST，R2642 已通知，不重推",
+  "octopus": "官号 01:07 CST “Public live”，已开铸，不推",
+  "the-eyes": "官号 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；不在 ≤2h",
+  "lenium": "01:44 CST “Lenium opens Friday at 11 PM ET” = 12-12 周六 12:00 CST，不在 ≤2h"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "挖矿"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2659】\n本轮新收录 1 个：Q-Day（$QDAY），官推 @QDayCheck（https://x.com/QDayCheck），台子/Meme 栏。官号 12-09 01:47 CST 发帖 “the Q-Day launchpad”，主打在 pump.fun 发射时把创建者首笔买入锁进金库（90 天时间锁或量子安全密钥）；官网 qdaycheck.app 200 且回链官推，Solana 链上 Token-2022 mint 2677SgbLZyDm9U7Z46FkGK9ccMDHDx6WTZPhbRSVpump（symbol=QDAY）。风险：官推 15 粉，机制未审计。\n无新的、此前未通知的 ≤2h 官方窗口（Hushkin / The Ape Den FCFS 01:00 CST 已通知过；Mutant Octopus 已开 public；The Eyes 官方约 06:00 CST）。\nhttps://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
