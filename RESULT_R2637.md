@@ -16,6 +16,7 @@
 - fatCursors: agentPad 34→41 @kristi77457；bnAgent 343→349 @AgentOrbLive；elysium 252→258 @Barrels_Elysium；freeMint 470→480 @SpadesNFTs
 - dsFallback: true（deepseek-flash 仍 401 Authentication Fails，密钥无效；本地短兜底筛选）
 - docsSynced: true
+- pushSha: dcf7b30
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore=3 = 打新 + 挖矿 + 台子/Meme）
 
