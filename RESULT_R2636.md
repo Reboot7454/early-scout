@@ -64,3 +64,8 @@
 ## notify
 
 true — 真新收录 Quantum Clowns。
+
+
+## 补记：监控 bug 修复
+
+- 新收录 quantum-clowns（@QuantumClowns）此前不在任何 Watch。已补入 meta.userFollowWatch.accounts + candidateIds 与 meta.quantumSeriesWatch.accounts + candidateIds，后续软刷会盯到。

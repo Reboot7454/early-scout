@@ -62,5 +62,17 @@
   "docsSynced": true,
   "discordPeekDeferred": true,
   "alertMessage": "【早期打新雷达 R2636】新收录 Quantum Clowns（@QuantumClowns，打新 / BTC Quantum Ordinals）：建号约 15 小时，官帖 17:46 CST 开 WL，5,000 免费铸，未给开铸钟点。Yorukai 18:00 CST 已开铸（官帖 18:00:08 “MINT IS OFFICIALLY LIVE”），≤2h 已在 R2634 通知不重推。面板 https://reboot7454.github.io/early-scout/",
-  "pushSha": "c1c2132"
+  "pushSha": "c1c2132",
+  "watchBugFix": {
+    "round": 2636,
+    "added": [
+      "@QuantumClowns",
+      "quantum-clowns"
+    ],
+    "watches": [
+      "userFollowWatch",
+      "quantumSeriesWatch"
+    ],
+    "note": "新收录此前不在任何 Watch，已补挂"
+  }
 }
