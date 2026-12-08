@@ -54,7 +54,7 @@ KW_THIN = {
 
 KW_CORE = {
     "打新": "fair mint OR WL mint OR free mint OR GTD mint OR beetleai.fun OR beetleai",
-    "挖矿": "GPU PoW mine OR NFT miner OR mint miner",
+    "挖矿": 'GPU PoW mine OR NFT miner OR mint miner OR TID-73 OR tid73 OR tid73.xyz OR "TIDE mine"',
     "台子/Meme": "launchpad live OR bonding curve OR meme pad OR SocialFi OR \"SocialFi airdrop\" OR \"SocialFi live\" OR Buzzchain OR buzzchain.io OR buzzchain_io OR pseudochain OR \"pseudo chain\" OR \"Proof of Engagement\" OR hostile.xyz OR hostilexyz OR \"microcap stocks\" OR \"stock launchpad\" OR \"stock token\" OR telemarket.org OR Telemarket OR \"Oracle DAO\" OR \"prediction market\"",
     "GO盘": "GO盘 OR GO launch OR AR launch",
     "Elysium": "Elysium mint OR Elysium launch OR Enter_Elysium",
