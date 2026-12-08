@@ -1,0 +1,67 @@
+{
+  "round": 2632,
+  "at": "2026-12-08 15:18 CST",
+  "notify": true,
+  "notifyReason": "District 49 17:00 CST FREE mint（1 per wallet）距约 1.7 小时，首次进入 ≤2h（此前各轮均记为不是 ≤2h）；本轮无新收录。QuantomGrid 14:57:38 CST 新官帖称 public mint is LIVE，但 Public 自 14:27 CST 已开且 ≤2h 已在 R2628 通知，同窗不重推。",
+  "alertMessage": "【早期打新雷达 R2632】\nDistrict 49 首次进入 ≤2h：官帖定 12-08 17:00 CST（09:00 UTC）launch，FREE mint，1 per wallet，距现在约 1.7 小时。注意：官网 district49.xyz 的 /api/mint 仍返回 PREVIEW_BACKEND_NOT_CONNECTED（mint 服务未接入），尚未确认已开。\nQuantomGrid 14:57 CST 新官帖“public mint is LIVE”（Public 14:27 CST 已开，R2628 已通知，不重推）。\n本轮无新收录；共享 X 仍被审批拦截，未读 X。\n面板：https://reboot7454.github.io/early-scout/",
+  "newThisRound": [],
+  "firstTimeLe2h": [
+    "district-49"
+  ],
+  "provider": "shared-x",
+  "xBlocked": true,
+  "blockedReason": "shared X not called: approval card expired on 6 consecutive prior rounds (R2626-R2631); public embed/timeline used instead",
+  "getxapiUsed": false,
+  "getxapi": {
+    "used": false,
+    "reason": "08:00 CST 后例行 scout 不烧 GetXAPI；仅共享 1000 用尽后才作后备，共享未被证明用尽"
+  },
+  "sharedRemaining": null,
+  "xReads": 0,
+  "softCap": 28,
+  "minSpend": 20,
+  "silentCap": 2,
+  "mode": "ample",
+  "eveningReserve": 80,
+  "kwDeferred": true,
+  "laneReads": {
+    "userFollowWatch": false,
+    "mustLe2h": false,
+    "thinWatch": false,
+    "kwThin_LayerZero": false,
+    "kwThin_Tape/电路": false,
+    "kwThin_GIWA": false,
+    "kwThin_DogeEVM": false,
+    "kwThin_BTC": false,
+    "kwThin_Starknet": false,
+    "fat_agentPad": false,
+    "fat_bnAgent": false,
+    "fat_elysium": false,
+    "fat_freeMint": false,
+    "kwCore_打新": false,
+    "kwCore_挖矿": false,
+    "kwCore_Elysium": false,
+    "kwCore_台子/Meme": false,
+    "kwCore_GO盘": false,
+    "mentionsThin": false,
+    "mentionsRest": false
+  },
+  "silentAccounts": {
+    "ran": false,
+    "seen": 0,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 0
+  },
+  "ufCursor": "1814 @radiance_meme (frozen)",
+  "dsFallback": true,
+  "dsNote": "DeepSeek deepseek-flash（思考开启）本轮试一次即 401 Authentication Fails；dsFallback，未改用高成本模型",
+  "discordPeekDeferred": true,
+  "docsSynced": true,
+  "updates": {
+    "district-49": "首次进入 ≤2h：官帖 17:00 CST launch，FREE mint 1/wallet，距约 1.7h；/api/mint 仍 503 PREVIEW_BACKEND_NOT_CONNECTED",
+    "quantomgrid": "官网 config post 换为新官帖 2130195078258045179（14:57:38 CST）“QuantomGrid public mint is LIVE”；minted 227→266；R2628 已通知 Public ≤2h，不重推",
+    "qlock": "fxtwitter 资料恢复 200，帖数 13 与 R2630 一致，无新帖"
+  },
+  "panel": "https://reboot7454.github.io/early-scout/"
+}
