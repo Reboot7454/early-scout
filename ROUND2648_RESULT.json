@@ -1,0 +1,62 @@
+{
+ "round": 2648,
+ "notify": true,
+ "newThisRound": [
+  "elpida"
+ ],
+ "provider": "shared-x+getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.015,
+  "balance_total": 39.537
+ },
+ "xReads": 18,
+ "xReadsShared": 4,
+ "xReadsGetxapi": 14,
+ "remainingBefore": 23,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 8,
+ "minSpend": 8,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2433 @CheomaYield_xyz -> 2481 @Elyshieldxyz",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": true,
+  "mustLe2h": true,
+  "thinWatch": "51 in one shared from:",
+  "fat": false,
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "shared",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "GIWA, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "打新 (getxapi)"
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 37,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 37,
+  "reads": 1,
+  "lane": "DogeEVM",
+  "userSearch": "GetXAPI user/search 429, deferred"
+ },
+ "kwDeferred": false,
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启，max_tokens 24000 后返回可解析 JSON；建议 admit Elpida / MASKED(@ratsonchain) / Ordcraft_World。本地复核：MASKED 为库内已知 RGB 发射台（SecretWiz 关联），Ordcraft 仅第三方 @EDKbtc_ 预告且 R2647 已判不收 → 仅收录 Elpida。",
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2648】新收录 1：Elpida（@elpidadotfun）多链代币发射台，已在 Base / BNB / Robinhood Chain / Ethereum / HyperEVM / Elysium mainnet 上线，$10 发射费，归台子/Meme。The Ape Den ≤2h（Team 23:00 CST）R2642 已通知，不重推。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
