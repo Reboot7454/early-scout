@@ -1,0 +1,120 @@
+{
+ "round": 2670,
+ "notify": true,
+ "newThisRound": [
+  "qelys"
+ ],
+ "newAdmits": [
+  {
+   "id": "qelys",
+   "name": "Qelys",
+   "handle": "@qelysfun",
+   "lane": "Elysium 生态",
+   "x": "https://x.com/qelysfun",
+   "focus": false,
+   "evidence": "官号 12-09 05:19 CST 预告 4:30 PM EST（=05:30 CST）在 Montra(Elysium) 上线；05:33 CST “$QELYS is live on Montra (Elysium)” CA 0x9eBB0513AA1E53039a72E9905a2dF8f647a8E757；官网 qelys.xyz 回链官推"
+  }
+ ],
+ "notifyReason": "真新收录 Qelys（@qelysfun，Elysium 生态）；≤2h 窗口 The Eyes 06:00 CST（R2665 已通知）、Quantum Koala Public 07:00 CST（R2664 已通知）无改期。",
+ "alertMessage": "【早期打新雷达 R2670】\n新收录：Qelys（@qelysfun，Elysium 生态）— $QELYS 12-09 05:30 CST 在 Montra（Elysium）开盘（已过 13 分），官号 05:33 CST 确认 “$QELYS is live on Montra (Elysium)”，CA 0x9eBB0513AA1E53039a72E9905a2dF8f647a8E757；官网 qelys.xyz 回链官推。\n≤2h 窗口：The Eyes 官方 mint 12-09 06:00 CST（距约 0 小时 17 分，官号 05:30 CST “30 MINUTES”，无改期）；Quantum Koala Public 12-09 07:00 CST（距约 1 小时 17 分，无改期）。均已通知过（R2665 / R2664），不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.034,
+  "balanceDeltaUsd": 0.034,
+  "balance_total": 38.944,
+  "balanceBefore": 38.978
+ },
+ "sharedRemaining": 19,
+ "xReads": 29,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 29,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "500 @Asciidogs -> 550 @hook404rh",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 500-549)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@qelysfun, @Quantum_koala01, @TheEyesBTC, @quarkpad)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "DogeEVM, LayerZero, BTC (getxapi)",
+  "mentionsRest": "台子/Meme (getxapi)",
+  "silent": "DogeEVM (getxapi silent user/search “DogeEVM” 429 x5 then ok on retry, 2 users; silent mentions ok 20 posts)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 37,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 37
+ },
+ "le2h": [
+  {
+   "project": "Qelys $QELYS on Montra(Elysium)",
+   "timeCST": "2026-12-09 05:30",
+   "official": true,
+   "alreadyNotified": false,
+   "note": "新收录"
+  },
+  {
+   "project": "The Eyes",
+   "timeCST": "2026-12-09 06:00",
+   "official": true,
+   "alreadyNotified": true
+  },
+  {
+   "project": "Quantum Koala Public",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true
+  }
+ ],
+ "watchNotAdmit": [
+  "@quarkpad",
+  "AnewOneFun",
+  "@usekrisis",
+  "@modelosfinance",
+  "@Pairdfamily"
+ ],
+ "dsFirstPassAdmit": [
+  "@qelysfun",
+  "@quantumlogxyz"
+ ],
+ "dsReviewFinalAdmit": [
+  "@qelysfun"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ]
+}
