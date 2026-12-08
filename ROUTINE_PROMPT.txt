@@ -2,12 +2,13 @@
 
 省用量：判断/文案/批量筛选一律 DeepSeek（deepseek-flash，思考开启）。你只做拉信号、跑脚本、改 data.json、同步 docs/、gh 推送、写 RESULT、notify。禁高成本模型批量；DS 失败才 dsFallback。
 
-## X / GetXAPI 切换（2026-12-08 用户授权）
-- 直到 **2026-12-08 08:00 CST（Asia/Shanghai）**：只许用 GetXAPI（`scripts/getxapi_client.py`，密钥仅从 `/home/box/agent-data/secrets/getxapi.key` 或环境变量 `GETXAPI_KEY` 读取；禁止把密钥写入 RESULT/git/聊天）。**禁止**调用共享 Grok Bot X MCP/工具。
-- GetXAPI 用法：优先 `user/tweets` / `user/info` 软刷官号与分片；`advanced_search` / `user/search` 若 429/503，硬退避（5s/15s/30s/60s），连续失败则把该关键词 lane 记为 deferred，**不要**空转重试烧时间；不要因为共享 1000 remaining=0 就 zero-x 坐等。
-- 从 **2026-12-08 08:00 CST** 起：改走共享日额约 1000（约 08:00 重置）+ `scripts/x_budget.py` pacing；例行 scout **不要**继续烧 GetXAPI。仅当共享 1000 用尽后，才允许把 GetXAPI 当补搜后备。
-- **不要**把 evening_reserve 改成 250（用户未批准）；白天要从 8 点起用满这 1000 的 pacing。
-- RESULT 必写 provider（getxapi|shared-x）、getxapi.spendUsdEst / balance_total、或 shared remaining；kwDeferred 若发生要写明。
+## X / GetXAPI 切换（2026-12-08 22:22 CST 用户授权：额度紧就付费扫）
+- 共享 ample/pace 且能撑满本轮 minSpend：用共享 + x_budget pacing；RESULT provider=shared-x。
+- 共享进入 tight / near-exhausted / zero-x、或 remaining 不够全栏 minSpend、或 remaining 已读到 0：立刻切 GetXAPI（scripts/getxapi_client.py；密钥仅 /home/box/agent-data/secrets/getxapi.key 或 GETXAPI_KEY；禁止写入 RESULT/git/聊天），按 ample 力度继续扫，不要等、不要砍薄。用户说没钱会充值。
+- GetXAPI：优先 user/tweets / user/info；advanced_search / user/search 遇 429/503 硬退避 5s/15s/30s/60s，连续失败记 deferred。开跑可 python3 scripts/getxapi_client.py me；余额过低则 WakeParent 请充值。
+- 不要把「调用被拦」当成额度用尽。不要改 evening_reserve=250。
+- RESULT 必写 provider（getxapi|shared-x）、getxapi.spendUsdEst / balance_total 或 shared remaining；kwDeferred 若发生要写明。
+
 
 ## X 日配额（必须 pacing；2026-11-11 起强制分栏，禁止偏科）
 日额约 1000，约 08:00 CST 重置。开跑：查 remaining → python3 scripts/x_budget.py → 遵守输出 softCap / minSpend / mode / alloc / kwThinQueries。

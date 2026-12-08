@@ -1,5 +1,9 @@
 # Early Scout 交接简报（换号续跑）
 
+## GetXAPI 额度紧即付费（2026-12-08 22:23 CST）
+用户明确：共享额度紧就用付费 GetXAPI，没钱会充值，只管扫。覆盖旧规则「仅 remaining=0 才 GetXAPI」。共享 tight/near-exhausted/zero-x 或不够 minSpend → 立刻 GetXAPI + ample 力度；例行 prompt 已同步。密钥路径不变。
+
+
 > 生成：2026-10-19（Asia/Shanghai）｜旧号 agent：小七｜当前库内轮次：**R238**｜候选约 **656**  
 > 面板：https://reboot7454.github.io/early-scout/  
 > 仓库：https://github.com/Reboot7454/early-scout （push `data.json` → `main`；本 box 曾以 **Reboot7454** `gh` 登录）
