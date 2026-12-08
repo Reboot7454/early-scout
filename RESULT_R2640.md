@@ -16,6 +16,7 @@
 - fatCursors: agentPad 57→66 @bagverse（nf mobster_meme）；bnAgent 6→15 @DualForgeBSC（nf LuckyAgent_bsc, Agentrocksclub, HashOre_BNB）；elysium 271→278 @Mosaic_Elysium（nf aetherinu）；freeMint 499→511 @QQAI_BNB（与本轮 UF 重复而跳过 plasticonlyclub, fomofuzz_lol, appcityhood, BaocatBSC）
 - dsFallback: true（deepseek-flash 仍 401 Authentication Fails，密钥无效；本地短兜底筛选）
 - docsSynced: true
+- pushSha: 5fbb480
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore=1 花在打新）
 
