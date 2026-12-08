@@ -16,6 +16,7 @@
 - fatCursors: agentPad 49→57 @koaidotfun；bnAgent 0→6 @GANGAGENT_；elysium 265→271 @Elypx402；freeMint 491→499 @bons_world（@BGYC_RH 与本轮 UF 分片重复，已跳过）
 - dsFallback: true（deepseek-flash 仍 401 Authentication Fails，密钥无效；本地短兜底筛选）
 - docsSynced: true
+- pushSha: ebf051c
 - discordPeekDeferred: true（无浏览器；沿用此前）
 - kwDeferred: false（六条薄栏独立 KW 都跑了；kwCore=3 = 打新 + 挖矿 + 台子/Meme，含打新）
 
