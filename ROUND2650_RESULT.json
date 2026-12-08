@@ -1,97 +1,12 @@
 {
- "round": 2650,
- "notify": true,
- "newThisRound": [
-  "pleton"
- ],
- "newAdmits": [
-  {
-   "id": "pleton",
-   "name": "Pleton（$PLETON）",
-   "handle": "@PletonLiquidity",
-   "lane": "Elysium 生态",
-   "reason": "Elysium LP 区间工具，官号 12-08 22:57 CST 官宣 $PLETON 上线；官网 200 且互链官推；不在库内"
-  }
- ],
- "provider": "getxapi",
- "xBlocked": false,
- "getxapiUsed": true,
- "getxapi": {
-  "spendUsdEst": 0.025,
-  "balance_total": 39.487,
-  "balanceBefore": 39.512
- },
- "sharedRemaining": 19,
- "xReads": 25,
- "xReadsShared": 0,
- "xReadsGetxapi": 25,
- "remainingBefore": 19,
- "remaining": 19,
- "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
- "softCap": 18,
- "minSpend": 18,
- "silentCap": 2,
- "eveningReserve": 0,
- "ufCursor": "2531 @stxbasket -> 2581 @sourceboundHQ",
- "fatCursors": "unchanged, not read",
- "laneReads": {
-  "userFollowWatch": "getxapi (4 queries, ~12-13 handles each)",
-  "mustLe2h": "getxapi (5 queries)",
-  "thinWatch": "51 + Enter_Elysium/squeekchain",
-  "fat": false,
-  "kwThin_LayerZero": "getxapi",
-  "kwThin_Tape/电路": "getxapi",
-  "kwThin_GIWA": "getxapi",
-  "kwThin_DogeEVM": "getxapi",
-  "kwThin_BTC": "getxapi",
-  "kwThin_Starknet": "getxapi",
-  "kwCore_打新": "getxapi",
-  "kwCore_挖矿": "getxapi",
-  "kwCore_台子/Meme": "getxapi",
-  "kwCore_GO盘": "getxapi",
-  "kwCore_Elysium": "getxapi",
-  "mentionsThin": "GIWA, DogeEVM, BTC (getxapi)",
-  "mentionsRest": "台子/Meme (getxapi)",
-  "silent": "Starknet mentions getxapi; silent user/search 429 deferred"
- },
- "tenLanes": {
-  "打新": true,
-  "挖矿": true,
-  "台子/Meme": true,
-  "GO盘": true,
-  "LayerZero": true,
-  "Elysium": true,
-  "Tape/电路": true,
-  "GIWA": true,
-  "DogeEVM": true,
-  "BTC": true,
-  "Starknet": true
- },
- "silentAccounts": {
-  "ran": true,
-  "seen": 18,
-  "sentToReview": 0,
-  "admitted": 0,
-  "skipped": 18,
-  "reads": 1,
-  "lane": "Starknet",
-  "userSearch": "GetXAPI user/search 'Starknet mint' 429 on all attempts (incl. retries) → deferred",
-  "mentions": "GetXAPI ok, 20 posts"
- },
- "kwDeferred": false,
- "kwDeferredNote": "六薄栏独立 KW 与核心栏 KW 全部成功；UF/必盯 from: 直接拆成约 12–13 号一半，一次成功。仅静号 user/search 端点持续 429 延后（mentions 已跑）。",
- "dsFallback": false,
- "dsNote": "deepseek-flash 思考开启筛选 335 条帖，返回可解析 JSON；建议 admit @PletonLiquidity（Elysium 生态）与 @LaunchOnPod（Pod）。本地复核：Pleton 不在库内、官网 200 且 meta twitter:site=@pletonliquidity → 收录；Pod 账号 2026-08-26 开号、为已上线平台的程序升级（约 12-09 01:03 CST 新程序上主网），非新项目/新铸造窗 → 不收录。卡片文案与 alert 亦由 deepseek-flash 生成。",
- "mentionsNext": [
-  "Starknet",
-  "LayerZero",
-  "Tape/电路"
- ],
- "mentionsNextRest": [
-  "GO盘"
- ],
- "docsSynced": true,
- "discordPeekDeferred": true,
- "alertMessage": "【早期打新雷达 R2650】新收录 Pleton（$PLETON）｜Elysium 生态 LP 区间工具，可把当前价附近流动性、池子 hook 设置与最新 swap 付费并排对比，并把区间做成 Slip 分享给其他 LP 用自有资金复刻；3% 创作者费 100% 经合约分给持币者。12-08 22:57 CST 官宣上线，官网 200 且互链官推；但官号仅 26 粉、12-05 开号，属超早期高风险。另：Pod 为已上线平台程序升级，不收录不推；The Ape Den 窗口 R2642 已通知，不重推。面板 https://reboot7454.github.io/early-scout/",
- "pushSha": ""
+  "round": 2650,
+  "at": "2026-12-08 23:24 CST",
+  "notify": true,
+  "newThisRound": [
+    "kryvon"
+  ],
+  "provider": "parent-manual",
+  "getxapiUsed": true,
+  "docsSynced": false,
+  "note": "user-pointed kryvon.org admit"
 }
