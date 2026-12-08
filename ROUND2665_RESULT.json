@@ -1,0 +1,138 @@
+{
+ "round": 2665,
+ "notify": true,
+ "newThisRound": [
+  "goton"
+ ],
+ "newAdmits": [
+  {
+   "id": "goton",
+   "name": "goton",
+   "handle": "@gotonfun",
+   "lane": "Elysium 生态",
+   "evidence": "kwCore Elysium 命中官号 12-09 03:17 CST “goton is live on @Enter_Elysium … locked @Uniswap v4 pool paired with HYPE … No curve. No rug. No admin key.”；官网 goton.fun 200 回链官推；前端默认 Elysium 主网 99901，V4 factory/memeHook/router 链上 eth_getCode 有代码；库内无。DS 首筛与独立复核均判 admit。focus=false。"
+  }
+ ],
+ "notifyReason": "真新收录 1：goton（@gotonfun，Elysium 生态）；另 The Eyes 官方 mint 12-09 06:00 CST 于本轮 2026-12-09 04:00 CST 首次进入 ≤2h（距约 1 小时 59 分），此前未通知过该窗口。Quantum Koala WL 05:00 CST 已在 R2664 通知且无改期。",
+ "alertMessage": "【早期打新雷达 R2665】\n新收录 1：goton（@gotonfun，Elysium 生态）—官号 12-09 03:17 CST “goton is live on @Enter_Elysium”，固定供应代币发射台，首块配对 HYPE、流动性锁定、无曲线/无 admin key；官网 goton.fun 回链官推，前端默认 Elysium 主网 99901，V4 合约链上有代码。官号 19 粉、12-03 开号，高风险。\n新进入 ≤2h：The Eyes（@TheEyesBTC）官方 mint 12-09 06:00 CST（官帖 “The hunt begins today at 2PM PST / 5PM EST / 10PM GMT”），距约 1 小时 59 分，此前各轮未就此窗口通知。\nQuantum Koala WL 12-09 05:00 CST 已在 R2664 通知，官号无改期，不重复。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.027,
+  "balanceDeltaUsd": 0.027,
+  "balance_total": 39.089,
+  "balanceBefore": 39.116
+ },
+ "sharedRemaining": 19,
+ "xReads": 27,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 27,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "250 @GIWAForge -> 300 @hahastage",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 250-299)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + 2 user/tweets (@Quantum_koala01, @TheEyesBTC known window checks)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "台子/Meme (getxapi)",
+  "silent": "GO盘 (getxapi silent user/search “GO launch” 429 x3 then ok on 4th attempt; silent mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 23,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 23,
+  "reads": 2,
+  "plannedLane": "GO盘",
+  "userQueryRan": "GO launch (GetXAPI user/search; 429 x3, ok on 4th attempt, 20 users)",
+  "mentionQueryRan": "has:mentions (\"GO launch\" OR \"AR launch\") -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": false,
+ "kwDeferredNote": "25/25 个栏位读成功（silent user/search 连续 429 三次，第 4 次成功）+ 2 次 user/tweets（@Quantum_koala01、@TheEyesBTC）核对已知窗口。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启首筛 334 条近期帖，返回可解析 JSON：admit = [goton（@gotonfun，Elysium生态）]；le2h = []。独立证据整理（官网回链、Elysium 主网合约 eth_getCode、Quantum Koala / The Eyes 官号时间线）后 DS 思考开启复核：finalAdmit = [goton]，le2h = []，notify=true。 复核时（03:58 CST）The Eyes 尚未进入 ≤2h；结果写入时（2026-12-09 04:00 CST）已过 04:00 CST，按用户口径补入 The Eyes 06:00 CST 新进 ≤2h。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@CrawlScan_",
+   "reason": "官号 03:37 CST “DEEP SCAN IS NOW LIVE ON ELYSIUM”，代币扫描/分析工具，非打新项目；DS 复核 watch"
+  },
+  {
+   "handle": "@tetsuoai / @tama_eacc",
+   "reason": "仅第三方 @pvysol 03:50 CST 称 “New Multi-Chain Coin Launchpad”，无官号帖；库内无；DS 复核 watch"
+  },
+  {
+   "handle": "@Nyraa_xyz / @perpmoxyz / @0xDeployer(basemint) / @SlayOnStarknet",
+   "reason": "仅第三方提及，无官号帖/窗口；DS 复核 watch"
+  },
+  {
+   "handle": "@LatchedPad",
+   "reason": "第三方 @AlphaSeeker21 03:49 CST 喊单 $LATCH；库内已有（R2396 LatchPad）"
+  },
+  {
+   "handle": "@emergeen / @MossAI_Official / @TRYDdotFUN 等",
+   "reason": "维持观察，无官方新信号"
+  }
+ ],
+ "windows": {
+  "quantum-koala": "官号时间线最新仍为 12-08 22:16 CST 转发自己 12-08 02:30 CST 推迟帖，无改期/开闸新变化 → WL 12-09 05:00 CST（距本轮约 0 小时 59 分），Public 12-09 07:00 CST；R2664 已通知，本轮不重复。",
+  "the-eyes": "官号时间线最新仍 12-09 03:00 CST “ONE FINAL REMINDER. 3 HOURS TO GO … 2PM PST / 5PM EST / 10PM GMT.” → 官方 12-09 06:00 CST；本轮 2026-12-09 04:00 CST 已过 04:00 CST，距约 1 小时 59 分，首次进入 ≤2h，此前未通知",
+  "gekko": "官帖 03:45 CST “GEKKO IS COMING TO SOLANA. The launchpad is on the roadmap.”，无时间"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "台子/Meme"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "pushSha": null
+}
