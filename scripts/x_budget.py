@@ -149,8 +149,17 @@ def load_remaining(explicit: int | None) -> int:
     try:
         meta = json.load(open(path, encoding="utf-8")).get("meta", {})
         xq = meta.get("xQuota") or {}
-        if "remaining" in xq:
-            return max(0, int(xq["remaining"]))
+        # Current store uses sharedRemaining. Older rounds used remaining.
+        # Prefer sharedRemaining so a missing remaining key does not fall back to LIMIT=1000.
+        for key in ("sharedRemaining", "remaining"):
+            if key in xq and xq[key] is not None:
+                raw = xq[key]
+                if isinstance(raw, str):
+                    raw = raw.split("/")[0].strip()
+                try:
+                    return max(0, int(raw))
+                except (TypeError, ValueError):
+                    continue
     except Exception:
         pass
     return LIMIT
