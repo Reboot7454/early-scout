@@ -1,0 +1,131 @@
+{
+ "round": 2654,
+ "notify": true,
+ "newThisRound": [
+  "nyxen"
+ ],
+ "newAdmits": [
+  {
+   "id": "nyxen",
+   "name": "Nyxen（$NYXEN）",
+   "handle": "@nyxenpadxyz",
+   "lane": "Elysium 生态",
+   "reason": "官推 @nyxenpadxyz（2026-11-18 注册，1 粉，资料栏网站 nyxenpad.xyz）12-09 00:30 CST 官帖 “Nyxen is live on Elysium, and so is $NYXEN”，基于 Montra builder code 的发射台；官网 nyxenpad.xyz HTTP 200，config.js 写 x: x.com/nyxenpadxyz 与 Privy chain 99901 (Elysium)；库内此前无；DS 首筛 + 复核均 admit"
+  }
+ ],
+ "notifyReason": "真新收录 Nyxen（$NYXEN，@nyxenpadxyz，Elysium 生态）。≤2h 窗口 Hushkin / The Ape Den FCFS 12-09 01:00 CST 均已通知过，不重推。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.025,
+  "balance_total": 39.371,
+  "balanceBefore": 39.396
+ },
+ "sharedRemaining": 19,
+ "xReads": 25,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 25,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "2731 @emorningxyz -> 2781 @Vx16zResearch",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 2731-2780)",
+  "mustLe2h": "getxapi (thin watch 55 incl. zetchfun, 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "GIWA, DogeEVM, BTC (getxapi)",
+  "mentionsRest": "挖矿 (getxapi)",
+  "silent": "GO盘 (getxapi user/search “GO launch” ok 20 users; mentions ok 20 posts)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 44,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 44,
+  "reads": 2,
+  "plannedLane": "GO盘",
+  "userQueryRan": "GO launch (GetXAPI user/search) — ok, 20 users",
+  "mentionQueryRan": "has:mentions (\"GO launch\" OR \"AR launch\") -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "kwDeferredNote": "25 次 GetXAPI 栏位读全部一次成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 user/search 1 + mentions 1、核心栏 5、薄栏 mentions 3、其余 mentions 1），无 deferred。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 343 条近期帖，返回可解析 JSON：admit = [@nyxenpadxyz Nyxen（Elysium 生态）, @trypilotlight Pilotlight（Elysium 生态）]，le2h = []。补充官网证据后 DS 思考开启复核：Nyxen admit（官网 200 且 config 写 Elysium 99901，官帖宣布 live，符合 Pleton/Elysium Markets 先例；账号极新、白标依赖，高风险早期）；Pilotlight watch（官网 402 Vercel DEPLOYMENT_DISABLED，官帖仅 $PILOT 上线喊单）。卡片与 alert 文案亦由 deepseek-flash 生成。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@trypilotlight",
+   "reason": "Pilotlight：Elysium 上 Montra 发射扫描/交易终端，$PILOT 在 Montra 债券曲线公平发射上线；但官网 pilotlight.fun HTTP 402（Vercel DEPLOYMENT_DISABLED），DS 复核判 watch，先观察"
+  },
+  {
+   "handle": "@Erinaaeth",
+   "reason": "个人用 Ammora SDK 搭的 ReikaPad（GIWA Sepolia 测试网发射台，reikapad.vercel.app），非独立项目官号"
+  },
+  {
+   "handle": "@quantumguys",
+   "reason": "Ordinals 抗量子项目，仅称 3,333 枚“即将醒来”，无 mint 时间（库内必盯号）"
+  },
+  {
+   "handle": "@dac_chain",
+   "reason": "DAC Interstellar 主网上线后靠分享 launch codes 引流，非 mint 窗口"
+  },
+  {
+   "handle": "@nyxenpadxyz 备注",
+   "reason": "官帖给 $NYXEN CA 0x371f…038f，官网菜单仍 “Nyxen CA Official : Soon”，CA 待核"
+  }
+ ],
+ "windows": {
+  "hushkin": "官方 FCFS 12-09 01:00 CST（≤2h），R2653 已首次通知，不重推",
+  "the-ape-den": "阶段 FCFS 12-09 01:00 CST（≤2h），R2642 已通知，不重推",
+  "octopus": "官号 00:00 CST “GTD MINT LIVE...” 已开铸",
+  "the-eyes": "官号 00:00 CST “6 HOURS” → 官方约 12-09 06:00 CST，不在 ≤2h",
+  "yorukai": "23:37 CST Just 111 left，剩余量提示，非新窗口",
+  "asphodelnft": "00:07 CST 白名单新增两社区，无 mint 钟点"
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "【早期打新雷达 R2654】新收录 Nyxen（$NYXEN）：基于 Montra 的发射台，部署在 Elysium（chain 99901），$NYXEN 为首发代币。官号 11-18 才注册、1 粉，官网 CA 仍显示 Soon 与官帖 CA 不一致，风险较高，请先核对合约再动手。面板 https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
