@@ -59,3 +59,5 @@
 ## notify
 
 false — 无真新收录，无 ≤2h 新窗口。
+
+- pushSha: fb32f8a
