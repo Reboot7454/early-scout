@@ -1,0 +1,131 @@
+{
+ "round": 2661,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛 admit @StarknetQuanta，官网仍 Preview mode / Genesis Launching Soon、无新证据，DS 复核判 watch 维持）；无新的、此前未通知的 ≤2h 官方窗口（The Eyes 官方约 12-09 06:00 CST，约 3h 后）。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.024,
+  "balance_total": 39.199,
+  "balanceBefore": 39.223
+ },
+ "sharedRemaining": 19,
+ "xReads": 24,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 24,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample (user 22:22 CST rule)",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 0,
+ "ufCursor": "50 @PlayMooLand -> 100 @Banditdotbot",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 50-99)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard, incl. integral_fi + QDayCheck; 4 queries)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi)",
+  "mentionsRest": "GO盘 (getxapi)",
+  "silent": "Starknet (getxapi silent mentions ok 20 posts; user/search “Starknet mint” 429 x5 → deferred)"
+ },
+ "tenLanes": {
+  "打新": true,
+  "挖矿": true,
+  "台子/Meme": true,
+  "GO盘": true,
+  "LayerZero": true,
+  "Elysium": true,
+  "Tape/电路": true,
+  "GIWA": true,
+  "DogeEVM": true,
+  "BTC": true,
+  "Starknet": true
+ },
+ "silentAccounts": {
+  "ran": true,
+  "seen": 18,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 18,
+  "reads": 1,
+  "plannedLane": "Starknet",
+  "userQueryRan": "Starknet mint (GetXAPI user/search; HTTP 429 x5 → deferred)",
+  "mentionQueryRan": "has:mentions (Starknet OR Bramble) (mint OR launchpad) -is:retweet (GetXAPI, 20 posts)"
+ },
+ "kwDeferred": false,
+ "silentUserSearchDeferred": true,
+ "kwDeferredNote": "24/25 次 GetXAPI 栏位读成功（UF 4、必盯/薄栏 Watch 4、六薄栏独立 KW 6、静号 mentions 1、核心栏 5 含打新、薄栏 mentions 3、其余 mentions 1）；静号 user/search “Starknet mint” 5 次 HTTP 429，deferred。",
+ "dsFallback": false,
+ "dsNote": "deepseek-flash 思考开启筛选 344 条近期帖，返回可解析 JSON：admit = [@StarknetQuanta]；le2h = []。独立复核官网仍 Preview mode / Genesis Launching Soon 后 DS 思考开启复核：finalAdmit = []。",
+ "observedNotAdmitted": [
+  {
+   "handle": "@StarknetQuanta",
+   "reason": "DS 首筛 admit；独立复核官网 starkquanta.com 02:49 CST 仍写 “Preview mode — Factory Deployment Ready”，Genesis drop 仍 “Launching Soon”，无开铸时间；与 R2655 观察记录一致，官号 20:53 CST 后无新帖；DS 复核判 watch，维持"
+  },
+  {
+   "handle": "@rottoaiagent",
+   "reason": "仅创始人 @MihailoBozic 回复 “thanks for showing love on the launch!! here's your free access to rotto”，属 AI 应用，未见代币/mint/链上发行；官网 rotto.com Vercel 429；DS 复核 watch"
+  },
+  {
+   "handle": "@mutual_sol",
+   "reason": "仅第三方 @ekinoks_26 点评，官方未公布 mint 价格与份额；DS 首筛/复核 watch"
+  },
+  {
+   "handle": "@qpadstarknet / @leptonpad",
+   "reason": "多为第三方喊单；leptonpad 仅第三方称 12/12；维持"
+  },
+  {
+   "handle": "@giwapunk",
+   "reason": "GIWA UP 联动免费 mint 抽奖，仍 “bringing … to GIWA mainnet”，主网未启动；维持"
+  },
+  {
+   "handle": "@corpus_protocol / @GenLayer / @clanker_world / @abliondotai / @harmwork_ / @TecnoCoin / @SlayOnStarknet / @0nefarmer / @AINFTcom",
+   "reason": "DS 首筛 watch：第三方列举/任务互推/部署用户代币/已上线无新窗口；维持"
+  }
+ ],
+ "windows": {
+  "the-eyes": "官号最新仍 00:00 CST “6 HOURS.” → 官方约 12-09 06:00 CST；不在 ≤2h",
+  "hushkin": "02:00 CST 已开 public；R2653 已通知，不重推",
+  "the-ape-den": "02:06 CST SOLD OUT；R2642 已通知，不重推"
+ },
+ "mentionsThisRound": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsRestThisRound": [
+  "GO盘"
+ ],
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "alertMessage": "",
+ "pushSha": null
+}
