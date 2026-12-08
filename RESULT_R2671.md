@@ -2,7 +2,7 @@
 
 - 时间：2026-12-09 06:05 CST（触发 2026-12-09 05:51 CST）
 - provider: getxapi（共享 X 未调用；开跑 scripts/x_budget.py 读到共享 remaining 19，near-exhausted，按用户 22:22 CST 规则全部栏位走付费 GetXAPI，按 ample 力度扫）
-- pushSha: （见文末）
+- pushSha: f76460e
 - xBlocked: false
 - 共享 X：0 次；remainingBefore 19 → remaining 19（未动）；evening_reserve 80 未改
 - GetXAPI：25/25 个栏位读成功（UF 4 + 必盯/薄栏 Watch 4 + 六薄栏独立 KW 6 + 静号 BTC user/search 1（首轮 429，重试一次成功，20 用户）+ 静号 mentions 1 + 核心栏 5 含打新 + 薄栏 mentions 3 + 其余 mentions 1）+ 4 次 user/tweets（@TheEyesBTC、@Quantum_koala01、@JangdokFi、@Quantummapx）。余额 38.944 → 38.915，差 ≈ $0.029，balance_total 38.915
