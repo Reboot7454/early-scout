@@ -1,0 +1,117 @@
+{
+ "round": 2683,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛与复核均无 admit）；≤2h 仅 The Eyes Public 12-09 09:00 CST 已开闸（R2675 已通知）；推送无失败。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.031,
+  "balanceDeltaUsd": 0.031,
+  "balance_total": 38.572,
+  "balanceBefore": 38.603
+ },
+ "sharedRemaining": 19,
+ "xReads": 31,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 31,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "1150 @FletchAgent -> 1200 @envisetech",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 1150-1199; 20/19/15/20 posts after uf_3 re-read; all 50 shard handles already in library)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @KitzyClubz, @glasslaunch, @Quantum_koala01, @dotaipack)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "Starknet (silent user/search “Starknet mint” first pass 429 x5 then retry ok on 5th attempt, 13 users; silent mentions ok 20 posts)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "GO盘 (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 33,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 33,
+  "userSearchDeferred": false,
+  "lane": "Starknet",
+  "skipReasons": {
+   "posts_unknown": 12,
+   "protected": 1,
+   "already_in_library": 5,
+   "profile_unresolved": 10,
+   "deferred_overflow": 5
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675,
+   "status": "live; official timeline no new post since 09:03 CST"
+  }
+ ],
+ "watchNotAdmit": [
+  "@UlmaraeEly (官网无 x.com 回链，4 粉，本轮未再出现)",
+  "@JoinKrater (合约未上线、无开盘时间；官网 usekrater.xyz 返回 Vercel 登录页)",
+  "@ScalarHL (perp 背书发币预热)",
+  "@Pairdfamily (“tomorrow”=12-09 上线 Elysium，无钟点)",
+  "@pecunfinance (migrating to Elysium)",
+  "Clearpad (GIWA Sepolia 测试网，仅个人号 @barisseker26 线程)",
+  "@tradeonAscend ($ASCEND 上线后被狙击复盘，非早期)",
+  "@SlayOnStarknet / @Kairos_Elysium / @TecnoCoin (仅第三方提及，无项目官推原帖)"
+ ],
+ "dsFirstPassAdmit": [],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "rest": [
+   "GO盘"
+  ]
+ },
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "打新",
+ "pushSha": "PENDING"
+}
