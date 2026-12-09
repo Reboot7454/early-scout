@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 13，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2742 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker，07:29 CST 230/230 完成）、KW/mentions、静号、关注图谱并行但写不同文件。 2️⃣ UF 50 号：33 成功 / 16 个 404 / 1 个 403（@PalaMarketxyz）；必盯 230 号：211 成功 / 19 个 404（只记录未删名单）。 3️⃣ 关注图谱：开跑前确认无其它 follow_graph_scan 进程；本轮 07:25 CST 运行 python3 scripts/follow_graph_scan.py，07:26 CST 完成（ok，errors 0，calls 70），对比底稿为 R2742 07:09 CST（备份 _r2743_x/fg_baseline/），本轮结果副本 _r2743_x/fg_0725/。 4️⃣ 静号 GetXAPI user/search 用户对象只有 userName，按 R2742 方式先补 username/screen_name/public_metrics 再 filter，seen 11。 5️⃣ KW/mentions 15 次中 kwthin_BTC 首次 429 → 退避 5s 后成功；无 lane deferred。 6️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功。
-- pushSha: （见下方提交后补记）
+- pushSha: ff0cfef
