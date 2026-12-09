@@ -58,4 +58,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；followGraphAdmit []；silentAdmit []；le2h []；@TRYDdotFUN 列 watch。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 复制 _r2715_x 脚本后发现 9 个脚本共 22 处 `_r2715_x` 路径引用，已全部 sed 为 `_r2716_x`，复查 0 处残留。② 22:38 CST 运行 `follow_graph_scan.py --help` 时脚本不识别 --help 直接执行了扫描（70 次），即本轮关注图谱扫描；上一份快照已在 22:37 备份，diff 基准正确。
-- pushSha: （推送后补写）
+- pushSha: 3a043df（数据 commit；RESULT 内 pushSha 于随后小提交补写）
