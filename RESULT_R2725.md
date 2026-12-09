@@ -60,4 +60,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit 5（其中 3 个库内、1 个前轮已跳过），watch 9，le2h []，followGraphAdmit []，silentAdmit []；候选复核（@HoodPixelArmy / @SpaceGoonzNFT，思考开启 finish=stop）→ HoodPixelArmy admit（打新）、SpaceGoonz watch。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 查询仍被少数作者刷屏（uf0b 20/20 @Torchpaddotfun、uf1b 20/20 @LaunchWithShip、uf0a 13/20 @pocketpad_io）→ user/tweets 逐号补读 UF 50 号：37 成功，13 个 404（@starx_xlayer @GatorEyesSolada @keyhasp @aliienid @Arcdepthoock @AIMONSTER_S @cloakcapitalai @kuranto_rh @arka_fun @rivalkin_ai @AGENTICABOT @solvillagefun @HashOre_BNB；只记录，未删名单）；UF 分片近 12h 仅 3 个号有帖。② must4b（Tape 必盯 13 号）from: 仅返回 2 条 → user/tweets 逐号补读 13 号：12 成功，1 个 404（@tapefinancerwa）；补读内容无新信号。③ 批量 DS admit 误列 3 个库内号 → 执行端按 known 集合剔除。④ 复制 _r2724_x 脚本后已改为本轮：plan 源 plan_r2724_orig.json、UF 起点 ufCursorR2724.next、mentions 本轮 Starknet/Tape/电路/GIWA + 打新、静号 DogeEVM。
-- pushSha: （见 JSON）
+- pushSha: 4215d14（数据 commit；RESULT 内 pushSha 于随后小提交补写）
