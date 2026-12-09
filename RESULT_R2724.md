@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit []，watch 8，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 查询仍被少数作者刷屏（uf0a 16/20 @Banditdotbot、uf1a 13/20 @AGSCryptoGaming、uf1b 11/20 @BlobOnElysium）→ user/tweets 逐号补读 UF 50 号：42 成功，8 个 404（@RBHHeroes @pearsdotfamily @battle_pad @cabaldotfun @project_hoodmon @squeekchain @elysiumpepecoin @squeektoshi；只记录，未删名单）。② must4b（Tape 必盯 13 号）返回 0 条 → user/tweets 逐号补读 13 号：12 成功，1 个 404（@tapefinancerwa）；补读内容无新信号。③ uf1b、kwthin_BTC 各遇 1 次 429，退避 5s 后成功。④ 复制脚本后已把 build_plan*.py 的 plan 源改为 plan_r2723_orig.json、UF 起点改为 ufCursorR2723.next，mentions/silent 改为本轮轮换（DogeEVM/LayerZero/BTC + Elysium；静号 GIWA）。
-- pushSha: （推送后补写）
+- pushSha: 7336182（数据 commit；RESULT 内 pushSha 于随后小提交补写）
