@@ -61,4 +61,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object：admit 0，watch 6，le2h []，followGraphAdmit []，silentAdmit []。无 admit 候选，未做候选复核。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 仍被少数作者刷屏（uf0a 3/13、uf0b 2/13、uf1a 2/12、uf1b 1/12）→ user/tweets 逐号补读 50 号：33 成功，17 个 404（@ChyAI_Official @AIDOGagentai @SigilsGuru @IdentideXYZ @mimiai_web3 @snakeidbnb @halfhook @Fruits_by_Amy @cardstockfun @potionrh @beatmissapp @kairoslaunch @sharpsheet_rh @safufundbnb @auralistrade @bellwethers_ai @usekyte；只记录，未删名单）。② 必盯 from: 覆盖差的 11 段（must0a/0b/1a/2a/3a/3b/4b/5a/6a/6b/7b，覆盖 2–4）→ user/tweets 补读 142 号：131 成功，11 个 404（与 R2730 相同 11 个）。③ GetXAPI advanced_search 3 次 429，退避 5s 后成功。④ known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。
-- pushSha: （推送后补写）
+- pushSha: 1773cda（数据 commit；RESULT 内 pushSha 于随后小提交补写）
