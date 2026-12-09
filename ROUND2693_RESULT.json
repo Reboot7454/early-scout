@@ -1,0 +1,90 @@
+{
+ "round": 2693,
+ "at": "2026-12-09 14:23 CST",
+ "provider": "shared-x",
+ "xBlocked": false,
+ "xReads": 25,
+ "xReadsShared": 25,
+ "xReadsGetxapi": 0,
+ "remainingBefore": 550,
+ "remainingBeforeNote": "连接器首批提示中最高 549/1000",
+ "remaining": 523,
+ "mode": "ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "ufCursor": {
+  "start": 1650,
+  "startHandle": "burybud",
+  "kept": 50,
+  "next": 1700,
+  "nextHandle": "squeez7z",
+  "wrap": false
+ },
+ "laneReads": "UF shared-x 4；必盯 shared-x 4；六薄栏独立 KW 全部 shared-x；核心栏 5 含打新 shared-x；静号 BTC mentions shared-x；薄栏 mentions Starknet/Tape/GIWA shared-x；其余 mentions GO盘 shared-x",
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "Starknet",
+ "kwDeferred": [
+  "silent user/search（共享 X 连接器无 user-search；共享 ample 未用付费）"
+ ],
+ "newThisRound": [
+  "oncurb"
+ ],
+ "admitted": [
+  {
+   "id": "oncurb",
+   "name": "On Curb",
+   "handle": "@oncurbfun",
+   "lane": "台子/Meme",
+   "chain": "Robinhood Chain",
+   "post": "https://x.com/oncurbfun/status/2130545997608833486",
+   "site": "https://oncurb.fun",
+   "focus": false
+  }
+ ],
+ "watchNotAdmit": [
+  "@0x_Polysium",
+  "@TensorLabs_Ely",
+  "@starkyonsol",
+  "@getstarklo",
+  "@Enter_Elysion",
+  "@courdotfun",
+  "@VeilVault_PQ",
+  "@RGBVOX",
+  "@WiwaToken"
+ ],
+ "le2h": [],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "BTC",
+  "seen": 54,
+  "sentToReview": 1,
+  "admitted": 0,
+  "skipped": 53,
+  "skipReasons": {
+   "too_many_posts": 49,
+   "already_in_library": 3,
+   "not_new": 1
+  }
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "dsFallback": true,
+ "dsNote": "DeepSeek 调用（dscall.py、scripts/deepseek_chat.py）被本机 Auto-review 以分类错误拦下，未发出；本地兜底筛选",
+ "notify": true,
+ "alert": "【早期打新雷达 R2693】\n新收录 On Curb（@oncurbfun）：Robinhood Chain 上基于 Uniswap v4 hook 的分时段开盘 launchpad，官号 14:12 CST 称本周上线；官网 oncurb.fun 与官推双向互证，主网 live 接口已有 1 个池。\n观察未收：Polysium（@0x_Polysium，Elysium 预测市场 coming soon，无官网）。\n≤2h 无新窗口。本轮 DeepSeek 调用被拦，本地兜底筛选（dsFallback）。\n面板 https://reboot7454.github.io/early-scout/",
+ "getxapi": {
+  "used": false,
+  "spendUsdEst": 0,
+  "balance_total": 38.416
+ },
+ "pushSha": "PENDING",
+ "pushFailed": false
+}
