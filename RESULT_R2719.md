@@ -60,4 +60,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；watch 12（其中 8 个 GIWA 号已在库）；followGraphAdmit []；silentAdmit []；le2h []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 复制 _r2718_x 脚本后 grep 复查：0 处 _r2718_x / 2718 残留；静号标签已改为 silent_user_launchpad。② 首次启动主扫时误用不存在的根目录 fetch.py（未发出请求），改用 _r2719_x/fetch.py 后 37/37 成功。③ 编辑 data.json 时首次以 indent=2 重写导致整文件格式变化，已从备份恢复并按原紧凑格式重写（diff 2 行）。④ 必盯 = 薄栏 Watch 并集 232 − UF 片内重叠 6 = 226，拆分后余 1 个已并入 must8b。
-- pushSha: 见 ROUND2719_RESULT.json（推送后补写）
+- pushSha: ce062a3（数据 commit；RESULT 内 pushSha 于随后小提交补写）
