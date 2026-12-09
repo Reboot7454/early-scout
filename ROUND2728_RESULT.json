@@ -1,0 +1,234 @@
+{
+ "round": 2728,
+ "at": "2026-12-10 02:18 CST",
+ "overlapCheck": "开跑前 git pull --rebase 已最新（HEAD=origin/main=c99c0f4 = R2727 RESULT），meta.round=2727，无 _r2728_x、无 R2728 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（38 成功 + 12 个 404）、must4b user/tweets 补读 13 号（12 成功 + 1 个 404 @tapefinancerwa）、must3b user/tweets 补读 13 号（11 成功 + 2 个 404 @dogstarter @DesignFabShop）、候选复核 user/tweets 5、关注图谱 70、getxapi me 2；另有一次冗余 uf0b user/tweets 补读（4 号后停止）。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 38,
+  "notFound404": 12,
+  "notFound404Handles": [
+   "hahastage",
+   "rinseddotfun",
+   "hollytallycheck",
+   "divade_xyz",
+   "HaloPad_Pro",
+   "LiquidityStonk",
+   "Agent__arena",
+   "playholeshot",
+   "FlotyllOnRH",
+   "Agentkey_",
+   "use_moche",
+   "luckycatchgame"
+  ]
+ },
+ "mustUserTweetsBackfill": {
+  "must4b": {
+   "handles": 13,
+   "ok": 12,
+   "notFound404": [
+    "tapefinancerwa"
+   ]
+  },
+  "must3b": {
+   "handles": 13,
+   "ok": 11,
+   "notFound404": [
+    "dogstarter",
+    "DesignFabShop"
+   ]
+  }
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:23 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 34.721,
+  "balance_total_close": 34.528,
+  "spendUsdEst": 0.193,
+  "note": "含关注图谱 70 次"
+ },
+ "ufCursor": {
+  "start": 300,
+  "startHandle": "hahastage",
+  "kept": 50,
+  "lastKept": "luckycatchgame",
+  "next": 350,
+  "nextHandle": "Fox3RH",
+  "wrap": false,
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW + 静号 user-search \"fair mint\" 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW + 其余 mentions 已跑",
+  "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW 已跑",
+  "DogeEVM": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "BTC": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [
+  "fido_friends"
+ ],
+ "admitted": [
+  {
+   "id": "fido_friends",
+   "name": "Fido's Friends Club",
+   "lane": "打新",
+   "x": "https://x.com/fido_friends",
+   "focus": false,
+   "round": 2728,
+   "note": "Base 9,999 枚 Purebred Hounds NFT；WL 已满并上传 OpenSea；官号公布 12-11 (GMT+1) 3:59 PM GTD 免费档 = 12-11 22:59 CST（另一帖写 3:30 PM GMT+1 = 22:30 CST）；Public 7:59 PM GMT+1 = 12-12 02:59 CST。≤2h 外。"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@meetmotes",
+   "reason": "库内；Motes Genesis NFT/社区轮，缺官号确认钟点"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@argo_vault",
+   "reason": "关注图谱聪明号新关注；$ARGO 已在 Montra 上线（CA 公布）+ 金库基础设施"
+  },
+  {
+   "handle": "@useauriq",
+   "reason": "关注图谱大号新粉丝；AI agent 策略金库基础设施；官号称 12-10 排定 launch，无钟点"
+  },
+  {
+   "handle": "@kovasocialxyz",
+   "reason": "关注图谱；链上社交应用，非打新"
+  },
+  {
+   "handle": "@Singu_net",
+   "reason": "关注图谱；已发币（CA 已上网站）"
+  },
+  {
+   "handle": "@AmmoraHQ",
+   "reason": "GIWA 基础设施，testnet"
+  },
+  {
+   "handle": "@GAMA_GIWA",
+   "reason": "GIWA 发射台，testnet，无窗口"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 02:18–04:18 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，无官号确认。Hood Pixel Army 12-10 22:00、@eta_cash 19:00 CST、Fido's Friends Club 12-11 22:30/22:59 CST 在 ≤2h 外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "打新",
+  "query": "fair mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 8,
+   "not_new": 12
+  },
+  "note": "scripts/silent_accounts.py plan --round 2728 → 打新 \"fair mint\"；GetXAPI user/search 返回 20 个用户；规范化 handle/bio/posts 字段后过滤，seen=20。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 02:10 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2728_x/fg_backup/；底稿 R2727 01:56 CST",
+  "newSmartFollows": 6,
+  "newBigFollowers": 51,
+  "newBigFollowersUnique": 47,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 6（库外 4：@vyz_cm 个人号、@argo_vault 已发币、@Singu_net 已发币、@OkohEbina 个人号；库内 @LuminariesHL @genesysELY）；big 新增 51（去重 47）多为个人号/空号/新注册号；项目样 @useauriq 基础设施、@kovasocialxyz 社交应用 → 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 02:11 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 02:18 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符）→ 思考关闭+json_object：admit 0，watch 7（@fido_friends 误写无明确 mint 钟点），le2h []。候选复核：思考开启 finish=length 截断 → 思考关闭+json_object：admit @fido_friends，reject 6，le2hNew []。",
+ "notify": true,
+ "notifyReason": "新收录 1 张 Fido's Friends Club（@fido_friends，打新）",
+ "alert": "【早期打新雷达 R2728】\n新收录 1 张：\n• Fido's Friends Club（打新）@fido_friends — Base 上 9,999 枚狗狗 NFT，WL 已满并上传 OpenSea；官号公布 12-11（GMT+1）mint：GTD 免费档 15:59 GMT+1 = 12-11 22:59 CST（另一帖写 15:30 GMT+1 = 22:30 CST），Public 19:59 GMT+1 = 12-12 02:59 CST。\n≤2h 窗口：无新的官号确认窗口（Wasteland Skulls WL 02:00 / Public 03:00 CST 已于 R2722 通知）。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "350 @Fox3RH",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "Elysium"
+  ],
+  "silentNext": "挖矿"
+ },
+ "ufNext": "350 @Fox3RH",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "挖矿",
+ "anomalies": [
+  "UF 分片 from: 仍被少数作者刷屏（uf0a 3/13、uf0b 2/13、uf1a 1/12、uf1b 4/12）→ user/tweets 逐号补读 50 号：38 成功，12 个 404（只记录，未删名单）。",
+  "must4b from: 仅 3 条、must3b from: 仅覆盖 2/13 → user/tweets 补读：must4b 12 成功 + 1 个 404（@tapefinancerwa）；must3b 11 成功 + 2 个 404（@dogstarter @DesignFabShop）。",
+  "误启动一次冗余 uf0b user/tweets 补读（UF 补读已覆盖），读到 4 号后停止。",
+  "GetXAPI advanced_search 多次 429，退避重试后全部成功。",
+  "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。",
+  "@fido_friends 官号两帖 mint 时间不一致（3:30 PM vs 3:59 PM GMT+1）。"
+ ],
+ "pushSha": ""
+}
