@@ -50,4 +50,4 @@ true — 真新收录 Kickback（@elykickback）。
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2682，含 kickback）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: (pending)
+- pushSha: ba71acc
