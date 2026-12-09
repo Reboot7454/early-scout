@@ -1,0 +1,142 @@
+{
+ "round": 2706,
+ "at": "2026-12-09 19:14 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "本轮 19:09 CST 实际运行 scripts/follow_graph_scan.py（exit 0，errors 0）",
+ "reviewCallsGetxapi": 2,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.655,
+  "balance_total_close": 37.553,
+  "spendUsdEst": 0.102,
+  "note": "差额含主扫 28 次成功 advanced_search（另 2 次 429 退避后成功）、静号 2、复核 user/tweets 2（@Kitsuponsv3、@UseRegeX_of）、关注图谱 70 次、account_me"
+ },
+ "ufCursor": {
+  "start": 2296,
+  "startHandle": "catto_bsc",
+  "kept": 50,
+  "lastKept": "TryMospho",
+  "next": 2346,
+  "nextHandle": "_enigmasol",
+  "overlapWithThin": [
+   "Originonzero",
+   "AntNestWars",
+   "giwa_fun",
+   "lintelfinance",
+   "playkiln",
+   "GiwaStepUp",
+   "blackoutfi",
+   "BaekjeDotFun",
+   "LaunchBL"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "挖矿",
+ "ufNext": "2346 @_enigmasol",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@sperdup",
+   "reason": "静号 mentions 第三方 @Berrhyle 提到的 Robinhood 10k free mint，无官号自述；帖子作者是 sperdup CM，非项目官号"
+  },
+  {
+   "handle": "Clearpad（个人号 @barisseker26）",
+   "reason": "GIWA Sepolia 测试网发射台；仅个人号线程，无项目官推（R2681/R2683 已判不收）"
+  },
+  {
+   "handle": "@PONEGLYPHSTRADE",
+   "reason": "Robinhood 111 GLYP free mint；前轮已判非极早期暂不建卡"
+  },
+  {
+   "handle": "@Kitsuponsv3",
+   "reason": "关注图谱大号 @robinhoodapp 新粉丝；12-09 新建的 Robinhood 狗 meme 号，2 帖，无 mint/项目自述"
+  },
+  {
+   "handle": "@UseRegeX_of",
+   "reason": "关注图谱大号新粉丝；葡语个人/工具号，无项目"
+  },
+  {
+   "handle": "@everlock_fun / @MagicNetPets / @Polgrapefun / @playquno / @giwapunk / TecnoCoin",
+   "reason": "R2705 已判不收，本轮未重复收"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 19:10–21:10 CST 无新 mint/open。第三方日历（UTC）Hoodwale/Smoker Kid/DIGITAL REFLECTION 15:00 UTC=23:00 CST；CAPTIVEZ 15:45 UTC=23:45 CST；Public Facing GTD 16:00 UTC=00:00 CST；均不在窗口。已知不重复：KitzyClubz GTD 22:00、DRACHENFLUG mint 22:00、RATS 开盘 22:00、$GLASS 12-10 01:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "打新",
+  "query": "fair mint",
+  "mentionQuery": "has:mentions has:links (\"fair mint\" OR \"free mint\" OR whitelist OR beetleai.fun OR beetleai) -is:retweet",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "user-search \"fair mint\" 返回 20 个用户：2010–2023 老号/空号/个人号，@fairmints（Alkanes 2024）等非极早期；mentions 20 帖点名 Yoraku/Piglets/FrostyWaddle/Nylum/PLUNGERS/Chippies（多已在库或 watch），@sperdup 第三方提及无官号"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 19:09 CST 实际运行 follow_graph_scan.py",
+  "newSmartFollows": 0,
+  "newBigFollowers": 56,
+  "newBigFollowersUnique": 53,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "newBig 56（binance 27、solana 14、ethereum 6、robinhoodcrypto 4、robinhoodapp 3、opensea 1、layerzero_core 1）；多为当日新建空号/个人号；DeepSeek 复核 followGraphAdmit 空"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 19:14 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空，watch 为 yoraku/Nylum/FrostyWaddle/piglets/plumbers/chippies/sperdup/Tzero/Etchy 等（多已在库），followGraphAdmit 空，silentAdmit 空，le2h 空。",
+ "notify": false,
+ "alert": "",
+ "pushSha": ""
+}
