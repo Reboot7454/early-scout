@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 8，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 按前轮教训，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；全部 fetch 串行。② UF 50 号：25 成功 / 25 个 404（R2737 为 15 个 404；抽查 @Variant_nft user/info 亦 404，只记录未删名单）；必盯 230 号：211 成功 / 19 个 404。③ kwcore_GO盘 2 次 429，退避后重试成功。④ 关注图谱工作区开跑时已有未提交 05:48 CST 扫描，本轮 06:01 CST 再跑，合并两次相对 R2737 05:32 底稿的新增。⑤ DS 思考开启 finish=length → 思考关闭 + json_object 重试成功。⑥ 无 lane deferred。
-- pushSha: （见下方提交后补记）
+- pushSha: 2c6559b
