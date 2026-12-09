@@ -1,0 +1,159 @@
+{
+ "round": 2686,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无真新收录（DS 首筛与复核均无 admit）；≤2h 仅 The Eyes Public 12-09 09:00 CST 已开闸（R2675 已通知，不重复）；推送无失败。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.031,
+  "balanceDeltaUsd": 0.031,
+  "balanceBefore": 38.509,
+  "balance_total": 38.478
+ },
+ "sharedRemaining": 19,
+ "xReads": 31,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 31,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "1300 @hamstertowersqk -> 1350 @stockmonapp",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 1300-1349; 20/20/20/20 posts; all 50 shard handles already in library)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @KitzyClubz, @glasslaunch, @Quantum_koala01, @dotaipack, @FrostyWaddle_RH)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "台子/Meme (silent user/search “launchpad” ok first attempt, 20 users all 0-follower/0-post shells; silent mentions ok 20 posts)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "Elysium (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 44,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 44,
+  "userSearchDeferred": false,
+  "lane": "台子/Meme",
+  "skipReasons": {
+   "posts_unknown": 20,
+   "already_in_library": 3,
+   "profile_unresolved": 10,
+   "deferred_overflow": 11
+  },
+  "deferredHandles": [
+   "Saltidog71",
+   "gravemint",
+   "wormwtf",
+   "MeteoraAG",
+   "jito",
+   "gcrtrd",
+   "KyleMatovcik",
+   "ETH116688",
+   "trygamma",
+   "AutismCapital"
+  ],
+  "note": "user/search “launchpad” 首次成功（20 个 0 粉 0 帖壳号）；silent mentions 20 帖；filter 送审 0。"
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675,
+   "status": "live; official timeline no new post since 09:03 CST"
+  }
+ ],
+ "upcomingNotLe2h": [
+  {
+   "project": "KitzyClubz GTD",
+   "timeCST": "2026-12-09 22:00",
+   "note": "官号无新帖、无改期"
+  },
+  {
+   "project": "Glass Launchpad $GLASS",
+   "timeCST": "2026-12-10 01:00",
+   "note": "官号无新帖"
+  },
+  {
+   "project": "Quantum Koala Public",
+   "timeCST": "2026-12-09 07:00",
+   "note": "已开闸，R2664 已通知"
+  },
+  {
+   "project": "DotAIPack Genesis",
+   "timeCST": "2026-12-09 08:00",
+   "note": "已开，R2679 新收录并通知"
+  },
+  {
+   "project": "Frosty Waddles",
+   "timeCST": "未公布",
+   "note": "R2684 新收；官号无新帖，官网 Soon"
+  }
+ ],
+ "watchNotAdmit": [
+  "@lindylaunchpad（自称抗 rug 发射台官号，lindylaunch.fun；已上线自有 AMM，无铸造/开盘钟点）",
+  "@basemintlaunch（仅第三方喊单提及 Base 新发射台并给 CA）",
+  "@gravemint（Solana NFT 发射台，第三方周年帖）",
+  "@wormwtf（Solana 预测市场 waitlist，第三方介绍）",
+  "@xwickD（R2685 观察，同一叙事帖）",
+  "@legion_cro（Cronos 个人号，同一帖）",
+  "@0xMysthend（本轮未出现）",
+  "@piglets_hq / @RATSBNB / @modelosfinance（R2685 观察，无新证据）",
+  "@Pairdfamily（“go live tomorrow on Elysium” 无钟点）",
+  "@pecunfinance（migrating to Elysium）",
+  "Clearpad（GIWA Sepolia 测试网，个人号 @barisseker26）"
+ ],
+ "dsFirstPassAdmit": [],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "LayerZero",
+   "DogeEVM",
+   "BTC"
+  ],
+  "rest": [
+   "Elysium"
+  ]
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "GO盘",
+ "pushSha": "PENDING"
+}
