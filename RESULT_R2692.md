@@ -49,5 +49,5 @@ COUR（@courdotfun）仅有回复帖、官网 451 无法核验，暂列观察。
 - docsSynced: true
 - discordPeekDeferred: true（本轮无浏览器补 Peek）
 - dsFallback: false
-- pushSha: PENDING
+- pushSha: e18f418（origin/main，含 data.json + docs/data.json）
 - pushFailed: false
