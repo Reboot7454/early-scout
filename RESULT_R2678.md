@@ -54,4 +54,4 @@ true — 新收录 Proof of Wojak（@proofofwojak）。
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2678，含 proof-of-wojak）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: 见下方 git 推送后补记
+- pushSha: 9de6e95
