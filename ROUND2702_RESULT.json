@@ -1,0 +1,106 @@
+{
+ "round": 2702,
+ "at": "2026-12-09 17:58 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 60,
+ "reviewCallsGetxapi": 6,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；切付费 GetXAPI 按 ample 力度",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 38.049,
+  "balance_total_close": 37.953,
+  "spendUsdEst": 0.096,
+  "note": "含关注图谱约 60 次与 advanced_search 429/超时重试"
+ },
+ "ufCursor": {
+  "start": 2096,
+  "startHandle": "Seolintfun",
+  "kept": 50,
+  "lastKept": "coinductorai",
+  "next": 2146,
+  "nextHandle": "playluckyguard"
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "DogeEVM",
+ "kwDeferred": [],
+ "newThisRound": [
+  "ratsbnb"
+ ],
+ "admitted": [
+  {
+   "id": "ratsbnb",
+   "name": "RATS（$RATS on BNB Chain）",
+   "handle": "@RATSBNB",
+   "lane": "打新",
+   "reason": "BNB Chain 税币 CheesePad 白名单预售；官号 12-09 17:45 CST 自述预售 18:00 CST 开启、22:00 CST 开盘；官网 rats.finance 与官推互证；前轮仅第三方喊单时列观察，本轮官号自述已核"
+  }
+ ],
+ "le2h": [
+  {
+   "id": "ratsbnb",
+   "handle": "@RATSBNB",
+   "what": "CheesePad 白名单预售开启（白名单 18:00–18:05 CST）",
+   "timeCST": "2026-12-09 18:00 CST"
+  }
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GIWA",
+  "seen": 1,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 1
+ },
+ "followGraph": {
+  "ran": true,
+  "newSmartFollows": 6,
+  "newBigFollowers": 89,
+  "newBigFollowersUnique": 81,
+  "admitted": 0
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "dsFallback": false,
+ "dsNote": "批量筛选与候选复核均先思考开启：批量筛选 thinking 开 finish=length 无 JSON（6000 reasoning tokens），改思考关闭+json_object 得可解析 JSON（admit 空、watch T0dotfun/zayrotrade/quartzvault/hyperblocks_dev/Polgrapefun/solgoplay）；候选复核直接用思考关闭+json_object：admit @RATSBNB（打新），skip @satsetchy；le2h RATS 预售 18:00 CST。",
+ "notify": true,
+ "alert": "【早期打新雷达 R2702】\n新收录 1：RATS（@RATSBNB，打新栏）— BNB Chain 税币，CheesePad 白名单预售，官号自述 + 官网 rats.finance 互证。\n≤2h 窗口：RATS 白名单预售 2026-12-09 18:00 CST 开启（白名单仅 18:00–18:05 CST），开盘 22:00 CST。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
