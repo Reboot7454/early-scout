@@ -63,4 +63,4 @@
 面板：https://reboot7454.github.io/early-scout/
 ```
 
-- pushSha: （推送后补写）
+- pushSha: 28836c0
