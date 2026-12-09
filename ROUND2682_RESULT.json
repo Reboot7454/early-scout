@@ -1,0 +1,128 @@
+{
+ "round": 2682,
+ "notify": true,
+ "newThisRound": [
+  "kickback"
+ ],
+ "newAdmits": [
+  {
+   "id": "kickback",
+   "name": "Kickback ($KICK)",
+   "handle": "@elykickback",
+   "lane": "Elysium 生态",
+   "links.x": "https://x.com/elykickback",
+   "website": "https://kickbackpad.online",
+   "focus": false
+  }
+ ],
+ "notifyReason": "真新收录 Kickback（@elykickback，Elysium 生态）：DS 首筛与复核均 admit。",
+ "alertMessage": "【早期打新雷达 R2682】\n新收录 1：Kickback（@elykickback）— Elysium 上基于 Montra 的发币台，可为任意 X 账号发币，交易手续费按链上规则回流到该 X 账号金库；$KICK 已上线 Montra。官推与官网 kickbackpad.online 双向互证。\n注意：账号 12-08（UTC）新建、20 粉，合约未独立核验，Elysium 新盘波动大。\n≤2h：仅 The Eyes Public 12-09 09:00 CST 已开闸（R2675 已通知，不重复）。\n面板 https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.029,
+  "balanceDeltaUsd": 0.029,
+  "balance_total": 38.603,
+  "balanceBefore": 38.632
+ },
+ "sharedRemaining": 19,
+ "xReads": 29,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 29,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "1100 @usealchemist -> 1150 @FletchAgent",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 1100-1149; 20/13/20/20 posts; all 50 shard handles already in library)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @KitzyClubz, @glasslaunch, @Quantum_koala01)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "BTC (silent user/search “Ordinals mint” first pass 429 x5 then retry ok, 20 users; silent mentions ok 20 posts)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "Elysium (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 21,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 21,
+  "userSearchDeferred": false,
+  "lane": "BTC",
+  "skipReasons": {
+   "already_in_library": 2,
+   "profile_unresolved": 10,
+   "deferred_overflow": 9
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675,
+   "status": "live; official timeline no new post since 09:03 CST"
+  }
+ ],
+ "watchNotAdmit": [
+  "@UlmaraeEly (Montra 发射分析终端自有代币 NOW LIVE；官网无 x.com 回链，4 粉)",
+  "@JoinKrater (计划更新，无开盘时间，官网 500)",
+  "@ScalarHL (perp 背书发币预热，3 粉)",
+  "@Pairdfamily (“tomorrow”=12-09 上线 Elysium，无钟点)",
+  "@pecunfinance (migrating to Elysium)",
+  "Clearpad (GIWA Sepolia 测试网，仅个人号 @barisseker26 线程)"
+ ],
+ "dsFirstPassAdmit": [
+  "@elykickback"
+ ],
+ "dsReviewFinalAdmit": [
+  "@elykickback"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "LayerZero",
+   "DogeEVM",
+   "BTC"
+  ],
+  "rest": [
+   "Elysium"
+  ]
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": null
+}
