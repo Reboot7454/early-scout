@@ -61,4 +61,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit 3（@eta_cash / @qpadstarknet / @stankmarkets），watch 7，le2h []。候选复核：思考开启 finish=length → 思考关闭+json_object：三项均 reject；followGraphAdmit 列 @kaiten_lol 但理由自相矛盾（已发币上线）→ 按规则不收。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 被少数作者刷屏（uf0a 18/20 @rhiablo、uf0b 17/20 @m0z13universe、uf1a 17/20 @memepithq、uf1b 12/13 @ownerlessfun）→ user/tweets 逐号补读 50 号：38 成功，12 个 404（@GlitchOnHood @rh_ofsherwood @wildlife_uni @playpaperwheels @layertrade @envarai_ @scripdrop @huntfieldrh @ciowworld @gra8dtv @useprobly @cellmaxxers；只记录，未删名单）。② must4b from: 仅 1 条 → user/tweets 补读 13 号：12 成功，1 个 404（@tapefinancerwa）。③ 首次后台启动 _r2727_x/fetch.py 时工作目录在 _r2727_x，sys.path 找不到 scripts → 改为绝对路径后重跑，无额外消耗。④ silent filter 首次用原始 payload seen=0（脚本 username_of 不认 userName）→ 补 handle/bio 字段后 seen=13。⑤ known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。
-- pushSha: PENDING
+- pushSha: 9db4b6e（数据 commit；RESULT 内 pushSha 于随后小提交补写）
