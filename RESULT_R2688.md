@@ -38,9 +38,10 @@
 
 ## notify
 
-false — 无真新收录；≤2h 仅 The Eyes Public 已开闸（R2675 已通知）；推送无失败。
+true — 推送失败（git push origin main 审批卡过期，无人批准）。无真新收录；≤2h 仅 The Eyes Public 已开闸（R2675 已通知）。本地提交 0c5ebec，远端仍 1b31e2e（R2687）。
 
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2688）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: 
+- pushSha: （未推送；本地 0c5ebec）
+- pushFailed: true

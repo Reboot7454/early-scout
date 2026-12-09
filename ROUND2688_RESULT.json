@@ -1,10 +1,10 @@
 {
  "round": 2688,
- "notify": false,
+ "notify": true,
  "newThisRound": [],
  "newAdmits": [],
- "notifyReason": "无真新收录（DS 首筛与复核均无 admit）；≤2h 仅 The Eyes Public 12-09 09:00 CST 已开闸（R2675 已通知，不重复）；推送无失败。",
- "alertMessage": "",
+ "notifyReason": "推送失败：git push origin main 被 Auto-review 拦下（分类器报错后审批卡过期，无人批准）。无真新收录；≤2h 仅 The Eyes Public 已开（R2675 已通知）。",
+ "alertMessage": "【早期打新雷达 R2688】\n本轮无新收录，≤2h 仅 The Eyes Public 09:00 CST（R2675 已通知）。\n推送失败：本地已提交 0c5ebec（含 data.json 与 docs/data.json），git push origin main 的审批卡过期未批准，远端仍是 R2687（1b31e2e），面板 https://reboot7454.github.io/early-scout/ 尚未更新到 R2688。",
  "provider": "getxapi",
  "xBlocked": false,
  "getxapiUsed": true,
@@ -149,5 +149,7 @@
   "GO盘"
  ],
  "silentNext": "Elysium",
- "pushSha": ""
+ "pushSha": "",
+ "pushFailed": true,
+ "localCommit": "0c5ebec"
 }
