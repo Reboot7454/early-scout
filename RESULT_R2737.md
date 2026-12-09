@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 231，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 按 R2734/R2736 教训，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；全部 fetch 串行，无结果覆盖。② UF 50 号：35 成功 / 15 个 404；必盯 232 号：213 成功 / 19 个 404（只记录，未删名单）。③ kwthin_BTC 1 次 429，退避 5s 后重试成功。④ 静号过滤首跑 seen 20 全 posts_unknown：GetXAPI user 对象无 public_metrics，帖数在 tweets 字段；补 public_metrics.tweet_count / created_at 后重跑 → too_many_posts 18、not_new 2。⑤ DS 思考开启 finish=length → 思考关闭 + json_object 重试成功。⑥ 无 lane deferred。
-- pushSha: （见下方提交后补记）
+- pushSha: e5d9090
