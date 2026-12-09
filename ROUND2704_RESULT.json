@@ -1,0 +1,133 @@
+{
+ "round": 2704,
+ "at": "2026-12-09 18:35 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "本轮 18:27 CST 实际运行 scripts/follow_graph_scan.py（含新增 opensea/layerzero_core/bagkonanft/kido201196 基线）",
+ "reviewCallsGetxapi": 4,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；切付费 GetXAPI 按 ample 力度",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.86,
+  "balance_total_close": 37.756,
+  "spendUsdEst": 0.104,
+  "note": "差额含关注图谱 70 次、主扫 28 次成功（1 次 429 重试）、静号 2、复核 user/tweets 4、account_me"
+ },
+ "ufCursor": {
+  "start": 2196,
+  "startHandle": "solvyren",
+  "kept": 50,
+  "lastKept": "engramnlab",
+  "next": 2246,
+  "nextHandle": "useforager"
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "Starknet",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@horos_elysium",
+   "reason": "Elysium 借贷协议（Hyperliquid 仓位抵押借 USDC），基础设施，仅 Coming soon"
+  },
+  {
+   "handle": "@EnterColossum",
+   "reason": "隐私 AI 工作区；代币已在 Montra 池，已过早期"
+  },
+  {
+   "handle": "@Pairdfamily",
+   "reason": "Elysium 配对交易代币，12-09 上线，已发币"
+  },
+  {
+   "handle": "@ZeroKnownHQ",
+   "reason": "$ZKN 已在 Robinhood Chain 上线；验证 API/MCP 工具"
+  },
+  {
+   "handle": "@exoticdotxyz",
+   "reason": "关注图谱聪明号新关注；股票敞口，2026-06 建号，561 帖"
+  },
+  {
+   "handle": "@ownflowfi",
+   "reason": "关注图谱聪明号新关注；支付转所有权，无部署证据"
+  },
+  {
+   "handle": "@thyristrade",
+   "reason": "关注图谱聪明号新关注；Solana 永续"
+  },
+  {
+   "handle": "@manyworlds_ex",
+   "reason": "关注图谱聪明号新关注；永续交易所，2023 老号"
+  },
+  {
+   "handle": "@kotakoworld",
+   "reason": "关注图谱大号新粉丝；个人/keeper 号"
+  }
+ ],
+ "le2h": [],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "BTC",
+  "query": "Ordinals mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "user-search 返回 20 个用户，全为 2022–2023 年 Ordinals 老合集；silent_accounts.py filter 不识别 GetXAPI 顶层 users 格式，计数为人工按返回用户统计"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 18:27 CST 实际运行 follow_graph_scan.py",
+  "newSmartFollows": 4,
+  "newBigFollowers": 56,
+  "newBigFollowersUnique": 49,
+  "admitted": 0,
+  "admittedIds": []
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选思考开启 content 为空 → 思考关闭+json_object 得 JSON（admit 空）；候选复核思考开启 finish=length 无 JSON → 思考关闭+json_object，全部 skip；le2h 空。",
+ "notify": false,
+ "alert": "",
+ "pushSha": null
+}
