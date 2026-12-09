@@ -1,0 +1,199 @@
+{
+ "round": 2721,
+ "at": "2026-12-10 00:08 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=f275f1c = R2720 RESULT），meta.round=2720，_r2721_x 仅有准备阶段关注图谱备份，无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "UF 预拆 uf0a/uf0b/uf1a/uf1b（uf1b 首次 1 条且 has_more=true，重试仍 1 条，翻页 429 后 0 条）；必盯 must0a..must8b（must4b 0 条），片内 4 个薄栏必盯重叠号 @QuantumCatsNFT/@RGBVOX/@Ordcraft_World/@Zer0LaunchPad 只在 UF 读一次（must 228 = 232-4）；静号 LayerZero user-search \"LayerZero OFT\" 1（silentCap=1，未另读静号 mentions）。另：uf1b 补查 2、候选复核 review 1（@QuantumDog_s）、关注图谱 70 次（准备阶段 23:59 CST，未重跑）、getxapi me 2 次。",
+ "followGraphCallsGetxapi": 70,
+ "reviewCallsGetxapi": 1,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 35.799,
+  "balance_total_close": 35.758,
+  "spendUsdEst": 0.041,
+  "note": "本轮开跑→收盘：主扫 37、uf1b 补查 2、静号 1、review 1。关注图谱 23:59 CST 70 次在开跑 me 之前（R2720 收盘 35.869 → 本轮开跑 35.799）"
+ },
+ "ufCursor": {
+  "start": 3046,
+  "startHandle": "TheSchrodingers",
+  "kept": 42,
+  "lastKept": "UseSyncPad",
+  "next": 0,
+  "nextHandle": "RAF_BTC",
+  "wrap": true,
+  "overlapWithThin": [
+   "QuantumCatsNFT",
+   "RGBVOX",
+   "Ordcraft_World",
+   "Zer0LaunchPad"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW + 其余 mentions 已跑",
+  "LayerZero": "薄栏独立 KW + 静号 user-search 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW + mentions 已跑",
+  "GIWA": "薄栏独立 KW + mentions 已跑",
+  "DogeEVM": "薄栏独立 KW 已跑",
+  "BTC": "薄栏独立 KW 已跑",
+  "Starknet": "薄栏独立 KW + mentions 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [
+  "quantum-dogs"
+ ],
+ "admitted": [
+  {
+   "id": "quantum-dogs",
+   "handle": "@QuantumDog_s",
+   "name": "Quantum Dogs",
+   "lane": "BTC",
+   "focus": false,
+   "links": {
+    "x": "https://x.com/QuantumDog_s",
+    "website": "https://quantumdogs.online/"
+   },
+   "evidence": "官号原帖 2026-12-10 00:00 CST「Quantum Dogs are here 🐶⚡ 3,333 pixel dog inscriptions on #Bitcoin FREE MINT」 https://x.com/QuantumDog_s/status/2130694174232224040 ；官网 API /api/config open=true free=true，/api/state minted=[]（0 已铸）",
+   "dsNote": "批量筛选思考开 finish=length 截断（开头已列 admit）→ 思考关闭列 watch；候选复核（思考关闭+json_object）判 admit"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@clavyschain",
+   "reason": "关注图谱大号新粉丝：Robinhood Chain 后量子金库，12-08 新建号仅 6 推，无窗口/无 mint 细节 → DS watch"
+  },
+  {
+   "handle": "@gaplinetrade",
+   "reason": "关注图谱大号新粉丝：Robinhood Chain 配对交易产品，基础设施类 → DS watch"
+  },
+  {
+   "handle": "@Fatchy_Fun",
+   "reason": "关注图谱大号新粉丝：Bitcoin Rune 创建 + Solana 一键发射，12-09 新建号仅 1 推，无窗口 → DS watch"
+  },
+  {
+   "handle": "@OriginalBlokyz",
+   "reason": "第三方回顾帖，raffle 已结束、已交付 → 已过早期窗口，不收"
+  },
+  {
+   "handle": "关注图谱大号新粉丝 63 个（去重 52）",
+   "reason": "个人号/当日新注册空号为主；@MyNameJeffCoin（$JEFF Solana meme）已发币 → 不收"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 00:05–02:10 CST。新的官号确认 ≤2h 窗口：无。已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）、Hoodwale 23:00（R2712）、NEV4 22:00（R2713）、KitzyClubz/DRACHENFLUG 22:00（R2709）、Chainbitz ≈21:49（R2709）、HOODKIN 21:30（R2708）。Wasteland Skulls（@Bombadiluss）WL 02:00 CST 已进入 ≤2h，但本轮仍只有第三方日历（@AZAXYNE），无官号原帖 → 不通知。窗口外：rwave $RWAVE 12-10 22:00 CST；The Manings 03:00 CST；Weens on Robinhood ≈03:45 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "LayerZero",
+  "query": "LayerZero OFT",
+  "mentionQuery": "has:mentions (LayerZero OR OFT) (mint OR launch OR launchpad) -is:retweet",
+  "seen": 11,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 11,
+  "skipReasons": {
+   "too_many_posts": 6,
+   "not_new": 5
+  },
+  "note": "scripts/silent_accounts.py plan --round 2721 → LayerZero \"LayerZero OFT\"；GetXAPI user/search 11 个用户；silentCap=1 只做 user-search。本地补 public_metrics 后 filter：too_many_posts 6 / not_new 5。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "准备阶段 2026-12-09 23:59 CST 误触发运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；本轮未重跑；使用备份 _r2721_x/fg_last_result_2359.json / fg_snapshot_2359.json（与 follow_graph/ 当前一致），底稿 _r2721_x/fg_snapshot_prev_r2720_2341.json",
+  "newSmartFollows": 0,
+  "newSmartFollowsList": [],
+  "newBigFollowers": 63,
+  "newBigFollowersUnique": 52,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "与 R2720 23:41 底稿比对：smart 新增 0，big 新增 63（binance 23 / solana 20 / ethereum 14 / robinhoodapp 3 / robinhoodcrypto 2 / opensea 1），去重 52。DeepSeek followGraphAdmit=[]"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 00:07 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 00:08 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 151 字符，开头为 admit @QuantumDog_s，被截断）→ 思考关闭+json_object 得完整 JSON：admit []，watch 5（@QuantumDog_s / @clavyschain / @gaplinetrade / @Fatchy_Fun / @OriginalBlokyz）；候选复核（思考关闭+json_object）Quantum Dogs 判 admit（BTC，免费 mint 已开放、0 已铸；小游戏仅决定稀有度）。followGraphAdmit []；silentAdmit []；le2h []",
+ "notify": true,
+ "notifyReason": "真新收录 Quantum Dogs（@QuantumDog_s，BTC）→ notify=true；无新的官号确认 ≤2h 窗口",
+ "alert": "【早期打新雷达 R2721】\n新收录：Quantum Dogs（@QuantumDog_s，BTC）— Bitcoin 3,333 枚像素狗铭文，免费 mint 已开放（官网 API 0 已铸），稀有度由小游戏 Quantum Fetch 分数决定。https://x.com/QuantumDog_s\n≤2h：无新的官号确认窗口；Glass Launchpad $GLASS 12-10 01:00 CST 已在 R2720 通知，不重复；Wasteland Skulls WL 02:00 CST 仍仅第三方日历，不通知。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "0 @RAF_BTC（wrap=true）",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "Elysium"
+  ],
+  "silentNext": "Elysium"
+ },
+ "ufNext": "0 @RAF_BTC（wrap=true）",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "Elysium",
+ "anomalies": [
+  "准备阶段误触发关注图谱（23:59 CST），本轮未重跑，沿用备份 diff（newSmart 0 / newBig 63）",
+  "uf1b（UF 尾部 10 号）首次只返回 1 条且 has_more=true；重试仍 1 条；next_cursor 翻页首次 429，退避后返回 0 条 → 该 10 号本轮仅读到 @keccakfun 1 条",
+  "must4b 返回 0 条（has_more=false）",
+  "复制 _r2720_x 脚本后 grep 复查：脚本与 plan.json 0 处 _r2720_x / 2720 残留；静号标签 silent_user_layerzero",
+  "DeepSeek 两次批量筛选对 Quantum Dogs 结论不一致（思考开截断输出列 admit；思考关闭列 watch），候选复核判 admit"
+ ],
+ "pushSha": "52ae185"
+}
