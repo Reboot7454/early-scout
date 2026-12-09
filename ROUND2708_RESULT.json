@@ -1,0 +1,169 @@
+{
+ "round": 2708,
+ "at": "2026-12-09 19:45 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 36,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 36,
+ "xReadsBreakdown": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 2,
+  "review": 6
+ },
+ "followGraphCallsGetxapi": 0,
+ "followGraphNote": "本轮未重跑 follow_graph_scan.py；采用 19:37–19:38 CST 误触发那次已写入的 follow_graph/last_result.json（calls 70，errors 0）作为本轮关注图谱结果",
+ "reviewCallsGetxapi": 6,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10）；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.383,
+  "balance_total_close": 37.347,
+  "spendUsdEst": 0.036,
+  "note": "主扫 28 次 advanced_search 全部成功（无 429；must5 返回 0 帖，属该批 Tape 号近期无帖）、静号 2、复核 user/tweets 6、account_me 2；关注图谱为本轮之前 19:37 的误触发，不计入本轮"
+ },
+ "ufCursor": {
+  "start": 2396,
+  "startHandle": "femeoraApp",
+  "kept": 50,
+  "lastKept": "famulusai",
+  "next": 2446,
+  "nextHandle": "FOMO4NFT",
+  "overlapWithThin": [
+   "secretwiz_rgb",
+   "OneshotExchange",
+   "CheomaYield_xyz"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "GO盘",
+ "ufNext": "2446 @FOMO4NFT",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@qwantanetwork（Qwanta）",
+   "reason": "关注图谱聪明号 Alphaseeker21 新关注；自称 Quantum-secured L2 for Solana，但官号帖带 Solana CA（$QWANTA）且已提交 Jupiter 验证 → 已发币；L2 基建"
+  },
+  {
+   "handle": "@qedemnetwork（Qedem）",
+   "reason": "关注图谱大号新粉丝；量子安全 EVM 区块链，Public testnet 2027-01-01 → 基础设施"
+  },
+  {
+   "handle": "@Slatehoodxyz",
+   "reason": "关注图谱；Robinhood Chain 自带密钥的 AI agent 钱包/签名工具，bio「ca soon」→ 工具/基建，非打新"
+  },
+  {
+   "handle": "@tryEventpad",
+   "reason": "关注图谱；Pumpfun 上带预测的发射台，仅 1 帖「gEvent CT!」，信息太薄 → watch"
+  },
+  {
+   "handle": "@SnoopPadSol",
+   "reason": "关注图谱；Solana 发射台，0 帖，bio 带 $SNOOP → watch"
+  },
+  {
+   "handle": "静号 台子/Meme user-search \"launchpad\" 20 用户",
+   "reason": "均为 2009–2024 老牌发射台（SuiPad、FANPAD、Polygen、Titan.fun 等）或无关号"
+  },
+  {
+   "handle": "@T0dotfun / @MagicNetPets / @Quantum_koala01",
+   "reason": "库内 / 前轮已判不收"
+  }
+ ],
+ "le2h": [
+  {
+   "handle": "@TheHOODKIN",
+   "what": "HOODKIN 免费 mint（Robinhood Chain，2,500 份，OpenSea；OG GTD 免费 / Community FCFS 0.0003 ETH）",
+   "timeCST": "2026-12-09 21:30",
+   "evidence": "官号原帖 2026-12-09 08:58 UTC = 16:58 CST：「Final Checker is LIVE 🚨 … Free Mint Today at 1:30 PM UTC」；第三方日历 @KaeserProsper 亦写 Time: 13:30 UTC",
+   "previouslyNotified": false,
+   "note": "R2697/R2698 仅作为「已知稍后窗口/观察未收」记录，R2697–R2707 notify 均未因 HOODKIN 置 true；R2707 窗口 19:20–21:20 刚好不含 21:30"
+  }
+ ],
+ "le2hNote": "窗口 19:38–21:38 CST：HOODKIN 21:30 CST 为新的 ≤2h 窗口 → notify=true。库内 @Chainbitz 12-09 18:49 CST「we mint our season Zero pass in 3hours time」≈21:49 CST，在窗口外（且为游戏季票）。已知不重复：KitzyClubz GTD 22:00、DRACHENFLUG mint 22:00、RATS 开盘 22:00、$GLASS 12-10 01:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "台子/Meme",
+  "query": "launchpad",
+  "mentionQuery": "has:mentions (launchpad OR \"bonding curve\" OR SocialFi OR Buzzchain OR buzzchain.io OR pseudochain OR \"Proof of Engagement\" OR hostile.xyz OR hostilexyz OR \"stock launchpad\" OR \"stock token\" OR telemarket.org OR Telemarket OR \"Oracle DAO\" OR \"prediction market\") -is:retweet",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "scripts/silent_accounts.py plan --round 2708 → 台子/Meme \"launchpad\"；user-search 返回 20 个用户均为老牌/无关发射台；mentions 13 帖为 qpadstarknet、Ammora×GenLayer、Flap、looplabsmeme（库内）等旧话题"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "19:37–19:38 CST 误触发的 follow_graph_scan.py 结果（follow_graph/last_result.json，at 19:37 CST）；本轮未重跑",
+  "newSmartFollows": 1,
+  "newSmartFollowsList": [
+   "@qwantanetwork（聪明号 Alphaseeker21）"
+  ],
+  "newBigFollowers": 59,
+  "newBigFollowersBySource": {
+   "binance": 28,
+   "solana": 10,
+   "ethereum": 9,
+   "robinhoodapp": 5,
+   "robinhoodcrypto": 3,
+   "opensea": 3,
+   "layerzero_core": 1
+  },
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核 followGraphAdmit 空：Qwanta 已发币+L2 基建；Qedem 基础设施；Slatehood 工具；Eventpad/SnoopPad 太薄；其余为空号/个人号/meme"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 19:45 CST"
+ },
+ "docsSynced": true,
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空，le2h = HOODKIN 21:30 CST，followGraphAdmit 空，silentAdmit 空。",
+ "notify": true,
+ "notifyReason": "新的 ≤2h 窗口：HOODKIN 免费 mint 21:30 CST（官号确认，未通知过）",
+ "alert": "【早期打新雷达 R2708】\n≤2h 窗口：HOODKIN（@TheHOODKIN，Robinhood Chain NFT，2,500 份，OpenSea）免费 mint 今天 21:30 CST（13:30 UTC）。官号原帖 16:58 CST「Final Checker is LIVE … Free Mint Today at 1:30 PM UTC」确认；之前几轮只是第三方日历列出、未通知过。\n新收录：无。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
