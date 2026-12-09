@@ -58,4 +58,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit []，watch 9，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 查询仍被单一作者刷屏（uf0a 20/20 @machinedotfun、uf1a 20/20 @hoojafun、uf0b/uf1b 各 3 个作者）→ user/tweets 逐号补读 UF 50 号：35 成功，15 个 404（@PlayMooLand @ElysiumOutlaws @FoundryTape @deadpacksol @blindfloor @blobsdotmeme @trytoprint @crowdborndotfun @PlayFarmFi @reynarlabs @world_ygg @rektazhy59942 @0xvernull @tandemonl @zkblast9；只记录，未删名单）。上一轮 12 个 404 号亦不在本片，未处理。② must4b（Tape 必盯 13 号）仅 7 条且全部 @AntNestWars、has_more=true → user/tweets 逐号补读 13 号：12 成功，1 个 404（@tapefinancerwa）；补读内容无新信号。③ 复制 _r2722_x 脚本后 build_plan*.py 仍指向 plan_r2721_orig.json（已改为 plan_r2722_orig.json），build_plan.py 的 UF 起点硬编码 ufCursorR2721.next（已改为 ufCursorR2722.next）；known.py 读 _r2722_x/known.json 为有意沿用上一轮已知集。
-- pushSha: （数据 commit 推送后补写）
+- pushSha: 93100ff（数据 commit；RESULT 内 pushSha 于随后小提交补写）
