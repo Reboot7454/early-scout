@@ -38,8 +38,11 @@
 
 ## notify
 
-false — 无真新收录，无新 ≤2h 窗口。推送结果待写。
+false — 无真新收录，无新 ≤2h 窗口，推送成功（origin/main ffd63d8，含此前未推的 R2688 提交 0c5ebec / 20d3dbc）。
 
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2689，slim 面板）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
+
+- pushSha: ffd63d8
+- pushFailed: false
