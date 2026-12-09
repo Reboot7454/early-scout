@@ -60,4 +60,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；followGraphAdmit []；silentAdmit []；le2h []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 复制 _r2716_x 脚本后 grep 复查 _r2717_x：0 处 `_r2716_x` 残留；复制的 silent_users.py 标签仍为 silent_user_BTC，已改为 silent_user_daxin。② 静号 filter 首次 posts_unknown×20（payload 无 public_metrics），本地补 public_metrics 后重跑，未额外消耗 X 读。③ follow_graph/ 工作区未提交底稿（R2716 22:38）未丢弃，本轮扫描在其上增量更新并一起提交。
-- pushSha: （推送后补写）
+- pushSha: 70d17e5（数据 commit；RESULT 内 pushSha 于随后小提交补写）
