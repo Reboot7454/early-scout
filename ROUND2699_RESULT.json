@@ -1,0 +1,84 @@
+{
+ "round": 2699,
+ "at": "2026-12-09 16:50 CST",
+ "provider": "shared-x",
+ "xBlocked": false,
+ "xReads": 25,
+ "xReadsShared": 25,
+ "xReadsGetxapi": 0,
+ "remainingBefore": 281,
+ "remaining": 248,
+ "mode": "pace",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "pacingNote": "本地未推提交 6ac00eb（16:44 CST）把 scripts/x_budget.py ROUND_INTERVAL_MIN 10→30，pace softCap 下限 14→18",
+ "ufCursor": {
+  "start": 1950,
+  "startHandle": "zolkdotio",
+  "kept": 48,
+  "lastKept": "SimplyNotAI",
+  "next": 1998,
+  "nextHandle": "UnseenSolana",
+  "wrap": false
+ },
+ "laneReads": "UF 4；必盯 5；六薄栏独立 KW 6 全部 shared-x（DogeEVM/Starknet 0 帖，LayerZero 1 帖）；核心栏 5（挖矿、台子/Meme 0 帖）；静号 LayerZero mentions 1；薄栏 mentions Starknet/Tape/GIWA 3；其余 mentions GO盘 1",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "Elysium",
+ "kwDeferred": [
+  "silent user/search（共享 X 连接器无 user-search）"
+ ],
+ "newThisRound": [
+  "quantra"
+ ],
+ "admitted": [
+  {
+   "id": "quantra",
+   "handle": "@QuantraMarkets",
+   "lane": "Elysium生态",
+   "focus": false,
+   "x": "https://x.com/QuantraMarkets",
+   "website": "https://quantramarkets.xyz/"
+  }
+ ],
+ "watchNotAdmit": [
+  "@MagicNetPets",
+  "@usekrisis",
+  "@CloudflareMode",
+  "@usesocialcard",
+  "@elyspherelabs"
+ ],
+ "le2h": [],
+ "upcomingNotLe2h": [
+  {
+   "handle": "@drachenfly",
+   "what": "DRACHENFLUG mint",
+   "timeCST": "2026-12-09 22:00 CST"
+  }
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "LayerZero",
+  "seen": 10,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 10
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "dsFallback": true,
+ "dsNote": "DeepSeek 调用被本机 Auto-review 以分类错误拦下，未发出；本地兜底筛选",
+ "notify": true,
+ "alert": "【早期打新雷达 R2699】新收录 1：Quantra（@QuantraMarkets）— Elysium 上的 multipool 指数发射台，官号 12-09 15:45 CST 新建，16:40 CST 官宣上 Elysium；工厂合约已在 Elysium（99901）有代码，平台币 $QNTRA 未发行。无 ≤2h 窗口（@drachenfly DRACHENFLUG mint 22:00 CST）。面板 https://reboot7454.github.io/early-scout/",
+ "getxapi": {
+  "used": false,
+  "spendUsdEst": 0
+ }
+}
