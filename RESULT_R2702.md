@@ -55,3 +55,5 @@
 ≤2h 窗口：RATS 白名单预售 2026-12-09 18:00 CST 开启（白名单仅 18:00–18:05 CST），开盘 22:00 CST。
 面板：https://reboot7454.github.io/early-scout/
 ```
+
+- pushSha: 6091183（RESULT 内 pushSha 于随后小提交补写）
