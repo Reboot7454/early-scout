@@ -42,4 +42,4 @@ false — 无真新收录；≤2h 仅 The Eyes Public 已开闸（R2675 已通�
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2685）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: (pending)
+- pushSha: 223a1bf
