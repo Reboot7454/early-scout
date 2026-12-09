@@ -1,0 +1,200 @@
+{
+ "round": 2719,
+ "at": "2026-12-09 23:25 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=77f7910 = R2718 RESULT），meta.round=2718，无 _r2719_x，无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "UF 预拆 uf0a/uf0b/uf1a/uf1b 一次成功（uf1a 返回 0 帖）；必盯 must0a..must8b，片内 6 个薄栏必盯重叠号 @sodastack/@PumpStarkfun/@Poidfun/@TheMazeOS/@STARKPad_STRK/@coinop_tape 只在 UF 读一次（must 226 = 232-6）；静号 台子/Meme user-search \"launchpad\" 1（silentCap=1，未另读静号 mentions）。advanced_search 无 429/503。另：关注图谱 70 次（23:20 CST）、getxapi me 2 次。",
+ "followGraphCallsGetxapi": 70,
+ "reviewCallsGetxapi": 0,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权立刻用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。evening_reserve 未改。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 36.085,
+  "balance_total_close": 35.977,
+  "spendUsdEst": 0.108,
+  "note": "含关注图谱 70 次、主扫 37、静号 1、me 2"
+ },
+ "ufCursor": {
+  "start": 2946,
+  "startHandle": "Printormint",
+  "kept": 50,
+  "lastKept": "LaunchTankio",
+  "next": 2996,
+  "nextHandle": "ingothook",
+  "overlapWithThin": [
+   "sodastack",
+   "PumpStarkfun",
+   "Poidfun",
+   "TheMazeOS",
+   "STARKPad_STRK",
+   "coinop_tape"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW + 静号 user-search 已跑",
+  "GO盘": "核心栏 KW + 其余 mentions 已跑",
+  "LayerZero": "薄栏独立 KW 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW + mentions 已跑",
+  "GIWA": "薄栏独立 KW + mentions 已跑",
+  "DogeEVM": "薄栏独立 KW 已跑",
+  "BTC": "薄栏独立 KW 已跑",
+  "Starknet": "薄栏独立 KW + mentions 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@GIWAUP / @AmmoraHQ / @playkiln / @Chimi_Giwa / @VordaLaunch / @voiddex_fun / @Jumak_app / @quadrixfinance",
+   "reason": "DS watch 列出，但 8 个均已在库（card），GIWA 测试网/等主网，无窗口 → 非新收录"
+  },
+  {
+   "handle": "@goodtermsxyz",
+   "reason": "关注图谱聪明号 yekim_o 新关注，Derive 生态期权，基础设施类 → 不收"
+  },
+  {
+   "handle": "@vessfinance",
+   "reason": "关注图谱聪明号新关注，12-01 新建，“The Everything App, coming soon”，无细节 → watch"
+  },
+  {
+   "handle": "@outrun_market",
+   "reason": "关注图谱聪明号新关注，11-28 新建，仅 “Outrun the markets”，信息不足 → watch"
+  },
+  {
+   "handle": "@foil / @longrunorg",
+   "reason": "关注图谱聪明号新关注，trust/detection 基础设施 / 2022 老号 AI → 不收"
+  },
+  {
+   "handle": "@YeastyETH",
+   "reason": "关注图谱大号新粉丝，bio 带 $YEAST / Uniswap v4 hook，疑似已发币 → 不收"
+  },
+  {
+   "handle": "关注图谱大号新粉丝 50 个（去重 49）",
+   "reason": "个人号/当日新注册空号为主 → 不收"
+  },
+  {
+   "handle": "静号 台子/Meme user-search \"launchpad\" 20 个",
+   "reason": "filter：too_many_posts 20；送审 0"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 23:25–2026-12-10 01:25 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Hoodwale 23:00（R2712）、NEV4 22:00（R2713）、KitzyClubz/DRACHENFLUG 22:00（R2709）、Chainbitz ≈21:49（R2709）、HOODKIN 21:30（R2708）。窗口内仅第三方日历（无官号原帖确认）：CAPTIVEZ 23:45、Public Facing GTD 12-10 00:00、Smoker Kid GTD/OG 23:00、DIGITAL REFLECTION 23:00、Glass Launchpad $GLASS 12-10 01:00 CST → 不通知。窗口外：Wasteland Skulls WL 02:00 CST；The Manings 03:00 CST；Weens on Robinhood ≈03:45 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "台子/Meme",
+  "query": "launchpad",
+  "mentionQuery": "has:mentions (launchpad OR \"bonding curve\" OR SocialFi OR Buzzchain OR buzzchain.io OR pseudochain OR \"Proof of Engagement\" OR hostile.xyz OR hostilexyz OR \"stock launchpad\" OR \"stock token\" OR telemarket.org OR Telemarket OR \"Oracle DAO\" OR \"prediction market\") -is:retweet",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 20
+  },
+  "note": "scripts/silent_accounts.py plan --round 2719 → 台子/Meme \"launchpad\"；GetXAPI user/search 20 个用户；silentCap=1 只做 user-search。本地补 public_metrics 后 filter：全部 too_many_posts。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 23:20 CST 实际运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；运行前备份 _r2719_x/fg_snapshot_prev.json / fg_last_result_prev.json；结果另存 _r2719_x/fg_snapshot_2320.json / fg_last_result_2320.json",
+  "newSmartFollows": 5,
+  "newSmartFollowsList": [
+   "goodtermsxyz",
+   "vessfinance",
+   "outrun_market",
+   "foil",
+   "longrunorg"
+  ],
+  "newBigFollowers": 50,
+  "newBigFollowersUnique": 49,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "与 R2718 23:07 底稿比对：smart 新增 5（yekim_o 4 / blade_ 1），big 新增 50（binance 16 / solana 13 / ethereum 7 / ponsdotfamily 4 / layerzero_core 4 / robinhoodapp 3 / robinhoodcrypto 2 / opensea 1），无删除。DeepSeek followGraphAdmit=[]"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 23:23 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-09 23:25 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；watch 12（其中 8 个 GIWA 号已在库）；followGraphAdmit []；silentAdmit []；le2h []",
+ "notify": false,
+ "notifyReason": "无新收录、无新的官号确认 ≤2h 窗口、推送成功 → 安静",
+ "alert": "",
+ "nextRotation": {
+  "ufNext": "2996 @ingothook",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "Elysium"
+  ],
+  "silentNext": "GO盘"
+ },
+ "ufNext": "2996 @ingothook",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "GO盘",
+ "anomalies": [
+  "复制 _r2718_x 脚本到 _r2719_x 后 grep 复查：0 处 _r2718_x / 2718 残留；静号标签已改为 silent_user_launchpad",
+  "首次启动主扫误用不存在的根目录 fetch.py（未发出请求），改用 _r2719_x/fetch.py 后 37/37 成功",
+  "编辑 data.json 时首次以 indent=2 重写导致整文件格式变化，已从备份恢复并按原紧凑格式重写（diff 2 行）",
+  "必盯 = 薄栏 Watch 并集 232 − UF 片内重叠 6 = 226，拆分后余 1 个已并入 must8b"
+ ],
+ "pushSha": ""
+}
