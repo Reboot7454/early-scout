@@ -60,4 +60,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 5，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 按 R2734 教训，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；全部 fetch 串行（关注图谱为独立脚本写 follow_graph/，不写 getxapi_raw.json），无结果覆盖。② UF 50 号：36 成功 / 14 个 404；必盯 231 号：212 成功 / 19 个 404（只记录，未删名单）；必盯 @Giwatron 一次瞬时错误（status None）自动重试后成功（10 帖）。③ 静号 user-search "GIWA launch" 误重复调用 1 次（多花约 $0.001），两次均只返回 1 个用户 @VordaLaunch（库内）。④ 无 429/503，无 lane deferred。
-- pushSha: （推送后回填）
+- pushSha: 3ea7dc1
