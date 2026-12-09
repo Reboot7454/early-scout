@@ -60,4 +60,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；watch 6；followGraphAdmit []；silentAdmit []；le2h []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 复制 _r2717_x 脚本后 grep 复查：0 处 _r2717_x / 2717 残留；静号标签已改为 silent_user_mining。② 必盯 = 薄栏 Watch 并集 232 − UF 片内重叠 4 = 228，按 25 一组拆分后余 3 个，已并入 must8b（304 字符 < 512），避免多 2 次空读。③ 无其他异常。
-- pushSha: PENDING
+- pushSha: 94e895a（数据 commit；RESULT 内 pushSha 于随后小提交补写）
