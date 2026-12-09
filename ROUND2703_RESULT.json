@@ -1,0 +1,131 @@
+{
+ "round": 2703,
+ "at": "2026-12-09 18:16 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 60,
+ "followGraphNote": "18:07 CST 已捕获的 diff，本轮未重跑",
+ "reviewCallsGetxapi": 3,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；切付费 GetXAPI 按 ample 力度",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.953,
+  "balance_total_close": 37.86,
+  "spendUsdEst": 0.093,
+  "note": "开跑 18:07 已含关注图谱那次；本轮自身约 33 次调用，差额含 account_me 与 429 重试"
+ },
+ "ufCursor": {
+  "start": 2146,
+  "startHandle": "playluckyguard",
+  "kept": 50,
+  "lastKept": "terrovafun",
+  "next": 2196,
+  "nextHandle": "solvyren"
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "BTC",
+ "kwDeferred": [],
+ "newThisRound": [
+  "slips_nft"
+ ],
+ "admitted": [
+  {
+   "id": "slips_nft",
+   "name": "Slips",
+   "handle": "@slips_nft",
+   "lane": "打新",
+   "reason": "关注图谱大号 @robinhoodapp 的新粉丝；Robinhood Chain 2,222 份 NFT，官号自述 Free mint soon；12-09 04:06 CST 建号，1 粉 / 1 帖；符合近期 Robinhood 免费 mint NFT 收录先例"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@Slatehoodxyz",
+   "reason": "AI agent 交易/筛 Pons 工具，偏基础设施，ca soon"
+  },
+  {
+   "handle": "@ogmifun",
+   "reason": "新建号无 bio 无帖"
+  },
+  {
+   "handle": "@jarredsumner",
+   "reason": "个人（Bun/Anthropic）"
+  },
+  {
+   "handle": "@FortyOneSol",
+   "reason": "已发币 Solana meme"
+  },
+  {
+   "handle": "@Vigil0xofficial",
+   "reason": "安全工具"
+  },
+  {
+   "handle": "@RoboVladelec",
+   "reason": "监控告警工具"
+  }
+ ],
+ "le2h": [],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "DogeEVM",
+  "seen": 2,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 2
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "18:07 CST captured diff (not rerun)",
+  "newSmartFollows": 1,
+  "newBigFollowers": 58,
+  "newBigFollowersUnique": 47,
+  "admitted": 1,
+  "admittedIds": [
+   "slips_nft"
+  ]
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读，关注图谱已覆盖",
+ "dsFallback": false,
+ "dsNote": "批量筛选先思考开启 finish=length 无 JSON，改思考关闭+json_object 得可解析 JSON（admit 空、watch slips_nft/Slatehoodxyz）；候选复核思考开启直接得 JSON：admit @slips_nft（打新），skip @Slatehoodxyz/@ogmifun；le2h 空。文案/alert 亦由 DeepSeek 思考开启生成后校正方向表述。",
+ "notify": true,
+ "alert": "【早期打新雷达 R2703】\n新收录 1：Slips（@slips_nft，打新栏）— Robinhood Chain 2,222 份 NFT，官号自述免费 mint（soon）；关注图谱中该号是大号 @robinhoodapp 的新粉丝，12-09 建号。\n≤2h 窗口：无新的（RATS 白名单预售 18:00 CST 已在 R2702 通知）。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": "PENDING"
+}
