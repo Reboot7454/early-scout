@@ -187,7 +187,7 @@
  "dsFallback": false,
  "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit 2（@fornacia / @UseOddsFi，均关注图谱来源），watch 25，le2h 1（@madang_fun 无钟点），followGraphAdmit @fornacia，silentAdmit []。候选复核：思考开启 finish=length（JSON 截断）→ 思考关闭+json_object：@fornacia reject（已发币）、@UseOddsFi reject（对赌工具）、@MultiPOWorg reject、@venturevbit watch、@akashalight80 reject；le2hNew []。",
  "notify": false,
- "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送待确认",
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送成功",
  "alert": "",
  "alertMessage": "",
  "nextRotation": {
@@ -219,5 +219,5 @@
   "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24（多 1），已按上轮做法取并集，known 集合不缩减。",
   "DS 批量 admit 的 2 个号经 user/tweets 复核 + DS 复核均不收。"
  ],
- "pushSha": ""
+ "pushSha": "4cf0762"
 }

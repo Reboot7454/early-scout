@@ -61,4 +61,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符）→ 思考关闭+json_object 得完整 JSON：admit 2（@fornacia / @UseOddsFi），watch 25，le2h 1（@madang_fun 无钟点）。候选复核：思考开启 finish=length（JSON 截断）→ 思考关闭+json_object：均 reject/watch，le2hNew []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 被少数作者刷屏 → user/tweets 逐号补读 50 号：38 成功，12 个 404（@Wheelpadfun @usejackbay @fledgodotfun @DUBBLE_x_chains @DubbllePadX @DualForgeBSC @SealzHood @BNBS_ai @keccaklings @ponzihooks @swiprdotxyz @gobbyrobinhood；只记录，未删名单）。② must4b from: 仅 5 条 → user/tweets 补读 13 号：12 成功，1 个 404（@tapefinancerwa）。③ 准备阶段执行 `python3 scripts/follow_graph_scan.py --help` 时脚本不识别 --help 直接实际运行（01:38 CST）；跑前已备份 follow_graph/，比对底稿仍为 R2725 01:18 CST，结果有效，未重复运行。④ 复制 _r2725_x 脚本后已改为本轮：plan 源 plan_r2725_orig.json、UF 起点 ufCursorR2725.next=200、mentions 本轮 DogeEVM/LayerZero/BTC + 挖矿、静号 BTC。
-- pushSha: PUSHSHA_PLACEHOLDER
+- pushSha: 4cf0762（数据 commit；RESULT 内 pushSha 于随后小提交补写）
