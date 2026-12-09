@@ -1,0 +1,136 @@
+{
+ "round": 2705,
+ "at": "2026-12-09 18:54 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "本轮 18:49 CST 实际运行 scripts/follow_graph_scan.py（exit 0，errors 0）",
+ "reviewCallsGetxapi": 1,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.756,
+  "balance_total_close": 37.655,
+  "spendUsdEst": 0.101,
+  "note": "差额含主扫 28 次 advanced_search（全部成功，无 429）、静号 2、复核 user/tweets 1（@everlock_fun）、关注图谱 70 次、account_me"
+ },
+ "ufCursor": {
+  "start": 2246,
+  "startHandle": "useforager",
+  "kept": 50,
+  "lastKept": "floortaxapp",
+  "next": 2296,
+  "nextHandle": "catto_bsc",
+  "overlapWithThin": [
+   "tapefinancerwa",
+   "norigiwa",
+   "zonksfun",
+   "zerohoppersnft"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "打新",
+ "ufNext": "2296 @catto_bsc",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@everlock_fun",
+   "reason": "关注图谱大号 @solana 新粉丝；Solana 后量子 launchpad，但 12-09 18:36 CST 已发 $LOCK CA（pump），已发币"
+  },
+  {
+   "handle": "@MagicNetPets",
+   "reason": "关注图谱聪明号 @TheVoldron 新关注；前轮已判不收（BTC 宠物 NFT 老项目）"
+  },
+  {
+   "handle": "@Polgrapefun",
+   "reason": "关注图谱大号新粉丝；前轮已判不收（Polygon meme 发射台）"
+  },
+  {
+   "handle": "@playquno",
+   "reason": "关注图谱大号新粉丝；Solana boosted-token 追踪/游戏，偏工具/游戏"
+  },
+  {
+   "handle": "@giwapunk",
+   "reason": "已在库；GIWA 测试网像素朋克，名单已锁、主网未开、无明确窗口"
+  },
+  {
+   "handle": "@TecnoCoin",
+   "reason": "挖矿 KW 第三方 @Bank_of_eth 提到的 RandomX CPU 实验币，无官号自述"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 18:50–20:50 CST 无新 mint/open。第三方日历（UTC）Weens on Robinhood 20:00 UTC=04:00 CST 12-10；herd 申请截止 19:59 CST 非开铸。已知不重复：KitzyClubz GTD 22:00、DRACHENFLUG mint 22:00、RATS 开盘 22:00、$GLASS 12-10 01:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Starknet",
+  "query": "Starknet mint",
+  "mentionQuery": "has:mentions (Starknet OR Bramble) (mint OR launchpad) -is:retweet",
+  "seen": 13,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 13,
+  "note": "user-search 返回 13 个用户：社区号（Starknet India/Indonesia）、2013 老 inscription 号、meme $Inu、空号/个人号，无极早期新项目；mentions 20 帖为 qpad/SYRØ/SafeZone/Faraday 等已在库或前轮不收"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 18:49 CST 实际运行 follow_graph_scan.py",
+  "newSmartFollows": 1,
+  "newBigFollowers": 75,
+  "newBigFollowersUnique": 65,
+  "admitted": 0,
+  "admittedIds": []
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 18:54 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启第一次连接中断（IncompleteRead），重试思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空，watch @everlock_fun/@giwapunk/@playkiln，followGraphAdmit 空，silentAdmit 空，le2h 空。",
+ "notify": false,
+ "alert": "",
+ "pushSha": ""
+}
