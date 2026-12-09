@@ -60,3 +60,5 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object：admit 0，watch 7，le2h []。候选复核：思考开启 finish=length 截断（已见 admit @fido_friends）→ 思考关闭+json_object：admit @fido_friends，reject 6，le2hNew []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 仍被少数作者刷屏（uf0a 覆盖 3/13、uf0b 2/13、uf1a 1/12、uf1b 4/12）→ user/tweets 逐号补读 50 号：38 成功，12 个 404（@hahastage @rinseddotfun @hollytallycheck @divade_xyz @HaloPad_Pro @LiquidityStonk @Agent__arena @playholeshot @FlotyllOnRH @Agentkey_ @use_moche @luckycatchgame；只记录，未删名单）。② must4b from: 仅 3 条、must3b from: 仅覆盖 2/13 → user/tweets 补读：must4b 12 成功 + 1 个 404（@tapefinancerwa）；must3b 11 成功 + 2 个 404（@dogstarter @DesignFabShop）。③ 误启动一次冗余 uf0b user/tweets 补读（UF 补读已覆盖），读到 4 号后停止。④ GetXAPI advanced_search 多次 429，退避重试后全部成功。⑤ known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。⑥ @fido_friends 官号两帖 mint 时间不一致。
+
+- pushSha: 3fecca4（数据 commit；RESULT 内 pushSha 于随后小提交补写）
