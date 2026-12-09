@@ -50,4 +50,4 @@
 - notify: false（无真新收录、无新 ≤2h 窗口、推送见下）
 - alert: （空）
 
-- pushSha: （推送后补写）
+- pushSha: 3c32bde（RESULT 内 pushSha 于随后小提交补写）
