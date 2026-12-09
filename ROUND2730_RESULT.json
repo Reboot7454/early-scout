@@ -1,0 +1,265 @@
+{
+ "round": 2730,
+ "at": "2026-12-10 02:58 CST",
+ "overlapCheck": "开跑前 git pull --rebase 已最新（HEAD=origin/main=6ad9e92 = R2729 RESULT），meta.round=2729，无 _r2730_x、无 R2730 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（27 成功 + 23 个 404）、必盯 from: 覆盖差的 10 段 user/tweets 补读 130 号（119 成功 + 11 个 404）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 27,
+  "notFound404": 23,
+  "notFound404Handles": [
+   "Agentai_ai",
+   "torpornet",
+   "bsc_bito",
+   "SolzMoney",
+   "tikitotemsbnb",
+   "seppidev",
+   "CachetDotFun",
+   "Nonce_CTO",
+   "claudesprotocol",
+   "wedowtf",
+   "manekinecoinft",
+   "stonkaxyz",
+   "SQKSTR",
+   "BabelAgent",
+   "TurboKartBNB",
+   "wuseagent",
+   "pinraildev",
+   "agentrybaw",
+   "grepfi",
+   "torpor_si",
+   "SwarmHiveBNB",
+   "twinmetahq",
+   "astrispace"
+  ]
+ },
+ "mustUserTweetsBackfill": {
+  "segments": [
+   "must0a",
+   "must0b",
+   "must1a",
+   "must2a",
+   "must3a",
+   "must3b",
+   "must4b",
+   "must5a",
+   "must6a",
+   "must6b"
+  ],
+  "handles": 130,
+  "ok": 119,
+  "notFound404": [
+   "_Set_It_",
+   "PlunderPort",
+   "ZeroGuysNFT",
+   "PandalZero",
+   "00000dotfun",
+   "LayerRun",
+   "DigiGolds",
+   "dogstarter",
+   "DesignFabShop",
+   "tapefinancerwa",
+   "GIWALAUNCHPAD"
+  ]
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 34.228,
+  "balance_total_close": 33.94,
+  "spendUsdEst": 0.288,
+  "note": "含关注图谱 70 次与补读 180 号"
+ },
+ "ufCursor": {
+  "start": 400,
+  "startHandle": "HoodiesRH",
+  "kept": 50,
+  "lastKept": "Elyramarkets",
+  "next": 450,
+  "nextHandle": "Vaelorns",
+  "wrap": false,
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "打新"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW + 其余 mentions 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW + 静号 user-search \"launchpad\" 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW 已跑",
+  "DogeEVM": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "BTC": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@RebelAnts",
+   "reason": "官号自述 12-20 Robinhood Chain 免费 mint 3,333；首次复核 admit → 补充证据为 2022 老项目 Rebel Ants 新合集（Five collections, one colony）→ 二次复核 reject"
+  },
+  {
+   "handle": "@TheHOODKIN",
+   "reason": "官号「our Mint is coming tomorrow」无钟点，帖主体为 GTD WL 抽奖 → watch"
+  },
+  {
+   "handle": "@Proof_Of_Grind",
+   "reason": "仅路人称 free mint live，未见官号自述 → watch"
+  },
+  {
+   "handle": "@yorakustudios",
+   "reason": "库内；仅路人提及"
+  },
+  {
+   "handle": "@GobzPunk",
+   "reason": "库内；仅第三方提及"
+  },
+  {
+   "handle": "@FrostyWaddle_RH",
+   "reason": "库内；仅路人申请 WL 帖"
+  },
+  {
+   "handle": "@plumbers_wtf",
+   "reason": "库内；仅路人申请帖"
+  },
+  {
+   "handle": "@justheadzhq",
+   "reason": "库内；仅路人帖"
+  },
+  {
+   "handle": "@HijabiLadyCL",
+   "reason": "库内；仅第三方列表"
+  },
+  {
+   "handle": "@1024hash",
+   "reason": "Solana 付费 mint+抽奖，路人分析帖"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@RebelAnts",
+   "reason": "2022 老项目 Rebel Ants 的新合集 The Sherwood Colony（12-20）"
+  },
+  {
+   "handle": "@elyspherelabs",
+   "reason": "库内 elysphereapp（R1333）同一项目"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 02:55–04:55 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，本轮未读到官号确认。Hood Pixel Army 12-10 22:00 CST、Fido's Friends Club 12-11 22:30/22:59 CST、Rebel Ants Sherwood Colony 12-20 在 ≤2h 外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "台子/Meme",
+  "query": "launchpad",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 20
+  },
+  "sentToReviewHandles": [],
+  "note": "scripts/silent_accounts.py plan --round 2730 → 台子/Meme \"launchpad\"；GetXAPI user/search 返回 20 个用户；规范化后过滤，seen=20，全部 too_many_posts。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 02:44 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2730_x/fg_backup/；底稿 R2729 02:32 CST。注：该次由本执行端调用 --help 触发（脚本无帮助参数）",
+  "newSmartFollows": 2,
+  "newBigFollowers": 45,
+  "newBigFollowersUnique": 40,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 2（均库外：@0xSketon、@Monkeyhater_123，个人号）；big 新增 45（去重 40）多为个人号/空号/新注册号；项目样 @Unwait_Fam（0 帖新号）、@qoopfun（基础设施）→ 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 02:48 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 02:57 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object：admit 0，watch 9，le2h []。候选复核：思考开启 finish=length → 思考关闭+json_object：@RebelAnts admit、@TheHOODKIN watch、@Proof_Of_Grind watch、@elyspherelabs reject；@RebelAnts 二次复核（思考开启 finish=stop）：reject（2022 老项目新合集）。",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "450 @Vaelorns",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "挖矿"
+  ],
+  "silentNext": "GO盘"
+ },
+ "ufNext": "450 @Vaelorns",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "挖矿"
+ ],
+ "silentNext": "GO盘",
+ "anomalies": [
+  "02:44 CST 本执行端调用 follow_graph_scan.py --help，该脚本无帮助参数，直接执行了一次扫描（calls 70）；跑前已备份 follow_graph/，该次结果作为本轮关注图谱结果，未重复再跑。",
+  "UF 分片 from: 仍被少数作者刷屏（uf0a 1/13、uf0b 5/13、uf1a 1/12、uf1b 3/12）→ user/tweets 逐号补读 50 号：27 成功，23 个 404（只记录，未删名单）。",
+  "必盯 from: 覆盖差的 10 段 → user/tweets 补读 130 号：119 成功，11 个 404（与 R2729 相同）。",
+  "GetXAPI advanced_search 3 次 429，退避 5s 后成功。",
+  "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。"
+ ],
+ "pushSha": "__PUSHSHA__"
+}
