@@ -61,4 +61,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 6，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 被少数作者刷屏，uf0a 返回 0 条（0/13）→ user/tweets 逐号补读 50 号：35 成功，14 个 404，1 个 403（@Script_Agent，重试 5 次 + 手动 1 次均 403；只记录，未删名单）。② 必盯 from: 18 段覆盖普遍差（1–6/13）→ 全部 18 段 user/tweets 补读 231 号：212 成功，19 个 404（只记录，未删名单）。③ GetXAPI advanced_search kwthin_Tape/电路 1 次超时，退避后成功；无 lane deferred。④ known.py：本轮 cards 集合比上轮 known 少 24，按上轮做法取并集。⑤ uf_tweets.py 对 403 未按 404 处理，做了 5 次退避（约 110s），拖慢 UF 补读。
-- pushSha: （数据 commit 后补写）
+- pushSha: ac5afeb（数据 commit；RESULT 内 pushSha 于随后小提交补写）
