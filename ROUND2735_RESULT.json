@@ -1,0 +1,267 @@
+{
+  "round": 2735,
+  "at": "2026-12-10 04:46 CST",
+  "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=2a590d5 = R2734 RESULT），meta.round=2734，无 R2735 提交、无雷达扫描进程、_r2735_x 不存在；推送前再 fetch 确认远端无同轮 → 无重叠",
+  "provider": "getxapi",
+  "xBlocked": false,
+  "xReads": 297,
+  "xReadsShared": 0,
+  "xReadsGetxapi": 297,
+  "xReadsBreakdown": {
+    "ufUserTweets": 50,
+    "mustUserTweets": 231,
+    "kwThin": 6,
+    "kwCore": 5,
+    "mentionsThin": 3,
+    "mentionsRest": 1,
+    "silent": 1
+  },
+  "xReadsNote": "主扫 296 + 静号 1。另：静号重复 1、候选复核 user/tweets 4、关注图谱 70、getxapi me 2。跳过 from: 合并 advanced_search，全程串行。",
+  "ufUserTweets": {
+    "handles": 50,
+    "ok": 36,
+    "notFound404": 14,
+    "notFound404Handles": [
+      "DropMinters",
+      "onbeatfun",
+      "lettucegrow_rh",
+      "continuum_xyz",
+      "beatdotfamily",
+      "nonamespnft",
+      "heyribbid",
+      "inkwellonbnb",
+      "certuna_rh",
+      "ninjaa_turtles_",
+      "scaryinu",
+      "miuadotfun",
+      "origopad",
+      "nyxariVoid"
+    ],
+    "forbidden403": []
+  },
+  "mustUserTweets": {
+    "segments": [
+      "must0a",
+      "must0b",
+      "must1a",
+      "must1b",
+      "must2a",
+      "must2b",
+      "must3a",
+      "must3b",
+      "must4a",
+      "must4b",
+      "must5a",
+      "must5b",
+      "must6a",
+      "must6b",
+      "must7a",
+      "must7b",
+      "must8a",
+      "must8b"
+    ],
+    "handles": 231,
+    "ok": 212,
+    "notFound404": [
+      "_Set_It_",
+      "PlunderPort",
+      "ZeroGuysNFT",
+      "PandalZero",
+      "00000dotfun",
+      "LayerRun",
+      "nullfamily",
+      "XofNProtocol",
+      "SixFamilyFun",
+      "DigiGolds",
+      "dogstarter",
+      "DesignFabShop",
+      "TapeFractal",
+      "TATO_TapeOut",
+      "tapefinancerwa",
+      "FoundryTape",
+      "GIWALAUNCHPAD",
+      "EmberfallGiwa",
+      "HeukgiOnGiwa"
+    ]
+  },
+  "followGraphCallsGetxapi": 70,
+  "remainingBefore": 192,
+  "remaining": 192,
+  "mode": "tight",
+  "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+  "softCap": 10,
+  "minSpend": 10,
+  "silentCap": 1,
+  "getxapi": {
+    "balance_total_open": 32.435,
+    "balance_total_close": 32.063,
+    "spendUsdEst": 0.372,
+    "note": "含关注图谱 70 次、UF 50 号与必盯 231 号逐号读、静号重复 1 次、复核 4 次"
+  },
+  "ufCursor": {
+    "start": 650,
+    "startHandle": "DropMinters",
+    "kept": 50,
+    "lastKept": "GAMA_GIWA",
+    "next": 700,
+    "nextHandle": "bubbletradin",
+    "wrap": false,
+    "overlapWithThin": [
+      "GAMA_GIWA"
+    ]
+  },
+  "laneReads": {
+    "uf": "user/tweets 50",
+    "must": "user/tweets 231（18 段）",
+    "kwThin": {
+      "LayerZero": true,
+      "Tape/电路": true,
+      "GIWA": true,
+      "DogeEVM": true,
+      "BTC": true,
+      "Starknet": true
+    },
+    "kwCore": 5,
+    "mentionsThin": [
+      "Starknet",
+      "Tape/电路",
+      "GIWA"
+    ],
+    "mentionsRest": [
+      "打新"
+    ],
+    "silent": 1
+  },
+  "tenLanes": {
+    "打新": "核心栏 KW + 其余 mentions 已跑",
+    "挖矿": "核心栏 KW 已跑",
+    "台子/Meme": "核心栏 KW 已跑",
+    "GO盘": "核心栏 KW 已跑",
+    "LayerZero": "薄栏独立 KW 已跑",
+    "Elysium": "核心栏 KW 已跑",
+    "Tape/电路": "薄栏独立 KW + 薄栏 mentions 已跑",
+    "GIWA": "薄栏独立 KW + 薄栏 mentions + 静号 user-search \"GIWA launch\" 已跑",
+    "DogeEVM": "薄栏独立 KW 已跑",
+    "BTC": "薄栏独立 KW 已跑",
+    "Starknet": "薄栏独立 KW + 薄栏 mentions 已跑"
+  },
+  "kwDeferred": [],
+  "newThisRound": [],
+  "admitted": [],
+  "watch": [
+    {
+      "handle": "@Arco_Fi",
+      "reason": "GIWA 上韩国 RWA/储蓄平台，第三方列为 GIWA showcase 项目，无官号自述 mint/发射窗口 → watch"
+    },
+    {
+      "handle": "@DeSpellApp",
+      "reason": "GIWA testnet 对话式 DeFi 应用，第三方提及，无官号确认窗口 → watch"
+    },
+    {
+      "handle": "@Baro_Quest",
+      "reason": "GIWA 上韩国 TG 情绪看板，第三方提及，无官号确认窗口 → watch"
+    },
+    {
+      "handle": "@giwapunk",
+      "reason": "库内 → 维持 watch"
+    },
+    {
+      "handle": "@OrdVibeHQ",
+      "reason": "维持 watch，第三方称 12-15 23:00 CST WL mint，官号未确认钟点"
+    },
+    {
+      "handle": "@TwinTownRH",
+      "reason": "第三方 NFT 列表点名；官号 WL 开放、Robinhood Chain 免费 mint，无钟点 → 维持前轮 watch"
+    },
+    {
+      "handle": "@Mintsukioo",
+      "reason": "第三方 NFT 列表点名；官号「Mintsuki is coming」/「Waifu Society is open」，无钟点 → 维持 watch"
+    },
+    {
+      "handle": "@bullishbearsUP",
+      "reason": "第三方 NFT 列表点名；官号 GTD 免费 mint 申请，coming soon，无钟点 → 维持 watch"
+    }
+  ],
+  "rejected": [
+    {
+      "handle": "@ElystersAgents",
+      "reason": "Elysium AI 交易 agent 产品（基础设施），无 mint 窗口"
+    },
+    {
+      "handle": "@lucainweb3 / @wayofhustle / @mayamaster / @IbraTheDabra",
+      "reason": "关注图谱 smart 新增 4，均为个人/KOL 号"
+    }
+  ],
+  "le2h": [],
+  "le2hNote": "窗口约 04:46–06:46 CST。无新的官号确认 ≤2h 窗口（DS le2h []）。已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）；Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens ≈03:45 CST：仅第三方日历，已过。Hood Pixel Army free mint 12-10 22:00 CST 官号确认但 >2h；Fido's Friends Club 12-11 22:30/22:59 CST >2h。",
+  "silentAccounts": {
+    "ran": true,
+    "lane": "GIWA",
+    "query": "GIWA launch",
+    "seen": 1,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 1,
+    "skipReasons": {
+      "already_in_library": 1
+    },
+    "sentToReviewHandles": [],
+    "note": "scripts/silent_accounts.py plan --round 2735 → GIWA \"GIWA launch\"；GetXAPI user/search 返回 1 个用户 @VordaLaunch（库内）；规范化后过滤。"
+  },
+  "followGraph": {
+    "ran": true,
+    "source": "本轮 2026-12-10 04:34 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2735_x/fg_backup/；底稿 R2734 04:08 CST",
+    "newSmartFollows": 4,
+    "newBigFollowers": 75,
+    "newUnique": 71,
+    "admitted": 0,
+    "admittedIds": [],
+    "note": "smart 新增 4（个人/KOL 号 → 不收）；big 新增 75（合计去重 71）多为当日新注册空号/个人号/Solana 已发币 meme/基础设施"
+  },
+  "softDebt": {
+    "www.canton.network": 200,
+    "glazecorp.io": 429,
+    "playground.token.works": 200,
+    "lastChecked": "2026-12-10 04:37 CST",
+    "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 04:46 CST"
+  },
+  "docsSynced": true,
+  "discordPeekDeferred": false,
+  "discordPeekNote": "只作对照，本轮未读",
+  "dsFallback": false,
+  "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 5，le2h []，followGraphAdmit []，silentAdmit []。",
+  "notify": false,
+  "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口",
+  "alert": "",
+  "alertMessage": "",
+  "nextRotation": {
+    "ufNext": "700 @bubbletradin",
+    "mentionsNext": [
+      "DogeEVM",
+      "LayerZero",
+      "BTC"
+    ],
+    "mentionsNextRest": [
+      "挖矿"
+    ],
+    "silentNext": "DogeEVM"
+  },
+  "ufNext": "700 @bubbletradin",
+  "mentionsNext": [
+    "DogeEVM",
+    "LayerZero",
+    "BTC"
+  ],
+  "mentionsNextRest": [
+    "挖矿"
+  ],
+  "silentNext": "DogeEVM",
+  "anomalies": [
+    "按 R2734 教训，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；全部 fetch 串行（关注图谱为独立脚本写 follow_graph/），无结果覆盖。",
+    "UF 50 号：36 成功 / 14 个 404；必盯 231 号：212 成功 / 19 个 404（只记录，未删名单）；必盯 @Giwatron 一次瞬时错误（status None）自动重试后成功。",
+    "静号 user-search \"GIWA launch\" 误重复调用 1 次（约 $0.001），两次均只返回 1 个用户 @VordaLaunch（库内）。",
+    "无 429/503，无 lane deferred。",
+    "data.json 按原紧凑格式写入（写入前备份），diff 仅 1 行。"
+  ],
+  "pushSha": null
+}
