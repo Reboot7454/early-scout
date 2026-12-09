@@ -1,0 +1,140 @@
+{
+ "round": 2707,
+ "at": "2026-12-09 19:21 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 30,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 30,
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "本轮 19:19 CST 实际运行 scripts/follow_graph_scan.py（exit 0，errors 0）",
+ "reviewCallsGetxapi": 0,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.553,
+  "balance_total_close": 37.453,
+  "spendUsdEst": 0.1,
+  "note": "差额含主扫 28 次 advanced_search（全部成功，无 429）、静号 2、关注图谱 70 次、account_me；无复核读"
+ },
+ "ufCursor": {
+  "start": 2346,
+  "startHandle": "_enigmasol",
+  "kept": 50,
+  "lastKept": "dogstarterhq",
+  "next": 2396,
+  "nextHandle": "femeoraApp",
+  "overlapWithThin": [
+   "ShieldedWizBTC",
+   "Bylawbuild",
+   "TapeHermes",
+   "GiwaASCII",
+   "Giwaterminal",
+   "useatlaspad",
+   "dogstarterhq"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 10,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "台子/Meme",
+ "ufNext": "2396 @femeoraApp",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "静号 @Mine_GPU / @gpuminefun / @GPUminesol",
+   "reason": "静号 user-search \"GPU mine\"；bio 带 pump CA / 「Hold $GPU to mine $SOL」，已发币盘；其余为 2009–2023 老号/个人号"
+  },
+  {
+   "handle": "@Quantum_koala01",
+   "reason": "BTC Ordinals free mint 仍开，但第三方列表提及、无新官号自述，已过首发窗口"
+  },
+  {
+   "handle": "@leptonpad / @SafeZone（@trench_warrior3）/ @qpadstarknet",
+   "reason": "Starknet 发射台；前轮已判不收（仅第三方称上线/无官号/已 LIVE）"
+  },
+  {
+   "handle": "@ama_protocol（The Wolf Gang）",
+   "reason": "Ethereum 3,000 free mint；前轮已判不收（无官号原帖/无窗口）"
+  },
+  {
+   "handle": "Clearpad（@barisseker26）",
+   "reason": "GIWA Sepolia 测试网发射台，仅个人号线程，前轮已判不收"
+  },
+  {
+   "handle": "关注图谱 28 个大号新粉丝",
+   "reason": "多为当日新建空号/个人号；@BAFNewsterminal 新闻终端、@DillbotArt 插画师、@ONE2COIN zora 币，非极早期项目"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 19:20–21:20 CST 无新 mint/open。HOODKIN 13:30 UTC=21:30 CST 刚出窗口；第三方日历（UTC）Hoodwale/Smoker Kid/DIGITAL REFLECTION 15:00 UTC=23:00 CST；CAPTIVEZ 15:45 UTC=23:45 CST；Public Facing GTD 16:00 UTC=00:00 CST。已知不重复：KitzyClubz GTD 22:00、DRACHENFLUG mint 22:00、RATS 开盘 22:00、$GLASS 12-10 01:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "挖矿",
+  "query": "GPU mine",
+  "mentionQuery": "has:mentions (\"GPU mine\" OR \"NFT miner\" OR \"PoW mine\") -is:retweet",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "user-search \"GPU mine\" 返回 20 个用户：2009–2023 老号/个人号，@gpuminefun/@Mine_GPU（pump CA 已发币），@MineGPU 已在库；mentions 20 帖为 TapeOut 文章、KLV Gold Miner、ANT nft miner、Tide 等旧话题，无极早期新官号"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 19:19 CST 实际运行 follow_graph_scan.py",
+  "newSmartFollows": 0,
+  "newBigFollowers": 28,
+  "newBigFollowersUnique": 25,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "newBig 28（binance 12、solana 9、ethereum 5、robinhoodcrypto 2）；多为当日新建空号/个人号；DeepSeek 复核 followGraphAdmit 空"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 19:21 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空，watch @Quantum_koala01/@Ord_Dropz/@AmmoraHQ，followGraphAdmit 空，silentAdmit 空，le2h 空。",
+ "notify": false,
+ "alert": "",
+ "pushSha": ""
+}
