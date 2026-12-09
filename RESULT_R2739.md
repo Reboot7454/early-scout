@@ -58,4 +58,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 27，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片和必盯直接 user/tweets 逐号读；UF、必盯、KW/mentions 并行但写不同文件。② UF 50 号 17 个 404；必盯 231 号 19 个 404（同 R2738）。③ 关注图谱用 06:09 CST 已捕获结果，本轮未再跑。④ DS 思考开启 finish=length → 思考关闭 + json_object 重试成功。⑤ 无 lane deferred。
-- pushSha: （见下方提交后补记）
+- pushSha: ea771d1
