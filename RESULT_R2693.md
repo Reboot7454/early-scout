@@ -48,5 +48,5 @@ alert:
 - docsSynced: true
 - discordPeekDeferred: true（本轮无浏览器补 Peek）
 - dsFallback: true
-- pushSha: PENDING
+- pushSha: 9593cb8（origin/main，含 data.json + docs/data.json）
 - pushFailed: false
