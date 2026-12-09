@@ -1,0 +1,145 @@
+{
+ "round": 2678,
+ "notify": true,
+ "newThisRound": [
+  "proof-of-wojak"
+ ],
+ "newAdmits": [
+  {
+   "id": "proof-of-wojak",
+   "name": "Proof of Wojak",
+   "handle": "@proofofwojak",
+   "lane": "挖矿",
+   "chain": "Solana",
+   "links.x": "https://x.com/proofofwojak",
+   "evidence": "官号 12-08 05:47 CST 帖 https://x.com/proofofwojak/status/2130056524651450502 “The 5 types of Wojak miner … One free Wojak a day … $POW”；官推资料栏网站 https://proofofwojak.fun；官网 200，Solana compressed NFT，页面标 PREVIEW；库内此前无此项目。"
+  }
+ ],
+ "notifyReason": "新收录 Proof of Wojak（@proofofwojak，挖矿/Solana），DS 首筛与复核均判 admit；≤2h 内仅 The Eyes Public 12-09 09:00 CST（R2675 已通知，官号无改期）。",
+ "alertMessage": "【早期打新雷达 R2678】\n新收录 Proof of Wojak（@proofofwojak，挖矿 / Solana）：网页按住按钮真实挖矿的像素 Wojak，每天首只免费、以 compressed NFT 进钱包；持 $POW（pump.fun）提升每日产出（10 万/100 万/1000 万 → 3/10/30 只）。官号 12-08 05:47 CST 发 “The 5 types of Wojak miner”；官网 https://proofofwojak.fun/ 在线，标 PREVIEW。新号 62 粉，官网未回链官推，注意防仿站。\n≤2h：The Eyes Public 12-09 09:00 CST（R2675 已通知，无改期）。\n面板：https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.028,
+  "balanceDeltaUsd": 0.028,
+  "balance_total": 38.716,
+  "balanceBefore": 38.744
+ },
+ "sharedRemaining": 19,
+ "xReads": 28,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 28,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared, not replenished after 08:00 CST reset) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "900 @ditherglyphs -> 950 @bianjiayou",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 900-949)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @Quantum_koala01, @KitzyClubz, @glasslaunch)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "Elysium (silent mentions ok 20 posts; silent user/search “Elysium mint” 429 x5 + retry 429 x5 -> deferred)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi (429 x1 then ok)",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "Elysium (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [
+  "silent user/search Elysium mint (429 x5 main + 429 x5 retry)"
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 41,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 41,
+  "userSearchDeferred": true,
+  "lane": "Elysium",
+  "skipReasons": {
+   "already_in_library": 15,
+   "profile_unresolved": 10,
+   "deferred_overflow": 16
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2664,
+   "status": "live"
+  }
+ ],
+ "watchNotAdmit": [
+  "@motiondotxyz (仅第三方 watchlist)",
+  "@Prowl_Garden (仅第三方 watchlist)",
+  "@JangdokFi (GIWA 主网未上线)",
+  "@Pairdfamily",
+  "@pecunfinance",
+  "@qpadstarknet",
+  "@CoffrDotFun",
+  "@trench_warrior3",
+  "@Dosa_coin",
+  "@UseCoinbarrel",
+  "@ZeroKnownHQ",
+  "@corpus_protocol",
+  "@giwapunk"
+ ],
+ "dsFirstPassAdmit": [
+  "@proofofwojak"
+ ],
+ "dsReviewFinalAdmit": [
+  "@proofofwojak"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "LayerZero",
+   "DogeEVM",
+   "BTC"
+  ],
+  "rest": [
+   "Elysium"
+  ]
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": null
+}
