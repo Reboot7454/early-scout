@@ -1,0 +1,211 @@
+{
+ "round": 2722,
+ "at": "2026-12-10 00:27 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=ecb59b4 = R2721 RESULT），meta.round=2721，无 _r2722_x、无 R2722 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：must4a 补查 2（重试+翻页）、UF user/tweets 逐号补读 50 号（38 成功 + 12 个 404）、must4a user/tweets 12 号 + @Bombadiluss 1（13）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 38,
+  "notFound404": 12
+ },
+ "must4aUserTweetsBackfill": {
+  "handles": 13,
+  "ok": 13
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 35.758,
+  "balance_total_close": 35.585,
+  "spendUsdEst": 0.173,
+  "note": "含关注图谱 70 次"
+ },
+ "ufCursor": {
+  "start": 0,
+  "startHandle": "RAF_BTC",
+  "kept": 50,
+  "lastKept": "PickRush",
+  "next": 50,
+  "nextHandle": "PlayMooLand",
+  "wrap": false,
+  "overlapWithThin": [
+   "RAF_BTC",
+   "Ord_Dropz",
+   "QBITbtc",
+   "quantumguys",
+   "quantum_punks",
+   "pqsbcats",
+   "quantumgrid21",
+   "TapeFractal",
+   "TapeLaunch",
+   "tapeupio"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW + mentions 已跑",
+  "Elysium": "核心栏 KW + 其余 mentions + 静号 user-search 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW 已跑",
+  "DogeEVM": "薄栏独立 KW + mentions 已跑",
+  "BTC": "薄栏独立 KW + mentions 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@encycloquantum",
+   "reason": "Elysium “Quantum ERA”，CA Soon，3 粉，无窗口/部署确认 → watch"
+  },
+  {
+   "handle": "@ElySouls",
+   "reason": "静号 Elysium，3333 NFT coming soon，无 mint 时间 → watch"
+  },
+  {
+   "handle": "@qryptaquantum",
+   "reason": "关注图谱大号新粉丝：Robinhood Chain 后量子金库，12-09 新建 3 推 → watch"
+  },
+  {
+   "handle": "@usegenesisq",
+   "reason": "关注图谱大号新粉丝：Robinhood Chain 后量子 RWA 发射基础设施 → watch"
+  },
+  {
+   "handle": "@OrdVibeHQ",
+   "reason": "第三方称 12-15 23:00 CST WL mint，无官号原帖 → watch"
+  },
+  {
+   "handle": "@MagicNetPets",
+   "reason": "第三方点名，supply/date TBA → watch"
+  }
+ ],
+ "le2h": [
+  {
+   "name": "Wasteland Skulls",
+   "handle": "@Bombadiluss",
+   "chain": "Robinhood Chain",
+   "wlCST": "2026-12-10 02:00",
+   "publicCST": "2026-12-10 03:00",
+   "officialConfirmed": true,
+   "previouslyNotified": false,
+   "evidence": "官号原帖 2026-12-09 23:00 CST「3 hours out ⏳ WASTELAND SKULLS · 555 hand-drawn pixel skulls on Robinhood Chain 🎁 Allowlist (free, 1 per wallet): 18:00 UTC / 1:00 PM EST, 1 hour only 💀 Public: 19:00 UTC / 2:00 PM EST · 0.0049 ETH, up to 5 per wallet」 https://x.com/Bombadiluss/status/2130679007829987379"
+  }
+ ],
+ "le2hNote": "窗口约 00:17–02:20 CST。新的官号确认 ≤2h 窗口：Wasteland Skulls WL 02:00 CST（官号 @Bombadiluss 原帖 12-09 23:00 CST；此前仅第三方日历，从未通知）。已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）等。窗口外：The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST、rwave 22:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Elysium",
+  "query": "Elysium mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 13,
+   "not_new": 5,
+   "already_in_library": 1,
+   "protected": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2722 → Elysium \"Elysium mint\"；GetXAPI user/search 20 个用户；本地补 username/public_metrics 后 filter。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 00:19 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2722_x/fg_backup/；底稿 R2721 23:59 CST",
+  "newSmartFollows": 6,
+  "newBigFollowers": 77,
+  "newBigFollowersUnique": 64,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增均为个人/内容号；big 新增多为个人号/空号；项目样号 @qryptaquantum / @usegenesisq → watch"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 00:24 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 00:26 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit []，watch 6，le2h 1（Wasteland Skulls 官号确认，previouslyNotified=false），followGraphAdmit []，silentAdmit []。alert 文案由 DeepSeek（思考开启，finish=stop）生成。",
+ "notify": true,
+ "notifyReason": "新的官号确认 ≤2h 窗口：Wasteland Skulls WL 2026-12-10 02:00 CST（官号 @Bombadiluss 原帖）；无新收录",
+ "alert": "【早期打新雷达 R2722】\n面板：https://reboot7454.github.io/early-scout/\n本轮结论：无新收录（DeepSeek 筛选 admit 为空；watch：@encycloquantum、@ElySouls、@qryptaquantum、@usegenesisq、@OrdVibeHQ、@MagicNetPets 均无官号窗口）。\n新官号确认（≤2h）：Wasteland Skulls（Robinhood Chain，555 枚手绘像素骷髅；@Bombadiluss 原帖 2026-12-09 23:00 CST）。WL 免费 2026-12-10 02:00 CST（1 per wallet，1 小时）；Public 03:00 CST，0.0049 ETH，up to 5 per wallet。此前仅第三方日历，本轮首次官号确认：https://x.com/Bombadiluss/status/2130679007829987379\n已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）。\n窗口外：The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST（仅第三方日历）。",
+ "nextRotation": {
+  "ufNext": "50 @PlayMooLand",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "Tape/电路"
+ },
+ "ufNext": "50 @PlayMooLand",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "Tape/电路",
+ "anomalies": [
+  "UF from: 查询 uf0a/uf0b 被 @Ord_Dropz / @HeroesElysium 刷屏，作者覆盖低 → user/tweets 逐号补读 UF 50 号：38 成功，12 个 404",
+  "must4a 首次 1 条且 has_more=true；重试 1 条；翻页 1 条 → user/tweets 补读 12 号成功，均为旧帖",
+  "silent filter 首次 seen=0（GetXAPI 用户字段 userName/tweets）→ 本地补 username/public_metrics 后 seen 20",
+  "silent_users.py 残留 _r2721_x 已修正；其余脚本 0 残留"
+ ],
+ "pushSha": null
+}
