@@ -68,4 +68,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；watch 5；followGraphAdmit []；silentAdmit []；le2h 1（Glass $GLASS 01:00 CST，官号确认）。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① 复制 _r2719_x 脚本后 grep 复查：脚本与 plan.json 0 处 _r2719_x / 2719 残留；静号标签改为 silent_user_go。② must3b 首次 429，退避 5s 后成功。③ 关注图谱与主扫并行后台运行，23:41 CST 完成。④ Glass $GLASS：任务说明把它列为“仅第三方”，本轮 UF 分片首次读到官号原帖，按官号确认处理。
-- pushSha: （推送后补写）
+- pushSha: 27fa83e（数据 commit；RESULT 内 pushSha 于随后小提交补写）
