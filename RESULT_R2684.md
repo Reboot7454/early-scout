@@ -51,4 +51,4 @@ alertMessage：
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2684）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: （推送后回填）
+- pushSha: a3a6f9b
