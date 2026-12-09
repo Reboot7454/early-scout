@@ -1,0 +1,189 @@
+{
+ "round": 2709,
+ "at": "2026-12-09 20:17 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 34,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 34,
+ "xReadsBreakdown": {
+  "uf": 3,
+  "must": 14,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 2,
+  "review": 0
+ },
+ "xReadsNote": "成功读 34 次；UF/必盯批次多次 429/502 后退避并按 from: 拆分（uf0、must0、must1、must3、must4、must5 拆成 a/b），失败尝试约 30 次（含拆分前重试）。其余 mentions GO盘 与静号 mentions 为同一 query，结果 20 帖完全相同。",
+ "followGraphCallsGetxapi": 0,
+ "followGraphNote": "本轮未重跑 follow_graph_scan.py；采用 19:51–19:52 CST 已运行那次的结果（备份 _r2709_x/fg_last_result_1951.json，calls 70）",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.347,
+  "balance_total_open_note": "19:51 CST（关注图谱 19:51 扫描之前）；本执行器 19:54 CST 读取 37.277（关注图谱 70 次之后）",
+  "balance_total_close": 37.243,
+  "spendUsdEst": 0.034,
+  "spendNote": "37.277→37.243 = 0.034（本轮主扫/静号/account_me）；含 19:51 关注图谱 70 次则为 37.347→37.243 = 0.104"
+ },
+ "ufCursor": {
+  "start": 2446,
+  "startHandle": "FOMO4NFT",
+  "kept": 50,
+  "lastKept": "ElysiumNames",
+  "next": 2496,
+  "nextHandle": "PrecedeHQ",
+  "overlapWithThin": [
+   "zayrotrade",
+   "kaling_war",
+   "cookhousememe",
+   "elderwoodwiz",
+   "SaePadKR",
+   "rockzerodotlive",
+   "nullfamily",
+   "XofNProtocol",
+   "aibtc_bot",
+   "anvoraapp",
+   "UMUL_GIWA",
+   "parallaxyield"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 14,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "LayerZero",
+ "ufNext": "2496 @PrecedeHQ",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@boulexyz（BOULE）",
+   "reason": "关注图谱（大号 robinhoodapp/ethereum/solana 新粉丝）；12-09 19:40 CST 建号，3 粉/3 帖；bio「Live compute labs… $BOULE on Robinhood Chain. CA at launch」；帖为硅晶圆/计算实验室叙事，无 mint 钟点、无官网 → watch"
+  },
+  {
+   "handle": "@Lean4pad（Lean Pad）",
+   "reason": "关注图谱；Solana 形式化验证/量子抗性发射台，12-08 建号，27 粉/3 帖；官网 leanpad.site 仅标题；无上线钟点 → watch"
+  },
+  {
+   "handle": "@closeasorry（Sorry）",
+   "reason": "关注图谱；Lean 证明赏金，$SORRY，bio+1 帖，官网 closeasorry.xyz 连不上 → watch"
+  },
+  {
+   "handle": "@CinderboundNFT",
+   "reason": "关注图谱；0 帖，游戏味 → 不收"
+  },
+  {
+   "handle": "@internonarc",
+   "reason": "关注图谱；09-21 已发 $INTERN（CA）→ 已发币"
+  },
+  {
+   "handle": "@xwickD",
+   "reason": "关注图谱聪明号 Degen_Hardy 新关注；前轮 R2666/R2685/R2687 已判个人 builder 号"
+  },
+  {
+   "handle": "@OG_BEAD_FLICKER",
+   "reason": "关注图谱；meme $ABACUS"
+  },
+  {
+   "handle": "静号 @golaunchdotdev（GoLaunch）",
+   "reason": "静号 user-search \"GO launch\"；2026-09-26 建号，拍照发 Solana 币，资料栏 golaunch.dev 404 → watch；其余 19 个用户为 GO Launcher/营销/航天等无关号"
+  }
+ ],
+ "le2h": [
+  {
+   "handle": "@Chainbitz",
+   "what": "Season Zero pass mint（游戏季票，库内）",
+   "timeCST": "2026-12-09 21:49",
+   "evidence": "官帖 12-09 18:49 CST「we mint our season Zero pass in 3hours time」",
+   "previouslyNotified": false
+  },
+  {
+   "handle": "@Kitzyclubz",
+   "what": "KitzyClubz 免费 mint GTD（Robinhood Chain，3,333，OpenSea；库内）",
+   "timeCST": "2026-12-09 22:00",
+   "evidence": "官帖 12-09 20:00 CST「2 hours until the KitzyClubz FREE mint opens on OpenSea! … GTD · 2:00 PM UTC」",
+   "previouslyNotified": false
+  },
+  {
+   "handle": "@drachenfly",
+   "what": "DRACHENFLUG mint（Robinhood Chain，999，GTD/FCFS 免费；库内）",
+   "timeCST": "2026-12-09 22:00",
+   "evidence": "官帖 12-09 03:58 CST「Today, December 9 at 14:00 UTC」",
+   "previouslyNotified": false
+  }
+ ],
+ "le2hNote": "窗口 20:15–22:15 CST。HOODKIN 21:30 CST R2708 已通知，不重复。Chainbitz ≈21:49、KitzyClubz GTD 22:00、DRACHENFLUG 22:00 首次进入 ≤2h 且从未出现在任何 alert → 新的 ≤2h 窗口，notify=true。RATS 开盘 22:00 CST 在 R2702 alert 中已写出 → 视为已通知，不重复。Smoker Kid Treasury 14:00 UTC=22:00 CST 仅第三方日历、官号未见钟点 → 不通知。窗口外：Hoodwale 23:00、CAPTIVEZ 23:45、Public Facing 00:00、$GLASS 12-10 01:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GO盘",
+  "query": "GO launch",
+  "mentionQuery": "has:mentions (\"GO launch\" OR \"AR launch\") -is:retweet",
+  "seen": 20,
+  "sentToReview": 1,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "scripts/silent_accounts.py plan --round 2709 → GO盘 \"GO launch\"；user-search 20 个用户：仅 @golaunchdotdev 像加密项目（官网 404 → watch），其余无关；mentions 20 帖与其余 mentions GO盘 同 query 同结果，均为无关闲聊"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "19:51–19:52 CST 已运行的 follow_graph_scan.py（备份 _r2709_x/fg_last_result_1951.json）；本轮未重跑",
+  "newSmartFollows": 1,
+  "newSmartFollowsList": [
+   "@xwickD（聪明号 Degen_Hardy）"
+  ],
+  "newBigFollowers": 31,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核 followGraphAdmit 空：BOULE/Lean Pad/Sorry → watch；Cinderbound 游戏味 0 帖；internonarc 已发币；xwickD 前轮已判个人号"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 20:16 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空；watch @boulexyz/@Lean4pad/@closeasorry/@CinderboundNFT/@golaunchdotdev；followGraphAdmit 空；silentAdmit 空；le2h = Chainbitz 21:49、Kitzy 22:00、Drachenfly 22:00、RATSBNB 22:00（DS 标 previouslyNotified=true）、Smoker Kid 22:00（第三方日历）。",
+ "notify": true,
+ "notifyReason": "新的（未通知过的）≤2h 窗口：Chainbitz Season Zero pass ≈21:49、KitzyClubz GTD 22:00、DRACHENFLUG 22:00 CST；无真新收录",
+ "alert": "【早期打新雷达 R2709】\n≤2h 窗口（本轮窗口 20:15–22:15 CST，此前均未通知过）：\n- Chainbitz（@Chainbitz，库内）Season Zero pass mint ≈21:49 CST：官帖 18:49 CST「we mint our season Zero pass in 3hours time」（游戏季票）。\n- KitzyClubz（@Kitzyclubz，库内，Robinhood Chain，3,333，免费）GTD 22:00 CST：官帖 20:00 CST「2 hours until the KitzyClubz FREE mint opens on OpenSea」（FCFS 23:00 / Public 00:00 CST）。\n- DRACHENFLUG（@drachenfly，库内，Robinhood Chain，999，GTD/FCFS 免费）mint 22:00 CST。\n新收录：无。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
