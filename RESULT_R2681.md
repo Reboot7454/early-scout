@@ -43,4 +43,4 @@ false — 无新收录；≤2h 内仅 The Eyes Public 12-09 09:00 CST（R2675 �
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2681）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: （见提交后回填）
+- pushSha: bd51c78
