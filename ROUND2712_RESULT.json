@@ -1,0 +1,168 @@
+{
+ "round": 2712,
+ "at": "2026-12-09 21:42 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 37,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 37,
+ "xReadsBreakdown": {
+  "uf": 2,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 2,
+  "review": 1
+ },
+ "xReadsNote": "主扫+静号成功读 37 次（UF 2：uf0/uf1 一次成功，无需 user/tweets 补读；必盯 18：must0-8 预先拆成 a/b 半批，其中 must4b 返回 0 帖，R2711 同批亦 0 帖；六薄栏独立 KW 6、核心栏 KW 5、薄栏 mentions 3、其余 mentions 1、静号 2）。另复核 1（user/tweets @HoodwaleNFT）。advanced_search 失败尝试 429×8、502×8、超时×9，退避 5/15/30/60s；整批 must1-3 连续失败后改为预拆半批重跑成功。",
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "21:17 CST 已由前置步骤实际运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70），本轮直接用备份 _r2712_x/fg_last_result_2117.json 筛查，未重跑。",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权立刻用付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 36.919,
+  "balance_total_close": 36.881,
+  "spendUsdEst": 0.038,
+  "note": "开跑 36.919（关注图谱 21:17 已跑完之后）→ 收工 36.881 = 0.038，含主扫/拆分、静号 2、Hoodwale 复核 1"
+ },
+ "ufCursor": {
+  "start": 2596,
+  "startHandle": "paidtag_xyz",
+  "kept": 50,
+  "lastKept": "OvertaSolver",
+  "next": 2646,
+  "nextHandle": "BIG2027coin",
+  "overlapWithThin": ["OKBLatch"]
+ },
+ "laneReads": {
+  "uf": 2,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "GIWA",
+ "ufNext": "2646 @BIG2027coin",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "关注图谱聪明号新增关注 @astro_nolan / @icannotlie22",
+   "reason": "学术/语言模型研究者个人号、个人号，无项目自述 → skip"
+  },
+  {
+   "handle": "@REDPEELX / @FISTKINGTOKEN / @santa_claw_sol",
+   "reason": "关注图谱大号新粉丝；bio 已公布 CA / 已在平台发射 → 已发币不收"
+  },
+  {
+   "handle": "@ladderxyz / @poolframefun / @DeaflonAgents / @ActualOnexyz",
+   "reason": "关注图谱；Solana 止盈工具 / 流动性模拟工具 / Robinhood Chain 交易 agent / 前沿科技媒体号，无代币或发射信息 → watch"
+  },
+  {
+   "handle": "@Khasiontape（Khasi，静号 Tape/电路）",
+   "reason": "TapeOut/X Layer 社交平台，115 粉，无发射时间 → watch"
+  },
+  {
+   "handle": "@HOSTPAY / @StepUPLauncher",
+   "reason": "Solana 发射台，仅第三方帖提及、无官号自述时间 → watch"
+  },
+  {
+   "handle": "@mello_club / @ord_intern",
+   "reason": "Ordinals free mint 仅第三方日历/个人号提及 → skip"
+  },
+  {
+   "handle": "@Fateondotfun",
+   "reason": "$FATE 已毕业 → 已发币"
+  },
+  {
+   "handle": "其余大号新粉丝（binance/robinhoodapp/ethereum/solana/ponsdotfamily/opensea/layerzero_core）",
+   "reason": "空简介/当日新建空号/个人号 → skip"
+  }
+ ],
+ "le2h": [
+  {
+   "id": "hoodwale",
+   "handle": "@HoodwaleNFT",
+   "what": "Hoodwale mint（Robinhood Chain，4,444；GTD 免费 / WL·Public 付费，OpenSea）",
+   "timeCST": "2026-12-09 23:00 CST",
+   "officialConfirmed": true,
+   "previouslyNotified": false,
+   "evidence": [
+    "https://x.com/HoodwaleNFT/status/2130550978042880141 （官号原帖 12-09 14:31 CST：Hoodwale mint starts today. 3 PM UTC on OpenSea）",
+    "https://x.com/HoodwaleNFT/status/2130653100189094110 （官号原帖 12-09 21:17 CST：2 hours left … 3 PM UTC）"
+   ]
+  }
+ ],
+ "le2hNote": "窗口 21:42–23:42 CST。Hoodwale 23:00 CST：本轮 GetXAPI user/tweets 读到官号 @HoodwaleNFT 本人原帖（14:31 CST 与 21:17 CST）确认 3 PM UTC = 23:00 CST → 官号确认、此前从未通知 → 作为新的 ≤2h 窗口通知。已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz GTD 22:00、DRACHENFLUG 22:00、RATS 开盘 22:00。窗口外：CAPTIVEZ 23:45、Public Facing GTD 00:00、$GLASS 12-10 01:00；第三方日历另列 Wasteland Skulls WL 18:00 UTC=02:00 CST 等亦在窗口外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Tape/电路",
+  "query": "TapeOut",
+  "mentionQuery": "has:mentions (TapeOut OR TapeAI OR bitcointapes) -is:retweet",
+  "seen": 32,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 32,
+  "note": "scripts/silent_accounts.py plan --round 2712 → Tape/电路 \"TapeOut\"；GetXAPI user/search 20 用户 + mentions 20 帖。原始 GetXAPI 负载字段为 userName/tweets，filter 闸门不识别（seen 0），归一化为 data[].username 后 filter：seen 32 / sentToReview 0 / skipped 32（already_in_library 5、posts_unknown 15、profile_unresolved 10、deferred_overflow 2），deferredHandles 多为 @bitcoin2themars/@Blonskr 等已知 Tape 生态号。user-search 多为 TapeOut 官号/个人 KOL/Tiny Tapeout 芯片项目/市场浏览器；mentions 多为 BEM 社区互动；@Khasiontape（TapeOut 社交平台）→ watch"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "前置步骤 21:17 CST 实际运行 follow_graph_scan.py（备份 _r2712_x/fg_last_result_2117.json），本轮未重跑",
+  "newSmartFollows": 2,
+  "newSmartFollowsList": [
+   "@astro_nolan（聪明号 knowerofmarkets）",
+   "@icannotlie22（聪明号 0xFelix）"
+  ],
+  "newBigFollowers": 76,
+  "newBigFollowersUnique": 69,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核：聪明号新增 2 个均个人号 skip；大号新粉丝多为空号/个人号；@REDPEELX/@FISTKINGTOKEN/@santa_claw_sol 已公布 CA；@ladderxyz/@poolframefun/@DeaflonAgents/@ActualOnexyz → watch"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 21:37 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit []；watch @MagicNetPets/@mello_club/@HOSTPAY/@StepUPLauncher 等；le2h 列 Hoodwale 23:00 officialConfirmed=true。候选复核（同样思考开无 JSON → 思考关闭+json_object）：关注图谱/静号候选无 admit（watch Ladder/Poolframe/DeaflonAgents/ActualOne/Khasiontape/HOSTPAY/StepUPLauncher）；Hoodwale 23:00 CST 官号原帖确认、此前未通知 → 应通知。注意：复核输出把 Hoodwale 列为 admit，但库内已有卡 hoodwale（R2325），不重复建卡，只作 ≤2h 通知。",
+ "notify": true,
+ "notifyReason": "新的（官号确认的）≤2h 窗口：Hoodwale（@HoodwaleNFT，库内 hoodwale）23:00 CST mint，官号原帖确认；无真新收录",
+ "alert": "【早期打新雷达 R2712】\n新收录：无。\n≤2h 窗口（新，官号确认）：Hoodwale（@HoodwaleNFT，库内 hoodwale，Robinhood Chain 4,444，GTD 免费 / WL·Public 付费）23:00 CST（15:00 UTC）OpenSea 开 mint — 官号原帖 14:31 CST 与 21:17 CST「2 hours left … 3 PM UTC」确认，此前未通知。\n已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz/DRACHENFLUG/RATS 22:00。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
