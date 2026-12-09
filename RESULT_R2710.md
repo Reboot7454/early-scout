@@ -50,4 +50,4 @@
 - notify: false（无真新收录、无新的 ≤2h 窗口）
 - alert: （空）
 
-- pushSha: （推送后补写）
+- pushSha: 4fab416
