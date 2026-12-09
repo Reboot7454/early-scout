@@ -55,4 +55,4 @@ true — 新收录 DotAIPack ($PACK)（@dotaipack）。
 - docsSynced: true（bash scripts/sync_docs_panel.sh → docs/data.json round 2679，含 dotaipack）
 - discordPeekDeferred: true（无浏览器）
 - dsFallback: false
-- pushSha: PENDING
+- pushSha: 926dbe9
