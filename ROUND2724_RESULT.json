@@ -1,0 +1,233 @@
+{
+ "round": 2724,
+ "at": "2026-12-10 01:10 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=831a5e0 = R2723 RESULT），meta.round=2723，无 _r2724_x、无 R2724 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（42 成功 + 8 个 404）、must4b user/tweets 补读 13 号（12 成功 + 1 个 404 @tapefinancerwa）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 42,
+  "notFound404": 8,
+  "notFound404Handles": [
+   "RBHHeroes",
+   "pearsdotfamily",
+   "battle_pad",
+   "cabaldotfun",
+   "project_hoodmon",
+   "squeekchain",
+   "elysiumpepecoin",
+   "squeektoshi"
+  ]
+ },
+ "must4bUserTweetsBackfill": {
+  "handles": 13,
+  "ok": 12,
+  "notFound404": [
+   "tapefinancerwa"
+  ]
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 35.414,
+  "balance_total_close": 35.243,
+  "spendUsdEst": 0.171,
+  "note": "含关注图谱 70 次"
+ },
+ "ufCursor": {
+  "start": 100,
+  "startHandle": "Banditdotbot",
+  "kept": 50,
+  "lastKept": "moribundusbnb",
+  "next": 150,
+  "nextHandle": "beepboopmeme",
+  "wrap": false,
+  "overlapWithThin": [
+   "Tapemonkeworld",
+   "PunkOnGiwa"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Elysium": "核心栏 KW + 其余 mentions 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW + 静号 user-search 已跑",
+  "DogeEVM": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "BTC": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@Lean4pad",
+   "reason": "LeanPad 发射台（$LEANPAD 生态代币），有官号自述，无 mint/开盘窗口，疑似已发币 → watch"
+  },
+  {
+   "handle": "@zephrfun",
+   "reason": "Zephr launch API/trade widget，偏基础设施，无新窗口 → watch"
+  },
+  {
+   "handle": "@Noirquantumfun",
+   "reason": "quantumnoir.xyz 发射台自述，仅 1 推，无窗口 → watch"
+  },
+  {
+   "handle": "@TwinTownRH",
+   "reason": "Robinhood Chain 免费 mint，仅第三方列表提及，无官号自述窗口 → watch"
+  },
+  {
+   "handle": "@brokepilled",
+   "reason": "Robinhood 免费 mint，仅第三方列表提及 → watch"
+  },
+  {
+   "handle": "@superslimes",
+   "reason": "Unvault 多链 NFT，仅第三方列表提及 → watch"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@1024hash",
+   "reason": "库内"
+  },
+  {
+   "handle": "@Viking_Outlaws",
+   "reason": "库内"
+  },
+  {
+   "handle": "@trade_nyx",
+   "reason": "NYX CA 已上线，已发币"
+  },
+  {
+   "handle": "@onetap_trade",
+   "reason": "$1TAP 已上线带 CA"
+  },
+  {
+   "handle": "@kiraagentsxyz",
+   "reason": "关注图谱大号新粉丝，bio 带 CA 已发币"
+  },
+  {
+   "handle": "@Firefly_gamefun",
+   "reason": "关注图谱，像素游戏 Closed Beta，游戏不收"
+  },
+  {
+   "handle": "@cardripsio",
+   "reason": "关注图谱，卡片拆包资讯，非打新项目"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 01:09–03:09 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）、Wasteland Skulls WL 12-10 02:00 CST（R2722）。Wasteland Skulls Public 03:00 CST 已进入 ≤2h，但 R2722 通知原文已写明 Public 03:00 CST（同一官号原帖）→ 视为已通知。The Manings 03:00 CST（已进入 ≤2h）、Weens on Robinhood ≈03:45 CST：仅第三方日历，无官号确认。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GIWA",
+  "query": "GIWA launch",
+  "seen": 1,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 1,
+  "skipReasons": {
+   "already_in_library": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2724 → GIWA \"GIWA launch\"；GetXAPI user/search 仅返回 1 个用户 @VordaLaunch（has_more=true，不翻页）；字段映射后 filter。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 01:01 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2724_x/fg_backup/；底稿 R2723 00:40 CST",
+  "newSmartFollows": 0,
+  "newBigFollowers": 82,
+  "newBigFollowersUnique": 73,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 0；big 新增多为个人号/空号/新注册号；项目样号 @kiraagentsxyz（已发币）、@Firefly_gamefun（游戏）、@cardripsio（资讯）→ 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 01:05 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 01:09 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit []，watch 8，le2h []，followGraphAdmit []，silentAdmit []。",
+ "notify": false,
+ "notifyReason": "无新收录；无新的（未通知过的）官号确认 ≤2h 窗口（Glass 01:00 CST 已于 R2720 通知、Wasteland Skulls WL 02:00 CST 已于 R2722 通知，且 R2722 通知原文已含 Wasteland Skulls Public 03:00 CST；The Manings 03:00 CST 仅第三方日历）；推送状态见 pushSha",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "150 @beepboopmeme",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "打新"
+  ],
+  "silentNext": "DogeEVM"
+ },
+ "ufNext": "150 @beepboopmeme",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "打新"
+ ],
+ "silentNext": "DogeEVM",
+ "anomalies": [
+  "UF from: 查询被少数作者刷屏（uf0a 16/20 @Banditdotbot、uf1a 13/20 @AGSCryptoGaming、uf1b 11/20 @BlobOnElysium）→ user/tweets 逐号补读 UF 50 号：42 成功，8 个 404（只记录，未删名单）",
+  "must4b 返回 0 条 → user/tweets 补读 13 号：12 成功，1 个 404（@tapefinancerwa），无新信号",
+  "uf1b、kwthin_BTC 各遇 1 次 429，退避 5s 后成功",
+  "复制 _r2723_x 脚本后已改为本轮：plan 源 plan_r2723_orig.json、UF 起点 ufCursorR2723.next、mentions 本轮 DogeEVM/LayerZero/BTC + Elysium、静号 GIWA"
+ ],
+ "pushSha": ""
+}
