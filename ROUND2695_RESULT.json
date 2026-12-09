@@ -1,0 +1,81 @@
+{
+ "round": 2695,
+ "at": "2026-12-09 14:45 CST",
+ "provider": "shared-x",
+ "xBlocked": false,
+ "xReads": 29,
+ "xReadsShared": 29,
+ "xReadsGetxapi": 0,
+ "remainingBefore": 499,
+ "remaining": 452,
+ "remainingNote": "meta 上轮末 499；连接器本轮末可见约 452/1000",
+ "mode": "pace",
+ "softCap": 14,
+ "minSpend": 14,
+ "silentCap": 2,
+ "ufCursor": {
+  "start": 1750,
+  "startHandle": "Puppet_pro",
+  "kept": 50,
+  "lastKept": "tryCashed",
+  "next": 1800,
+  "nextHandle": "SnipeTech_",
+  "wrap": false
+ },
+ "laneReads": "UF shared-x 4；必盯 shared-x 4；六薄栏独立 KW 全部 shared-x；核心栏 5 含打新 shared-x；静号 打新 mentions shared-x；薄栏 mentions Starknet/Tape/电路/GIWA shared-x；其余 mentions GO盘 shared-x",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "挖矿",
+ "kwDeferred": [
+  "silent user/search（共享 X 连接器无 user-search；共享 pace 未用付费）"
+ ],
+ "newThisRound": [],
+ "admitted": [],
+ "watchNotAdmit": [
+  "@kleisapp",
+  "@QrystalRGB",
+  "@chippiesNFTs",
+  "@Piglets_hq",
+  "@hybridpad",
+  "@Obelisk_Vault",
+  "@0x_Polysium",
+  "@TensorLabs_Ely",
+  "@courdotfun",
+  "@VeilVault_PQ",
+  "@WiwaToken"
+ ],
+ "le2h": [],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "打新",
+  "seen": 33,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 33,
+  "skipReasons": {
+   "too_many_posts": 20,
+   "already_in_library": 8,
+   "profile_unresolved": 4,
+   "no_product_signal": 1
+  }
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "dsFallback": true,
+ "dsNote": "DeepSeek 调用（dscall.py）被本机 Auto-review 以分类错误拦下，重试一次仍拦，未发出；本地兜底筛选",
+ "notify": false,
+ "alert": "",
+ "getxapi": {
+  "used": false,
+  "spendUsdEst": 0,
+  "balance_total": 38.416
+ },
+ "pushSha": null,
+ "pushFailed": null
+}
