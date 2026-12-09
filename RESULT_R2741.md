@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 13，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2740 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯、KW/mentions、静号、关注图谱五路并行但写不同文件。 2️⃣ UF 50 号：32 成功 / 18 个 404；必盯 229 号：211 成功 / 18 个 404（只记录未删名单）。 3️⃣ 必盯串行较慢（约 4 分钟 62/229）→ 另起 3 个并行分段 worker，全部段写不同文件，06:57 CST 229/229 完成。 4️⃣ 关注图谱：本轮实际运行 scripts/follow_graph_scan.py（06:50 CST，ok，errors 0，calls 70），对比底稿为 R2740 06:28 CST 捕获（运行前已备份到 _r2741_x/fg_baseline/）。 5️⃣ 静号 GetXAPI user/search 用户对象只有 userName，按 R2739/R2740 方式先补 username/screen_name/public_metrics 再 filter，seen 20。 6️⃣ KW/mentions 15 次中 kwcore_Elysium、men_Tape/电路 各遇 1 次 429，5s 退避后重试成功；无 lane deferred。 7️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功。
-- pushSha: （见下方提交后补记）
+- pushSha: b7729bb
