@@ -1,0 +1,223 @@
+{
+ "round": 2726,
+ "at": "2026-12-10 01:46 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=2e087f8 = R2725 RESULT），meta.round=2725，无 _r2726_x、无 R2726 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（38 成功 + 12 个 404）、must4b user/tweets 补读 13 号（12 成功 + 1 个 404 @tapefinancerwa）、候选复核 user/tweets 2（@fornacia / @UseOddsFi）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 38,
+  "notFound404": 12,
+  "notFound404Handles": [
+   "Wheelpadfun",
+   "usejackbay",
+   "fledgodotfun",
+   "DUBBLE_x_chains",
+   "DubbllePadX",
+   "DualForgeBSC",
+   "SealzHood",
+   "BNBS_ai",
+   "keccaklings",
+   "ponzihooks",
+   "swiprdotxyz",
+   "gobbyrobinhood"
+  ]
+ },
+ "must4bUserTweetsBackfill": {
+  "handles": 13,
+  "ok": 12,
+  "notFound404": [
+   "tapefinancerwa"
+  ],
+  "reason": "must4b from: 仅返回 5 条，作者覆盖 2/13"
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 35.07,
+  "balance_total_close": 34.896,
+  "spendUsdEst": 0.174,
+  "note": "含关注图谱 70 次"
+ },
+ "ufCursor": {
+  "start": 200,
+  "startHandle": "Wheelpadfun",
+  "kept": 50,
+  "lastKept": "GiwaGasok",
+  "next": 250,
+  "nextHandle": "GIWAForge",
+  "wrap": false,
+  "overlapWithThin": [
+   "tapekeyofficial",
+   "TapeId_AI",
+   "owlgatecli",
+   "GiwaPumpPad",
+   "acmeonbtc",
+   "GiwaGasok"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "挖矿"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW + 其余 mentions 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW 已跑",
+  "DogeEVM": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "BTC": "薄栏独立 KW + 薄栏 mentions + 静号 user-search 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@venturevbit",
+   "reason": "关注图谱大号新粉丝，2026-12-10 01:23 CST 建号，bio 仅 $Vbit/TG 链接，无官号实质帖 → watch（DS 复核）"
+  },
+  {
+   "handle": "@madang_fun",
+   "reason": "库内；GIWA 发射台官号 12-09 23:23 CST「prepping something nice for you guys tmr」，无钟点"
+  },
+  {
+   "handle": "@glitchesst",
+   "reason": "MEDIEVAL ORDER 777 recursive Ordinals，第三方帖称 mint 12 December 11AM EST（= 12-13 00:00 CST），官号未读 → watch"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@fornacia",
+   "reason": "关注图谱聪明号新关注 + DS 批量 admit；官号 12-09 23:28 CST「$FORN is now live on Montra. CA: 0xd50e…」已发币上线 → 不收"
+  },
+  {
+   "handle": "@UseOddsFi",
+   "reason": "DS 批量 admit；Solana bonding curve 毕业 YES/NO 对赌工具，基础设施；0 帖"
+  },
+  {
+   "handle": "@MultiPOWorg",
+   "reason": "关注图谱，无 bio，2025-09 建号，无法确认项目"
+  },
+  {
+   "handle": "@akashalight80",
+   "reason": "关注图谱聪明号新关注，个人号（Building @useautonomo）"
+  },
+  {
+   "handle": "@LiteLLM",
+   "reason": "关注图谱聪明号新关注，AI 网关基础设施，2022 老号"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 01:46–03:46 CST。无新的官号确认 ≤2h 窗口（DS 批量 le2h 仅 @madang_fun 无钟点预告；DS 复核 le2hNew []）。已通知不重复：Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，无官号确认。Hood Pixel Army mint 12-10 22:00 CST 在 ≤2h 外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "BTC",
+  "query": "Ordinals mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "posts_unknown": 20
+  },
+  "note": "scripts/silent_accounts.py plan --round 2726 → BTC \"Ordinals mint\"；GetXAPI user/search 返回 20 个用户（多为 2023 年 Ordinals 老铭文/仿盘，如 @BodegaBlocksNFT @OrdinalMask @OrdinalPanda），has_more=true，不翻页。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 01:38 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2726_x/fg_backup/；底稿 R2725 01:18 CST",
+  "newSmartFollows": 3,
+  "newBigFollowers": 79,
+  "newBigFollowersUnique": 68,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 3：@fornacia（Elysium GPU 算力，$FORN 已在 Montra 上线 → 不收）、@akashalight80（个人号）、@LiteLLM（AI 网关基础设施）；big 新增 79（去重 68）多为个人号/空号/新注册号；项目样号 @UseOddsFi（对赌工具）、@MultiPOWorg（无 bio）、@venturevbit（新号仅 TG → watch）→ 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 01:41 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 01:46 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit 2（@fornacia / @UseOddsFi，均关注图谱来源），watch 25，le2h 1（@madang_fun 无钟点），followGraphAdmit @fornacia，silentAdmit []。候选复核：思考开启 finish=length（JSON 截断）→ 思考关闭+json_object：@fornacia reject（已发币）、@UseOddsFi reject（对赌工具）、@MultiPOWorg reject、@venturevbit watch、@akashalight80 reject；le2hNew []。",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送待确认",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "250 @GIWAForge",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "台子/Meme"
+  ],
+  "silentNext": "Starknet"
+ },
+ "ufNext": "250 @GIWAForge",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "silentNext": "Starknet",
+ "anomalies": [
+  "UF 分片 from: 查询仍被少数作者刷屏（uf0b 18/20 @elyscanlive、uf1b 13/20 @acmeonbtc、uf1a 13/20 @owlgatecli）→ user/tweets 逐号补读 UF 50 号：38 成功，12 个 404（只记录，未删名单）；UF 分片近 24h 仅 5 个号有帖。",
+  "must4b from: 仅返回 5 条 → user/tweets 逐号补读 13 号：12 成功，1 个 404（@tapefinancerwa）。",
+  "关注图谱：准备阶段执行 python3 scripts/follow_graph_scan.py --help 时脚本不识别 --help 直接实际运行（01:38 CST，ok）；跑前 01:37:30 已备份 follow_graph/ 到 _r2726_x/fg_backup/，故比对底稿仍为 R2725 01:18 CST，结果有效，未重复运行。",
+  "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24（多 1），已按上轮做法取并集，known 集合不缩减。",
+  "DS 批量 admit 的 2 个号经 user/tweets 复核 + DS 复核均不收。"
+ ],
+ "pushSha": ""
+}
