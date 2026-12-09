@@ -39,3 +39,6 @@ false — 无新收录、无 ≤2h 窗口。
 - docsSynced: true
 - discordPeekDeferred: true（本轮无浏览器补 Peek）
 - dsFallback: true
+
+- pushSha: d33c63d（origin/main，含 data.json + docs/data.json + RESULT）
+- pushFailed: false
