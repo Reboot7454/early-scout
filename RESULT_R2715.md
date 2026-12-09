@@ -58,4 +58,4 @@
 - dsNote: DeepSeek deepseek-flash 批量筛选：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；le2h []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：复制脚本后 grep 检查 _r2715_x 下所有脚本/plan 只引用 _r2715_x，无旧目录引用，本轮无误跑。GetXAPI 余额 R2714 收工 36.66 → 本轮开跑 36.52（轮间其它消耗约 0.14）。
-- pushSha: 见下方
+- pushSha: d6634fd（数据 commit；RESULT 内 pushSha 于随后小提交补写）
