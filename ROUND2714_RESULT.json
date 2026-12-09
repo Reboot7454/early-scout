@@ -1,0 +1,184 @@
+{
+ "round": 2714,
+ "at": "2026-12-09 22:20 CST",
+ "overlapCheck": "开跑前 git pull 已最新，meta.round=2713，无 _r2714_x，无雷达扫描进程；收工前 fetch 远端仍 91b8076 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "UF 预拆 uf0a/uf0b/uf1a/uf1b（uf0b/uf1a 各 1 次超时后重试成功）；必盯 must0a..must8b，片内 5 个薄栏必盯重叠号只在 UF 读一次；静号 DogeEVM mentions 与薄栏 mentions DogeEVM 同 query，复用 men_DogeEVM。advanced_search 失败尝试 429×4、超时×3。另候选复核 user/tweets 4、静号 user-search 误跑 1（指向 _r2713_x/plan.json 跑成 GIWA）、关注图谱 70 次。",
+ "followGraphCallsGetxapi": 70,
+ "reviewCallsGetxapi": 4,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权立刻用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 36.773,
+  "balance_total_close": 36.66,
+  "spendUsdEst": 0.113,
+  "note": "含关注图谱 70 次、主扫、静号、复核 4、误跑 1"
+ },
+ "ufCursor": {
+  "start": 2696,
+  "startHandle": "elypsisxyz",
+  "kept": 50,
+  "lastKept": "jebi_giwa",
+  "next": 2746,
+  "nextHandle": "useisobath",
+  "overlapWithThin": [
+   "Swornfund",
+   "usezhen",
+   "layerzeroth",
+   "tapebox",
+   "jebi_giwa"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "关注图谱聪明号新增 @RifatOfficiall / @Trade4Mom",
+   "reason": "个人/社区号 → skip"
+  },
+  {
+   "handle": "@RongUpTop",
+   "reason": "关注图谱大号新粉丝；官帖 12-09 22:02 CST「$RONGUP is live on BNB Smart Chain」带 CA → 已发币 skip"
+  },
+  {
+   "handle": "@nightbellxyz",
+   "reason": "关注图谱大号新粉丝；官帖 12-09 22:00 CST「$NBELL is live on @ponsdotfamily」带 CA → 已发币 skip"
+  },
+  {
+   "handle": "@bondordie",
+   "reason": "Solana trenches 游戏 → skip"
+  },
+  {
+   "handle": "@tidewalletcc",
+   "reason": "AI agent 钱包，基础设施 → skip"
+  },
+  {
+   "handle": "@Burnpadsol_",
+   "reason": "库内 burnpad（@burnpadsolana）重复 → skip"
+  },
+  {
+   "handle": "@Munchiesxyz",
+   "reason": "建号 12-08，0 帖，无官号自述 → watch"
+  },
+  {
+   "handle": "@Quantum_hood / @OrdiComputers / @DuneFennec / @TheShonenSaga / @Nobodies_RH / @bullishbearsUP / @Hashheadss / @Piglets_hq / @Zequoiahq / @Mintsukioo / @brokepilled / @gremlinzz_co / @StarkQuanta",
+   "reason": "第三方「Early NFT」列表（@weingfo）点名，无官号自述 → watch"
+  },
+  {
+   "handle": "@AmmoraHQ / @MontraXYZ / @EtchydotFun / @giwapunk / @TecnoCoin",
+   "reason": "非本轮官号新自述 → watch"
+  },
+  {
+   "handle": "其余大号新粉丝",
+   "reason": "空号/当日新建空号/个人号 → skip"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 22:15–2026-12-10 00:15 CST。无新的官号确认 ≤2h 窗口。已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz/DRACHENFLUG/RATS 22:00、NEV4 22:00（已过去）、Hoodwale 23:00。窗口内仅第三方日历：CAPTIVEZ 23:45、Public Facing GTD 12-10 00:00、Smoker Kid GTD/OG 23:00、DIGITAL REFLECTION 23:00 → 不通知。窗口外：$GLASS 12-10 01:00、Wasteland Skulls 02:00、The Manings 03:00、agentlabchain $LAB 08:00。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "DogeEVM",
+  "query": "DogeEVM",
+  "mentionQuery": "has:mentions (DogeEVM OR DogeOS) (mint OR launch) -is:retweet",
+  "seen": 39,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 39,
+  "note": "user/search 2 用户（@DogeEvmos 2022 老币、@DogeevMurad 2016 个人空号）；mentions 20 帖复用 men_DogeEVM；归一化 userName→username 后 filter：already_in_library 13、profile_unresolved 10、deferred_overflow 14、too_many_posts 1、not_new 1"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 22:10 CST 实际运行 follow_graph_scan.py（ok，errors 0，calls 70）；备份 _r2714_x/fg_snapshot_prev.json / fg_last_result_prev.json",
+  "newSmartFollows": 2,
+  "newSmartFollowsList": [
+   "@RifatOfficiall（聪明号 TheVoldron）",
+   "@Trade4Mom（聪明号 Degen_Hardy）"
+  ],
+  "newBigFollowers": 94,
+  "newBigFollowersUnique": 85,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核：聪明号 2 个个人/社区号 skip；大号新粉丝 @RongUpTop / @nightbellxyz 已发币带 CA skip；@Munchiesxyz watch"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 22:18 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选与候选复核均 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；复核 le2hNotify 空",
+ "notify": false,
+ "notifyReason": "无新收录、无新的官号确认 ≤2h 窗口、推送成功 → 安静",
+ "alert": "",
+ "nextRotation": {
+  "ufNext": "2746 @useisobath",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "BTC"
+ },
+ "ufNext": "2746 @useisobath",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "BTC",
+ "anomalies": [
+  "复制的 silent_users.py 被 R2713 原文件覆盖、仍指向 _r2713_x/plan.json → 误跑 1 次 GIWA user-search，并覆盖未跟踪的 _r2713_x/silent_users_payload.json；已移至 _r2714_x/silent_users_payload_GIWAmistake.json，改正后重跑 DogeEVM"
+ ],
+ "pushSha": ""
+}
