@@ -1,0 +1,98 @@
+{
+ "round": 2701,
+ "at": "2026-12-09 17:40 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 32,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 32,
+ "followGraphCallsGetxapi": 60,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight；切付费 GetXAPI 按 ample 力度",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 38.282,
+  "balance_total_close": 38.159,
+  "spendUsdEst": 0.123,
+  "note": "含关注图谱约 60 次与 advanced_search 429 重试"
+ },
+ "ufCursor": {
+  "start": 2046,
+  "startHandle": "clariontrade",
+  "kept": 50,
+  "lastKept": "FryPigeonn",
+  "next": 2096,
+  "nextHandle": "Seolintfun"
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 12,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "GIWA",
+ "kwDeferred": [],
+ "newThisRound": [
+  "giwapunk"
+ ],
+ "admitted": [
+  {
+   "id": "giwapunk",
+   "name": "GIWAPUNK（1-bit punks on GIWA）",
+   "handle": "@giwapunk",
+   "lane": "GIWA",
+   "reason": "GIWA 5,000 个 1-bit 像素朋克，4,450 免费铸；官号自述测试网全流程跑通，官网与官推互证，尚未开铸，等 GIWA 主网开放"
+  }
+ ],
+ "le2h": [],
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Tape/电路",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20
+ },
+ "followGraph": {
+  "ran": true,
+  "newSmartFollows": 0,
+  "newBigFollowers": 30,
+  "newBigFollowersUnique": 26,
+  "admitted": 0
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "dsFallback": false,
+ "dsNote": "批量筛选与候选复核：thinking 开均 finish=length 无 JSON（6000 reasoning tokens）；改思考关闭+json_object 后得到可解析 JSON。批量筛选 admit 空；候选复核 admit @giwapunk，skip qpadstarknet/leptonpad。",
+ "notify": true,
+ "alert": "【早期打新雷达 R2701】\n新收录 1：GIWAPUNK（@giwapunk，GIWA 栏）— GIWA 链 5,000 个 1-bit 像素朋克，4,450 免费铸，测试网全流程已跑通，等 GIWA 主网开放开铸。\n≤2h 窗口：无。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": null
+}
