@@ -1,0 +1,229 @@
+{
+ "round": 2727,
+ "at": "2026-12-10 02:03 CST",
+ "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=e899f5f = R2726 RESULT），meta.round=2726，无 _r2727_x、无 R2727 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（38 成功 + 12 个 404）、must4b user/tweets 补读 13 号（12 成功 + 1 个 404 @tapefinancerwa）、候选复核 user/tweets 4（@eta_cash / @stankmarkets / @qpadstarknet / @kaiten_lol）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 38,
+  "notFound404": 12,
+  "notFound404Handles": [
+   "GlitchOnHood",
+   "rh_ofsherwood",
+   "wildlife_uni",
+   "playpaperwheels",
+   "layertrade",
+   "envarai_",
+   "scripdrop",
+   "huntfieldrh",
+   "ciowworld",
+   "gra8dtv",
+   "useprobly",
+   "cellmaxxers"
+  ]
+ },
+ "must4bUserTweetsBackfill": {
+  "handles": 13,
+  "ok": 12,
+  "notFound404": [
+   "tapefinancerwa"
+  ],
+  "reason": "must4b from: 仅返回 1 条"
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 34.896,
+  "balance_total_close": 34.721,
+  "spendUsdEst": 0.175,
+  "note": "含关注图谱 70 次"
+ },
+ "ufCursor": {
+  "start": 250,
+  "startHandle": "GIWAForge",
+  "kept": 50,
+  "lastKept": "cellmaxxers",
+  "next": 300,
+  "nextHandle": "hahastage",
+  "wrap": false,
+  "overlapWithThin": [
+   "GIWAForge",
+   "GenPad_Ai"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "台子/Meme"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW + 其余 mentions 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "GIWA": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "DogeEVM": "薄栏独立 KW 已跑",
+  "BTC": "薄栏独立 KW 已跑",
+  "Starknet": "薄栏独立 KW + 薄栏 mentions + 静号 user-search 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@eta_cash",
+   "reason": "叙事交易应用（篮子代币，HyperEVM）；官号称 narrative token and meme trading opens Dec 10 12:00 CET = 19:00 CST，交易终端类 → 不收，留观察"
+  },
+  {
+   "handle": "@hookitfun",
+   "reason": "V3 发射台即将上线，仅第三方开发者提及"
+  },
+  {
+   "handle": "@KenomicAI",
+   "reason": "AI 代币发射台测试网，仅第三方任务帖提及"
+  },
+  {
+   "handle": "@onepumpcc",
+   "reason": "Canton 发射台，仅第三方提及"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@qpadstarknet",
+   "reason": "DS 批量 admit；官号 12-08 02:32 CST「$QPAD is officially LIVE! CA: 0x078e…」已发币上线；R2635–R2679 多轮观察"
+  },
+  {
+   "handle": "@stankmarkets",
+   "reason": "DS 批量 admit；官号 12-09 20:36 CST「$STANK is live on Solana CA: Yup7jT…pump」已发币上线"
+  },
+  {
+   "handle": "@kaiten_lol",
+   "reason": "关注图谱大号新粉丝；DS 复核列 followGraphAdmit 但理由自相矛盾（已上 Solana 主网 + 首发 $KAITEN）；官号 12-10 01:34–01:46 CST 宣布主网上线 → 按已发币上线不收"
+  },
+  {
+   "handle": "@tradiondotfun",
+   "reason": "关注图谱聪明号新关注，Hyperliquid perps agent，bio 已带 CA"
+  },
+  {
+   "handle": "@pawdit",
+   "reason": "关注图谱，Robinhood Chain AI agent 验证，$PAWD"
+  },
+  {
+   "handle": "@unwindfi",
+   "reason": "关注图谱聪明号新关注，Solana perps 基础设施，No token"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口约 02:03–04:03 CST。无新的官号确认 ≤2h 窗口（DS 批量 le2h []；DS 复核 le2hNew 列 @kaiten_lol 01:46 CST 主网上线，属已发生事件且在窗口前）。已通知不重复：Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，无官号确认。Hood Pixel Army mint 12-10 22:00 CST 在 ≤2h 外。@eta_cash 19:00 CST 在 ≤2h 外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Starknet",
+  "query": "Starknet mint",
+  "seen": 13,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 13,
+  "skipReasons": {
+   "posts_unknown": 12,
+   "protected": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2727 → Starknet \"Starknet mint\"；GetXAPI user/search 返回 13 个用户（多为社区号/无关个人号）；原始 payload 字段 userName 脚本不认 → 补 handle/bio 后过滤。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 01:56 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2727_x/fg_backup/；底稿 R2726 01:38 CST",
+  "newSmartFollows": 11,
+  "newBigFollowers": 70,
+  "newBigFollowersUnique": 62,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 11（多为 KOL/个人号，项目样 @tradiondotfun 已带 CA、@unwindfi perps 基础设施）；big 新增 70（去重 62）多为个人号/空号/新注册号；项目样 @kaiten_lol（Solana 发射台，已主网上线 + 首发 $KAITEN）、@pawdit（$PAWD）→ 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 01:57 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 02:03 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit 3（@eta_cash / @qpadstarknet / @stankmarkets），watch 7，le2h []。候选复核：思考开启 finish=length → 思考关闭+json_object：三项均 reject；followGraphAdmit 列 @kaiten_lol 但理由自相矛盾（已发币上线）→ 按规则不收。",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送成功",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "300 @hahastage",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "打新"
+ },
+ "ufNext": "300 @hahastage",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "打新",
+ "anomalies": [
+  "UF 分片 from: 查询被少数作者刷屏（uf0a 18/20 @rhiablo、uf0b 17/20 @m0z13universe、uf1a 17/20 @memepithq、uf1b 12/13 @ownerlessfun）→ user/tweets 逐号补读 50 号：38 成功，12 个 404（只记录，未删名单）。",
+  "must4b from: 仅返回 1 条 → user/tweets 逐号补读 13 号：12 成功，1 个 404（@tapefinancerwa）。",
+  "首次后台启动 _r2727_x/fetch.py 时 cwd 在 _r2727_x，sys.path 找不到 scripts → 改为绝对路径后重跑，无额外消耗。",
+  "silent filter 首次用原始 payload seen=0（脚本 username_of 不认 userName）→ 补 handle/bio 字段后 seen=13。",
+  "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。",
+  "DS 复核 followGraphAdmit 列 @kaiten_lol，但同条理由写明已上主网 + 已发币 → 按收录规则不收。"
+ ],
+ "pushSha": "PENDING"
+}
