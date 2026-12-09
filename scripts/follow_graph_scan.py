@@ -43,8 +43,12 @@ CST = timezone(timedelta(hours=8))
 
 SMART = ["huseyin1tekin", "TheVoldron", "Degen_Hardy", "Alphaseeker21", "Afrectz",
          "paigubobi", "knowerofmarkets", "cuysheffield", "yekim_o", "miketomoon",
-         "joethebeast1221", "j0hnwang", "blade_", "Pha_ruq1", "0xIT4I", "0xFelix"]
-BIG = ["binance", "robinhoodapp", "ethereum", "solana", "ponsdotfamily", "robinhoodcrypto"]
+         "joethebeast1221", "j0hnwang", "blade_", "Pha_ruq1", "0xIT4I", "0xFelix",
+         # 2026-12-09 18:25 CST user accepted: #alpha-1-backup smart trackers
+         "bagkonanft", "kido201196"]
+BIG = ["binance", "robinhoodapp", "ethereum", "solana", "ponsdotfamily", "robinhoodcrypto",
+       # 2026-12-09 18:25 CST user accepted: #alpha-3 big accounts missing from graph
+       "opensea", "layerzero_core"]
 PAGES_SMART = 3
 PAGES_BIG = 2
 HTTP_TIMEOUT = 25
