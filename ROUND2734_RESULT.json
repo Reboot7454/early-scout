@@ -1,0 +1,275 @@
+{
+  "round": 2734,
+  "at": "2026-12-10 04:22 CST",
+  "overlapCheck": "开跑前 git pull 已最新（HEAD=origin/main=e3d304c = R2733 RESULT），meta.round=2733，无 R2734 提交、无雷达扫描进程、follow_graph/.lock 无人占用；推送前再 fetch 确认远端无同轮 → 无重叠",
+  "provider": "getxapi",
+  "xBlocked": false,
+  "xReads": 38,
+  "xReadsShared": 0,
+  "xReadsGetxapi": 38,
+  "xReadsBreakdown": {
+    "uf": 4,
+    "must": 18,
+    "kwThin": 6,
+    "kwCore": 5,
+    "mentionsThin": 3,
+    "mentionsRest": 1,
+    "silent": 1
+  },
+  "xReadsNote": "主扫 37 + 静号 1。另：并发写 getxapi_raw.json 互相覆盖后补跑 UF 4 + 必盯 13 + 六薄栏 KW 6（23 次）；UF user/tweets 逐号补读 50 号（30 成功 + 19 个 404 + 1 个 403 @resafudao）、必盯 18 段 user/tweets 补读 232 号（213 成功 + 19 个 404）、关注图谱 70、getxapi me 2。",
+  "ufUserTweetsBackfill": {
+    "handles": 50,
+    "ok": 30,
+    "notFound404": 19,
+    "notFound404Handles": [
+      "agents_estates",
+      "ClassifiedMRNG",
+      "Villagers_RH",
+      "agentic_pixels_",
+      "Ainubsc",
+      "anemospad",
+      "agentcityuk",
+      "UseHyperLiquid",
+      "MonsterRH_",
+      "Proxisfun",
+      "ramencoinmeme",
+      "letswinhood",
+      "agentharvest_ai",
+      "seatworkcells",
+      "NidavellirBSC",
+      "frogsagent",
+      "Honestcoin60",
+      "PunkOnElysium",
+      "MintRoboAi"
+    ],
+    "forbidden403": [
+      "resafudao"
+    ]
+  },
+  "mustUserTweetsBackfill": {
+    "segments": [
+      "must0a",
+      "must0b",
+      "must1a",
+      "must1b",
+      "must2a",
+      "must2b",
+      "must3a",
+      "must3b",
+      "must4a",
+      "must4b",
+      "must5a",
+      "must5b",
+      "must6a",
+      "must6b",
+      "must7a",
+      "must7b",
+      "must8a",
+      "must8b"
+    ],
+    "handles": 232,
+    "ok": 213,
+    "notFound404": [
+      "_Set_It_",
+      "PlunderPort",
+      "ZeroGuysNFT",
+      "PandalZero",
+      "00000dotfun",
+      "LayerRun",
+      "nullfamily",
+      "XofNProtocol",
+      "SixFamilyFun",
+      "DigiGolds",
+      "dogstarter",
+      "DesignFabShop",
+      "TapeFractal",
+      "TATO_TapeOut",
+      "tapefinancerwa",
+      "FoundryTape",
+      "GIWALAUNCHPAD",
+      "EmberfallGiwa",
+      "HeukgiOnGiwa"
+    ]
+  },
+  "followGraphCallsGetxapi": 70,
+  "remainingBefore": 192,
+  "remaining": 192,
+  "mode": "tight",
+  "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+  "softCap": 10,
+  "minSpend": 10,
+  "silentCap": 1,
+  "getxapi": {
+    "balance_total_open": 32.849,
+    "balance_total_close": 32.435,
+    "spendUsdEst": 0.414,
+    "note": "含并发覆盖后补跑 23 次、关注图谱 70 次、UF 补读 50 号、必盯补读 232 号"
+  },
+  "ufCursor": {
+    "start": 600,
+    "startHandle": "mochi_agent",
+    "kept": 50,
+    "lastKept": "MintRoboAi",
+    "next": 650,
+    "nextHandle": "DropMinters",
+    "wrap": false,
+    "overlapWithThin": []
+  },
+  "laneReads": {
+    "uf": 4,
+    "must": 18,
+    "kwThin": {
+      "LayerZero": true,
+      "Tape/电路": true,
+      "GIWA": true,
+      "DogeEVM": true,
+      "BTC": true,
+      "Starknet": true
+    },
+    "kwCore": 5,
+    "mentionsThin": [
+      "DogeEVM",
+      "LayerZero",
+      "BTC"
+    ],
+    "mentionsRest": [
+      "Elysium"
+    ],
+    "silent": 1
+  },
+  "tenLanes": {
+    "打新": "核心栏 KW 已跑",
+    "挖矿": "核心栏 KW 已跑",
+    "台子/Meme": "核心栏 KW 已跑",
+    "GO盘": "核心栏 KW 已跑",
+    "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+    "Elysium": "核心栏 KW + 其余 mentions 已跑",
+    "Tape/电路": "薄栏独立 KW + 静号 user-search \"TapeOut\" 已跑",
+    "GIWA": "薄栏独立 KW 已跑",
+    "DogeEVM": "薄栏独立 KW + 薄栏 mentions 已跑",
+    "BTC": "薄栏独立 KW + 薄栏 mentions 已跑",
+    "Starknet": "薄栏独立 KW 已跑"
+  },
+  "kwDeferred": [],
+  "newThisRound": [],
+  "admitted": [],
+  "watch": [
+    {
+      "handle": "@foregonefinance",
+      "reason": "关注图谱聪明号新增；Solana 预测市场打包成 USDC 票据，12-08 新号，无 mint/开盘窗口 → watch"
+    },
+    {
+      "handle": "@ProofOfBallsSol",
+      "reason": "关注图谱；Solana 代币图表/发现工具 in the making，无窗口"
+    },
+    {
+      "handle": "@RizzmasReborn",
+      "reason": "关注图谱；Solana 圣诞 meme 币 $MRGA，疑似已发币"
+    },
+    {
+      "handle": "@RetardedRick_",
+      "reason": "关注图谱；Solana 卡通 meme $RICK，疑似已发币"
+    },
+    {
+      "handle": "@CanopyKids",
+      "reason": "关注图谱；Solana NFT 合集，bio 标 MINTING 但无官号确认窗口"
+    },
+    {
+      "handle": "@uniqopad",
+      "reason": "Solana Pump.fun 发射台，无 mint/开盘时间，疑似已上线"
+    },
+    {
+      "handle": "@1024hash",
+      "reason": "仅路人描述为付费 mint+抽奖，无官号确认窗口"
+    },
+    {
+      "handle": "@TRYDdotFUN",
+      "reason": "Elysium 发射台，已上线工具 → 维持观察"
+    },
+    {
+      "handle": "@integral_fi",
+      "reason": "Elysium 多池发射台 $INT，仅第三方介绍，无官号窗口"
+    }
+  ],
+  "rejected": [
+    {
+      "handle": "@ForwardEditor",
+      "reason": "关注图谱 smart 新增；视频剪辑个人号"
+    }
+  ],
+  "le2h": [],
+  "le2hNote": "窗口约 04:20–06:20 CST。无新的官号确认 ≤2h 窗口（DS le2h []）。已通知不重复：Glass Launchpad $GLASS 12-10 01:00 CST（R2720）；Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，本轮未读到官号确认。Hood Pixel Army 12-10 22:00 CST 在 ≤2h 外。",
+  "silentAccounts": {
+    "ran": true,
+    "lane": "Tape/电路",
+    "query": "TapeOut",
+    "seen": 20,
+    "sentToReview": 0,
+    "admitted": 0,
+    "skipped": 20,
+    "skipReasons": {
+      "too_many_posts": 14,
+      "already_in_library": 5,
+      "not_new": 1
+    },
+    "sentToReviewHandles": [],
+    "note": "scripts/silent_accounts.py plan --round 2734 → Tape/电路 \"TapeOut\"；GetXAPI user/search 返回 20 个用户；规范化 handle/bio/posts 字段后过滤。"
+  },
+  "followGraph": {
+    "ran": true,
+    "source": "本轮 2026-12-10 04:08 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2734_x/fg_backup/；底稿 R2733 03:45 CST",
+    "newSmartFollows": 2,
+    "newBigFollowers": 74,
+    "newUnique": 70,
+    "admitted": 0,
+    "admittedIds": [],
+    "note": "smart 新增 2（@ForwardEditor 视频剪辑个人号 → 不收；@foregonefinance Solana 预测市场票据 → watch）；big 新增 74（合计去重 70）多为当日新注册空号/个人号/Solana meme 已发币号"
+  },
+  "softDebt": {
+    "www.canton.network": 200,
+    "glazecorp.io": 429,
+    "playground.token.works": 200,
+    "lastChecked": "2026-12-10 04:22 CST",
+    "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 04:22 CST"
+  },
+  "docsSynced": true,
+  "discordPeekDeferred": false,
+  "discordPeekNote": "只作对照，本轮未读",
+  "dsFallback": false,
+  "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 9，le2h []，followGraphAdmit []，silentAdmit []。",
+  "notify": false,
+  "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口",
+  "alert": "",
+  "alertMessage": "",
+  "nextRotation": {
+    "ufNext": "650 @DropMinters",
+    "mentionsNext": [
+      "Starknet",
+      "Tape/电路",
+      "GIWA"
+    ],
+    "mentionsNextRest": [
+      "打新"
+    ],
+    "silentNext": "GIWA"
+  },
+  "ufNext": "650 @DropMinters",
+  "mentionsNext": [
+    "Starknet",
+    "Tape/电路",
+    "GIWA"
+  ],
+  "mentionsNextRest": [
+    "打新"
+  ],
+  "silentNext": "GIWA",
+  "anomalies": [
+    "_r2734_x/fetch.py 两个进程（uf/must 与 kw/men）并发运行，getxapi_raw.json 读-改-写互相覆盖，UF 4、必盯 must0a–must6a（13 段）、六薄栏 KW 6 的结果丢失 → 串行补跑 23 次；已给本轮辅助脚本 save 加文件锁。",
+    "UF from: 覆盖 2–4/13、必盯 from: 1–6/13 → 全部 user/tweets 逐号补读（UF 50 号：30 成功 / 19 个 404 / 1 个 403 @resafudao；必盯 232 号：213 成功 / 19 个 404；只记录，未删名单）。",
+    "GetXAPI advanced_search 5 次 429（must4a/5b/6a/7a×2），按 5s/15s 退避后成功；无 lane deferred。",
+    "UF/必盯 user/tweets 已把 403 按 404 直接跳过，无多余退避。",
+    "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。",
+    "data.json 按原紧凑格式写入（写入前备份），diff 仅 1 行。"
+  ],
+  "pushSha": "PUSHSHA_PLACEHOLDER"
+}
