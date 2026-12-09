@@ -58,4 +58,4 @@
 - dsNote: 批量筛选与候选复核均为 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；复核 le2hNotify 空。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读，沿用 R2711–R2713 记录方式）
 - 异常：复制 R2713 的 silent_users.py 后我又用 R2713 原文件 sed 覆盖了一次，导致它仍指向 _r2713_x，误跑 1 次 GIWA user-search，并把 _r2713_x/silent_users_payload.json（未跟踪文件）覆盖；已把结果移到 _r2714_x/silent_users_payload_GIWAmistake.json，改正脚本后重跑 DogeEVM。
-- pushSha: （数据 commit；RESULT 内 pushSha 于随后小提交补写）
+- pushSha: 94e6fd0（数据 commit；RESULT 内 pushSha 于随后小提交补写）
