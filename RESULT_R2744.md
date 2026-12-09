@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 4，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2743 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker）、KW/mentions、静号、关注图谱并行但写不同文件。 2️⃣ box 于约 07:42 CST 重启（up 3 min），正在跑的 UF/必盯 worker 被杀；07:45 CST 用 setsid 断点续跑（脚本跳过已读号，未重复计读取），约 07:48 CST 全部完成（UF 50/50、必盯 229/229）。 3️⃣ UF 50 号：38 成功 / 12 个 404；必盯 229 号：211 成功 / 18 个 404（只记录未删名单）。 4️⃣ 关注图谱：开跑前确认无其它 follow_graph_scan 进程；本轮 07:40 CST 运行 python3 scripts/follow_graph_scan.py，完成（ok，errors 0，calls 70），对比底稿为 R2743 07:25 CST（备份 _r2744_x/fg_baseline/），本轮结果副本 _r2744_x/fg_0740/。 5️⃣ 静号 GetXAPI user/search 用户对象只有 userName，按 R2742/R2743 方式先补 username/screen_name/public_metrics 再 filter，seen 20。 6️⃣ KW/mentions 15 次全部一次成功，无 429；无 lane deferred。 7️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功。
-- pushSha: （见下方提交后补记）
+- pushSha: 435175e
