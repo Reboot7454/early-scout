@@ -1,0 +1,237 @@
+{
+ "round": 2731,
+ "at": "2026-12-10 03:17 CST",
+ "overlapCheck": "开跑前 git pull --rebase 已最新（HEAD=origin/main=6e19d5f = R2730 RESULT），meta.round=2730，无 _r2731_x、无 R2731 提交、无雷达扫描进程；推送前再 fetch 确认远端无同轮 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "主扫 37 + 静号 1。另：UF user/tweets 逐号补读 50 号（33 成功 + 17 个 404）、必盯 from: 覆盖差的 11 段 user/tweets 补读 142 号（131 成功 + 11 个 404）、关注图谱 70、getxapi me 2。",
+ "ufUserTweetsBackfill": {
+  "handles": 50,
+  "ok": 33,
+  "notFound404": 17,
+  "notFound404Handles": [
+   "ChyAI_Official",
+   "AIDOGagentai",
+   "SigilsGuru",
+   "IdentideXYZ",
+   "mimiai_web3",
+   "snakeidbnb",
+   "halfhook",
+   "Fruits_by_Amy",
+   "cardstockfun",
+   "potionrh",
+   "beatmissapp",
+   "kairoslaunch",
+   "sharpsheet_rh",
+   "safufundbnb",
+   "auralistrade",
+   "bellwethers_ai",
+   "usekyte"
+  ]
+ },
+ "mustUserTweetsBackfill": {
+  "segments": [
+   "must0a",
+   "must0b",
+   "must1a",
+   "must2a",
+   "must3a",
+   "must3b",
+   "must4b",
+   "must5a",
+   "must6a",
+   "must6b",
+   "must7b"
+  ],
+  "handles": 142,
+  "ok": 131,
+  "notFound404": [
+   "_Set_It_",
+   "PlunderPort",
+   "ZeroGuysNFT",
+   "PandalZero",
+   "00000dotfun",
+   "LayerRun",
+   "DigiGolds",
+   "dogstarter",
+   "DesignFabShop",
+   "tapefinancerwa",
+   "GIWALAUNCHPAD"
+  ]
+ },
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；按 2026-12-08 22:22 授权用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 33.94,
+  "balance_total_close": 33.64,
+  "spendUsdEst": 0.3,
+  "note": "含关注图谱 70 次与补读 192 号"
+ },
+ "ufCursor": {
+  "start": 450,
+  "startHandle": "Vaelorns",
+  "kept": 50,
+  "lastKept": "TapTapArena",
+  "next": 500,
+  "nextHandle": "Asciidogs",
+  "wrap": false,
+  "overlapWithThin": [
+   "Writ_Fi"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "挖矿"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW 已跑",
+  "挖矿": "核心栏 KW + 其余 mentions 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW + 静号 user-search \"GO launch\" 已跑",
+  "LayerZero": "薄栏独立 KW 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "GIWA": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "DogeEVM": "薄栏独立 KW 已跑",
+  "BTC": "薄栏独立 KW 已跑",
+  "Starknet": "薄栏独立 KW + 薄栏 mentions 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@golaunchdotdev",
+   "reason": "静号 GO盘；Solana 拍照发币发射台，6 帖/32 粉，无 mint 窗口"
+  },
+  {
+   "handle": "@Aegis_Privacy",
+   "reason": "关注图谱；Robinhood Chain 后量子隐私协议，bio「CA: Coming Soon」，无官号确认窗口"
+  },
+  {
+   "handle": "@strava_agent",
+   "reason": "关注图谱；交易 agent 租赁协议，bio 带 $STRAVA 疑似已发币"
+  },
+  {
+   "handle": "@69420kfun",
+   "reason": "关注图谱；Solana 发射台，12-09 新号，无官号确认窗口"
+  },
+  {
+   "handle": "@Utopialaunch",
+   "reason": "关注图谱；交易终端/发射台，基础设施"
+  },
+  {
+   "handle": "@GIWAUP",
+   "reason": "库内 giwaup（R168）；Tilekeepers 称 GIWA 主网 Day 1 mint，无钟点"
+  }
+ ],
+ "rejected": [],
+ "le2h": [],
+ "le2hNote": "窗口约 03:15–05:15 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Wasteland Skulls WL 12-10 02:00 CST / Public 03:00 CST（R2722）。The Manings 03:00 CST、Weens on Robinhood ≈03:45 CST：仅第三方日历，本轮未读到官号确认。库内 @qubytfun「perps opens in the next few hours」为 perp 前端且无钟点，不计。Hood Pixel Army 12-10 22:00 CST 在 ≤2h 外。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GO盘",
+  "query": "GO launch",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 19,
+   "not_new": 1
+  },
+  "sentToReviewHandles": [],
+  "note": "scripts/silent_accounts.py plan --round 2731 → GO盘 \"GO launch\"；GetXAPI user/search 返回 20 个用户；规范化后过滤。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 2026-12-10 03:05 CST 运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）；跑前备份 _r2731_x/fg_backup/；底稿 R2730 02:44 CST",
+  "newSmartFollows": 14,
+  "newBigFollowers": 68,
+  "newBigFollowersUnique": 59,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 14（均库外，多为个人研究者/个人号）；big 新增 68（去重 59）多为当日新注册空号/个人号；项目样 @strava_agent / @Aegis_Privacy / @69420kfun / @Utopialaunch → DS 列 watch，不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-10 03:07 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 03:16 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 6，le2h []，followGraphAdmit []，silentAdmit []。无 admit 候选，未做候选复核。",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "500 @Asciidogs",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "台子/Meme"
+  ],
+  "silentNext": "LayerZero"
+ },
+ "ufNext": "500 @Asciidogs",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "台子/Meme"
+ ],
+ "silentNext": "LayerZero",
+ "anomalies": [
+  "UF 分片 from: 仍被少数作者刷屏（uf0a 3/13、uf0b 2/13、uf1a 2/12、uf1b 1/12）→ user/tweets 逐号补读 50 号：33 成功，17 个 404（只记录，未删名单）。",
+  "必盯 from: 覆盖差的 11 段（覆盖 2–4）→ user/tweets 补读 142 号：131 成功，11 个 404（与 R2730 相同 11 个）。",
+  "GetXAPI advanced_search 3 次 429，退避 5s 后成功。",
+  "known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。"
+ ],
+ "pushSha": ""
+}
