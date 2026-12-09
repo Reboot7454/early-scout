@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0）→ 思考关闭+json_object finish=stop：admit 0，watch 9，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① _r2734_x/fetch.py 两个进程（uf/must 与 kw/men）并发运行，getxapi_raw.json 读-改-写互相覆盖，UF 4、必盯 must0a–must6a（13 段）、六薄栏 KW 6 的结果丢失 → 串行补跑 23 次；已给 _r2734_x/fetch.py 的 save 加文件锁（仅本轮辅助脚本）。② UF from: 覆盖 2–4/13、必盯 from: 1–6/13 → 全部 user/tweets 逐号补读（UF 50 号：30 成功 / 19 个 404 / 1 个 403 @resafudao；必盯 232 号：213 成功 / 19 个 404；只记录，未删名单）。③ GetXAPI advanced_search 5 次 429（must4a/5b/6a/7a×2），按 5s/15s 退避后成功；无 lane deferred。④ UF/必盯 user/tweets 已把 403 按 404 直接跳过，无多余退避。⑤ known.py：本轮从 data.json 抽取的 cards 集合比上轮 known 少 24，按上轮做法取并集。
-- pushSha: PUSHSHA_PLACEHOLDER
+- pushSha: 5352fef
