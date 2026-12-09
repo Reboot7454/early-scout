@@ -1,0 +1,169 @@
+{
+ "round": 2711,
+ "at": "2026-12-09 21:14 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 34,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 34,
+ "xReadsBreakdown": {
+  "uf": 3,
+  "ufUserTweetsExtra": 25,
+  "must": 14,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 2,
+  "review": 9
+ },
+ "xReadsNote": "主扫+静号成功读 34 次（UF 3：uf0 整批 502×4+超时×1 后拆 uf0a/uf0b 成功 + uf1；必盯 14：must0-4 拆 a/b，其中 must4 整批 502 后手动拆 must4a/must4b，must4b 两次返回 0 帖；六薄栏独立 KW 6、核心栏 KW 5、薄栏 mentions 3、其余 mentions 1、静号 2）。另 uf0 25 号 user/tweets 逐号补读（18 成功、7 个 404：torpor_sol/plimsollvault/bobobearsnft/fletchrfun/rangetail/offhooker/sillage_sol）；复核 10（user/tweets 8：FortunePTCL×2、XSeoulred、ElySouls、OrvynOS、nev4_xyz、astrow_xyz、elynode；user/info 2：FortunePTCL、nev4_xyz）。advanced_search 失败尝试 429×22、502×8、超时×5，退避 5/15/30/60s。",
+ "followGraphCallsGetxapi": 70,
+ "followGraphNote": "本轮 20:51 CST 实际运行 scripts/follow_graph_scan.py（ok，errors 0，calls 70）",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.129,
+  "balance_total_close": 36.989,
+  "spendUsdEst": 0.14,
+  "note": "R2710 收工 37.129 → 本轮收工 36.989 = 0.140，含本轮关注图谱 70 次、主扫/拆分、uf0 user/tweets 25、静号 2、复核"
+ },
+ "ufCursor": {
+  "start": 2546,
+  "startHandle": "torpor_sol",
+  "kept": 50,
+  "lastKept": "antstripe",
+  "next": 2596,
+  "nextHandle": "paidtag_xyz",
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 14,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "Tape/电路",
+ "ufNext": "2596 @paidtag_xyz",
+ "kwDeferred": [],
+ "newThisRound": [
+  "nev4"
+ ],
+ "admitted": [
+  {
+   "id": "nev4",
+   "handle": "@nev4_xyz",
+   "name": "NEV4",
+   "lane": "Elysium生态",
+   "focus": false,
+   "reason": "官号自述 12-08「Launching on @Enter_Elysium December 9, 2026. $NEV4」，12-09 19:50 CST「prepare to launch on Montra, Elysium … CA at launch」；官网 nev4.xyz 200 与官推互证，CA TBA。Announced+明确 Elysium 部署。"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@FortunePTCL（Fortune）",
+   "reason": "关注图谱（大号 binance 新粉丝）；12-09 20:22 CST 建号，0 粉/1 帖，bio 称 built on flap / powered by binance 的社交支付层/发币费用定向；无官网、无合约、无发射时间 → watch（批量筛选曾列 admit，候选复核改 watch）"
+  },
+  {
+   "handle": "@elynode（ElyNode）",
+   "reason": "闲置 GPU 接 AI 任务积分 $mELYN，Elysium 上链记录；1 粉，无发射公告/钟点 → watch"
+  },
+  {
+   "handle": "@XSeoulred（SEOUL RED）",
+   "reason": "关注图谱；bio 777 seats On Elysium，user/tweets 0 → skip"
+  },
+  {
+   "handle": "@astrow_xyz（ASTROW）",
+   "reason": "12-09 20:03 CST 已 live 并公布 CA → 已发币不收"
+  },
+  {
+   "handle": "@OrvynOS",
+   "reason": "关注图谱；$ORVYN 12-09 01:53 CST 已在 Flap 上线 → 已发币"
+  },
+  {
+   "handle": "@ElySouls",
+   "reason": "静号 Elysium user-search；R2700 已判不收，自有帖停在 11-04"
+  },
+  {
+   "handle": "聪明号新增关注 @Upnext_fomo / @alain / @CoinbaseZH / @hvace_",
+   "reason": "个人号 / Coinbase 华语官号 / 无项目自述"
+  },
+  {
+   "handle": "@zpqtoken / @neuralesefun / @MagicNetPets",
+   "reason": "已知观察，无新的可操作证据"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 21:14–23:14 CST。Hoodwale（库内 hoodwale）第三方 mint 日历 15:00 UTC=23:00 CST 落入本轮 ≤2h 窗口，但仅第三方日历（@KaeserProsper/@idirish25/@AZAXYNE），本轮无官号 @HoodwaleNFT 原帖确认时间；按 R2708 先例（HOODKIN 官号原帖确认才通知）→ 不通知，继续观察。CAPTIVEZ 23:45、Public Facing GTD 00:00、$GLASS 12-10 01:00 CST 在窗口外。已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz GTD 22:00、DRACHENFLUG 22:00、RATS 开盘 22:00。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Elysium",
+  "query": "Elysium mint",
+  "mentionQuery": "has:mentions (Elysium OR Enter_Elysium) (mint OR launch) -is:retweet",
+  "seen": 20,
+  "sentToReview": 1,
+  "admitted": 0,
+  "skipped": 20,
+  "note": "scripts/silent_accounts.py plan --round 2711 → Elysium \"Elysium mint\"；user-search 20 个用户多为 Elysium 同名老号/个人号/电影·纹身·旅馆号，@elysiumant 已在库，@ElySouls 送审（R2700 已判不收）；mentions 多为 Montra/ElyTrenches/Parachute 等"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 20:51 CST 实际运行 follow_graph_scan.py（备份 _r2711_x/fg_last_result_2051.json）",
+  "newSmartFollows": 4,
+  "newSmartFollowsList": [
+   "@Upnext_fomo（聪明号 Degen_Hardy）",
+   "@alain（聪明号 paigubobi）",
+   "@CoinbaseZH（聪明号 0xFelix）",
+   "@hvace_（聪明号 0xFelix）"
+  ],
+  "newBigFollowers": 93,
+  "newBigFollowersUnique": 84,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核：@FortunePTCL → watch；@XSeoulred → skip；@OrvynOS 已发币；其余个人号/当日空号/官号"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 20:57 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit @FortunePTCL；watch @XSeoulred/@elynode/@Upnext_fomo；le2h 列 Hoodwale 23:00/CAPTIVEZ 23:45。候选复核（同样思考开无 JSON → 思考关闭+json_object）：NEV4 admit（Elysium 生态）；Fortune watch；Hoodwale 仅第三方日历、无官号确认 → 不通知。",
+ "notify": true,
+ "notifyReason": "新收录 NEV4（@nev4_xyz，Elysium 生态）；无新的（官号确认的）≤2h 窗口",
+ "alert": "【早期打新雷达 R2711】\n新收录 1：NEV4（@nev4_xyz / nev4.xyz，Elysium 生态，focus=false）— 官号自述 12-09 在 Elysium 的 Montra 发射 $NEV4（AI agent 任务花费上限托管）；官网与官推互证，CA TBA。\n≤2h 窗口：无新的（Hoodwale 23:00 CST 仅第三方日历、无官号确认，不通知；HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz/DRACHENFLUG/RATS 22:00 已通知过）。\n面板：https://reboot7454.github.io/early-scout/",
+ "pushSha": ""
+}
