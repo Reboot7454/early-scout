@@ -1,0 +1,167 @@
+{
+ "round": 2710,
+ "at": "2026-12-09 20:48 CST",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 36,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 36,
+ "xReadsBreakdown": {
+  "uf": 3,
+  "must": 16,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 2,
+  "review": 4
+ },
+ "xReadsNote": "主扫+静号成功读 36 次（UF 3、必盯 16、六薄栏独立 KW 6、核心栏 KW 5、薄栏 mentions 3、其余 mentions 1、静号 2）；另复核 user/tweets 4（@zpqtoken、@neuralesefun、@MagicNetPets、@Rillphase；@acenft333 404）。UF/必盯批次 429 共 38 次、502 1 次、超时 1 次，退避 5/15/30/60s 后按 from: 对半拆分（uf1、must0、must1、must3、must4、must5、must6、must7 拆成 a/b）全部成功。",
+ "followGraphCallsGetxapi": 0,
+ "followGraphNote": "本轮未重跑 follow_graph_scan.py；采用 20:18 CST 已运行那次的结果（备份 _r2710_x/fg_last_result_2018.json，calls 70）",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1）；立刻切付费 GetXAPI 按 ample 力度扫全栏。本轮未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 37.173,
+  "balance_total_open_note": "20:20 CST 本轮开跑（20:18 关注图谱 70 次之后）；R2709 收工 37.243",
+  "balance_total_close": 37.129,
+  "spendUsdEst": 0.044,
+  "spendNote": "37.173→37.129 = 0.044（本轮主扫/静号/复核/account_me）；含 20:18 关注图谱 70 次则为 37.243→37.129 = 0.114"
+ },
+ "ufCursor": {
+  "start": 2496,
+  "startHandle": "PrecedeHQ",
+  "kept": 50,
+  "lastKept": "KongkowHQ",
+  "next": 2546,
+  "nextHandle": "torpor_sol",
+  "overlapWithThin": [
+   "HeukgiOnGiwa",
+   "dogecatfun",
+   "AskSparkyAI",
+   "TracedXyz"
+  ]
+ },
+ "laneReads": {
+  "uf": 3,
+  "must": 16,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 2
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "Elysium",
+ "ufNext": "2546 @torpor_sol",
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@zpqtoken（ZPQ）",
+   "reason": "关注图谱（大号 layerzero_core 新粉丝）；12-09 19:50 CST 建号，0 粉/1 帖；bio「Proof of work, signed post-quantum. A zpq-20 token on Zero Chain…」；帖「Soon on Zero.」无官网、无 mint 钟点 → watch"
+  },
+  {
+   "handle": "@neuralesefun（Neuralese）",
+   "reason": "关注图谱（大号 solana 新粉丝）；Solana machine-native launchpad，官网 neuralese.fun 200，但 API 文档写「Submission stays closed」，无发射窗口 → watch"
+  },
+  {
+   "handle": "@Rillphase",
+   "reason": "关注图谱；链上市场数据终端（数据分析工具）→ 不收"
+  },
+  {
+   "handle": "@REDPEELX / @PoolSolanaX",
+   "reason": "关注图谱；Solana 已发币 meme/费用盘"
+  },
+  {
+   "handle": "@acenft333",
+   "reason": "关注图谱；user/tweets 404，无信息"
+  },
+  {
+   "handle": "聪明号新增关注 @cryptokillua99 / @Mirro7777 / @Nakazutra / @discord",
+   "reason": "个人号 / Discord 官号"
+  },
+  {
+   "handle": "@MagicNetPets",
+   "reason": "Ordinals upcoming 免费 mint；官帖仅「Coming soon」，无日期；前轮已列观察"
+  },
+  {
+   "handle": "@useGIWAdex",
+   "reason": "Solana pump CA 已发币"
+  },
+  {
+   "handle": "静号 LayerZero 11 个用户",
+   "reason": "user-search \"LayerZero OFT\"：LayerZero 同名号（LayerZero Cat、OmniOkayBears 2022 NFT、FX 群、IT 招聘、服务商、个人号），无极早期新项目"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 20:20–22:20 CST。已通知不重复：HOODKIN 21:30（R2708）、Chainbitz ≈21:49（R2709）、KitzyClubz GTD 22:00（R2709）、DRACHENFLUG 22:00（R2709）、RATS 开盘 22:00（R2702）。第三方日历（UTC）：Hoodwale 23:00、CAPTIVEZ 23:45、Public Facing GTD 00:00、Wasteland Skulls WL 02:00、The Manings 03:00、Weens 04:00 CST 均在窗口外；Smoker Kid 两份日历 14:00/15:00 UTC 冲突且仅第三方 → 不通知。DeepSeek le2h 空。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "LayerZero",
+  "query": "LayerZero OFT",
+  "mentionQuery": "has:mentions (LayerZero OR OFT) (mint OR launch OR launchpad) -is:retweet",
+  "seen": 11,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 11,
+  "note": "scripts/silent_accounts.py plan --round 2710 → LayerZero \"LayerZero OFT\"；user-search 11 个用户均为 LayerZero 同名号/个人号；mentions 20 帖为 Globe(@globemkts)/ATLAS 推广、Tzero、SYRØ（库内）等"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "20:18 CST 已运行的 follow_graph_scan.py（备份 _r2710_x/fg_last_result_2018.json，exit ok，errors 0，calls 70）；本轮未重跑",
+  "newSmartFollows": 4,
+  "newSmartFollowsList": [
+   "@cryptokillua99（聪明号 Degen_Hardy）",
+   "@Mirro7777（聪明号 Degen_Hardy）",
+   "@Nakazutra（聪明号 Degen_Hardy）",
+   "@discord（聪明号 paigubobi）"
+  ],
+  "newBigFollowers": 107,
+  "newBigFollowersUnique": 96,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核 followGraphAdmit 空：@zpqtoken / @neuralesefun → watch；@Rillphase 数据工具；@REDPEELX/@PoolSolanaX 已发币；其余个人号/空号"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 20:23 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选：思考开启 finish=length 全为 reasoning 无 content → 思考关闭+json_object 得 JSON：admit 空；watch @zpqtoken/@neuralesefun/@MagicNetPets；followGraphAdmit 空；silentAdmit 空；le2h 空。",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的（未通知过的）≤2h 窗口、推送待确认",
+ "alert": "",
+ "pushSha": ""
+}
