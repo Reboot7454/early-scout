@@ -344,11 +344,9 @@ def plan(remaining: int, now: datetime | None = None) -> dict:
     now = now or datetime.now(CST)
     reset = next_reset(now)
     hours_left = max(0.05, (reset - now.astimezone(CST)).total_seconds() / 3600)
-    # 2026-12-08: user asked for ~10m rounds (was ~25–35m) and said not to
-    # miss projects. Prefer useful per-round coverage (UF+≤2h+thin KW) over
-    # stretching shared X alone to 08:00; when shared remaining hits 0 the
-    # routine may use GetXAPI as backup per saved prompt.
-    ROUND_INTERVAL_MIN = 10
+    # 2026-12-09 16:43 CST: user switched back to the jafar scan (~35m rounds).
+    # Historical burn: ~1 X-using round every ~25–35m (often every tick).
+    ROUND_INTERVAL_MIN = 30
     rounds_left = max(1, int(hours_left * 60 / ROUND_INTERVAL_MIN))
     evening_reserve = 80 if now.astimezone(CST).hour < 20 else 0
     spendable = max(0, remaining - evening_reserve)
@@ -361,10 +359,9 @@ def plan(remaining: int, now: datetime | None = None) -> dict:
     elif remaining < 200:
         mode, soft_cap = "tight", min(18, max(10, raw_cap))
     elif remaining < 600:
-        # Floor ~14 so a 10m tick still covers UF+≤2h+6 thin KW + 打新.
-        mode, soft_cap = "pace", min(28, max(14, raw_cap))
+        mode, soft_cap = "pace", min(28, max(18, raw_cap))
     else:
-        mode, soft_cap = "ample", min(40, max(18, raw_cap))
+        mode, soft_cap = "ample", min(40, max(28, raw_cap))
 
     # First hour after reset: allow one full catch-up round up to 50.
     local = now.astimezone(CST)
