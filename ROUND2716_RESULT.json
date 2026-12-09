@@ -1,0 +1,168 @@
+{
+ "round": 2716,
+ "at": "2026-12-09 22:45 CST",
+ "overlapCheck": "开跑前 git pull 已最新（远端 3f30182 = R2715 RESULT），meta.round=2715，无 _r2716_x，无雷达扫描进程；推送前 fetch 远端仍 3f30182 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "UF 预拆 uf0a/uf0b/uf1a/uf1b 一次成功；必盯 must0a..must8b（must4b 返回 0 帖），片内 6 个薄栏必盯重叠号只在 UF 读一次；静号 Starknet user-search 1（silentCap=1，未另读静号 mentions）。advanced_search 无 429/503。另关注图谱 70 次、复核 @TRYDdotFUN user/tweets 1 次。",
+ "followGraphCallsGetxapi": 70,
+ "reviewCallsGetxapi": 1,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权立刻用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。evening_reserve 未改。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 36.412,
+  "balance_total_close": 36.303,
+  "spendUsdEst": 0.109,
+  "note": "含关注图谱 70 次、主扫 37、静号 1、复核 1"
+ },
+ "ufCursor": {
+  "start": 2796,
+  "startHandle": "Zomopad",
+  "kept": 50,
+  "lastKept": "Qminepad",
+  "next": 2846,
+  "nextHandle": "backfillcfd",
+  "overlapWithThin": [
+   "namudotfm",
+   "z000fun",
+   "OsigeExchange",
+   "GamaDotWin",
+   "DesignFabShop",
+   "crckit_xyz"
+  ]
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "@TRYDdotFUN",
+   "reason": "官号原帖 12-09 22:37 CST「You can now launch coins on @Enter_Elysium from TRYD!」，官网 tryd.fun 回链 x.com/TRYDdotFUN；但 TRYD 为 11 月底起 Solana 老发射台，属老项目跨链扩展；DS 列 watch → 不收"
+  },
+  {
+   "handle": "@hylqfi",
+   "reason": "已发 CA → 过早期窗口，watch"
+  },
+  {
+   "handle": "@T0dotfun / @MagicNetPets / @Quantum_koala01 / @dontbuy_ / @mello_club / @Tecnocoindev / @QPad / @EtchydotFun",
+   "reason": "仅第三方点名/日历，或前轮 watch，无官号新自述 → watch"
+  },
+  {
+   "handle": "关注图谱大号新粉丝 45 个去重",
+   "reason": "个人号/新注册空号为主；@Faceoffmarkets Solana 预测市场（2 粉 2 帖）；@MemeToolsX 2024 老 meme 发射工具 → 不收"
+  },
+  {
+   "handle": "静号 Starknet user-search 13 个",
+   "reason": "社区号/个人号/空号；送审 @Starknet_Inu 为 meme 狗币号 → skip"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "窗口 22:45–2026-12-10 00:45 CST。无新的官号确认 ≤2h 窗口。已通知不重复：Hoodwale 23:00（R2712）、NEV4 22:00（R2713）、KitzyClubz/DRACHENFLUG 22:00（R2709）、Chainbitz ≈21:49（R2709）、HOODKIN 21:30（R2708）。窗口内仅第三方日历：CAPTIVEZ 23:45、Public Facing GTD 12-10 00:00、Smoker Kid GTD/OG 23:00、DIGITAL REFLECTION 23:00 → 不通知。窗口外：Glass Launchpad $GLASS 12-10 01:00 CST（未落入 ≤2h）；库内 @veyloramarket 12-14；库内 @Hoowlingnft Hootlings 12-14 12:30 UTC。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Starknet",
+  "query": "Starknet mint",
+  "mentionQuery": "has:mentions (Starknet OR Bramble) (mint OR launchpad) -is:retweet",
+  "seen": 13,
+  "sentToReview": 1,
+  "admitted": 0,
+  "skipped": 12,
+  "skipReasons": {
+   "too_many_posts": 4,
+   "not_new": 7,
+   "protected": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2716 → Starknet \"Starknet mint\"；GetXAPI user/search 13 个用户；silentCap=1 只做 user-search。归一化 userName→username 后 filter；送审 @Starknet_Inu（meme 狗币）不收"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 22:38 CST 实际运行 follow_graph_scan.py（ok，errors 0，calls 70）；备份 _r2716_x/fg_snapshot_prev.json / fg_last_result_prev.json",
+  "newSmartFollows": 0,
+  "newSmartFollowsList": [],
+  "newBigFollowers": 46,
+  "newBigFollowersUnique": 45,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 批量筛选 followGraphAdmit=[]：大号新粉丝多为个人号/新注册空号"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 22:45 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；followGraphAdmit []；silentAdmit []；le2h []；@TRYDdotFUN watch",
+ "notify": false,
+ "notifyReason": "无新收录、无新的官号确认 ≤2h 窗口、推送成功 → 安静",
+ "alert": "",
+ "nextRotation": {
+  "ufNext": "2846 @backfillcfd",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "打新"
+ },
+ "ufNext": "2846 @backfillcfd",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "打新",
+ "anomalies": [
+  "复制 _r2715_x 脚本后发现 9 个脚本共 22 处 _r2715_x 路径引用，已全部改为 _r2716_x，复查 0 处残留",
+  "22:38 CST 运行 follow_graph_scan.py --help 时脚本不识别 --help，直接执行了扫描（70 次），即本轮关注图谱扫描；上一份快照已于 22:37 备份，diff 基准正确"
+ ],
+ "pushSha": ""
+}
