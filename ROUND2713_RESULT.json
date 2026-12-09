@@ -1,0 +1,175 @@
+{
+ "round": 2713,
+ "at": "2026-12-09 22:04 CST",
+ "overlapCheck": "开跑前 git pull 已最新，meta.round=2712，无 _r2713_x；收工前 fetch 远端仍 78367b7 → 无重叠",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 38,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 38,
+ "xReadsBreakdown": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "UF uf0/uf1 整批 502/超时后预拆 uf0a/uf0b、uf1a/uf1b 成功；必盯 must0a..must8b 中 must4b 返回 0 帖（同 R2711/R2712）；静号 GIWA mentions 与薄栏 mentions GIWA 同 query，复用 men_GIWA，不重复读。advanced_search 失败尝试 502×8、超时×6。另关注图谱 70 次。",
+ "followGraphCallsGetxapi": 70,
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 stored remaining 192 → tight（softCap 10 / minSpend 10 / silentCap 1 / ufAccountShard 40）；按 2026-12-08 22:22 授权立刻用付费 GetXAPI 按 ample 力度扫全栏。未调用共享 X 连接器，未申请审批。",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 36.881,
+  "balance_total_close": 36.773,
+  "spendUsdEst": 0.108,
+  "note": "含关注图谱 70 次（≈0.07）、主扫/拆分、静号 1"
+ },
+ "ufCursor": {
+  "start": 2646,
+  "startHandle": "BIG2027coin",
+  "kept": 50,
+  "lastKept": "usereside",
+  "next": 2696,
+  "nextHandle": "elypsisxyz",
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": 4,
+  "must": 18,
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "rejected": [
+  {
+   "handle": "关注图谱聪明号新增 @Index_inds",
+   "reason": "房地产基础设施 → skip"
+  },
+  {
+   "handle": "关注图谱聪明号新增 @BeinDeFi / @LH_exe",
+   "reason": "个人号 → skip"
+  },
+  {
+   "handle": "@Qroot_ / @uselatxagent",
+   "reason": "关注图谱大号新粉丝；BTC 量子/BIP-360 新号、后量子 agentic 股票交易新号，无 mint/上线细节 → watch"
+  },
+  {
+   "handle": "@Quantum_hood / @OrdiComputers / @TheShonenSaga / @Nobodies_RH / @bullishbearsUP / @Hashheadss / @Piglets_hq / @Zequoiahq / @Mintsukioo / @brokepilled / @gremlinzz_co / @StarkQuanta",
+   "reason": "第三方「Early NFT」列表（@weingfo）点名，无官号自述 → watch"
+  },
+  {
+   "handle": "@MagicNetPets / @Quantum_koala01",
+   "reason": "仅路人/第三方日历提及 → watch"
+  },
+  {
+   "handle": "@astrow_xyz",
+   "reason": "R2711 已判已发币"
+  },
+  {
+   "handle": "其余大号新粉丝",
+   "reason": "空号/当日新建空号/个人号 → skip"
+  }
+ ],
+ "le2h": [
+  {
+   "id": "nev4",
+   "handle": "@nev4_xyz",
+   "what": "$NEV4 在 Montra, Elysium 上线（CA 于官号与 nev4.xyz 公布）",
+   "timeCST": "2026-12-09 22:00 CST",
+   "officialConfirmed": true,
+   "previouslyNotified": false,
+   "evidence": [
+    "https://x.com/nev4_xyz/status/2130662694370116044 （官号原帖 12-09 21:55 CST：$NEV4 goes live at 2PM UTC on Montra, Elysium. CA drops here and on https://nev4.xyz at launch. Nowhere else.）"
+   ]
+  }
+ ],
+ "le2hNote": "窗口 22:00–2026-12-10 00:00 CST。NEV4 22:00 CST：官号原帖确认 → 新的 ≤2h 窗口通知（R2711 收录时无钟点，此前未通知）。已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz/DRACHENFLUG/RATS 22:00、Hoodwale 23:00。窗口内仅第三方日历：CAPTIVEZ 23:45、Public Facing GTD 12-10 00:00 → 不通知。窗口外：$GLASS 12-10 01:00。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GIWA",
+  "query": "GIWA launch",
+  "mentionQuery": "has:mentions (GIWA OR GIWA_by_Upbit) (mint OR launch) -is:retweet",
+  "seen": 17,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 17,
+  "note": "user/search 1 用户（@VordaLaunch 库内）；mentions 20 帖复用 men_GIWA；归一化 userName→username 后 filter：already_in_library 8、profile_unresolved 9"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 21:47 CST 实际运行 follow_graph_scan.py（ok，errors 0，calls 70）；备份 _r2713_x/fg_snapshot_prev.json / fg_last_result_prev.json",
+  "newSmartFollows": 3,
+  "newSmartFollowsList": [
+   "@Index_inds（聪明号 Afrectz）",
+   "@BeinDeFi（聪明号 paigubobi）",
+   "@LH_exe（聪明号 paigubobi）"
+  ],
+  "newBigFollowers": 107,
+  "newBigFollowersUnique": 94,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "DeepSeek 复核：聪明号 3 个 skip（基础设施/个人号）；大号新粉丝多为空号/个人号；@Qroot_ / @uselatxagent → watch"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "lastChecked": "2026-12-09 22:02 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选与候选复核均 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON；admit []；复核 le2hNotify NEV4 notify=true",
+ "notify": true,
+ "notifyReason": "新的（官号确认的）≤2h 窗口：NEV4（@nev4_xyz，库内 nev4）$NEV4 22:00 CST 上线，官号原帖 21:55 CST 确认；无真新收录",
+ "alert": "【早期打新雷达 R2713】\n新收录：无。\n≤2h 窗口（新，官号确认）：NEV4（@nev4_xyz，库内 nev4，Elysium 生态 / Montra）$NEV4 22:00 CST（14:00 UTC）上线 — 官号原帖 21:55 CST「$NEV4 goes live at 2PM UTC on Montra, Elysium … CA drops here」确认，此前未通知。\n已通知不重复：HOODKIN 21:30、Chainbitz ≈21:49、KitzyClubz/DRACHENFLUG/RATS 22:00、Hoodwale 23:00。CAPTIVEZ 23:45 / Public Facing GTD 00:00 仅第三方日历，不通知。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "2696 @elypsisxyz",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "Elysium"
+  ],
+  "silentNext": "DogeEVM"
+ },
+ "ufNext": "2696 @elypsisxyz",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "DogeEVM",
+ "pushSha": ""
+}
