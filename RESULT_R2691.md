@@ -47,3 +47,5 @@ alert:
 - docsSynced: true
 - discordPeekDeferred: true（本轮无浏览器补 Peek）
 - dsFallback: false
+- pushSha: 8f900ca（origin/main，含 data.json + docs/data.json）
+- pushFailed: false
