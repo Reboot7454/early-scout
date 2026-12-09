@@ -65,4 +65,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0 字符，推理 6000 tokens 用尽）→ 思考关闭+json_object 得完整 JSON：admit []，watch 6，le2h 1（Wasteland Skulls 官号确认），followGraphAdmit []，silentAdmit []。alert 文案由 DeepSeek（思考开启，finish=stop）生成。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：① UF 分片 from: 查询 uf0a/uf0b 被 @Ord_Dropz（18/20）/ @HeroesElysium（17/20）刷屏，作者覆盖低 → 用 user/tweets 逐号补读 UF 50 号：38 成功，12 个 404（@safureload @BuildNBuild_ai @agentpandaonbnb @Seethebsc @Charzardxpox @LuckyAgent_bsc @BiAnRen_AI @Agentrocksclub @TapeFractal @sunrigfun @mobster_meme @kaAgents；疑似改名/停用，未处理）。② must4a（Tape/电路 必盯 12 号）首次仅 1 条且 has_more=true；重试仍 1 条；翻页 1 条（均 @owlgatecli）→ 改用 user/tweets 逐号补读 12 号，全部成功；补读内容均为旧帖，无新信号。③ silent filter 首次 seen=0：GetXAPI 用户对象字段为 userName/tweets，脚本只认 username/public_metrics → 本地补字段后 seen 20。④ 复制 _r2721_x 脚本后 silent_users.py 仍残留 _r2721_x（首次 cp 时被并发改动覆盖），已修正；其余脚本 0 残留。
-- pushSha: 待推送后补写
+- pushSha: fa4ee88（数据 commit；RESULT 内 pushSha 于随后小提交补写）
