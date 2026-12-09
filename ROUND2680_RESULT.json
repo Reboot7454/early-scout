@@ -1,0 +1,124 @@
+{
+ "round": 2680,
+ "notify": false,
+ "newThisRound": [],
+ "newAdmits": [],
+ "notifyReason": "无新收录（DS 首筛与复核 admit 均为空）；≤2h 内仅 The Eyes Public 12-09 09:00 CST（R2675 已通知，官号无改期）；推送正常。",
+ "alertMessage": "",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.027,
+  "balanceDeltaUsd": 0.027,
+  "balance_total": 38.661,
+  "balanceBefore": 38.688
+ },
+ "sharedRemaining": 19,
+ "xReads": 27,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 27,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared, not replenished after 08:00 CST reset) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "1000 @Play_Quan -> 1050 @Jellysiumpad",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 1000-1049)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @glasslaunch, @KitzyClubz)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "GIWA (silent mentions ok 20 posts; silent user/search “GIWA launch” 429 x5 + retry 429 x5 -> deferred)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "Elysium (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [
+  "silent user/search GIWA launch (429 x5 main + 429 x5 retry)"
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 11,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 11,
+  "userSearchDeferred": true,
+  "lane": "GIWA",
+  "skipReasons": {
+   "already_in_library": 5,
+   "profile_unresolved": 6
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2664,
+   "status": "live"
+  }
+ ],
+ "watchNotAdmit": [
+  "Clearpad (GIWA Sepolia 测试网发射台；仅个人号 @barisseker26 发线程，官网 clearpad-giwa.vercel.app / GitHub 无项目官推)",
+  "@modelosfinance (coming soon on Elysium，无合约)",
+  "@Pairdfamily",
+  "AnewOneFun (第三方代发)",
+  "$LETHE (第三方宣传，无官推)",
+  "TheTopComics (DogeOS very soon)",
+  "@ScalarHL",
+  "@JangdokFi",
+  "@giwapunk"
+ ],
+ "dsFirstPassAdmit": [],
+ "dsReviewFinalAdmit": [],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "LayerZero",
+   "DogeEVM",
+   "BTC"
+  ],
+  "rest": [
+   "Elysium"
+  ]
+ },
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "pushSha": "PUSHSHA"
+}
