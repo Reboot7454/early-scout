@@ -1,0 +1,122 @@
+{
+ "round": 2684,
+ "notify": true,
+ "newThisRound": ["frosty-waddles"],
+ "newAdmits": [
+  {
+   "id": "frosty-waddles",
+   "name": "Frosty Waddles",
+   "handle": "@FrostyWaddle_RH",
+   "lane": "打新",
+   "chain": "Robinhood Chain",
+   "links.x": "https://x.com/FrostyWaddle_RH",
+   "website": "https://frostywaddle.world/",
+   "focus": false,
+   "reason": "Robinhood Chain 企鹅 NFT，684 限量免费 mint；官号 12-09 08:55 CST 首帖开放 GTD 申请；官网 frostywaddle.world 200 并回链官推；官号蓝标、2026-10-20 建号、2,590 粉 / 2 帖，极早期。DS 首筛与复核均 admit。mint 钟点未公布（官网 Soon，倒计时全 0）。"
+  }
+ ],
+ "notifyReason": "真新收录 1：Frosty Waddles（@FrostyWaddle_RH，打新/Robinhood Chain；DS 首筛与复核均 admit）；≤2h 仅 The Eyes Public 12-09 09:00 CST 已开闸（R2675 已通知，不重复）；推送无失败。",
+ "alertMessage": "【早期打新雷达 R2684】\n新收录：Frosty Waddles（@FrostyWaddle_RH）— Robinhood Chain 企鹅 NFT，限量 684 枚免费 mint（仅 gas），官网 frostywaddle.world 已回链官推，12-09 08:55 CST 首发 GTD 申请入口，账号蓝标+2 帖极早期。风险：mint 时间未公布（倒计时全 0），团队与合约未披露，已见第三方返利链接。\n面板：https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.032,
+  "balanceDeltaUsd": 0.032,
+  "balanceBefore": 38.572,
+  "balance_total": 38.54
+ },
+ "sharedRemaining": 19,
+ "xReads": 32,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 32,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "1200 @envisetech -> 1250 @pixelmonsv2tr",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 1200-1249; 11/20/20/20 posts; all 50 shard handles already in library)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @KitzyClubz, @glasslaunch, @Quantum_koala01, @dotaipack, @FrostyWaddle_RH, @piglets_hq)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "打新 (silent user/search “fair mint” ok first attempt, 20 users all 0-follower/0-post shells; silent mentions ok 20 posts)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "LayerZero, DogeEVM, BTC (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "Elysium (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 31,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 31,
+  "userSearchDeferred": false,
+  "lane": "打新",
+  "skipReasons": {
+   "posts_unknown": 20,
+   "already_in_library": 7,
+   "profile_unresolved": 4
+  },
+  "deferredHandles": ["RATSBNB", "FrostyWaddle_RH", "TheSuitedApes", "piglets_hq"],
+  "note": "filter 脚本 sentToReview=0；执行端另以 GetXAPI user/tweets 核实 @FrostyWaddle_RH 官号时间线 + 官网回链，送 DS 首筛/复核，判 admit 收录（计入 newAdmits）。"
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675,
+   "status": "live; official timeline no new post since 09:03 CST"
+  }
+ ],
+ "upcomingNotLe2h": [
+  {"project": "KitzyClubz GTD", "timeCST": "2026-12-09 22:00", "note": "官号无新帖、无改期"},
+  {"project": "Glass Launchpad $GLASS", "timeCST": "2026-12-10 01:00", "note": "官号无新帖"},
+  {"project": "Quantum Koala Public", "timeCST": "2026-12-09 07:00", "note": "已开闸，R2664 已通知"},
+  {"project": "DotAIPack Genesis", "timeCST": "2026-12-09 08:00", "note": "已开，R2679 新收录并通知"}
+ ],
+ "watchNotAdmit": [
+  "@piglets_hq（Piglets 1111 免费 mint 漫画 NFT；官号 12-09 00:03 CST WL 申请开启，无 mint 钟点；R2653/R2662/R2663/R2668/R2673 多轮观察 → 维持）",
+  "@RATSBNB（仅 @Iyougih 31 粉喊单号推 CheesePad 白名单预售，无项目官推原帖）",
+  "@Pairdfamily（“go live tomorrow on Elysium” 无钟点）",
+  "@pecunfinance（migrating to Elysium）",
+  "@modelosfinance（coming soon on Elysium）",
+  "Clearpad（GIWA Sepolia 测试网，个人号 @barisseker26 线程）",
+  "@TheSuitedApes（仅第三方交易复盘提及）"
+ ],
+ "dsFirstPassAdmit": ["@FrostyWaddle_RH"],
+ "dsReviewFinalAdmit": ["@FrostyWaddle_RH"],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": ["LayerZero", "DogeEVM", "BTC"],
+  "rest": ["Elysium"]
+ },
+ "mentionsNext": ["Starknet", "Tape/电路", "GIWA"],
+ "mentionsNextRest": ["GO盘"],
+ "silentNext": "挖矿",
+ "pushSha": ""
+}
