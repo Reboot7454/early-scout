@@ -1,0 +1,140 @@
+{
+ "round": 2679,
+ "notify": true,
+ "newThisRound": [
+  "dotaipack"
+ ],
+ "newAdmits": [
+  {
+   "id": "dotaipack",
+   "name": "DotAIPack ($PACK)",
+   "handle": "@dotaipack",
+   "lane": "打新",
+   "chain": "BNB Chain",
+   "links.x": "https://x.com/dotaipack",
+   "evidence": "官号 12-09 08:00 CST 帖 https://x.com/dotaipack/status/2130452524784296179 “Genesis Era is LIVE on BNB Smart Chain … Every .ai Agent ID: claim your 1 FREE pack now … 30-day fair mint just opened on-chain”；官推资料栏网站 http://dotaipack.fun；官网 200；BSC RPC minter 0xF15C8cAA…B73 mintOpened()=1，mintEndsAt 2027-01-08 07:59 CST；库内此前无此项目。"
+  }
+ ],
+ "notifyReason": "新收录 DotAIPack ($PACK)（@dotaipack，打新/BNB Chain），DS 首筛与复核均判 admit；≤2h 内仅 The Eyes Public 12-09 09:00 CST（R2675 已通知，官号无改期）。",
+ "alertMessage": "【早期打新雷达 R2679】\n新收录 DotAIPack ($PACK)（@dotaipack，打新 / BNB Chain）：BNB Chain 上以 .ai 身份为核心的实验性链上开包协议（Chainlink VRF）；Genesis Era 30 天公平铸造 12-09 08:00 CST 开闸，每个 .ai Agent ID 可免费领 1 包。BSC RPC 实读 minter.mintOpened()=1，mint 至 2027-01-08 07:59 CST，页面进度约 41%。官号 12-02 建号、22 粉，官网未回链官推，注意防仿站。\n≤2h：The Eyes Public 12-09 09:00 CST（R2675 已通知，无改期）。\n面板：https://reboot7454.github.io/early-scout/",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "getxapiUsed": true,
+ "getxapi": {
+  "spendUsdEst": 0.028,
+  "balanceDeltaUsd": 0.028,
+  "balance_total": 38.688,
+  "balanceBefore": 38.716
+ },
+ "sharedRemaining": 19,
+ "xReads": 28,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 28,
+ "remainingBefore": 19,
+ "remaining": 19,
+ "mode": "near-exhausted (shared, not replenished after 08:00 CST reset) -> GetXAPI ample",
+ "softCap": 18,
+ "minSpend": 18,
+ "silentCap": 2,
+ "eveningReserve": 80,
+ "ufCursor": "950 @bianjiayou -> 1000 @Play_Quan",
+ "fatCursors": "unchanged, not read",
+ "laneReads": {
+  "userFollowWatch": "getxapi (4 queries; shard 950-999)",
+  "mustLe2h": "getxapi (must/thin watch after dedupe vs UF shard; 4 queries) + user/tweets (@TheEyesBTC, @Quantum_koala01, @KitzyClubz, @glasslaunch)",
+  "thinWatch": "in 4 getxapi from: queries",
+  "fat_agentPad": "deferred (not read)",
+  "fat_bnAgent": "deferred (not read)",
+  "fat_elysium": "deferred (not read)",
+  "fat_freeMint": "deferred (not read)",
+  "kwThin_LayerZero": "getxapi",
+  "kwThin_Tape/电路": "getxapi",
+  "kwThin_GIWA": "getxapi",
+  "kwThin_DogeEVM": "getxapi",
+  "kwThin_BTC": "getxapi",
+  "kwThin_Starknet": "getxapi",
+  "silent": "Tape/电路 (silent mentions ok 20 posts; silent user/search “TapeOut” 429 x5 + retry 429 x5 -> deferred)",
+  "kwCore_打新": "getxapi",
+  "kwCore_挖矿": "getxapi",
+  "kwCore_台子/Meme": "getxapi",
+  "kwCore_GO盘": "getxapi",
+  "kwCore_Elysium": "getxapi",
+  "mentionsThin": "Starknet, Tape/电路, GIWA (getxapi; planned rotation per meta.mentionsNext)",
+  "mentionsRest": "GO盘 (getxapi; planned rotation per meta.mentionsNextRest)"
+ },
+ "kwDeferred": [
+  "silent user/search TapeOut (429 x5 main + 429 x5 retry)"
+ ],
+ "silentAccounts": {
+  "ran": true,
+  "seen": 7,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 7,
+  "userSearchDeferred": true,
+  "lane": "Tape/电路",
+  "skipReasons": {
+   "already_in_library": 1,
+   "profile_unresolved": 6
+  }
+ },
+ "le2h": [
+  {
+   "project": "The Eyes Public",
+   "handle": "@TheEyesBTC",
+   "timeCST": "2026-12-09 09:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2675
+  },
+  {
+   "project": "Quantum Koala Public",
+   "handle": "@Quantum_koala01",
+   "timeCST": "2026-12-09 07:00",
+   "official": true,
+   "alreadyNotified": true,
+   "notifiedRound": 2664,
+   "status": "live"
+  }
+ ],
+ "watchNotAdmit": [
+  "@ScalarHL (DS 首筛 admit，复核改观察：官网称 Live on Elysium 但 Token Address coming soon，1 粉新号)",
+  "@PollenXYZ (官网回链 @pollenmarketxyz，官号身份未证实)",
+  "@horos_elysium (Coming soon)",
+  "@JangdokFi",
+  "@qpadstarknet",
+  "@trench_warrior3",
+  "@leptonpad",
+  "@pecunfinance"
+ ],
+ "dsFirstPassAdmit": [
+  "@dotaipack",
+  "@ScalarHL"
+ ],
+ "dsReviewFinalAdmit": [
+  "@dotaipack"
+ ],
+ "dsFallback": false,
+ "tenLanes": true,
+ "docsSynced": true,
+ "discordPeekDeferred": true,
+ "mentionsThisRound": {
+  "thin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "rest": [
+   "GO盘"
+  ]
+ },
+ "mentionsNext": [
+  "LayerZero",
+  "DogeEVM",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "pushSha": "PENDING"
+}
