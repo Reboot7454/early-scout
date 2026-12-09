@@ -59,4 +59,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 14，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2741 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker，07:17 CST 228/228 完成）、KW/mentions、静号并行但写不同文件。 2️⃣ UF 50 号：32 成功 / 18 个 404；必盯 228 号：209 成功 / 19 个 404（只记录未删名单）。 3️⃣ 关注图谱：本 executor 开跑前（07:09:50 CST）已有一个外部 `python3 scripts/follow_graph_scan.py --help` 进程在跑（脚本不识别 --help，照常扫描），07:11 CST 完成并写入 follow_graph/last_result.json + snapshot.json（07:09 CST，ok，errors 0，calls 70）；期间一次 --help 探测因锁被占 skipped，曾短暂把 last_result 写成 skipped 错误，随后被该扫描结果覆盖。R2741 06:50 CST 底稿完好保存在 _r2741_x/fg_0650/，已备份到 _r2742_x/fg_baseline/；本轮沿用 07:09 CST 这次扫描结果（副本 _r2742_x/fg_0709/），未重复运行以免丢失增量。 4️⃣ 静号 GetXAPI user/search 用户对象只有 userName，按 R2741 方式先补 username/screen_name/public_metrics 再 filter，seen 20。 5️⃣ KW/mentions 15 次全部一次成功，无 429/503；无 lane deferred。 6️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功。
-- pushSha: （见下方提交后补记）
+- pushSha: 15f3b56
