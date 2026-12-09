@@ -64,4 +64,4 @@
 
 - dsNote: 批量筛选与候选复核均为 DeepSeek deepseek-flash：思考开启 finish=length 全 reasoning 无 content → 思考关闭+json_object 得 JSON。dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读，沿用 R2711/R2712 记录方式）
-- pushSha: 见 ROUND2713_RESULT.json
+- pushSha: 2cbeae8（数据 commit；RESULT 内 pushSha 于随后小提交补写）
