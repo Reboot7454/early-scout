@@ -1,0 +1,193 @@
+{
+ "round": 2757,
+ "at": "2026-12-10 12:03 CST",
+ "overlapCheck": "开跑 11:53 CST git pull：Already up to date，HEAD=origin/main=ab3d0f1（R2756 RESULT 补记），meta.round=2756；无 _r2757 目录、无雷达进程；follow_graph/ 与 R2756 收盘快照一致（11:41:39 CST）。写入前 12:01 CST 再 git pull 仍为 ab3d0f1 → 无同轮重叠。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 298,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 298,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 232,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "共享 0 + GetXAPI 主扫 298：UF 50、必盯 232（片内无重叠）、六薄栏独立 KW 6、核心栏 KW 5、薄栏 mentions 3（Starknet / Tape/电路 / GIWA）、其余 mentions 1（台子/Meme）；静号 1（GIWA user-search \"GIWA launch\"）。另：关注图谱 70（11:55 扫描）。",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（remaining 192 < 200）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 24.026,
+  "balance_total_close": 23.658,
+  "spendUsdEst": 0.368,
+  "note": "开跑 account_me 24.026（= R2756 收盘 24.026）；收盘 23.658。差额含关注图谱 70、UF 50、必盯 232、KW/mentions 15、静号 1。"
+ },
+ "ufCursor": {
+  "start": 1750,
+  "startHandle": "Puppet_pro",
+  "kept": 50,
+  "lastKept": "tryCashed",
+  "next": 1800,
+  "nextHandle": "SnipeTech_",
+  "wrap": false,
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（35 成功 / 15 个 404）",
+  "must": "user/tweets 232（18 段；212 成功 / 20 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "台子/Meme"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW（打新 kwCore）已跑",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW + 其余 mentions 台子/Meme 已跑",
+  "GO盘": "核心栏 KW 已跑",
+  "LayerZero": "薄栏独立 KW 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "GIWA": "薄栏独立 KW + 薄栏 mentions + 静号 user-search \"GIWA launch\" 已跑",
+  "DogeEVM": "薄栏独立 KW 已跑",
+  "BTC": "薄栏独立 KW 已跑",
+  "Starknet": "薄栏独立 KW + 薄栏 mentions 已跑"
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@numencash",
+   "reason": "GIWA 发射台（Ammora SDK 驱动），官号有帖但无 mint/预售钟点 → 维持 watch"
+  },
+  {
+   "handle": "@zayrotrade",
+   "reason": "GIWA Sepolia 永续 DEX，testnet 已 live、无新 mint 窗口 → watch"
+  },
+  {
+   "handle": "@CelesteDroper",
+   "reason": "Bulla launchpad GIWA Sepolia 更新；无 mint/预售窗口 → 维持 watch"
+  },
+  {
+   "handle": "@JoinKrater / @useCraftpad / @Lean4pad / @Ordcraft_World / @OrdVibeHQ / @0xlukewae / @QwaddlePad / @Reionchain / @LibertySwapFi / @onepumpcc / @brokepilled / @LimeUpOfficial / @runesbiz",
+   "reason": "前轮 watch 维持，本轮无官号确认 mint/预售窗口"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "关注图谱 smart 新增 1（去重）",
+   "reason": "@boardyai AI 社交引荐工具（基础设施）→ 不收；DS followGraphAdmit []"
+  },
+  {
+   "handle": "关注图谱 big 新增 21（去重）",
+   "reason": "多为新注册空号/个人号/KOL；@bulmolabs 批量转账工具（基础设施）、@vankorcoin $VANKOR 币叙事、@memefund_ Coming 2027、@sleighdotfun 无帖 → 不收；DS followGraphAdmit []"
+  },
+  {
+   "handle": "静号 user-search \"GIWA launch\" 1 用户",
+   "reason": "@VordaLaunch 库内；sentToReview 0 / skipped 1（already_in_library 1）"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 11:53–13:53 CST：DS le2h []；本地窗口关键词扫描亦无新的官号确认 ≤2h 窗口。已通知不重复：Quantum Koala、The Eyes、RATS CheesePad、HOODKIN、Chainbitz、KitzyClubz、DRACHENFLUG、Hoodwale、NEV4、Glass Launchpad $GLASS、Wasteland Skulls WL/Public。已知 >2h：Hood Pixel Army free mint 12-10 22:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GIWA",
+  "query": "GIWA launch",
+  "seen": 1,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 1,
+  "skipReasons": {
+   "already_in_library": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2757 → GIWA \"GIWA launch\"；GetXAPI user/search 返回 1 个用户（has_more=true，不翻页）；规范化 userName→username 后过滤。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "11:55 CST 本 executor 运行 python3 scripts/follow_graph_scan.py（未加 --help，ok，errors 0，calls 70）；对比底稿 _r2757_x/fg_baseline/（= R2756 收盘快照 11:41 CST）",
+  "newSmartFollows": 1,
+  "newBigFollowers": 21,
+  "lastResultCounts": {
+   "newSmart": 1,
+   "newBig": 26
+  },
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "last_result big 26 含同一号被多个大号关注的重复；与底稿按快照集合差去重 smart 1 / big 21 → 不收"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 11:56 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 12:01 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读（关注图谱已覆盖）",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：先思考开启，finish=length（max_tokens 6000 全被 reasoning 用完，content 0 字符，无 JSON）→ 立刻改「思考关闭 + json_object」重试一次，finish=stop，可解析 JSON：admit 0，watch 41（多为维持 watch），le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送成功",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "1800 @SnipeTech_",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "DogeEVM"
+ },
+ "nextRotationBasis": "薄栏 mentions 两组交替：偶数轮 DogeEVM/LayerZero/BTC → R2758 偶数。其余 mentions 5 轮循环（R2757 台子/Meme）→ R2758 GO盘。静号 11 栏循环（R2757 GIWA）→ R2758 DogeEVM（silent_accounts.py plan --round 2758）。",
+ "ufNext": "1800 @SnipeTech_",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "GO盘"
+ ],
+ "silentNext": "DogeEVM",
+ "anomalies": [
+  "重叠检查：无同轮重叠。",
+  "UF、必盯（4 个并行分段 worker）、KW/mentions（薄栏独立 KW → 静号 → 核心栏 KW → mentions）、关注图谱并行。",
+  "UF 50 号：35 成功 / 15 个 404；必盯 232 号：212 成功 / 20 个 404（只记录未删名单）。",
+  "KW/mentions 15 次全部一次成功；无 lane deferred。",
+  "静号 \"GIWA launch\" 仅返回 1 个用户（库内），未翻页。",
+  "DS 思考开启 finish=length 无 JSON → 思考关闭 + json_object 重试成功。",
+  "关注图谱：last_result big 26 → 去重 21。",
+  "共享 remaining 192 tight → 付费 GetXAPI ample；未调用共享 X 连接器，未申请审批。"
+ ],
+ "pushSha": "7e5d5c1",
+ "pushShaData": "7e5d5c1",
+ "pushShaResult": null
+}
