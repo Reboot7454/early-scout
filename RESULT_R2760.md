@@ -93,4 +93,4 @@
  6️⃣ DeepSeek 本轮 admit @premonkeys，但 R2759 后补漏已记 notAdmitted（bio-only 0 帖）→ 本轮未建卡。
  7️⃣ discord_pending_candidates.json 为未跟踪文件（脚本输出），未提交。
 
-- pushSha: PENDING
+- pushSha: 148c25f（数据 + docs + follow_graph + RESULT 同一提交）
