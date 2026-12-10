@@ -174,6 +174,7 @@ KW_CORE_IMPROVED = {
     "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist) -is:retweet -giveaway',
     "挖矿": '("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate") (launch OR testnet OR "coming soon" OR fair) -is:retweet',
     "台子/Meme": '(launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet) -is:retweet',
+    "CAS20": '("CAS20 launchpad" OR "CAS20 pad" OR "CAS20 meme" OR "for CAS20" OR "0xCA520") -is:retweet',
     "GO盘": '("GO盘" OR "GO launch" OR "AR launch") -is:retweet',
     "Elysium": '(Elysium OR Enter_Elysium) (mint OR launch OR testnet OR "coming soon") -is:retweet',
 }
@@ -212,6 +213,8 @@ CAT_MAP = {
     "meme": "台子/Meme",
     "台子": "台子/Meme",
     "台子/meme": "台子/Meme",
+    "cas20": "台子/Meme",
+    "cas-20": "台子/Meme",
     "挖矿": "挖矿",
     "打新": "打新",
 }
@@ -334,6 +337,7 @@ def screen_batch_with_ds(rule_text: str, handles: list[str], info_text: str, twe
         "website(\"官网URL或空\"), isLe2h(false), launchWindow(\"若官号确认≤2h开盘写时间如 17:30 CST，否则空\").\n"
         "补充铁律：\n"
         "- 极早期纯视频/图片预热官号必收：若官号推文极少（如 tw<=10）、低关注（fwing<=10）、有独立官网或项目定位且发布了预告视频/图片（标有 media=video 或 media=photo，特别是高浏览/高互动或 Discord `#alpha-1` / 聪明号捕获的极早期项目），即使正文仅短链或 emoji 无文字“soon”，仍按极早期官号预告予以 admit 收录（不可因“无文字内容”放入 watch）；\n"
+        "- BNB Chain CAS20 / BEP-702 / BEP-703 生态极早期发射台（launchpad）、meme pad 及合规资产/代币首发项目（如 @buisb_ai 类型），只要官号处于极早期且仍可参与/未正式开盘，均予以 admit 收录（发射台入「台子/Meme」，具体资产/代币首发入「打新」）；纯新闻科普解读 CAS20 标准的媒体/KOL 号不收；\n"
         "- focus 一律 false（除非 squeekchain / 仓鼠实体 PoW 玩具链）；\n"
         "- Elysium 仅明确 On testnet 或 Announced 具体部署才入「Elysium 生态」，perpme/branchpoint/outrive 硬排除；\n"
         "- 自称 LayerZero 未核验则 lzVerified=false 且进「台子/Meme」；\n"
@@ -830,7 +834,7 @@ def main() -> int:
         "--round-dir", str(work_dir),
         "--raw", str(raw_file),
         "--library", str(data_path),
-        "--tiers", "ABCD",
+        "--tiers", "ABCDE",
         "--max", "0",
     ]
     prom_res = subprocess.run(prom_cmd, capture_output=True, text=True, check=False)
@@ -956,7 +960,7 @@ def main() -> int:
     skipped_big: list[str] = []
     skipped_old_personal: list[str] = []
     probed_keys: list[str] = []
-    project_bio_re = re.compile(r"\b(mint|launch|launchpad|protocol|chain|nft|dex|token|evm|pow|miner|mining|pad|defi|agent|zk|rollup|l1|l2|waitlist|whitelist)\b|发币|挖矿|打新|协议|官号", re.I)
+    project_bio_re = re.compile(r"\b(mint|launch|launchpad|protocol|chain|nft|dex|token|evm|pow|miner|mining|pad|defi|agent|zk|rollup|l1|l2|waitlist|whitelist|cas20|cas-20|rwa|stablecoin|bep-?702|bep-?703|compliant asset|bnbchain|bsc)\b|发币|挖矿|打新|协议|官号", re.I)
 
     def _probe_bucket(bucket_dict: dict[str, dict], live_cap: int, probe_cap: int, out_live: list[str]) -> None:
         probed = 0

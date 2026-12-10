@@ -55,7 +55,7 @@ import sys
 from collections import OrderedDict, defaultdict
 
 KW_PREFIXES = ("kwcore_", "kwthin_", "men_")
-LANE_PRIORITY = ["挖矿", "台子/Meme", "GO盘", "Elysium", "LayerZero", "BTC", "GIWA", "Tape/电路", "DogeEVM", "Starknet", "打新"]
+LANE_PRIORITY = ["挖矿", "台子/Meme", "CAS20", "GO盘", "Elysium", "LayerZero", "BTC", "GIWA", "Tape/电路", "DogeEVM", "Starknet", "打新"]
 TIER_ORDER = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4}
 TIER_LABEL = {
     "A": "帖内官方 X 链接",
@@ -84,6 +84,7 @@ PLATFORM_HANDLES = {
     Blizzard_Ent Warcraft discord X wublockchain12 BitcoinMagazine DocumentingBTC KaitoAI
     justinsuntron WrappedBTC EliBenSasson myBraavos ready__x MyDogeCTO MyDoge MyDogeUpdate
     fireblocks coinbase kraken okx bybit BitgetWallet uniswap Uniswap pancakeswap
+    cz_binance binancezh BinanceWallet heyibinance
     """.split()
 }
 
@@ -96,7 +97,8 @@ REVIEWER_BIO = re.compile(
 PROJECT_BIO = re.compile(
     r"\b(launchpad|launch pad|protocol|network|chain|layer\s?[12]|l1|l2|dex|exchange|perps?|"
     r"miner|mining|pow|proof[- ]of[- ]work|platform|app|marketplace|wallet|bridge|oft|"
-    r"official|ecosystem|pad|meme|token|nft|collection|fair[- ]launch|defi|ai agents?)\b|"
+    r"official|ecosystem|pad|meme|token|nft|collection|fair[- ]launch|defi|ai agents?|"
+    r"cas20|cas-?20|rwa|stablecoin|compliant asset|bep-?702|bep-?703)\b|"
     r"发币|台子|挖矿|协议|官方",
     re.I,
 )
@@ -114,6 +116,7 @@ LIST_POST = re.compile(
 FIRST_PERSON = re.compile(
     r"\b(introducing|we built|we are building|we're building|we launched|we are launching|"
     r"we're launching|we(?:'ve| have) built|our (?:launchpad|protocol|miner|chain|app|platform|token|engine)|"
+    r"building\s+(?:the\s+|a\s+|an\s+)?(?:first\s+|new\s+)?(?:cas20|launchpad|protocol|dex|meme|platform)|"
     r"announcing)\b|我们",
     re.I,
 )
