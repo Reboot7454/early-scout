@@ -1,0 +1,319 @@
+{
+ "round": 2764,
+ "at": "2026-12-10 16:19 CST",
+ "overlapCheck": "开跑 16:06 CST：无 _r2764* 目录、无运行中的 early-scout 雷达流水线进程（uf_tweets/must_ut/fetch/follow_graph/ds）；两个已跟踪 pyc 被删导致 git pull --rebase 失败 → git checkout -- 恢复 scripts/__pycache__ 两个 pyc 后 git pull：Already up to date（HEAD = origin/main = 0e0f954）；未跟踪文件未动 → 无重叠，开跑 R2764。UF 只启动 1 个 uf_tweets 进程。写库前 16:16 CST git fetch：远端 main 仍 0e0f954（本地 follow_graph 改动为本轮关注图谱产物，未丢 data.json 改动）。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 293,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 293,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 227,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsExtra": {
+  "followGraph": 70,
+  "candidateReviewUserTweets": 29,
+  "candidateReviewUserInfo": 29,
+  "accountMe": 2
+ },
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（stored remaining 192）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏；未调用共享 X 连接器，未申请审批",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 21.227,
+  "balance_total_close": 20.806,
+  "spendUsdEst": 0.421,
+  "note": "开跑 balance_total 21.227（= R2763 收盘）→ 收盘 20.806，含本轮关注图谱 70 次与候选复核"
+ },
+ "ufCursor": {
+  "start": 2100,
+  "startHandle": "novemberrain_rh",
+  "kept": 50,
+  "lastKept": "jesterdotfun",
+  "next": 2150,
+  "nextHandle": "blackwater_z26",
+  "wrap": false,
+  "overlapWithThin": [
+   "Zer0_Machines",
+   "kangozro",
+   "tapemineworld",
+   "SleeperDragons",
+   "Chimi_Giwa"
+  ]
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（37 成功 / 13 个 404）",
+  "must": "user/tweets 227（18 段；207 成功 / 20 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "admissionRuleApplied": true,
+ "admissionRuleFiles": [
+  "_r2764_x/ds_prompt.json"
+ ],
+ "admissionRuleNote": "实际发送的 DeepSeek 筛选提示 _r2764_x/ds_prompt.json 经 python3 scripts/ensure_admission_rule.py 打印 admissionRuleApplied=true；「规则：」最前面为 ADMISSION_RULE.md 6 条原文，含「没有具体 mint/预售钟点，不能因此不收录」。文案 DeepSeek 只写卡片文案，不做筛选。",
+ "timelineBuilder": "scripts/build_cand_timeline.py（--round-dir _r2764_x --tweets _r2764_x/review_tweets.json --info _r2764_x/review_info.json --sources _r2764_x/cand_sources.json → _r2764_x/cand_info.txt、cand_tweets.txt；handles=22）",
+ "enforceAdmissionAfterDs": true,
+ "overrideHandles": [],
+ "enforceAdmissionNote": "DeepSeek 返回之后、写 data.json 之前运行 python3 scripts/enforce_admission_after_ds.py --decisions _r2764_x/ds_out_off.txt --evidence _r2764_x/review_info.json --evidence _r2764_x/review_tweets.json --library data.json --report _r2764_x/enforce_admission.json → candidates=22 overrides=0 overrideHandles=[]",
+ "newThisRound": [
+  "strays-nft"
+ ],
+ "admitted": [
+  {
+   "id": "strays-nft",
+   "name": "strays",
+   "handle": "@0xstraysnft",
+   "lane": "打新",
+   "reason": "关注图谱 smart 新增；官号原创帖 11-25「pikastrays coming soon」、12-03「strays mint page nearly done supply 69k」、12-05「10 gtd wl」，未见 mint 已开；DeepSeek admit"
+  }
+ ],
+ "dsAdmitNotBuilt": [
+  {
+   "handle": "@Robn_NFT",
+   "dsDecision": "admit",
+   "roundDecision": "reject（已开铸）",
+   "reason": "Discord gap_11；官号 12-07 12:48 CST「hood's open. ogs mint free.」附 OpenSea；OpenSea drop mintStatus=MINTING，公售阶段 2026-12-07 17:00 CST 起，已铸 1,558/5,555，二级在售 82 件 → 按「已发币上线…仍不收」及 R2759「已开铸」先例不建卡"
+  }
+ ],
+ "watchRejudged": [
+  {
+   "handle": "@QwaddlePad",
+   "result": "watch",
+   "reason": "本轮重拉官号：NFT launchpad/marketplace 基础设施"
+  },
+  {
+   "handle": "@buisb_ai",
+   "result": "watch",
+   "reason": "本轮重拉官号：CAS20 发射台基础设施；官帖「We are here Waiting #CAS20」"
+  },
+  {
+   "handle": "@aevionlabs",
+   "result": "watch",
+   "reason": "本轮重拉官号：研发工作室 + SOLSPARK 发币台子，无新证据表明非基础设施"
+  },
+  {
+   "handle": "@gremlinzz_co",
+   "result": "watch",
+   "reason": "本轮重拉：GetXAPI 仍 404"
+  },
+  {
+   "handle": "@StarkQuanta",
+   "result": "watch",
+   "reason": "本轮重拉：GetXAPI 仍 404"
+  },
+  {
+   "handle": "@nooddies_hood",
+   "result": "watch",
+   "reason": "本轮重拉：官号 0 帖，bio 无预告用语"
+  },
+  {
+   "handle": "@AbraxusAvatars",
+   "result": "watch",
+   "reason": "本轮重拉：Zealy 活动与供应调整，无 mint 预告"
+  },
+  {
+   "handle": "@LeanLaunchSol",
+   "result": "watch",
+   "reason": "本轮重拉：Solana launchpad 台子，无新证据表明非基础设施"
+  },
+  {
+   "handle": "@porter_pad",
+   "result": "watch",
+   "reason": "本轮重拉：0 帖，Solana 抗量子发币基础设施"
+  },
+  {
+   "handle": "@hiendexe",
+   "result": "watch",
+   "reason": "本轮重拉：官号 2 帖仅寒暄，无预告"
+  },
+  {
+   "handle": "@zerogasnft",
+   "result": "watch",
+   "reason": "本轮重拉：0 帖，bio 无预告"
+  },
+  {
+   "handle": "@CinderboundNFT",
+   "result": "watch",
+   "reason": "本轮重拉：0 帖，bio 叙事，无预告"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@QwaddlePad",
+   "reason": "NFT launchpad/marketplace 基础设施"
+  },
+  {
+   "handle": "@buisb_ai",
+   "reason": "CAS20 发射台基础设施"
+  },
+  {
+   "handle": "@aevionlabs",
+   "reason": "研发工作室 / Solana 发币台子 SOLSPARK"
+  },
+  {
+   "handle": "@gremlinzz_co",
+   "reason": "GetXAPI 404，无法核实官号"
+  },
+  {
+   "handle": "@StarkQuanta",
+   "reason": "GetXAPI 404，无法核实官号"
+  },
+  {
+   "handle": "@nooddies_hood",
+   "reason": "官号 0 帖，无官号自述预告"
+  },
+  {
+   "handle": "@AbraxusAvatars",
+   "reason": "Zealy 活动与供应调整，无 mint 预告"
+  },
+  {
+   "handle": "@LeanLaunchSol",
+   "reason": "Solana launchpad 台子"
+  },
+  {
+   "handle": "@porter_pad",
+   "reason": "0 帖，Solana 发币基础设施"
+  },
+  {
+   "handle": "@hiendexe",
+   "reason": "官号 2 帖仅寒暄，无预告"
+  },
+  {
+   "handle": "@zerogasnft",
+   "reason": "0 帖，bio 无预告"
+  },
+  {
+   "handle": "@CinderboundNFT",
+   "reason": "0 帖，bio 叙事，无预告"
+  },
+  {
+   "handle": "@GRIDRIVALSRH",
+   "reason": "Discord gap_10；官号自述「it's just an idea right now」，概念图阶段，无 mint 预告"
+  },
+  {
+   "handle": "@qybertechHQ",
+   "reason": "关注图谱 big 新增；0 帖，bio 仅项目介绍，无预告"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@Robn_NFT",
+   "reason": "DS admit；OpenSea 显示 mint 进行中（公售 12-07 17:00 CST 起，已铸 1,558/5,555）→ 已开铸，不建卡"
+  },
+  {
+   "handle": "@KenomicAI",
+   "reason": "AI 发币平台（基础设施）；第三方称 Keniverse free mint，官号未确认"
+  },
+  {
+   "handle": "@useapprvd",
+   "reason": "行情分析号"
+  },
+  {
+   "handle": "@Proofmintio",
+   "reason": "GPU 挖矿已上线（12-10 12:03 CST），12-16 开交易"
+  },
+  {
+   "handle": "@FelineFiendz",
+   "reason": "2022 年老项目"
+  },
+  {
+   "handle": "@runesbiz",
+   "reason": "无 mint 预告（前轮 watch）"
+  },
+  {
+   "handle": "@__sorh",
+   "reason": "个人号"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 16:06–18:06 CST。无新的官号确认 ≤2h 窗口（DS le2h []）。Qrystal 19:00 CST、Quantum Hood 20:00 CST、Hood Pixel Army 22:00 CST 均 >2h。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "GO盘",
+  "query": "GO launch",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "posts_unknown": 20
+  },
+  "note": "20 个多为老牌 GO Launcher/营销/太空发射号；唯一加密相关 @golaunchdotdev 为 Solana 拍照发币台子（基础设施）。filter 首跑 seen=0 因 GetXAPI 用户对象字段为 userName，补 username 字段后重跑 seen=20。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 16:07 CST 实际运行 python3 scripts/follow_graph_scan.py（结果 _r2764_x/follow_graph_last_result_r2764.json）；对比底稿 _r2764_x/fg_baseline_snapshot_r2763close.json（R2763 收盘快照）",
+  "newSmartFollows": 2,
+  "newBigFollowers": 82,
+  "reviewed": [
+   "@0xstraysnft",
+   "@MakeITFnF",
+   "@useapprvd",
+   "@qybertechHQ",
+   "@Cook_Trades",
+   "@vexo_xyz"
+  ],
+  "admitted": 1,
+  "admittedIds": [
+   "strays-nft"
+  ]
+ },
+ "discordRawDiff": {
+  "ran": true,
+  "pendingNotInLibraryOpen": 2362,
+  "pendingNotInLibraryAfter": 2362,
+  "admittedFromDiscord": 0,
+  "admittedIds": [],
+  "note": "raw/ 最新抓取 15:54 CST（catchup_*.json，已被 15:59 CST Discord 补漏处理，补进 2048-life / mask-crime / lion-hood，不重复建卡）。优先频道剩余库外号多为个人号/基础设施/已发币；Discord 来源送审 @Robn_NFT（DS admit → 已开铸不建卡）、@GRIDRIVALSRH（watch）、@Proofmintio / @FelineFiendz / @runesbiz（reject）、@__sorh（个人号）"
+ },
+ "discordPeekDeferred": true,
+ "discordPeekNote": "raw/ 最新抓取 2026-12-10 15:54 CST，无比 15:59 CST Discord 补漏更新的抓取 → discordPeekDeferred=true（需要父侧用浏览器补抓 Discord）。",
+ "softDebt": "www.canton.network 200；glazecorp.io 429；playground.token.works 200（16:09 CST 探测）→ cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 16:17 CST",
+ "docsSynced": true,
+ "dsFallback": false,
+ "dsNote": "DeepSeek deepseek-flash：筛选思考开启 finish=length、content 为空 → 立刻思考关闭 + json_object 重试成功（admit 2 / watch 15 / reject 5）；文案思考关闭 + json_object。dsFallback=false",
+ "notify": true,
+ "notifyReason": "真新收录 1 张（strays-nft）",
+ "alertMessage": "【早期打新雷达 R2764】新收录 1 张：strays（@0xstraysnft，打新）— 关注图谱 smart 新增；官号原创帖「pikastrays coming soon」「strays mint page nearly done supply 69k」「10 gtd wl」，未见 mint 已开。DS 另判 admit 的 @Robn_NFT 经 OpenSea 核实已开铸（1,558/5,555），不建卡。无 ≤2h 官号确认开盘。面板 https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "2150 @blackwater_z26",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "打新"
+  ],
+  "silentNext": "LayerZero（scripts/silent_accounts.py plan --round 2765 → \"LayerZero OFT\"）"
+ },
+ "pushSha": null
+}
