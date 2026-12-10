@@ -36,6 +36,13 @@ Fixes 2026-12-10 (after R2760 / R2761):
     that is not followed by a newer own preview post, shows the participation
     window already closed (final snapshot, comment/WL locks in, deadline passed,
     已截止, 快照已过, closed applications). R2760 @h00dr00st is the example.
+  * Hole 3 (R2762 @quantumratsnft): a bare "soon" no longer counts as preview
+    language. Only preview phrases count: mint soon, coming soon, drops soon,
+    dropping soon, opening soon, launch(ing) soon, soon on <X>, free mint,
+    whitelist/waitlist/allowlist open, applications open/live, grab wl, vip list,
+    on the way, secure your spots, 即将…, 敬请期待. A narrative closer "More soon",
+    "Winners announced soon", "see you soon" is not a preview, and a bio
+    "Coming On ?" is not "coming soon".
   It prints every override and every blocked near-miss, and writes a report JSON.
   It does NOT write data.json. The round executor adds the overridden cards.
 
@@ -67,7 +74,11 @@ ROOT = Path(__file__).resolve().parent.parent
 # ---------------------------------------------------------------- preview language
 PREVIEW_PATTERNS = [
     r"mint\s*soon", r"coming\s*soon", r"drops?\s*soon", r"dropping\s*soon",
-    r"opening\s*soon", r"launch(?:ing)?\s*soon", r"soon\s+on\b", r"\bsoon\b",
+    r"opening\s*soon", r"launch(?:ing)?\s*soon", r"soon\s+on\b",
+    # NOTE: no bare r"\bsoon\b". R2762 @quantumratsnft was overridden to admit only
+    # because its narrative own post ended with "More soon" (bio "Coming On ?").
+    # A bare "soon" without mint/coming/launch/drop/opening/whitelist context is not
+    # an official preview (fix 2026-12-10 after R2762).
     r"free\s*mint", r"freemint", r"grab\s*(?:your\s*)?wl\b", r"\bwl\s*(?:is\s*)?open",
     r"whitelist\s*(?:is\s*)?(?:open|live)", r"waitlist\s*(?:is\s*)?(?:open|live)",
     r"allowlist\s*(?:is\s*)?(?:open|live)", r"applications?\s*(?:is\s*|are\s*)?(?:open|live)",

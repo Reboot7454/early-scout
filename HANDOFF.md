@@ -89,6 +89,13 @@
   - 库内 hood-roost 卡（R2760 由旧兜底加入）本次未删，仍在 data.json。
   - DeepSeek 提示的时间线：没有共用的提示构建脚本。R2760/R2761 是各轮目录里临时写的 `_rNNNN_x/cand_evidence.py`，它只列最新 7 条官号原创帖（`own[:7]`），标题却写全部条数（含转推）；R2759 提示里 @superslimes 标题「21 条」只列了 6 条，漏了 12-04 00:08 CST「Then it's SLIME TIME … VIP LIST」。本次没有改这些临时脚本，也没有新建构建脚本。
   - 这只修了兜底脚本的两处漏洞，不等于雷达完全修好；要等后续整轮按这个结果落库再判断。
+- **2026-12-10 15:30 CST 修漏洞 3（scripts/enforce_admission_after_ds.py）：裸「soon」不再算预告**：
+  - R2762 兜底只因 @quantumratsnft 唯一一条官号原创帖（12-10 14:13 CST）结尾的叙事句「More soon」，把它从观察改成收录；bio 是「2000 Pixel Rats Collection Coming On ?」，DeepSeek 判的是「官帖仅叙事，无明确 mint 预告」。
+  - 改法：从预告用语里删掉裸 `\bsoon\b`。仍算预告的：mint soon、coming soon、drops soon、dropping soon、opening soon、launch(ing) soon、soon on <X>、free mint、whitelist/waitlist/allowlist open、applications open/live、grab wl、vip list、on the way、secure your spots、即将…、敬请期待（bio 同样算）。「More soon」「Winners announced soon」「see you soon」这类没有 mint/coming/launch/drop/opening/whitelist 语境的 soon 不算；「Coming On ?」不算 coming soon。
+  - 保留漏洞 1、2 的修法：仅 bio / 0 帖不排除官号 bio 自述预告；窗口已关闭（DS 理由或之后没有更新预告的官号帖）不覆盖。
+  - 回测（各轮写库前的 data_pre_apply 库）：R2762 → 覆盖 0 个，@quantumratsnft 不再覆盖（原：覆盖）。R2761 → 仍覆盖 @goblinversenft、@holdryn、@premonkeys、@mutro_nfts。R2760 → 仍覆盖 @goblinversenft、@holdryn；@h00dr00st 仍不覆盖（窗口已关闭）。R2759（补漏前库）→ 仍覆盖 @superslimes（bio「Mint soon」）、@fomo_bois、@premonkeys。用当前库 data.json（R2762）回放时，这些号都已在库里，脚本显示 skip (already in library)。
+  - 库内 quantum-rats-nft（R2762 由兜底误加）和 hood-roost（R2760 由旧兜底误加）本次都没删，仍在 data.json。
+- **DeepSeek 提示时间线（2026-12-10 15:30 CST）**：R2760/R2761/R2762 各轮目录里的临时 `_rNNNN_x/cand_evidence.py` 基本相同（只差轮次目录），仍只列最新 7 条官号原创帖，标题写全部条数（含转推）。这些临时脚本没改、也没提交。新增可复用脚本 `scripts/build_cand_timeline.py`：标题写「共 N 条（官号原创 X 条，转推 Y 条）；下列官号原创 最新 K 条 + 较早含预告用语 M 条」，列出最新 7 条官号原创帖，再补上更早的、含预告用语的官号原创帖（标 `[较早预告帖]`）；预告用语直接 import 兜底脚本的匹配，裸 soon 不算。回放 R2759 存档：@superslimes 标题「共 21 条（官号原创 9 条，转推 12 条）」，补进了 12-04 00:08 CST「Then it's SLIME TIME … VIP LIST」。用法：`python3 scripts/build_cand_timeline.py --round-dir _rNNNN_x [--tweets 本轮 --tweets 上轮] [--info 本轮 --info 上轮]`，输出 `<轮次目录>/cand_info.txt`、`cand_tweets.txt`（可用 --out-* 改到别处）。下一轮起请用它，不要再复制临时脚本。已知小噪声：兜底脚本的「on the way」会把「an opportunity on the way to $100K」这类句子也当预告用语，时间线里可能多列一条较早帖；兜底本身对这类号仍按 DS 理由（基础设施等）排除。
 
 ## 7. 通知
 
