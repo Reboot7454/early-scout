@@ -29,7 +29,8 @@ zoneHint:同上五栏之一, admit:true/false, reason:一句。
 规则：尽量早期优先；无推特不 admit；仅名字含 OFT/Omnichain 不算 LayerZero，需明确 LZ 生态才进 LayerZero。"""
 
 SYSTEM_ADMIT = """你是早期收录筛选器。只输出 JSON：{"admit":[{id,reason}],"skip":[{id,reason}]}。
-无推特 skip；已过热/无早期窗口 skip；极早期 mint/launch/fair-launch/挖矿/GO/LZ 可 admit。"""
+无推特 skip；已过热/无早期窗口 skip；极早期 mint/launch/fair-launch/挖矿/GO/LZ 可 admit。
+""" + "\n" + (Path(__file__).resolve().parents[1] / "ADMISSION_RULE.md").read_text(encoding="utf-8")
 
 SYSTEM_ALERT = """根据给定新增与可操作项，写一句短中文 alert（含面板链接占位 PANEL）。只输出 JSON：{"alertMessage":"..."}。"""
 
