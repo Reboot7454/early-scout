@@ -1,0 +1,287 @@
+{
+ "round": 2760,
+ "at": "2026-12-10 14:00 CST",
+ "overlapCheck": "开跑 13:47 CST git pull Already up to date（远端 9f85230）；无 _r2760* 雷达流水线进程 → 无重叠。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 293,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 293,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 227,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsExtra": {
+  "followGraph": 70,
+  "candidateReviewUserTweets": 22,
+  "candidateReviewUserInfo": 19,
+  "accountMe": 1
+ },
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（remaining 192）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 22.763,
+  "balance_total_close": 22.422,
+  "spendUsdEst": 0.341,
+  "note": "R2759 收盘 22.839；13:46 关注图谱扫描后 22.763"
+ },
+ "ufCursor": {
+  "start": 1900,
+  "startHandle": "KToonsNFT",
+  "kept": 50,
+  "lastKept": "DeadZonecrypto",
+  "next": 1950,
+  "nextHandle": "zolkdotio",
+  "wrap": false,
+  "overlapWithThin": [
+   "LingxiPet",
+   "LaunchOnPangea",
+   "DoyakFun",
+   "ITSMEkkdot",
+   "ARIWA_on_Giwa"
+  ]
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（38 成功 / 12 个 404）",
+  "must": "user/tweets 227（18 段；207 成功 / 20 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "打新"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "admissionRuleApplied": true,
+ "admissionRuleFiles": [
+  "_r2760_x/ds_prompt.json",
+  "_r2760_x/ds_copy_prompt.json"
+ ],
+ "admissionRuleNote": "两个实际发送的 DeepSeek 提示均经 scripts/ensure_admission_rule.py 打印 admissionRuleApplied=true，含原文「没有具体 mint/预售钟点，不能因此不收录」。",
+ "enforceAdmissionAfterDs": true,
+ "overrideHandles": [
+  "@h00dr00st"
+ ],
+ "newThisRound": [
+  "moripals-hood",
+  "quantum-hood",
+  "tenzi",
+  "mintsuki",
+  "moomis",
+  "wizdom-ai",
+  "hood-roost"
+ ],
+ "admitted": [
+  {
+   "id": "moripals-hood",
+   "name": "Moripals Hood",
+   "lane": "打新",
+   "x": "https://x.com/moripalshood",
+   "chain": "Robinhood Chain",
+   "source": "Discord gap_9",
+   "basis": "官号原创帖 12-07 11:46 CST「3,333 Moripals on Robinhood Chain. GTD free, FCFS 0.000165 ETH, public 0.00066 ETH. … Drop soon on OpenSea.」"
+  },
+  {
+   "id": "quantum-hood",
+   "name": "Quantum Hood",
+   "lane": "打新",
+   "x": "https://x.com/Quantum_hood",
+   "chain": "Robinhood Chain",
+   "source": "Discord gap_8",
+   "basis": "官号原创帖 12-09 16:30 CST「QUANTUM HOOD MINT TOMORROW! … Time: 12:00 UTC」→ mint 12-10 20:00 CST"
+  },
+  {
+   "id": "tenzi",
+   "name": "TENZI",
+   "lane": "打新",
+   "x": "https://x.com/TenziToken",
+   "chain": "BNB Chain",
+   "source": "Discord gap_15",
+   "basis": "官号原创帖 12-06 04:24 CST「… Now, we're almost ready to open the doors.」；bio「5,000 Genesis Spots」"
+  },
+  {
+   "id": "mintsuki",
+   "name": "Mintsuki",
+   "lane": "打新",
+   "x": "https://x.com/Mintsukioo",
+   "chain": "Robinhood Chain",
+   "source": "观察名单重判（R2759 watch）；Discord gap_4",
+   "basis": "官号「Mintsuki is coming」「the Mintsuki Waifu Society is open」"
+  },
+  {
+   "id": "moomis",
+   "name": "Moomis",
+   "lane": "打新",
+   "x": "https://x.com/RobinMoomis",
+   "chain": "Robinhood Chain",
+   "source": "观察名单重判（R2759 watch）；Discord alpha-1",
+   "basis": "官号 12-09 01:41 CST「The club is open. get in now ↓ https://Moomis.xyz」"
+  },
+  {
+   "id": "wizdom-ai",
+   "name": "Wizdom.AI",
+   "lane": "打新",
+   "x": "https://x.com/WizdomNFT_RH",
+   "chain": "Robinhood Chain",
+   "source": "观察名单重判（R2759 watch）；Discord alpha-1-backup",
+   "basis": "官号 12-06 23:25 CST「Get your own AI agent … Apply here: https://www.wizdomnft.xyz/#mint」；bio「Coming soon on @Robinhoodcrypto」"
+  },
+  {
+   "id": "hood-roost",
+   "name": "H00d R00st / Roost Punks",
+   "lane": "打新",
+   "x": "https://x.com/H00dR00st",
+   "chain": "Robinhood Chain",
+   "source": "机械复核覆盖（enforce_admission_after_ds OVERRIDE watch→admit）；OwlLfg 第三方列表",
+   "basis": "官号原创帖 12-04 01:45 CST「Roost Punks GTD application is Open 1111 FREE MINT on Robinhood」；DS 本轮 watch（GTD 申请/快照 12-06 已过）"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@QwaddlePad",
+   "reason": "NFT launchpad/marketplace 基础设施"
+  },
+  {
+   "handle": "@buisb_ai",
+   "reason": "CAS20 发射台，基础设施"
+  },
+  {
+   "handle": "@GoblinVerseNFT",
+   "reason": "官号 0 帖，仅 bio「Coming soon on Ethereum」"
+  },
+  {
+   "handle": "@Holdryn",
+   "reason": "官号 0 帖，仅 bio「3500 free mint … launching soon」"
+  },
+  {
+   "handle": "@aevionlabs",
+   "reason": "关注图谱 big 新增；工作室「Project 001 — Coming soon」，无具体项目"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@basemintlaunch",
+   "reason": "关注图谱 smart 新增；bio「Live on Base」，launchpad 已上线"
+  },
+  {
+   "handle": "@usepropium",
+   "reason": "关注图谱 smart 新增；PropiumVault 已 live on Elysium，$PROP 已上线"
+  },
+  {
+   "handle": "@cantileverliq",
+   "reason": "关注图谱 smart 新增；$CLIQ 已发币"
+  },
+  {
+   "handle": "@Proofmintio",
+   "reason": "关注图谱 big 新增；$PROOF 挖矿已 live（12-10 12:03 CST）"
+  },
+  {
+   "handle": "@KenomicAI",
+   "reason": "第三方提及 Keniverse free mint，官号未发；成熟 testnet 平台"
+  },
+  {
+   "handle": "@AnthroAnts",
+   "reason": "$ANTS 已发币 meme"
+  },
+  {
+   "handle": "@premonkeys",
+   "reason": "DS 本轮 admit，但 R2759 后补漏 meta.postR2759DiscordAdds.notAdmitted 记「bio-only，0 帖，弱」→ 本轮不建卡"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 13:47–15:47 CST：DS le2h []；无新的官号确认 ≤2h 窗口。Quantum Hood 官号 mint 12-10 20:00 CST（>2h）。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Starknet",
+  "query": "Starknet mint",
+  "seen": 13,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 13,
+  "skipReasons": {
+   "posts_unknown": 12,
+   "protected": 1
+  }
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "沿用 13:46 CST 误调用扫描结果 _r2760_x/follow_graph_last_result_1346.json；对比底稿 _r2760_x/fg_baseline_snapshot_r2759close.json（R2759 收盘 12:52 CST）；本轮未再运行 follow_graph_scan.py",
+  "newSmartFollows": 16,
+  "newBigFollowers": 129,
+  "newBigUnique": 116,
+  "newSmartNotInLibrary": 15,
+  "newBigNotInLibrary": 129,
+  "reviewed": [
+   "@basemintlaunch",
+   "@usepropium",
+   "@cantileverliq",
+   "@Proofmintio",
+   "@aevionlabs"
+  ],
+  "admitted": 0,
+  "admittedIds": []
+ },
+ "discordRawDiff": {
+  "ran": true,
+  "pendingNotInLibraryOpen": 2316,
+  "pendingNotInLibraryAfter": 2310,
+  "admittedFromDiscord": 6,
+  "admittedIds": [
+   "moripals-hood",
+   "quantum-hood",
+   "tenzi",
+   "mintsuki",
+   "moomis",
+   "wizdom-ai"
+  ]
+ },
+ "discordPeekDeferred": true,
+ "discordPeekNote": "raw/ 最新消息 a3_1 12:26 CST、smart-accounts-tracker 12:21 CST、alpha-1 11:00 CST，文件 mtime 12:40 CST → 无更新抓取。",
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 13:50 CST"
+ },
+ "docsSynced": true,
+ "dsFallback": false,
+ "dsNote": "DeepSeek deepseek-flash：筛选思考开启 finish=length 空 → 思考关闭+json_object 成功（admit 7 / watch 6 / reject 6）；文案思考关闭+json_object 成功。",
+ "notify": true,
+ "notifyReason": "7 张真新收录",
+ "alertMessage": "【早期打新雷达 R2760】\n本轮新收录 7 个：Moripals Hood（打新/Robinhood Chain·OpenSea，官号公布 GTD 免费、FCFS 0.000165 ETH，Drop soon）、Quantum Hood（打新/Robinhood 量子铭文，官号确认 mint 12-10 20:00 CST）、TENZI（打新/BNB Chain，官号「almost ready to open the doors」，5,000 Genesis Spots）、Mintsuki（打新/Robinhood，官号「is coming」「Waifu Society is open」，观察升级）、Moomis（打新/Robinhood，官号「The club is open」，观察升级）、Wizdom.AI（打新/Robinhood，官号申请入口 + Coming soon，观察升级）、H00d R00st / Roost Punks（打新/Robinhood，官号 1,111 免费 mint + GTD 申请，机械复核覆盖 watch→admit）。\n本轮无新的官号确认 ≤2h 开盘窗口（Quantum Hood 20:00 CST，>2h）。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "1950 @zolkdotio",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "挖矿"
+  ],
+  "silentNext": "打新"
+ },
+ "pushSha": "PENDING"
+}
