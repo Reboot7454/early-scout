@@ -78511,6 +78511,17 @@
       "wrap": false,
       "at": "2026-12-10 16:42 CST",
       "note": "R2765: 改进版批量 from: 查询覆盖 UF shard 2150-2199"
+    },
+    "postR2765OverlapAdds": {
+      "ids": [
+        "frogs-rh"
+      ],
+      "handles": [
+        "@FrogsRH"
+      ],
+      "at": "2026-12-10 17:06 CST",
+      "note": "本例行 16:45 CST 触发的一轮与改进版 R2765（f0efe4b 16:50 CST 推送）重叠；本例行在写库前停止，未另开 R2766。其 DeepSeek 筛选（82 候选，admit 3）中 @FrogsRH 符合 12-10 12:12 CST 收录门槛且库内没有，作为 R2765 之后补漏补进库。不改 meta.round，不改 meta.newThisRound（仍 pairdfamily）。DS 另两个 admit：@PROJECT_BITZ 官号 12-10 12:29 CST「Bitzuki 873/2,222 Minted」已开铸不收；@qybertechHQ 官号 16:36/16:47 CST 已进入 token 发布与防仿盘语境，疑似已发币，不收。",
+      "overlapWith": "f0efe4b R2765 improved-scout"
     }
   },
   "candidates": [
@@ -460181,6 +460192,60 @@
       "whatsNew": "12-09 官宣协议与代币次日上线",
       "dsNote": "R2765 ADMISSION_RULE+deepseek-flash+enforce_after_ds",
       "ecosystem": "Elysium"
+    },
+    {
+      "id": "frogs-rh",
+      "name": "Frogs RH",
+      "handle": "@FrogsRH",
+      "twitter": "@FrogsRH",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2765,
+      "firstSeen": "2026-12-10 17:06 CST",
+      "addedAt": "2026-12-10 17:06 CST",
+      "lastChecked": "2026-12-10 17:06 CST",
+      "updatedAt": "2026-12-10 17:06 CST",
+      "source": "R2765 重叠轮：本例行执行器扫描（_r2765_x）经 scripts/promote_keyword_candidates.py 关键词栏提升（栏位 打新，tier B）送筛；DeepSeek 带 ADMISSION_RULE 原文判 admit。官号 bio「Frogs coming to @RobinhoodCrypto Apply for GTD today」；官号原创帖 12-08 09:39 CST「Frogs coming to @RobinhoodCrypto soon Don't miss this FREE MINT」、12-10 09:18 CST「Time for a new sneak peek ⛏️🐸 FREE mint …」。未见官号宣布 mint 已开/已结束。改进版 R2765（f0efe4b）已先推送，库内无 @FrogsRH，作为 R2765 之后补漏写入；不改 meta.round（仍 2765），不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号仅预告 Frogs 将登陆 Robinhood Chain，未见 mint 已开或结束的公告，仍属极早期可参与阶段。",
+      "links": {
+        "x": "https://x.com/FrogsRH",
+        "twitter": "https://x.com/FrogsRH",
+        "website": "https://frogsrh.vercel.app"
+      },
+      "followers": 226,
+      "xFollowers": 226,
+      "xTweets": 26,
+      "tags": [
+        "打新",
+        "Robinhood",
+        "NFT",
+        "FREE MINT",
+        "GTD",
+        "官号预告",
+        "极早期",
+        "有官推",
+        "关键词栏提升",
+        "R2765后补漏"
+      ],
+      "highlights": [
+        "官号 @FrogsRH 持续更新，预告 Frogs 将上线 @RobinhoodCrypto / @RobinhoodApp",
+        "主打 FREE MINT，早期参与者可申请 GTD，并有 traits、1/1 与 $BTC 挖矿叙事",
+        "已放出 Robinhood 测试网平台与 claiming demo，可先体验流程"
+      ],
+      "drawbacks": [
+        "粉丝仅 226、帖子 26 条，社区与信息量都很薄",
+        "未公布具体 mint 时间与合约，参与节奏需自行盯官号"
+      ],
+      "summary": "Frogs RH 是 Robinhood Chain 上的早期 NFT 项目，官号预告 FREE MINT 与 GTD 申请，并展示测试网领取 demo，目前仍处极早期、未见 mint 开启公告。",
+      "blurb": "Frogs 要来 Robinhood Chain 了：官号 @FrogsRH 放话 FREE MINT，早期可申请 GTD，还带 traits、1/1 和 $BTC 挖矿玩法，测试网领取 demo 已能体验。",
+      "whatsNew": "【R2765后补漏】R2765 改进版已推送但库中缺 @FrogsRH，本次按新收录两条规则（官推 + 极早期仍可参与）补录该卡片。",
+      "dsNote": "DeepSeek deepseek-flash：筛选思考开启 finish=stop（_r2765_x 三批均含 ADMISSION_RULE 原文，admissionRuleApplied=true）；enforce_admission_after_ds overrides=0；文案思考关闭+json_object。"
     }
   ],
   "newThisRound": [],
