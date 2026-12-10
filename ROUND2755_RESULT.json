@@ -1,0 +1,179 @@
+{
+ "round": 2755,
+ "at": "2026-12-10 11:28 CST",
+ "overlapCheck": "开跑 11:16 CST git fetch：HEAD=origin/main=bd93464（R2754 RESULT 补记），meta.round=2754；无 _r2755 目录、无 UF/必盯/KW 雷达进程。follow_graph/ 于 11:15:31–11:16:43 CST 被另一次 python3 scripts/follow_graph_scan.py --help 运行更新（脚本不用 argparse，--help 实际完成扫描，同 R2752 情况），锁已释放、无进程在跑；该次结果已并入本轮关注图谱比对。判定无同轮重叠，开跑 R2755。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 298,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 298,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 232,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsNote": "共享 0 + GetXAPI 主扫 298：UF user/tweets 逐号 50、必盯 user/tweets 逐号 232、六薄栏独立 KW 6、核心栏 KW 5、薄栏 mentions 3（Starknet / Tape/电路 / GIWA）、其余 mentions 1（打新）；静号 1（Elysium user-search \"Elysium mint\"）。另：关注图谱 70（本轮 11:19 扫描）。",
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（remaining 192 < 200）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 24.76,
+  "balance_total_close": 24.392,
+  "spendUsdEst": 0.368,
+  "note": "开跑读 me 24.76（R2754 收盘 24.83；11:15 非本轮 follow-graph 扫描耗 0.07）；收盘读 me 24.392。差额含本轮关注图谱 70、UF 50、必盯 232、KW/mentions 15、静号 1。"
+ },
+ "ufCursor": {
+  "start": 1650,
+  "startHandle": "burybud",
+  "kept": 50,
+  "lastKept": "petaliaworld",
+  "next": 1700,
+  "nextHandle": "squeez7z",
+  "wrap": false,
+  "overlapWithThin": []
+ },
+ "laneReads": {
+  "uf": "user/tweets 50",
+  "must": "user/tweets 232（18 段）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "打新"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "newThisRound": [],
+ "admitted": [],
+ "watch": [
+  {
+   "handle": "@CelesteDroper",
+   "reason": "个人开发者称 Bulla launchpad 在 GIWA Sepolia 更新；未见项目独立官号自述及 mint/预售窗口 → watch"
+  },
+  {
+   "handle": "@onepumpcc",
+   "reason": "仅第三方 @0xBugx2 介绍 Canton 活动奖励型发射台，未见官号确认的新开盘/预售窗口 → watch"
+  },
+  {
+   "handle": "@JoinKrater / @useCraftpad / @Lean4pad / @Ordcraft_World / @OrdVibeHQ / @0xlukewae / @QwaddlePad / @Reionchain / @LibertySwapFi",
+   "reason": "前轮 watch 维持，本轮无官号确认 mint/预售窗口"
+  },
+  {
+   "handle": "@ElySouls",
+   "reason": "静号 Elysium 命中（3333 NFT coming soon on @Enter_Elysium），静号过滤 too_many_posts；R2733 已 watch，无窗口"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "关注图谱 smart 新增 0",
+   "reason": "无"
+  },
+  {
+   "handle": "关注图谱 big 新增 38（去重 38）",
+   "reason": "11:15 扫描 29 + 11:19 本轮扫描 9；多为新注册空号/个人号/KOL/交易或基础设施号（@ChuanOneQ 量化交易、@just_atlas 支付/交易应用、@Ton_BotChain bot、@wade_dappweb 软件工作室、@memexinsider / @KRAghedo / @VictorRich5360 KOL）→ 不收；DS followGraphAdmit []"
+  },
+  {
+   "handle": "静号 user-search \"Elysium mint\" 20 用户",
+   "reason": "sentToReview 0；skipped 20（already_in_library 1 / too_many_posts 13 / not_new 5 / protected 1）：@elysiumant 库内、ElySouls（R2733 watch）、无关老号/个人号"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 11:15–13:15 CST：DS le2h []；本地窗口关键词扫描亦无新的官号确认 ≤2h 窗口。已通知不重复：Quantum Koala、The Eyes、RATS CheesePad、HOODKIN、Chainbitz、KitzyClubz、DRACHENFLUG、Hoodwale、NEV4、Glass Launchpad $GLASS、Wasteland Skulls WL/Public。已知 >2h：Hood Pixel Army free mint 12-10 22:00 CST。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "Elysium",
+  "query": "Elysium mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "already_in_library": 1,
+   "too_many_posts": 13,
+   "not_new": 5,
+   "protected": 1
+  },
+  "note": "scripts/silent_accounts.py plan --round 2755 → Elysium \"Elysium mint\"；GetXAPI user/search 返回 20 个用户；规范化后过滤，sentToReview 0。"
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "11:15 CST 非本轮 --help 扫描（smart 0 / big 29）+ 11:19 CST 本 executor 运行 python3 scripts/follow_graph_scan.py（未加 --help，ok，errors 0，calls 70；smart 0 / big 9）；对比底稿 _r2755_x/fg_baseline/（11:00 CST，R2754 快照）",
+  "newSmartFollows": 0,
+  "newBigFollowers": 38,
+  "newBigFollowersUnique": 38,
+  "admitted": 0,
+  "admittedIds": [],
+  "note": "smart 新增 0；big 新增 38（去重 38）多为空号/个人/KOL/基础设施 → 不收；DS followGraphAdmit []；admitted 0"
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 11:19 CST",
+  "written": "meta.cantonPadWatch / glazeWatch / tokenWorksPlaygroundWatch lastChecked 2026-12-10 11:27 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "discordPeekNote": "只作对照，本轮未读",
+ "dsFallback": false,
+ "dsNote": "批量筛选 DeepSeek deepseek-flash：先思考开启，finish=stop，得到可解析 JSON（content 529 字符，reasoning 3471 tokens）：admit 0，watch 2，le2h []，followGraphAdmit []，silentAdmit []。dsFallback=false",
+ "notify": false,
+ "notifyReason": "无真新收录、无新的官号确认 ≤2h 窗口、推送待确认",
+ "alert": "",
+ "alertMessage": "",
+ "nextRotation": {
+  "ufNext": "1700 @squeez7z",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "挖矿"
+  ],
+  "silentNext": "Tape/电路"
+ },
+ "nextRotationBasis": "薄栏 mentions 两组交替：偶数轮 DogeEVM/LayerZero/BTC，奇数轮 Starknet/Tape/电路/GIWA → R2756 偶数 → DogeEVM/LayerZero/BTC。其余 mentions 5 轮循环 打新→挖矿→台子/Meme→GO盘→Elysium（R2755 打新）→ R2756 挖矿。静号 11 栏循环（R2755 Elysium）→ R2756 Tape/电路（scripts/silent_accounts.py plan --round 2756 → Tape/电路 \"TapeOut\"）。",
+ "ufNext": "1700 @squeez7z",
+ "mentionsNext": [
+  "DogeEVM",
+  "LayerZero",
+  "BTC"
+ ],
+ "mentionsNextRest": [
+  "挖矿"
+ ],
+ "silentNext": "Tape/电路",
+ "anomalies": [
+  "重叠检查：开跑 11:16 CST git fetch：HEAD=origin/main=bd93464（R2754 RESULT 补记），meta.round=2754；无 _r2755 目录、无 UF/必盯/KW 雷达进程。follow_graph/ 于 11:15:31–11:16:43 CST 被另一次 python3 scripts/follow_graph_scan.py --help 运行更新（脚本不用 argparse，--help 实际完成扫描，同 R2752 情况），锁已释放、无进程在跑；该次结果已并入本轮关注图谱比对。判定无同轮重叠，开跑 R2755。",
+  "关注图谱：11:15 CST 非本轮的 --help 扫描已更新 follow_graph/snapshot.json（smart 0 / big 29）；本 executor 11:19 CST 运行 python3 scripts/follow_graph_scan.py（未加 --help），完成 ok，errors 0，calls 70（smart 0 / big 9）。底稿取 _r2755_x/fg_baseline/（= _r2754_x 11:00 快照，R2754 结果），按快照集合差合并两次扫描：smart 新增 0，big 新增 38（去重 38）。",
+  "按 R2734–R2754 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker）、KW/mentions（顺序：薄栏独立 KW → 静号 → 核心栏 KW → mentions）、关注图谱后台并行，写不同文件。",
+  "UF 50 号：38 成功 / 12 个 404；必盯 232 号：212 成功 / 20 个 404（只记录未删名单）。UF 分片 1650-1699 内与薄栏必盯重叠 0。个别 user/tweets 超时（ERR None）按退避重试成功。",
+  "KW/mentions 15 次全部一次成功（无 429/503）；无 lane deferred。",
+  "静号 GetXAPI user/search \"Elysium mint\" 返回 20 个用户，未翻页；规范化（补 username/screen_name/public_metrics）后 filter：sentToReview 0，skipped 20。",
+  "DS 思考开启本轮 finish=stop，直接得到可解析 JSON；dsFallback=false。",
+  "GetXAPI 开跑 balance_total 24.76（低于 R2754 收盘 24.83，差额 0.07 来自 11:15 非本轮 follow-graph --help 扫描 70 次）。",
+  "x_budget resetAtCST 2026-12-11 08:00 CST（共享 remaining 192）→ 共享 tight，用付费 GetXAPI 按 ample 力度扫全栏；未调用共享 X 连接器，未申请审批。"
+ ],
+ "pushSha": "adf34a7"
+}
