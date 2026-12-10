@@ -538,10 +538,10 @@ def run_onchain_and_le2h_check(data: dict, admitted_cards: list[dict], now: date
     return {"checked": checked, "openedOnchain": opened, "le2hHits": sorted(set(le2h_hits))}
 
 
-def send_telegram_alert(round_n: int, admitted_cards: list[dict], le2h_hits: list[str], opened_onchain: list[str]) -> tuple[bool, str]:
-    """Send TG push strictly when new admitted cards, ≤2h alerts, or on-chain mint opens occur."""
-    if not (admitted_cards or le2h_hits or opened_onchain):
-        return False, "quiet (no new admits / le2h / opens)"
+def send_telegram_alert(round_n: int, admitted_cards: list[dict], le2h_hits: list[str], opened_onchain: list[str], watch_list: list[str] | None = None) -> tuple[bool, str]:
+    """Send TG push on new admitted cards, ≤2h alerts, on-chain opens, or watch discoveries (with 3x retry)."""
+    if not (admitted_cards or le2h_hits or opened_onchain or watch_list):
+        return False, "quiet (no new admits / watch / le2h / opens)"
     if not TG_NOTIFY_CFG.is_file():
         return False, "notify_config.json missing"
     try:
@@ -559,17 +559,31 @@ def send_telegram_alert(round_n: int, admitted_cards: list[dict], le2h_hits: lis
                     f"  理由：{c['statusNote']}\n"
                     f"  X：{(c.get('links') or {}).get('x')}{web_s}"
                 )
+        if watch_list:
+            lines.append(f"👀 观察名单 {len(watch_list)} 个：\n" + "\n".join(f"• {x}" for x in watch_list[:5]))
         if le2h_hits:
             lines.append("⏰ ≤2h 开盘提醒：\n" + "\n".join(f"• {x}" for x in le2h_hits[:5]))
         if opened_onchain:
             lines.append("🟢 链上合约刚开放 Mint：\n" + "\n".join(f"• {x}" for x in opened_onchain[:5]))
         lines.append("面板：https://reboot7454.github.io/early-scout/")
-        r = requests.post(
-            f"https://api.telegram.org/bot{cfg['botToken']}/sendMessage",
-            json={"chat_id": cfg["chatId"], "text": "\n".join(lines), "disable_web_page_preview": True},
-            timeout=10,
-        )
-        return (True, "sent") if r.ok else (False, f"HTTP {r.status_code}")
+        payload = {"chat_id": cfg["chatId"], "text": "\n".join(lines), "disable_web_page_preview": True}
+        last_err = ""
+        for attempt in range(3):
+            try:
+                r = requests.post(
+                    f"https://api.telegram.org/bot{cfg['botToken']}/sendMessage",
+                    json=payload,
+                    headers={"Connection": "close"},
+                    timeout=12,
+                )
+                if r.ok:
+                    return True, "sent"
+                last_err = f"HTTP {r.status_code}"
+            except Exception as exc:
+                last_err = str(exc)[:120]
+            if attempt < 2:
+                time.sleep(1.5)
+        return False, last_err
     except Exception as exc:
         return False, str(exc)[:120]
 
@@ -1296,6 +1310,7 @@ def main() -> int:
             admitted_cards,
             onchain_res.get("le2hHits") or [],
             onchain_res.get("openedOnchain") or [],
+            watch_list=watch_list,
         )
         summary_out["telegram"] = {"sent": tg_ok, "detail": tg_msg}
 
