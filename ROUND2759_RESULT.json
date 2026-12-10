@@ -1,0 +1,245 @@
+{
+ "round": 2759,
+ "at": "2026-12-10 13:03 CST",
+ "overlapCheck": "开跑 12:50 CST git pull Already up to date；无 _r2759* 目录、无雷达进程 → 无重叠。进行中远端 51babef（x_budget 节奏 10→35 分钟），data.json 未变。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 296,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 296,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 230,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsExtra": {
+  "followGraph": 70,
+  "candidateReviewUserTweets": 43,
+  "candidateReviewUserInfo": 16
+ },
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（remaining 192）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 23.264,
+  "balance_total_close": 22.839,
+  "spendUsdEst": 0.425
+ },
+ "ufCursor": {
+  "start": 1850,
+  "startHandle": "squeekcrumb",
+  "kept": 50,
+  "lastKept": "Gloamfold",
+  "next": 1900,
+  "nextHandle": "KToonsNFT",
+  "wrap": false,
+  "overlapWithThin": [
+   "St0cksfun",
+   "TapeExit"
+  ]
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（33 成功 / 17 个 404）",
+  "must": "user/tweets 230（18 段；210 成功 / 20 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsRest": [
+   "Elysium"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "admissionRuleApplied": true,
+ "admissionRuleFiles": [
+  "_r2759_x/ds_prompt.json",
+  "_r2759_x/ds_copy_prompt.json"
+ ],
+ "admissionRuleNote": "两个实际发送的 DeepSeek 提示均经 scripts/ensure_admission_rule.py 打印 admissionRuleApplied=true，含原文「没有具体 mint/预售钟点，不能因此不收录」。",
+ "newThisRound": [
+  "haphys",
+  "abespro",
+  "lupp",
+  "haute-gaunt",
+  "santas-list"
+ ],
+ "admitted": [
+  {
+   "id": "haphys",
+   "name": "Haphys",
+   "lane": "打新",
+   "x": "https://x.com/haphys_project",
+   "chain": "Base",
+   "source": "Discord alpha-1",
+   "basis": "官号 12-09 23:30 CST「Free mint on @opensea, @base: Mon 14 Dec, 17:00 CET (network fee only)」"
+  },
+  {
+   "id": "abespro",
+   "name": "AbesPro",
+   "lane": "打新",
+   "x": "https://x.com/AbesProok",
+   "chain": "Robinhood Chain",
+   "source": "Discord gap_2",
+   "basis": "官号 12-08 12:08 CST「888 pros. FREE mint on Robinhood Chain. GTD & FCFS spots available for partner communities」"
+  },
+  {
+   "id": "lupp",
+   "name": "Lupp",
+   "lane": "打新",
+   "x": "https://x.com/luppfun",
+   "chain": "BNB Chain",
+   "source": "Discord alpha-1-backup",
+   "basis": "官号 12-09 18:22 CST「Quantum, on BNB Chain. Free mint. All you need is an Agent ID.」"
+  },
+  {
+   "id": "haute-gaunt",
+   "name": "Haute Gaunt",
+   "lane": "打新",
+   "x": "https://x.com/hautegaunt",
+   "chain": "Base",
+   "source": "关注图谱 big 新增",
+   "basis": "官号 12-10 12:50 CST「Collection 001 drops soon on Base. Follow for the date.」"
+  },
+  {
+   "id": "santas-list",
+   "name": "Santa's List",
+   "lane": "打新",
+   "x": "https://x.com/Naughtyorniceee",
+   "chain": "OpenSea（链未明）",
+   "source": "Discord gap_3",
+   "basis": "官号 12-08 23:32 CST「Santa's list is open…」；bio「coming soon on @opensea」"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@superslimes",
+   "reason": "bio「Mint soon on @Unvault」；DS 重判 watch（认为缺 mint 时间/白名单开放动作）——按 12:12 规则可能偏严"
+  },
+  {
+   "handle": "@Mintsukioo",
+   "reason": "官号「Mintsuki is coming」「Waifu Society is open」；DS 重判 watch"
+  },
+  {
+   "handle": "@QwaddlePad",
+   "reason": "NFT launchpad/marketplace 基础设施 → watch"
+  },
+  {
+   "handle": "@fomo_bois / @RobinMoomis / @WizdomNFT_RH / @H00dR00st / @buisb_ai / @Reezrizky1",
+   "reason": "DS watch（预告模糊 / 社区开放 / AI 服务 / 申请已过 / 发射台 / 个人号）"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@nooddies_hood / @premonkeys",
+   "reason": "官号 0 帖"
+  },
+  {
+   "handle": "@HypurrM",
+   "reason": "游戏"
+  },
+  {
+   "handle": "@QRUNE_bsc / @SkeletonEther",
+   "reason": "已开铸"
+  },
+  {
+   "handle": "@latticecat_bsc",
+   "reason": "mint 已结束"
+  },
+  {
+   "handle": "@EngravedotFun / @Gpufy_RH / @quant_bits",
+   "reason": "已发币"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 12:50–14:50 CST：DS le2h []；无新的官号确认 ≤2h 窗口。Haphys 12-15 00:00 CST、QuanTroopers（库内）23:00 CST 均 >2h。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "BTC",
+  "query": "Ordinals mint",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "too_many_posts": 18,
+   "not_new": 2
+  }
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "12:51 CST python3 scripts/follow_graph_scan.py ok errors 0 calls 70；对比 _r2759_x/fg_baseline/（R2758 收盘 12:15 CST）",
+  "newSmartFollows": 2,
+  "newBigFollowers": 82,
+  "lastResultCounts": {
+   "newSmart": 3,
+   "newBig": 96
+  },
+  "admitted": 1,
+  "admittedIds": [
+   "haute-gaunt"
+  ]
+ },
+ "discordRawDiff": {
+  "ran": true,
+  "pendingNotInLibraryOpen": 2324,
+  "pendingNotInLibraryAfter": 2320,
+  "priorityChannels": {
+   "alpha-1": 49,
+   "alpha-1-backup": 62,
+   "smart-accounts-tracker": 144
+  },
+  "admittedFromDiscord": 4,
+  "admittedIds": [
+   "haphys",
+   "abespro",
+   "lupp",
+   "santas-list"
+  ]
+ },
+ "discordPeekDeferred": true,
+ "discordPeekNote": "raw/ 最新消息 a3_1 12:26 CST、smart-accounts-tracker 12:21 CST、alpha-1 11:00 CST，不晚于 R2758 收盘 12:30 CST → 无更新抓取，需父侧浏览器补抓。本轮仍筛了已抓取内容。",
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 12:58 CST"
+ },
+ "docsSynced": true,
+ "dsFallback": false,
+ "dsNote": "DeepSeek deepseek-flash：筛选思考开启 finish=length 空 → 思考关闭+json_object 成功；文案思考关闭+json_object 成功。",
+ "notify": true,
+ "notifyReason": "5 张真新收录",
+ "alertMessage": "【早期打新雷达 R2759】\n本轮新收录 5 个：Haphys（打新/Base·OpenSea，官号公布 12-14 17:00 CET＝12-15 00:00 CST 免费公售，仅网络费）、AbesPro（打新/Robinhood Chain，888 免费 mint，GTD/FCFS）、Lupp（打新/BNB Chain，Agent ID 持有者免费 mint）、Haute Gaunt（打新/Base，1,000 件 1/1 肖像，官号「drops soon」）、Santa's List（打新/OpenSea，官号「Santa's list is open」名单登记）。\n其中 4 个来自 Discord 已抓取内容补漏，1 个来自关注图谱。\n边界观察 @superslimes（bio「Mint soon on Unvault」）、@Mintsukioo（「is coming」「Waifu Society is open」）本轮 DeepSeek 重判仍列观察。\n本轮无新的官号确认 ≤2h 开盘窗口。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "1900 @KToonsNFT",
+  "mentionsNext": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsNextRest": [
+   "打新"
+  ],
+  "silentNext": "Starknet"
+ },
+ "pushSha": ""
+}
