@@ -77,4 +77,4 @@
  5️⃣ DS 思考开启本轮 finish=length 无 JSON → 思考关闭 + json_object 重试成功；dsFallback=false。
  6️⃣ 关注图谱 last_result 计数 smart 1 / big 26，与 11:41 底稿集合差去重后 smart 1 / big 21（差额为同一号被多个大号关注的重复条目）。
  7️⃣ x_budget 共享 remaining 192 → tight，用付费 GetXAPI 按 ample 力度扫全栏；未调用共享 X 连接器，未申请审批。
-- pushSha: 7e5d5c1（数据+docs）
+- pushSha: 7e5d5c1（数据+docs）；RESULT 提交 8b14347
