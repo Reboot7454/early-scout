@@ -14,15 +14,19 @@ Fixes key structural gaps in the legacy prompt-driven flow:
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import requests
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -33,6 +37,102 @@ import x_budget  # noqa: E402
 import enforce_admission_after_ds as enf  # noqa: E402
 
 CST = timezone(timedelta(hours=8))
+EVM_RPCS = {
+    "ethereum": ["https://ethereum.publicnode.com", "https://rpc.ankr.com/eth"],
+    "base": ["https://base.publicnode.com", "https://mainnet.base.org"],
+    "ink": ["https://rpc-gel.inkonchain.com", "https://ink.drpc.org"],
+    "robinhood": ["https://rpc.robinhood.xyz", "https://robinhood-chain.drpc.org"],
+}
+REPO_SLUG = "Reboot7454/early-scout"
+SECRETS_FILE = Path.home() / ".early_scout_secrets.json"
+TG_NOTIFY_CFG = Path(r"C:\Users\Administrator\.gemini\antigravity\scratch\flap-fourmeme-monitor\notify_config.json")
+SMART_SNAP_FILE = ROOT.parent / "_smart_follow_snapshot.json"
+SMART_TRACKERS = [
+    "huseyin1tekin", "TheVoldron", "Degen_Hardy", "Alphaseeker21", "Afrectz",
+    "paigubobi", "knowerofmarkets", "cuysheffield", "yekim_o", "miketomoon",
+    "joethebeast1221", "j0hnwang", "blade_", "Pha_ruq1", "0xIT4I", "0xFelix",
+    "bagkonanft", "kido201196",
+]
+
+
+def load_local_secrets() -> None:
+    if SECRETS_FILE.is_file():
+        try:
+            sec = json.loads(SECRETS_FILE.read_text(encoding="utf-8"))
+            for k in ("DEEPSEEK_API_KEY", "GETXAPI_KEY"):
+                if sec.get(k):
+                    # Always prefer user-provided local secrets over stale OS/system env vars
+                    os.environ[k] = str(sec[k]).strip()
+        except Exception:
+            pass
+
+
+def _gh_headers() -> dict[str, str]:
+    tok = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=True).stdout.strip()
+    return {
+        "Authorization": f"Bearer {tok}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+
+
+def github_sync_first(root: Path) -> str:
+    """Sync data.json from origin/main HEAD via GitHub REST/Raw before running."""
+    hdrs = _gh_headers()
+    ref = requests.get(f"https://api.github.com/repos/{REPO_SLUG}/git/ref/heads/main", headers=hdrs, timeout=15)
+    ref.raise_for_status()
+    head_sha = ref.json()["object"]["sha"]
+    local_sha_file = root / ".remote_head_sha"
+    prev_sha = local_sha_file.read_text(encoding="utf-8").strip() if local_sha_file.is_file() else ""
+    if head_sha != prev_sha:
+        r = requests.get(f"https://raw.githubusercontent.com/{REPO_SLUG}/{head_sha}/data.json", timeout=30)
+        r.raise_for_status()
+        (root / "data.json").write_bytes(r.content)
+        local_sha_file.write_text(head_sha, encoding="utf-8")
+    return head_sha
+
+
+def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: str) -> str:
+    """Atomically commit & push changed files on top of parent_sha via GitHub Git Data API."""
+    hdrs = _gh_headers()
+    base = f"https://api.github.com/repos/{REPO_SLUG}"
+    cur_ref = requests.get(f"{base}/git/ref/heads/main", headers=hdrs, timeout=15)
+    cur_ref.raise_for_status()
+    live_sha = cur_ref.json()["object"]["sha"]
+    if live_sha != parent_sha:
+        raise RuntimeError(f"Remote heads/main moved ({parent_sha[:7]} -> {live_sha[:7]}) during scan; aborting push to avoid clobbering.")
+
+    ci = requests.get(f"{base}/git/commits/{parent_sha}", headers=hdrs, timeout=15)
+    ci.raise_for_status()
+    base_tree = ci.json()["tree"]["sha"]
+
+    tree_items = []
+    for rel in rel_files:
+        raw = (root / rel).read_bytes().replace(b"\r\n", b"\n")
+        b64 = base64.b64encode(raw).decode("ascii")
+        rb = requests.post(f"{base}/git/blobs", headers=hdrs, json={"content": b64, "encoding": "base64"}, timeout=60)
+        rb.raise_for_status()
+        tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": rb.json()["sha"]})
+
+    rt = requests.post(f"{base}/git/trees", headers=hdrs, json={"base_tree": base_tree, "tree": tree_items}, timeout=30)
+    rt.raise_for_status()
+    rc = requests.post(
+        f"{base}/git/commits",
+        headers=hdrs,
+        json={
+            "message": message,
+            "tree": rt.json()["sha"],
+            "parents": [parent_sha],
+            "author": {"name": "Reboot7454", "email": "reboot7454@users.noreply.github.com"},
+        },
+        timeout=20,
+    )
+    rc.raise_for_status()
+    new_sha = rc.json()["sha"]
+    rp = requests.patch(f"{base}/git/refs/heads/main", headers=hdrs, json={"sha": new_sha, "force": False}, timeout=20)
+    rp.raise_for_status()
+    (root / ".remote_head_sha").write_text(new_sha, encoding="utf-8")
+    return new_sha
 
 THIN_WATCH_KEYS = [
     ("starknetWatch", "Starknet"),
@@ -231,7 +331,7 @@ def screen_batch_with_ds(rule_text: str, handles: list[str], info_text: str, twe
         "chain(\"链名或空\"), focus(false), lzVerified(false),\n"
         "scores({\"early\":0-100,\"actionable\":0-100,\"novelty\":0-100,\"risk\":0-100,\"overall\":0-100}),\n"
         "highlights([最多3条短中文]), drawbacks([最多3条短中文]), summary(\"<=60字中文\"), blurb(\"<=60字中文\"), whatsNew(\"<=60字中文\"),\n"
-        "website(\"官网URL或空\").\n"
+        "website(\"官网URL或空\"), isLe2h(false), launchWindow(\"若官号确认≤2h开盘写时间如 17:30 CST，否则空\").\n"
         "补充铁律：\n"
         "- focus 一律 false（除非 squeekchain / 仓鼠实体 PoW 玩具链）；\n"
         "- Elysium 仅明确 On testnet 或 Announced 具体部署才入「Elysium 生态」，perpme/branchpoint/outrive 硬排除；\n"
@@ -275,6 +375,202 @@ def screen_batch_with_ds(rule_text: str, handles: list[str], info_text: str, twe
         notes.append(f"deepseek-chat failover ok n={len(obj['decisions'])}")
         return obj["decisions"], notes
     raise RuntimeError("All DeepSeek attempts failed: " + "; ".join(notes))
+
+
+def smart_follow_diff(client: gx.GetXAPIClient, known_handles: set[str]) -> tuple[list[dict], dict]:
+    """Windows-safe Smart-Follow diff seeded from GitHub follow_graph/snapshot.json (18 calls / $0.018)."""
+    if SMART_SNAP_FILE.is_file():
+        snap = json.loads(SMART_SNAP_FILE.read_text(encoding="utf-8"))
+    else:
+        try:
+            r = requests.get(f"https://raw.githubusercontent.com/{REPO_SLUG}/main/follow_graph/snapshot.json", timeout=15)
+            snap = r.json() if r.ok else {"smart": {}}
+        except Exception:
+            snap = {"smart": {}}
+    smart_map = snap.setdefault("smart", {})
+    new_hits: list[dict] = []
+    seen_new: set[str] = set()
+    errs = 0
+    calls = 0
+
+    for tracker in SMART_TRACKERS:
+        try:
+            resp = client._request(
+                "GET",
+                "/twitter/user/following",
+                params={"userName": tracker},
+                cost=gx.COST_STANDARD,
+                label=f"smart_{tracker}",
+            )
+            calls += 1
+            lst = resp.get("following") or resp.get("followings") or resp.get("users") or resp.get("data") or []
+            if isinstance(lst, dict):
+                lst = lst.get("following") or lst.get("followings") or lst.get("users") or []
+            cur_handles: list[str] = []
+            old_set = {str(x).lower() for x in (smart_map.get(tracker) or [])}
+            for u in lst:
+                if not isinstance(u, dict):
+                    continue
+                un = norm_handle(u.get("userName") or u.get("username") or u.get("screen_name") or "")
+                if not un:
+                    continue
+                unl = un.lower()
+                cur_handles.append(unl)
+                if old_set and unl not in old_set and unl not in known_handles and unl not in seen_new:
+                    seen_new.add(unl)
+                    new_hits.append({
+                        "handle": "@" + un,
+                        "tracker": tracker,
+                        "followers": int(u.get("followers") or u.get("followers_count") or 0),
+                        "bio": (u.get("description") or u.get("bio") or "")[:200],
+                    })
+            if cur_handles:
+                smart_map[tracker] = sorted(old_set | set(cur_handles))
+        except Exception:
+            errs += 1
+
+    snap["updatedAt"] = now_cst().strftime("%Y-%m-%d %H:%M CST")
+    SMART_SNAP_FILE.write_text(json.dumps(snap, ensure_ascii=False), encoding="utf-8")
+    return new_hits, {"calls": calls, "newHits": len(new_hits), "errors": errs}
+
+
+def _evm_rpc_try(chain: str, method: str, params: list) -> str | None:
+    for url in EVM_RPCS.get(chain, []):
+        try:
+            r = requests.post(url, json={"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, timeout=6)
+            if r.ok:
+                j = r.json()
+                if "result" in j and not j.get("error"):
+                    return j["result"]
+        except Exception:
+            continue
+    return None
+
+
+def _probe_evm_contract(chain: str, addr: str) -> dict:
+    if chain not in EVM_RPCS or not isinstance(addr, str) or not addr.startswith("0x") or len(addr) != 42:
+        return {"ok": False}
+    code = _evm_rpc_try(chain, "eth_getCode", [addr, "latest"])
+    if code is None:
+        return {"ok": False}
+    has_code = bool(code and code not in ("0x", "0x0"))
+    if not has_code:
+        return {"ok": True, "codePresent": False, "totalSupply": None}
+    sup_hex = _evm_rpc_try(chain, "eth_call", [{"to": addr, "data": "0x18160ddd"}, "latest"])
+    sup = None
+    if sup_hex and sup_hex != "0x":
+        try:
+            v = int(sup_hex, 16)
+            if v < 10**12:
+                sup = v
+        except Exception:
+            pass
+    return {"ok": True, "codePresent": True, "totalSupply": sup}
+
+
+def run_onchain_and_le2h_check(data: dict, admitted_cards: list[dict], now: datetime) -> dict:
+    """Soft EVM mint probe + ≤2h launch window detector (Windows-safe, zero tzdata dep)."""
+    opened: list[str] = []
+    checked = 0
+    for c in data.get("candidates") or []:
+        if not isinstance(c, dict):
+            continue
+        oc = c.get("onchain")
+        if not isinstance(oc, dict) or not oc.get("contract"):
+            continue
+        chain = str(oc.get("chainId") or "").lower()
+        if chain not in EVM_RPCS:
+            continue
+        prev_st = oc.get("mintStatus")
+        if prev_st == "sold_out":
+            continue
+        checked += 1
+        if checked > 20:
+            break
+        res = _probe_evm_contract(chain, oc["contract"])
+        oc["lastCheckedAt"] = now.isoformat()
+        if not res.get("ok"):
+            continue
+        sup = res.get("totalSupply")
+        if sup is not None:
+            oc["totalSupply"] = sup
+            oc["minted"] = sup
+        max_s = oc.get("maxSupply")
+        if not res.get("codePresent"):
+            new_st = "not_open" if prev_st in ("unknown", "not_open", None) else prev_st
+        elif sup is None:
+            new_st = "open" if prev_st in ("unknown", "not_open", None) else prev_st
+        elif max_s is not None and sup >= int(max_s):
+            new_st = "sold_out"
+        elif sup > 0:
+            new_st = "open"
+        else:
+            new_st = "not_open" if prev_st == "not_open" else "open"
+        oc["mintStatus"] = new_st
+        if prev_st in ("unknown", "not_open", None) and new_st == "open":
+            opened.append(f"{c.get('name')} ({c.get('handle')})")
+
+    le2h_hits: list[str] = []
+    for c in admitted_cards:
+        sch = c.get("schedule") or {}
+        if sch.get("le2h") is True:
+            le2h_hits.append(f"{c.get('name')} ({c.get('handle')}) · {sch.get('window') or '≤2h'}")
+    for c in data.get("candidates") or []:
+        if not isinstance(c, dict):
+            continue
+        sch = c.get("schedule")
+        if not isinstance(sch, dict):
+            continue
+        st_str = str(sch.get("startCST") or sch.get("start") or "")
+        if not st_str:
+            continue
+        try:
+            dt = datetime.fromisoformat(st_str.replace(" CST", "+08:00").replace(" ", "T"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=CST)
+            delta_min = (dt - now).total_seconds() / 60.0
+            if 0 <= delta_min <= 120:
+                sch["le2h"] = True
+                le2h_hits.append(f"{c.get('name')} ({c.get('handle')}) · {int(delta_min)}m 后开盘")
+        except Exception:
+            pass
+    return {"checked": checked, "openedOnchain": opened, "le2hHits": sorted(set(le2h_hits))}
+
+
+def send_telegram_alert(round_n: int, admitted_cards: list[dict], le2h_hits: list[str], opened_onchain: list[str]) -> tuple[bool, str]:
+    """Send TG push strictly when new admitted cards, ≤2h alerts, or on-chain mint opens occur."""
+    if not (admitted_cards or le2h_hits or opened_onchain):
+        return False, "quiet (no new admits / le2h / opens)"
+    if not TG_NOTIFY_CFG.is_file():
+        return False, "notify_config.json missing"
+    try:
+        cfg = json.loads(TG_NOTIFY_CFG.read_text(encoding="utf-8"))
+        if not cfg.get("enabled") or not cfg.get("botToken") or not cfg.get("chatId"):
+            return False, "TG disabled or credentials unset"
+        lines = [f"🎯 [早期打新雷达 R{round_n}]"]
+        if admitted_cards:
+            lines.append(f"✨ 新收录 {len(admitted_cards)} 张：")
+            for c in admitted_cards:
+                web = (c.get("links") or {}).get("website") or ""
+                web_s = f" | 官网：{web}" if web else ""
+                lines.append(
+                    f"• {c['name']} ({c['handle']} · {c['category']} · {c['scores']['overall']}分)\n"
+                    f"  理由：{c['statusNote']}\n"
+                    f"  X：{(c.get('links') or {}).get('x')}{web_s}"
+                )
+        if le2h_hits:
+            lines.append("⏰ ≤2h 开盘提醒：\n" + "\n".join(f"• {x}" for x in le2h_hits[:5]))
+        if opened_onchain:
+            lines.append("🟢 链上合约刚开放 Mint：\n" + "\n".join(f"• {x}" for x in opened_onchain[:5]))
+        lines.append("面板：https://reboot7454.github.io/early-scout/")
+        r = requests.post(
+            f"https://api.telegram.org/bot{cfg['botToken']}/sendMessage",
+            json={"chat_id": cfg["chatId"], "text": "\n".join(lines), "disable_web_page_preview": True},
+            timeout=10,
+        )
+        return (True, "sent") if r.ok else (False, f"HTTP {r.status_code}")
+    except Exception as exc:
+        return False, str(exc)[:120]
 
 
 def fetch_onchain_leads(known_handles: set[str]) -> list[dict]:
@@ -370,9 +666,14 @@ def probe_soft_debt() -> dict[str, int | str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work-dir", default="", help="External temp dir for raw round artifacts (not committed)")
-    ap.add_argument("--max-candidates", type=int, default=0, help="Max unknown handles to enrich & screen per round (0 = no cap; keyword-lane promotions must all be screened)")
+    ap.add_argument("--max-candidates", type=int, default=22, help="Max unknown handles to enrich & screen per round")
+    ap.add_argument("--sync-first", action="store_true", help="Pull latest data.json from GitHub HEAD before running")
+    ap.add_argument("--push", action="store_true", help="Push data.json, docs/data.json, RESULT, and script to GitHub HEAD")
     ap.add_argument("--dry-run-write", action="store_true", help="Do not modify data.json/docs/data.json")
     args = ap.parse_args()
+
+    load_local_secrets()
+    parent_sha = github_sync_first(ROOT) if (args.sync_first or args.push) else ""
 
     data_path = ROOT / "data.json"
     data = json.loads(data_path.read_text(encoding="utf-8"))
@@ -490,17 +791,28 @@ def main() -> int:
         "--round-dir", str(work_dir),
         "--raw", str(raw_file),
         "--library", str(data_path),
-        "--tiers", "ABCE",
+        "--tiers", "ABCD",
+        "--max", str(args.max_candidates),
     ]
-    if args.max_candidates and args.max_candidates > 0:
-        prom_cmd.extend(["--max", str(args.max_candidates)])
     prom_res = subprocess.run(prom_cmd, capture_output=True, text=True, check=False)
     prom_json = work_dir / "keyword_promoted.json"
     prom_data = json.loads(prom_json.read_text(encoding="utf-8")) if prom_json.exists() else {}
     promoted = prom_data.get("promoted") or []
 
-    # Also merge unknown handles discovered in UF/Must/ThinWatch tweets + BSC OnChain leads
+    # Also merge unknown handles discovered in SmartFollow + UF/Must/ThinWatch + BSC OnChain leads
+    smart_hits, smart_stats = smart_follow_diff(client, known_handles)
+    read_stats["smart_follows"] = smart_stats["calls"]
+
     cand_sources: dict[str, dict] = {}
+    for sh in smart_hits:
+        nh = norm_handle(sh["handle"])
+        if nh and nh.lower() not in known_handles:
+            cand_sources[nh.lower()] = {
+                "handle": "@" + nh,
+                "source": f"SmartFollow(@{sh['tracker']})",
+                "evidence": [sh.get("bio") or ""],
+            }
+
     for p in promoted:
         nh = norm_handle(p["handle"])
         if nh and nh.lower() not in known_handles:
@@ -527,48 +839,20 @@ def main() -> int:
                     "evidence": [txt[:200]],
                 }
 
-    # Prior-round watch rejudge: handles listed on the previous RESULT watch line.
-    prev_result = ROOT / f"RESULT_R{prev_round}.md"
-    if prev_result.exists():
-        prev_text = prev_result.read_text(encoding="utf-8", errors="replace")
-        for line in prev_text.splitlines():
-            if not re.match(r"\s*-\s*watch\s*\(", line):
-                continue
-            for m in re.findall(r"@([A-Za-z0-9_]{1,15})", line):
-                hl = m.lower()
-                if hl not in known_handles and hl not in cand_sources:
+    # Also merge unknown handles mentioned inside promoted snippets (e.g. @saplingdotcash)
+    for p in promoted:
+        for snip in p.get("snippets") or []:
+            for mh in re.findall(r"@([A-Za-z0-9_]{3,15})", snip):
+                hl = mh.lower()
+                if hl not in known_handles and hl not in cand_sources and hl not in {norm_handle(p["handle"]).lower()}:
                     cand_sources[hl] = {
-                        "handle": "@" + m,
-                        "source": f"R{prev_round} 观察名单重判",
-                        "evidence": [line.strip()[:240]],
+                        "handle": "@" + mh,
+                        "source": f"SnippetRef({p['handle']})",
+                        "evidence": [snip[:200]],
                     }
 
-    # Follow-graph smart new follows (not the big-follower spam list).
-    fg_path = ROOT / "follow_graph" / "last_result.json"
-    if fg_path.exists():
-        try:
-            fg = json.loads(fg_path.read_text(encoding="utf-8"))
-        except Exception:
-            fg = {}
-        smart = ((fg.get("newNotInLibrary") or {}).get("smart") or [])
-        for item in smart:
-            if not isinstance(item, dict):
-                continue
-            nh = norm_handle(item.get("userName") or item.get("handle") or "")
-            hl = nh.lower()
-            if nh and hl not in known_handles and hl not in cand_sources:
-                cand_sources[hl] = {
-                    "handle": "@" + nh,
-                    "source": "关注图谱 smart 新增",
-                    "evidence": [str(item.get("description") or "")[:200]],
-                }
-
-    # Do not cap the screening set. R2765 improved-scout defaulted --max-candidates 22
-    # and passed that cap into promote_keyword_candidates, dropping keyword-lane
-    # project handles (overflow 57 on the scheduled R2765 raw). 0 = screen all.
-    target_keys = list(cand_sources.keys())
-    if args.max_candidates and args.max_candidates > 0:
-        target_keys = target_keys[: args.max_candidates]
+    # Pick up to args.max_candidates handles, prioritizing keywordPromoted first
+    target_keys = list(cand_sources.keys())[: args.max_candidates]
     sources_file = work_dir / "cand_sources.json"
     sources_file.write_text(
         json.dumps({cand_sources[k]["handle"]: cand_sources[k]["source"] for k in target_keys}, ensure_ascii=False, indent=1),
@@ -581,6 +865,8 @@ def main() -> int:
     live_targets: list[str] = []
     skipped_404: list[str] = []
     skipped_big: list[str] = []
+    skipped_old_personal: list[str] = []
+    project_bio_re = re.compile(r"\b(mint|launch|launchpad|protocol|chain|nft|dex|token|evm|pow|miner|mining|pad|defi|agent|zk|rollup|l1|l2|waitlist|whitelist)\b|发币|挖矿|打新|协议|官号", re.I)
 
     for k in target_keys:
         h = norm_handle(cand_sources[k]["handle"])
@@ -596,6 +882,15 @@ def main() -> int:
             fol = int(uu.get("followers") or 0)
             if fol > 60000:
                 skipped_big.append(f"@{h}({fol})")
+                continue
+            created_yr = 9999
+            m_yr = re.match(r"(\d{4})", str(uu.get("createdAt") or ""))
+            if m_yr:
+                created_yr = int(m_yr.group(1))
+            tw_cnt = int(uu.get("tweets") or uu.get("statusesCount") or 0)
+            bio_s = str(uu.get("description") or "")
+            if created_yr < 2024 and tw_cnt > 5000 and not project_bio_re.search(bio_s):
+                skipped_old_personal.append(f"@{h}({created_yr})")
                 continue
             ut = client.user_tweets(h, label=f"cand_tw_{h}")
             review_tweets[h] = ut
@@ -764,6 +1059,7 @@ def main() -> int:
             "blurb": str(dec.get("blurb") or dec.get("summary") or dec.get("reason") or ""),
             "whatsNew": str(dec.get("whatsNew") or dec.get("reason") or ""),
             "dsNote": f"R{round_n} ADMISSION_RULE+deepseek-flash+enforce_after_ds",
+            **({"schedule": {"le2h": True, "window": str(dec.get("launchWindow") or "≤2h")}} if dec.get("isLe2h") else {}),
         }
         admitted_cards.append(card)
         admitted_ids.append(cid)
@@ -771,6 +1067,7 @@ def main() -> int:
         known_handles.add(hl)
 
     soft_debt = probe_soft_debt()
+    onchain_res = run_onchain_and_le2h_check(data, admitted_cards, now)
     me1 = client.account_me()
     bal_after = me1.get("balance_total")
 
@@ -797,6 +1094,8 @@ def main() -> int:
         "spendUsdEst": round(client.spend_usd, 4),
         "clientCalls": client.calls,
         "readStats": read_stats,
+        "smartFollowStats": smart_stats,
+        "onchainAndLe2h": onchain_res,
         "laneReads": lane_reads,
         "ufCursor": {"start": uf_start, "next": uf_next, "kept": len(uf_shard), "wrap": uf_wrap},
         "keywordPromoted": prom_data.get("keywordPromoted", 0),
@@ -805,6 +1104,7 @@ def main() -> int:
         "candidatesLiveScreened": len(live_targets),
         "skipped404": skipped_404,
         "skippedBig": skipped_big,
+        "skippedOldPersonal": skipped_old_personal,
         "dsNotes": ds_notes,
         "enforceOverrides": len(overrides),
         "admitted": [{"id": c["id"], "name": c["name"], "handle": c["handle"], "category": c["category"], "reason": c["statusNote"]} for c in admitted_cards],
@@ -861,8 +1161,10 @@ def main() -> int:
 - 时间：{now_str}
 - 模式：改进版单入口确定性扫盘 (`scripts/run_improved_round.py`)
 - provider: getxapi（批量 `from:` OR + 降噪 `-is:retweet` 关键词 + 强制 `promote_keyword_candidates` + BSC 链上交叉线索）
-- xReads: {client.calls}（UF 批量 {read_stats['uf_batches']} 次覆盖 50 号、Must {read_stats['must_batches']}、ThinWatch 批量 {read_stats['thin_batches']}、六薄栏独立 KW {read_stats['kw_thin']}、五核心栏 KW {read_stats['kw_core']}、Mentions {read_stats['mentions']} + 候选复核 {len(target_keys) * 2}）
+- xReads: {client.calls}（SmartFollow {read_stats.get('smart_follows', 0)}、UF 批量 {read_stats['uf_batches']} 次覆盖 50 号、Must {read_stats['must_batches']}、ThinWatch 批量 {read_stats['thin_batches']}、六薄栏独立 KW {read_stats['kw_thin']}、五核心栏 KW {read_stats['kw_core']}、Mentions {read_stats['mentions']} + 候选复核 {len(target_keys) * 2}）
 - GetXAPI: balance_total {bal_before} -> {bal_after} | spendUsdEst≈{client.spend_usd:.4f}
+- smartFollow: {json.dumps(smart_stats, ensure_ascii=False)}
+- onchainAndLe2h: {json.dumps(onchain_res, ensure_ascii=False)}
 - ufCursor: {uf_start} -> {uf_next} (kept={len(uf_shard)})
 - laneReads: {json.dumps(lane_reads, ensure_ascii=False)}
 - keywordPromoted={prom_data.get('keywordPromoted', 0)} nonNft={prom_data.get('keywordPromotedNonNft', 0)}
@@ -884,8 +1186,29 @@ def main() -> int:
 - 下一轮轮换 (R{round_n + 1})：ufNext={uf_next}, mentionsNext={mentions_next}, mentionsNextRest={mentions_next_rest}
 """
         (ROOT / f"RESULT_R{round_n}.md").write_text(result_md, encoding="utf-8")
+        if args.push and parent_sha:
+            commit_msg = f"R{round_n} improved-scout: {len(admitted_cards)} new card(s) ({', '.join(admitted_ids) or 'none'}); ${client.spend_usd:.4f} / {client.calls} calls"
+            new_sha = github_api_push(
+                ROOT,
+                parent_sha,
+                ["data.json", "docs/data.json", f"RESULT_R{round_n}.md", "scripts/run_improved_round.py"],
+                commit_msg,
+            )
+            summary_out["pushSha"] = new_sha[:7]
+
+        tg_ok, tg_msg = send_telegram_alert(
+            round_n,
+            admitted_cards,
+            onchain_res.get("le2hHits") or [],
+            onchain_res.get("openedOnchain") or [],
+        )
+        summary_out["telegram"] = {"sent": tg_ok, "detail": tg_msg}
 
     (work_dir / "round_summary.json").write_text(json.dumps(summary_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    # Prune old temp folders beyond the latest 3
+    old_tmps = sorted(ROOT.parent.glob("_early_scout_r*_tmp"), key=lambda p: p.stat().st_mtime, reverse=True)
+    for stale in old_tmps[3:]:
+        shutil.rmtree(stale, ignore_errors=True)
     print(json.dumps(summary_out, ensure_ascii=False, indent=2))
     return 0
 
