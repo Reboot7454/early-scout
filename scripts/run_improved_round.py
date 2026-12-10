@@ -666,7 +666,9 @@ def probe_soft_debt() -> dict[str, int | str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work-dir", default="", help="External temp dir for raw round artifacts (not committed)")
-    ap.add_argument("--max-candidates", type=int, default=0, help="Max unknown handles to enrich & screen per round (0 = no cap; keyword-lane promotions must all be screened)")
+    ap.add_argument("--max-candidates", type=int, default=24, help="Target live unknown keyword candidates to actually send to DeepSeek")
+    ap.add_argument("--discord-json", default="", help="Optional Discord extracted cards JSON path")
+    ap.add_argument("--reuse-raw", default="", help="Optional existing getxapi_raw.json path to avoid re-fetching search calls")
     ap.add_argument("--sync-first", action="store_true", help="Pull latest data.json from GitHub HEAD before running")
     ap.add_argument("--push", action="store_true", help="Push data.json, docs/data.json, RESULT, and script to GitHub HEAD")
     ap.add_argument("--dry-run-write", action="store_true", help="Do not modify data.json/docs/data.json")
@@ -718,72 +720,94 @@ def main() -> int:
                 errors.append(f"{qid}: {str(exc)[:120]}")
         return collected
 
-    # 1. UF Shard (50 accounts batched into ~4 calls instead of 50 serial calls!)
-    uf = [norm_handle(x) for x in (meta.get("userFollowWatch") or {}).get("accounts") or []]
-    uf_cursor_prev = meta.get(f"ufCursorR{prev_round}") or meta.get("ufCursor") or {}
-    uf_start = int(uf_cursor_prev.get("next") or 0)
-    uf_shard, uf_next, uf_wrap = shard_list(uf, uf_start, 50)
-    uf_tweets = batch_search(uf_shard, "uf", "userFollowWatch", batch_size=14)
-    read_stats["uf_batches"] = sum(1 for k in raw_store if k.startswith("uf_"))
-
-    # 2. Must Watch + All Thin Watches batched (keeping huge accounts small-batched)
-    must_tweets = batch_search(MUST_HANDLES, "must", "mustWatch", batch_size=6)
-    read_stats["must_batches"] = sum(1 for k in raw_store if k.startswith("must_"))
-
-    thin_list: list[str] = []
-    for key, _ in THIN_WATCH_KEYS:
-        for h in (meta.get(key) or {}).get("accounts") or []:
-            nh = norm_handle(h)
-            if nh and nh.lower() not in seen_watch_handles:
-                thin_list.append(nh)
-    thin_tweets = batch_search(thin_list, "thinWatch", "thinWatch", batch_size=14)
-    read_stats["thin_batches"] = sum(1 for k in raw_store if k.startswith("thinWatch_"))
-
-    # 3. 6 Thin-Lane Independent Keywords (equal effort, -is:retweet)
-    lane_reads: dict[str, bool] = {}
-    for lane, q in KW_THIN_IMPROVED.items():
-        qid = f"kwthin_{lane}"
-        try:
-            resp = client.advanced_search(q, product="Latest", label=qid)
-            raw_store[qid] = {"lane": lane, "resp": resp}
-            lane_reads[lane] = True
-            read_stats["kw_thin"] += 1
-        except Exception as exc:
-            raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
-            lane_reads[lane] = False
-            errors.append(f"{qid}: {str(exc)[:120]}")
-
-    # 4. All 5 Core-Lane Keywords (-is:retweet)
-    for lane, q in KW_CORE_IMPROVED.items():
-        qid = f"kwcore_{lane}"
-        try:
-            resp = client.advanced_search(q, product="Latest", label=qid)
-            raw_store[qid] = {"lane": lane, "resp": resp}
-            lane_reads[f"kwCore_{lane}"] = True
-            read_stats["kw_core"] += 1
-        except Exception as exc:
-            raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
-            lane_reads[f"kwCore_{lane}"] = False
-            errors.append(f"{qid}: {str(exc)[:120]}")
-
-    # 5. Rotated Mentions (thin + core)
-    mentions_this = list(meta.get("mentionsNext") or ["Starknet", "Tape/电路", "GIWA"])
-    mentions_rest = list(meta.get("mentionsNextRest") or ["打新"])
-    for lane in mentions_this[:3] + mentions_rest[:1]:
-        prim = (MENTION_OFFICIAL.get(lane) or ["Starknet"])[0]
-        qid = f"men_{lane}"
-        q = f"@{prim} (mint OR launch OR testnet OR soon OR live) -is:retweet"
-        try:
-            resp = client.advanced_search(q, product="Latest", label=qid)
-            raw_store[qid] = {"lane": lane, "resp": resp}
-            read_stats["mentions"] += 1
-        except Exception as exc:
-            raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
-            errors.append(f"{qid}: {str(exc)[:120]}")
-
-    # Save raw keyword file and run mandatory promote_keyword_candidates.py
     raw_file = work_dir / "getxapi_raw.json"
-    raw_file.write_text(json.dumps(raw_store, ensure_ascii=False), encoding="utf-8")
+    if args.reuse_raw and Path(args.reuse_raw).is_file():
+        raw_store = json.loads(Path(args.reuse_raw).read_text(encoding="utf-8"))
+        if Path(args.reuse_raw).resolve() != raw_file.resolve():
+            raw_file.write_text(json.dumps(raw_store, ensure_ascii=False), encoding="utf-8")
+        uf_tweets, thin_tweets, must_tweets = [], [], []
+        for qid, obj in raw_store.items():
+            resp = (obj or {}).get("resp") if isinstance(obj, dict) else {}
+            tws = gx.tweets_from_response(resp) if isinstance(resp, dict) and not resp.get("_error") else []
+            if qid.startswith("uf_"):
+                uf_tweets.extend(tws)
+            elif qid.startswith("thinWatch_"):
+                thin_tweets.extend(tws)
+            elif qid.startswith("must_"):
+                must_tweets.extend(tws)
+        uf = [norm_handle(x) for x in (meta.get("userFollowWatch") or {}).get("accounts") or []]
+        uf_cursor_prev = meta.get(f"ufCursorR{prev_round}") or meta.get("ufCursor") or {}
+        uf_start = int(uf_cursor_prev.get("next") or 0)
+        uf_shard, uf_next, uf_wrap = shard_list(uf, uf_start, 50)
+        mentions_this = list(meta.get("mentionsNext") or ["Starknet", "Tape/电路", "GIWA"])
+        mentions_rest = list(meta.get("mentionsNextRest") or ["打新"])
+        lane_reads = {k.replace("kwthin_", "").replace("kwcore_", "kwCore_"): True for k in raw_store if k.startswith(("kwthin_", "kwcore_"))}
+    else:
+        # 1. UF Shard (50 accounts batched into ~4 calls instead of 50 serial calls!)
+        uf = [norm_handle(x) for x in (meta.get("userFollowWatch") or {}).get("accounts") or []]
+        uf_cursor_prev = meta.get(f"ufCursorR{prev_round}") or meta.get("ufCursor") or {}
+        uf_start = int(uf_cursor_prev.get("next") or 0)
+        uf_shard, uf_next, uf_wrap = shard_list(uf, uf_start, 50)
+        uf_tweets = batch_search(uf_shard, "uf", "userFollowWatch", batch_size=14)
+        read_stats["uf_batches"] = sum(1 for k in raw_store if k.startswith("uf_"))
+
+        # 2. Must Watch + All Thin Watches batched (keeping huge accounts small-batched)
+        must_tweets = batch_search(MUST_HANDLES, "must", "mustWatch", batch_size=6)
+        read_stats["must_batches"] = sum(1 for k in raw_store if k.startswith("must_"))
+
+        thin_list: list[str] = []
+        for key, _ in THIN_WATCH_KEYS:
+            for h in (meta.get(key) or {}).get("accounts") or []:
+                nh = norm_handle(h)
+                if nh and nh.lower() not in seen_watch_handles:
+                    thin_list.append(nh)
+        thin_tweets = batch_search(thin_list, "thinWatch", "thinWatch", batch_size=14)
+        read_stats["thin_batches"] = sum(1 for k in raw_store if k.startswith("thinWatch_"))
+
+        # 3. 6 Thin-Lane Independent Keywords (equal effort, -is:retweet)
+        lane_reads: dict[str, bool] = {}
+        for lane, q in KW_THIN_IMPROVED.items():
+            qid = f"kwthin_{lane}"
+            try:
+                resp = client.advanced_search(q, product="Latest", label=qid)
+                raw_store[qid] = {"lane": lane, "resp": resp}
+                lane_reads[lane] = True
+                read_stats["kw_thin"] += 1
+            except Exception as exc:
+                raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
+                lane_reads[lane] = False
+                errors.append(f"{qid}: {str(exc)[:120]}")
+
+        # 4. All 5 Core-Lane Keywords (-is:retweet)
+        for lane, q in KW_CORE_IMPROVED.items():
+            qid = f"kwcore_{lane}"
+            try:
+                resp = client.advanced_search(q, product="Latest", label=qid)
+                raw_store[qid] = {"lane": lane, "resp": resp}
+                lane_reads[f"kwCore_{lane}"] = True
+                read_stats["kw_core"] += 1
+            except Exception as exc:
+                raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
+                lane_reads[f"kwCore_{lane}"] = False
+                errors.append(f"{qid}: {str(exc)[:120]}")
+
+        # 5. Rotated Mentions (thin + core)
+        mentions_this = list(meta.get("mentionsNext") or ["Starknet", "Tape/电路", "GIWA"])
+        mentions_rest = list(meta.get("mentionsNextRest") or ["打新"])
+        for lane in mentions_this[:3] + mentions_rest[:1]:
+            prim = (MENTION_OFFICIAL.get(lane) or ["Starknet"])[0]
+            qid = f"men_{lane}"
+            q = f"@{prim} (mint OR launch OR testnet OR soon OR live) -is:retweet"
+            try:
+                resp = client.advanced_search(q, product="Latest", label=qid)
+                raw_store[qid] = {"lane": lane, "resp": resp}
+                read_stats["mentions"] += 1
+            except Exception as exc:
+                raw_store[qid] = {"lane": lane, "resp": {"_error": str(exc)[:160]}}
+                errors.append(f"{qid}: {str(exc)[:120]}")
+
+        # Save raw keyword file
+        raw_file.write_text(json.dumps(raw_store, ensure_ascii=False), encoding="utf-8")
 
     prom_cmd = [
         sys.executable,
@@ -791,135 +815,179 @@ def main() -> int:
         "--round-dir", str(work_dir),
         "--raw", str(raw_file),
         "--library", str(data_path),
-        "--tiers", "ABCE",
+        "--tiers", "ABCD",
+        "--max", "0",
     ]
-    if args.max_candidates and args.max_candidates > 0:
-        prom_cmd.extend(["--max", str(args.max_candidates)])
     prom_res = subprocess.run(prom_cmd, capture_output=True, text=True, check=False)
     prom_json = work_dir / "keyword_promoted.json"
     prom_data = json.loads(prom_json.read_text(encoding="utf-8")) if prom_json.exists() else {}
     promoted = prom_data.get("promoted") or []
 
-    # Also merge unknown handles discovered in SmartFollow + UF/Must/ThinWatch + BSC OnChain leads
+    # Pre-filter well-known L1s / exchanges / news / media before burning candidate slots
+    non_project_skip = {
+        "ethereum", "solana", "suinetwork", "zcash", "aztecnetwork", "algorand",
+        "bsc_daily", "solanafloor", "coinstoreexc", "ama_protocol", "primordialaa",
+        "trujista", "defi_just", "bitcoinfrogs", "ainftcom", "route2fi", "no",
+    }
+
     smart_hits, smart_stats = smart_follow_diff(client, known_handles)
     read_stats["smart_follows"] = smart_stats["calls"]
 
-    cand_sources: dict[str, dict] = {}
+    # Bucket A: SmartFollow + Discord + BSC OnChain (isolated quota so they NEVER crowd out keyword lanes!)
+    bucket_non_kw: dict[str, dict] = {}
     for sh in smart_hits:
         nh = norm_handle(sh["handle"])
-        if nh and nh.lower() not in known_handles:
-            cand_sources[nh.lower()] = {
+        hl = nh.lower()
+        if nh and hl not in known_handles and hl not in non_project_skip:
+            bucket_non_kw[hl] = {
                 "handle": "@" + nh,
                 "source": f"SmartFollow(@{sh['tracker']})",
                 "evidence": [sh.get("bio") or ""],
+                "bucket": "non_kw",
             }
 
-    for p in promoted:
-        nh = norm_handle(p["handle"])
-        if nh and nh.lower() not in known_handles:
-            cand_sources[nh.lower()] = {
-                "handle": "@" + nh,
-                "source": f"KW_Tier{p.get('tier')}({','.join(p.get('lanes', []))})",
-                "evidence": p.get("evidence") or [],
-            }
+    dc_path = Path(args.discord_json) if args.discord_json else (ROOT.parent / "_discord_peek_latest.json")
+    dc_added = 0
+    if dc_path.is_file():
+        try:
+            dc_items = json.loads(dc_path.read_text(encoding="utf-8"))
+            if isinstance(dc_items, dict):
+                dc_items = dc_items.get("items") or dc_items.get("cards") or []
+            for it in dc_items:
+                if not isinstance(it, dict):
+                    continue
+                nh = norm_handle(it.get("handle") or it.get("xUrl") or "")
+                if not nh:
+                    continue
+                hl = nh.lower()
+                if hl in known_handles or hl in bucket_non_kw or hl in non_project_skip:
+                    continue
+                fol_dc = int(it.get("followers") or 0)
+                if fol_dc > 20000:
+                    continue
+                bucket_non_kw[hl] = {
+                    "handle": "@" + nh,
+                    "source": f"Discord({it.get('channel') or '#alpha-1'})",
+                    "evidence": [str(it.get("description") or "")[:200]],
+                    "bucket": "non_kw",
+                }
+                dc_added += 1
+        except Exception as exc:
+            errors.append(f"discord_json: {str(exc)[:100]}")
+    read_stats["discord_leads"] = dc_added
 
     for oc in fetch_onchain_leads(known_handles):
         hl = oc["handle"].lower()
-        if hl not in cand_sources and hl not in known_handles:
-            cand_sources[hl] = {"handle": "@" + oc["handle"], "source": oc["source"], "evidence": [str(oc.get("title") or "")]}
+        if hl not in bucket_non_kw and hl not in known_handles and hl not in non_project_skip:
+            bucket_non_kw[hl] = {"handle": "@" + oc["handle"], "source": oc["source"], "evidence": [str(oc.get("title") or "")], "bucket": "non_kw"}
 
-    # Add unknown handles directly mentioned/linked inside UF & ThinWatch tweets
-    for tw in uf_tweets + thin_tweets + must_tweets:
-        txt = tw.get("text") or ""
-        for m in re.findall(r"(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})", txt, re.I):
-            hl = m.lower()
-            if hl not in known_handles and hl not in cand_sources and hl not in {"i", "intent", "home", "search"}:
-                cand_sources[hl] = {
-                    "handle": "@" + m,
-                    "source": f"WatchLink(@{tw.get('handle')})",
-                    "evidence": [txt[:200]],
-                }
-
-    # Also merge unknown handles mentioned inside promoted snippets (e.g. @saplingdotcash)
+    # Bucket B: Keyword Promoted (high-signal Tiers A/B/E + SnippetRef first, then Tier C/D, preserving lane round-robin!)
+    bucket_kw: dict[str, dict] = {}
+    kw_strong = [p for p in promoted if str(p.get("tier") or "") in ("A", "B", "E")]
+    kw_weak = [p for p in promoted if str(p.get("tier") or "") not in ("A", "B", "E")]
+    for p in kw_strong:
+        nh = norm_handle(p["handle"])
+        hl = nh.lower()
+        if nh and hl not in known_handles and hl not in bucket_non_kw and hl not in bucket_kw and hl not in non_project_skip:
+            bucket_kw[hl] = {
+                "handle": "@" + nh,
+                "source": f"KW_Tier{p.get('tier')}({','.join(p.get('lanes', []))})",
+                "evidence": p.get("evidence") or [],
+                "bucket": "kw",
+            }
     for p in promoted:
         for snip in p.get("snippets") or []:
             for mh in re.findall(r"@([A-Za-z0-9_]{3,15})", snip):
                 hl = mh.lower()
-                if hl not in known_handles and hl not in cand_sources and hl not in {norm_handle(p["handle"]).lower()}:
-                    cand_sources[hl] = {
+                if hl not in known_handles and hl not in bucket_non_kw and hl not in bucket_kw and hl not in non_project_skip:
+                    bucket_kw[hl] = {
                         "handle": "@" + mh,
                         "source": f"SnippetRef({p['handle']})",
                         "evidence": [snip[:200]],
+                        "bucket": "kw",
                     }
+    for p in kw_weak:
+        nh = norm_handle(p["handle"])
+        hl = nh.lower()
+        if nh and hl not in known_handles and hl not in bucket_non_kw and hl not in bucket_kw and hl not in non_project_skip:
+            bucket_kw[hl] = {
+                "handle": "@" + nh,
+                "source": f"KW_Tier{p.get('tier')}({','.join(p.get('lanes', []))})",
+                "evidence": p.get("evidence") or [],
+                "bucket": "kw",
+            }
+    for tw in uf_tweets + thin_tweets + must_tweets:
+        txt = tw.get("text") or ""
+        for m in re.findall(r"(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})", txt, re.I):
+            hl = m.lower()
+            if hl not in known_handles and hl not in bucket_non_kw and hl not in bucket_kw and hl not in non_project_skip and hl not in {"i", "intent", "home", "search"}:
+                bucket_kw[hl] = {
+                    "handle": "@" + m,
+                    "source": f"WatchLink(@{tw.get('handle')})",
+                    "evidence": [txt[:200]],
+                    "bucket": "kw",
+                }
 
-    # Prior-round watch rejudge: handles listed on the previous RESULT watch line.
-    prev_result = ROOT / f"RESULT_R{prev_round}.md"
-    if prev_result.exists():
-        prev_text = prev_result.read_text(encoding="utf-8", errors="replace")
-        for line in prev_text.splitlines():
-            if not re.match(r"\s*-\s*watch\s*\(", line):
-                continue
-            for m in re.findall(r"@([A-Za-z0-9_]{1,15})", line):
-                hl = m.lower()
-                if hl not in known_handles and hl not in cand_sources:
-                    cand_sources[hl] = {
-                        "handle": "@" + m,
-                        "source": f"R{prev_round} 观察名单重判",
-                        "evidence": [line.strip()[:240]],
-                    }
+    cand_sources = {**bucket_non_kw, **bucket_kw}
 
-    # Do not cap the screening set. R2766 (560d582) put the default 22 cap back
-    # after 0f09ad6 removed it. 0 = screen every merged candidate, keyword-lane first.
-    keyword_keys = [k for k, v in cand_sources.items() if str(v.get("source", "")).startswith("KW_")]
-    other_keys = [k for k in cand_sources.keys() if k not in set(keyword_keys)]
-    target_keys = keyword_keys + other_keys
-    if args.max_candidates and args.max_candidates > 0:
-        target_keys = target_keys[: args.max_candidates]
-    sources_file = work_dir / "cand_sources.json"
-    sources_file.write_text(
-        json.dumps({cand_sources[k]["handle"]: cand_sources[k]["source"] for k in target_keys}, ensure_ascii=False, indent=1),
-        encoding="utf-8",
-    )
-
-    # 6. Enrich candidate profiles & timelines
+    # 6. Enrich & Filter BEFORE counting against quota (guarantees live DeepSeek slots are NOT wasted on >60k / old personal accounts)
     review_info: dict[str, dict] = {}
     review_tweets: dict[str, dict] = {}
     live_targets: list[str] = []
+    live_non_kw: list[str] = []
+    live_kw: list[str] = []
     skipped_404: list[str] = []
     skipped_big: list[str] = []
     skipped_old_personal: list[str] = []
+    probed_keys: list[str] = []
     project_bio_re = re.compile(r"\b(mint|launch|launchpad|protocol|chain|nft|dex|token|evm|pow|miner|mining|pad|defi|agent|zk|rollup|l1|l2|waitlist|whitelist)\b|发币|挖矿|打新|协议|官号", re.I)
 
-    for k in target_keys:
-        h = norm_handle(cand_sources[k]["handle"])
-        try:
-            ui = client.user_info(h, label=f"cand_info_{h}")
-            review_info[h] = ui
-            uu = ui.get("data", ui) if isinstance(ui, dict) else {}
-            if isinstance(uu, dict) and "user" in uu:
-                uu = uu["user"]
-            if not uu or uu.get("unavailable") or ui.get("status") == "error":
+    def _probe_bucket(bucket_dict: dict[str, dict], live_cap: int, probe_cap: int, out_live: list[str]) -> None:
+        probed = 0
+        for k, entry in bucket_dict.items():
+            if len(out_live) >= live_cap or probed >= probe_cap:
+                break
+            probed += 1
+            probed_keys.append(k)
+            h = norm_handle(entry["handle"])
+            try:
+                ui = client.user_info(h, label=f"cand_info_{h}")
+                review_info[h] = ui
+                uu = ui.get("data", ui) if isinstance(ui, dict) else {}
+                if isinstance(uu, dict) and "user" in uu:
+                    uu = uu["user"]
+                if not uu or uu.get("unavailable") or ui.get("status") == "error":
+                    skipped_404.append(h)
+                    continue
+                fol = int(uu.get("followers") or 0)
+                if fol > 60000:
+                    skipped_big.append(f"@{h}({fol})")
+                    continue
+                created_yr = 9999
+                m_yr = re.match(r"(\d{4})", str(uu.get("createdAt") or ""))
+                if m_yr:
+                    created_yr = int(m_yr.group(1))
+                tw_cnt = int(uu.get("tweets") or uu.get("statusesCount") or 0)
+                bio_s = str(uu.get("description") or "")
+                if created_yr < 2024 and tw_cnt > 5000 and not project_bio_re.search(bio_s):
+                    skipped_old_personal.append(f"@{h}({created_yr})")
+                    continue
+                ut = client.user_tweets(h, label=f"cand_tw_{h}")
+                review_tweets[h] = ut
+                out_live.append(h)
+                live_targets.append(h)
+            except Exception as exc:
+                review_info[h] = {"_error": str(exc)[:120]}
                 skipped_404.append(h)
-                continue
-            fol = int(uu.get("followers") or 0)
-            if fol > 60000:
-                skipped_big.append(f"@{h}({fol})")
-                continue
-            created_yr = 9999
-            m_yr = re.match(r"(\d{4})", str(uu.get("createdAt") or ""))
-            if m_yr:
-                created_yr = int(m_yr.group(1))
-            tw_cnt = int(uu.get("tweets") or uu.get("statusesCount") or 0)
-            bio_s = str(uu.get("description") or "")
-            if created_yr < 2024 and tw_cnt > 5000 and not project_bio_re.search(bio_s):
-                skipped_old_personal.append(f"@{h}({created_yr})")
-                continue
-            ut = client.user_tweets(h, label=f"cand_tw_{h}")
-            review_tweets[h] = ut
-            live_targets.append(h)
-        except Exception as exc:
-            review_info[h] = {"_error": str(exc)[:120]}
-            skipped_404.append(h)
+
+    _probe_bucket(bucket_non_kw, live_cap=10, probe_cap=18, out_live=live_non_kw)
+    _probe_bucket(bucket_kw, live_cap=args.max_candidates, probe_cap=max(40, args.max_candidates * 2), out_live=live_kw)
+    target_keys = [norm_handle(h).lower() for h in live_targets]
+    sources_file = work_dir / "cand_sources.json"
+    sources_file.write_text(
+        json.dumps({cand_sources[k]["handle"]: cand_sources[k]["source"] for k in target_keys if k in cand_sources}, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
 
     (work_dir / "review_info.json").write_text(json.dumps(review_info, ensure_ascii=False), encoding="utf-8")
     (work_dir / "review_tweets.json").write_text(json.dumps(review_tweets, ensure_ascii=False), encoding="utf-8")
@@ -1124,6 +1192,9 @@ def main() -> int:
         "keywordPromotedNonNft": prom_data.get("keywordPromotedNonNft", 0),
         "promotedByLane": prom_data.get("promotedByLane", {}),
         "candidatesLiveScreened": len(live_targets),
+        "keywordSentToDs": len(live_kw),
+        "nonKwSentToDs": len(live_non_kw),
+        "probedTotal": len(probed_keys),
         "skipped404": skipped_404,
         "skippedBig": skipped_big,
         "skippedOldPersonal": skipped_old_personal,
@@ -1189,7 +1260,7 @@ def main() -> int:
 - onchainAndLe2h: {json.dumps(onchain_res, ensure_ascii=False)}
 - ufCursor: {uf_start} -> {uf_next} (kept={len(uf_shard)})
 - laneReads: {json.dumps(lane_reads, ensure_ascii=False)}
-- keywordPromoted={prom_data.get('keywordPromoted', 0)} nonNft={prom_data.get('keywordPromotedNonNft', 0)}
+- keywordPromoted={prom_data.get('keywordPromoted', 0)} nonNft={prom_data.get('keywordPromotedNonNft', 0)} | keywordSentToDs={len(live_kw)} | nonKwSentToDs={len(live_non_kw)} (probed={len(probed_keys)})
 - admissionRuleApplied: true
 - enforceAdmissionAfterDs: true (overrides={len(overrides)})
 - dsNote: {' ; '.join(ds_notes)} | dsFallback=false
