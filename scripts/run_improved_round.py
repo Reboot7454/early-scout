@@ -333,6 +333,7 @@ def screen_batch_with_ds(rule_text: str, handles: list[str], info_text: str, twe
         "highlights([最多3条短中文]), drawbacks([最多3条短中文]), summary(\"<=60字中文\"), blurb(\"<=60字中文\"), whatsNew(\"<=60字中文\"),\n"
         "website(\"官网URL或空\"), isLe2h(false), launchWindow(\"若官号确认≤2h开盘写时间如 17:30 CST，否则空\").\n"
         "补充铁律：\n"
+        "- 极早期纯视频/图片预热官号必收：若官号推文极少（如 tw<=10）、低关注（fwing<=10）、有独立官网或项目定位且发布了预告视频/图片（标有 media=video 或 media=photo，特别是高浏览/高互动或 Discord `#alpha-1` / 聪明号捕获的极早期项目），即使正文仅短链或 emoji 无文字“soon”，仍按极早期官号预告予以 admit 收录（不可因“无文字内容”放入 watch）；\n"
         "- focus 一律 false（除非 squeekchain / 仓鼠实体 PoW 玩具链）；\n"
         "- Elysium 仅明确 On testnet 或 Announced 具体部署才入「Elysium 生态」，perpme/branchpoint/outrive 硬排除；\n"
         "- 自称 LayerZero 未核验则 lzVerified=false 且进「台子/Meme」；\n"

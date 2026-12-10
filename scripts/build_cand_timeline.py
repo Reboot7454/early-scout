@@ -75,7 +75,15 @@ def profile_line(u):
     cd = pcst(c)
     cds = cd.strftime("%Y-%m-%d") if cd else c
     bio = " ".join((uu.get("description") or "").split())[:300]
-    return (f"name={uu.get('name')}|fol={uu.get('followers')}|"
+    following = uu.get("following")
+    url = (uu.get("url") or "").strip()
+    extra = []
+    if following is not None:
+        extra.append(f"fwing={following}")
+    if url:
+        extra.append(f"url={url}")
+    extra_s = ("|" + "|".join(extra)) if extra else ""
+    return (f"name={uu.get('name')}|fol={uu.get('followers')}{extra_s}|"
             f"tw={uu.get('tweets', uu.get('statusesCount'))}|created={cds}|"
             f"loc={uu.get('location')}|bio={bio}")
 
@@ -84,7 +92,31 @@ def fmt_post(t, tag=""):
     d = pcst(t.get("createdAt") or "")
     ds = d.strftime("%m-%d %H:%M CST") if d else ""
     txt = " ".join((t.get("text") or "").split())[:420]
-    return f"   {tag}{ds}|@{t.get('handle')}|{txt}"
+    media_parts = []
+    for m in (t.get("media") or []):
+        if not isinstance(m, dict):
+            continue
+        mt = m.get("type") or "media"
+        vi = m.get("video_info") or {}
+        dur = vi.get("duration_millis")
+        if dur:
+            media_parts.append(f"{mt}:{int(dur)//1000}s")
+        else:
+            media_parts.append(str(mt))
+    if not media_parts:
+        for m in ((t.get("entities") or {}).get("media") or []):
+            if isinstance(m, dict) and m.get("type"):
+                media_parts.append(str(m["type"]))
+    meta_bits = []
+    if media_parts:
+        meta_bits.append("media=" + ",".join(media_parts))
+    vc = t.get("viewCount")
+    lc = t.get("likeCount")
+    rc = t.get("retweetCount")
+    if any(x is not None for x in (vc, lc, rc)):
+        meta_bits.append(f"v={vc or 0}/l={lc or 0}/rt={rc or 0}")
+    meta_s = (" [" + " ".join(meta_bits) + "]") if meta_bits else ""
+    return f"   {tag}{ds}|@{t.get('handle')}|{txt}{meta_s}"
 
 
 def build(handles, info, tw, newest):
