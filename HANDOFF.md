@@ -71,6 +71,17 @@
 - 观察名单里的候选，每轮按上面规则重新判断。禁止只写「前轮 watch 维持」就跳过。前轮因为「无钟点」放进观察的，本轮要重新看是否该收录。
 - 给 DeepSeek 的提示里附带的前轮判断记录，不能当成新的收录门槛；提示中必须原样写入本节规则。
 
+## DeepSeek 之后的机械复核（用户 2026-12-10 要回以前好好的打新雷达）
+
+- 背景：R2759 实际发送的 DeepSeek 提示已含 ADMISSION_RULE.md 原文（admissionRuleApplied=true），但 DeepSeek 仍把 @superslimes（bio「Mint soon on @Unvault」）放回观察，理由是「未给出任何 mint 时间或白名单开放动作」。只把规则写进提示不够，必须在 DeepSeek 之后再做一次机械复核。
+- **每轮必做**：DeepSeek 筛选返回之后、写 data.json 之前，运行
+  `python3 scripts/enforce_admission_after_ds.py --decisions <本轮 DeepSeek 输出> --evidence <本轮保存的官号 user/info> --evidence <本轮保存的官号 user/tweets> --library data.json --report <本轮目录>/enforce_admission.json`
+  脚本打印 `OVERRIDE watch/reject -> admit` 的候选，按收录处理、正常建卡（focus:false，links.x=https://x.com/<handle>）。
+- 覆盖条件：DeepSeek 判 watch/reject；理由属于缺钟点 / 无 mint 时间 / 简介无预告 / 前轮观察一类；官号自己的 bio、资料地点或官号原创帖（转推不算）含预告用语（mint soon、coming soon、drops soon、opening soon、soon on、free mint、grab wl、vip list、on the way、secure your spots、即将…）；且没有排除项（mint 结束 / 已上线 / public mint is live、个人号、游戏、基础设施/台子/服务、第三方、bio-only 0 帖）。
+- R2759 存档回测：覆盖 @superslimes、@fomo_bois、@chippiesNFTs、@MagicNetPets；不覆盖 @latticecat_bsc（官号「Mint结束」）、@orbitdao_xyz（时间线全是转推，bio 是 gtds/fcfs/allowlist/waitlist 标签串）、@premonkeys（bio-only 0 帖）、@Reezrizky1（个人号）。
+- 本轮 RESULT 必须写 `enforceAdmissionAfterDs=true` 和脚本打印的 overrideHandles；没跑脚本的一轮不算修好。
+- R2759 之后补漏：superslimes、chippies、fomo-bois、magic-net-pets 4 张已补进库，记在 `meta.postR2759DiscordAdds`；meta.round 仍 2759，meta.newThisRound 仍为 R2759 的 5 张。
+
 ## 7. 通知
 
 - `notify=true`：真新收录，或 mint/open ≤2h（Asia/Shanghai），或推送失败 → DeepSeek 短中文 `alertMessage`（含面板链接）。
