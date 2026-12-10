@@ -77,9 +77,10 @@
 - **每轮必做**：DeepSeek 筛选返回之后、写 data.json 之前，运行
   `python3 scripts/enforce_admission_after_ds.py --decisions <本轮 DeepSeek 输出> --evidence <本轮保存的官号 user/info> --evidence <本轮保存的官号 user/tweets> --library data.json --report <本轮目录>/enforce_admission.json`
   脚本打印 `OVERRIDE watch/reject -> admit` 的候选，按收录处理、正常建卡（focus:false，links.x=https://x.com/<handle>）。
-- 覆盖条件：DeepSeek 判 watch/reject；理由属于缺钟点 / 无 mint 时间 / 简介无预告 / 前轮观察一类；官号自己的 bio、资料地点或官号原创帖（转推不算）含预告用语（mint soon、coming soon、drops soon、opening soon、soon on、free mint、grab wl、vip list、on the way、secure your spots、即将…）；且没有排除项（mint 结束 / 已上线 / public mint is live、个人号、游戏、基础设施/台子/服务、第三方、bio-only 0 帖）。
+- 覆盖条件：DeepSeek 判 watch/reject；理由属于缺钟点 / 无 mint 时间 / 简介无预告 / 前轮观察一类；官号自己的 bio、资料地点或官号原创帖（转推不算）含预告用语（mint soon、coming soon、drops soon、opening soon、soon on、free mint、grab wl、vip list、on the way、secure your spots、即将…）；且没有排除项（mint 结束 / 已上线 / public mint is live、个人号、游戏、基础设施/台子/服务、第三方）。仅 bio / 0 帖不再是排除项：官号自己的 bio 或资料地点含预告用语时照样覆盖（见下方漏洞 1）。
 - R2759 存档回测：覆盖 @superslimes、@fomo_bois、@chippiesNFTs、@MagicNetPets；不覆盖 @latticecat_bsc（官号「Mint结束」）、@orbitdao_xyz（时间线全是转推，bio 是 gtds/fcfs/allowlist/waitlist 标签串）、@premonkeys（bio-only 0 帖）、@Reezrizky1（个人号）。
 - 本轮 RESULT 必须写 `enforceAdmissionAfterDs=true` 和脚本打印的 overrideHandles；没跑脚本的一轮不算修好。
+- **每轮构建 DeepSeek 候选时间线时必须运行** `python3 scripts/build_cand_timeline.py --round-dir <本轮目录>`。不要再复制 `_rNNNN_x/cand_evidence.py`：那些临时脚本只列最新 7 条官号原创帖，会漏掉更早的官号预告帖。新脚本会补上更早的、含预告用语的官号原创帖，并在标题写清原创/转推条数。RESULT 写 `timelineBuilder=scripts/build_cand_timeline.py`。
 - R2759 之后补漏：superslimes、chippies、fomo-bois、magic-net-pets 4 张已补进库，记在 `meta.postR2759DiscordAdds`；meta.round 仍 2759，meta.newThisRound 仍为 R2759 的 5 张。
 - **2026-12-10 14:40 CST 修两处漏洞（scripts/enforce_admission_after_ds.py）**：
   - 漏洞 1（仅 bio 的官号预告被排除）：DeepSeek 理由「官号 0 帖，仅 bio」不再算排除项。官号自己的 bio / 资料地点（或官号原创帖）含预告用语时，照样覆盖为收录；0 帖不等于「官号没有自述」，bio 本身就是预告。bio 是 gtds/fcfs/allowlist 标签串的仍不算。DeepSeek 理由写了基础设施/台子/工作室（launchpad、marketplace、studio）的仍排除，不因「coming soon」收录（@aevionlabs、@qwaddlepad、@buisb_ai 保持 watch）。
