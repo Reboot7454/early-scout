@@ -98,4 +98,4 @@
  5. scripts/silent_accounts.py filter 首跑 seen=0：GetXAPI 用户对象字段为 userName，补 username 字段后重跑 seen=20。
  6. Discord raw/ 无 12-10 15:54 CST 之后的新抓取 → discordPeekDeferred=true。
 
-- pushSha: 见提交后补记
+- pushSha: 3d55a0f（数据 + docs + follow_graph + RESULT 同一提交）
