@@ -95,3 +95,5 @@
  6️⃣ 观察名单 @superslimes / @Mintsukioo 官号有「Mint soon」「is coming」类预告，DS 仍以「缺可参与入口」列 watch；按 12:12 规则此理由可能偏严，留给用户判断。
  7️⃣ 12:53 CST 远端提交 51babef 把 x_budget 节奏改回 35 分钟（只影响 pacing 估算）。
  8️⃣ 另有并行目录 _dcscreen_20261210/（Discord 筛选，非本轮创建），未改动、未提交。
+
+- pushSha: 4554bb2（数据 + docs + follow_graph + RESULT 同一提交）
