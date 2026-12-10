@@ -91,6 +91,7 @@
   - **2026-12-10 17:10 CST 改进版单入口又把上限加回来了**：origin/main `f0efe4b`（16:50 CST）R2765 用 `scripts/run_improved_round.py` 写库，默认 `--max-candidates 22`，并把它传给 `promote_keyword_candidates.py --max`，筛选前再 `target_keys[:22]`。RESULT 写 keywordPromoted=20，DeepSeek 只判了 13 个号。同一份 R2765 原始关键词、不截断时提升 66 个（非 NFT 58），上限 22 时 overflow 57。定时轮次（16:45 开跑的 `_r2765_x`）把 66 个关键词栏提升全部送进 DeepSeek（候选 82 = 关键词 62 + 前轮观察 14 + Discord 4 + 关注图谱 1 + UF 1），但写库前发现远端已推 R2765，停止，未写库。
   - 已改 `scripts/run_improved_round.py`：`--max-candidates` 默认 0（不截断）；不再默认传 `--max 22`；证据档从 ABCD 改回脚本默认 ABCE；筛选集补上前轮 RESULT 的 watch 行和关注图谱 smart 新增。禁止再给这个脚本加 22 的默认上限。Discord 全量 pending 有 2362 个，大多是 gap/alpha-3 空号，不整批送筛。
   - 用户 2026-12-10 17:03 CST：「你这边雷达先修好再去扫吧」。修好之前不要另开一轮扫描。这一处代码改动还没被下一轮定时雷达落库验证，不能说完全修好。
+  - **2026-12-10 17:23 CST R2766 又把上限改回去了**：commit `560d582`（17:22:59 CST）改进版单入口推了 R2766，新卡 neurabk（@neurabk，SmartFollow）。该提交把 `--max-candidates` 默认改回 22，又无条件 `--max`，筛选集又 `[:22]`，证据档改回 ABCD，并删掉 17:07 的前轮观察重判。RESULT 写 keywordPromoted=20，DeepSeek 只判了 9 个号。R2766 保留了新加的 SmartFollow 代码。随后已在保留 SmartFollow 的前提下恢复：默认不截断、ABCE、前轮观察重判，并且若有人再设上限，关键词栏提升排在截断前面。用户 17:03 说先修好再扫，这次改进版仍扫了并写库。未验证前不说完全修好。
 
 - **2026-12-10 16:00 CST Discord 补漏抽取与「coming on @」**：
   - 15:54 CST 浏览器补抓写入 `raw/catchup_*.json`。condensed 文本去掉了 `Username |`，也去掉了 `followed` 和被关注 `@` 之间的竖线，旧 `scripts/discord_raw_diff.py` 抽不到 #alpha-1 和 smart-accounts-tracker。已补两种格式：`| @handle | Followers`，以及 `@watcher followed @project`。复跑 pending 含 `@2048lifeRH`、`@MaskCrime2h`、`@LionHood777`。
