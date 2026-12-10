@@ -88,4 +88,4 @@
  5️⃣ @Hashheadss DS 文案 drawbacks 提到「偏基础设施/工具属性」，但官号明确「Whitelist open」「before the mint」，DS 判 admit，按收录建卡。
  6️⃣ discord_pending_candidates.json 为未跟踪文件（脚本输出），未提交。
 
-- pushSha: PENDING
+- pushSha: 16d9821（数据 + docs + follow_graph + RESULT 同一提交）
