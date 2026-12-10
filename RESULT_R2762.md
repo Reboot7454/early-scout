@@ -103,4 +103,4 @@
  4. 候选复核 @gremlinzz_co、@StarkQuanta 仍 404。
  5. 机械复核覆盖 @quantumratsnft 依据是官号原创帖末尾「More soon」（叙事帖），按脚本结果落库，供用户复核。
 
-- pushSha: 见提交后补记
+- pushSha: 4cfa7ba（数据 + docs + follow_graph + RESULT 同一提交）
