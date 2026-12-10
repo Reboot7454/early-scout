@@ -61,6 +61,16 @@
 - 新收录**必须有推特**。admit 时写 `links.x`（`https://x.com/<handle>` 或 `twitter.com`）。面板也认 `links.twitter` 里同样的主页 URL；只写 `links.twitter`、不写 `links.x` 时，旧面板会把卡片和该轮芯片一起滤掉。排期卡用同一条链接。
 - 全覆盖六栏与各链（ETH/Base/Solana/Ink/RH/Injective/**BTC**/Canton/X链 等），含 GPU/PoW、fair-launch、AI 发射、GO/AR 等——**同等努力**。
 
+## 新收录门槛（用户 2026-12-10 12:12 CST 确认改回）
+
+- 新收录只要求两条：项目自己的官方推特；极早期、仍可参与。
+- **没有具体 mint/预售钟点，不能因此不收录。** 官号自己发了预告（mint soon、coming soon、launching、applications live、whitelist open 等）的早期项目，照样收录。先例：R2703 Slips 官号只说「免费 mint soon」，仍收录。
+- 「≤2h 窗口必须官号确认具体时间」只用于 ≤2h 开盘通知，**不得**套用到是否建新卡。
+- 只被第三方日历/路人提到、官号自己没说话的，可列 watch，不建卡。
+- 已发币上线、老项目、个人号、基础设施、游戏，仍不收。
+- 观察名单里的候选，每轮按上面规则重新判断。禁止只写「前轮 watch 维持」就跳过。前轮因为「无钟点」放进观察的，本轮要重新看是否该收录。
+- 给 DeepSeek 的提示里附带的前轮判断记录，不能当成新的收录门槛；提示中必须原样写入本节规则。
+
 ## 7. 通知
 
 - `notify=true`：真新收录，或 mint/open ≤2h（Asia/Shanghai），或推送失败 → DeepSeek 短中文 `alertMessage`（含面板链接）。
