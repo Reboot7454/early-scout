@@ -60,4 +60,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=stop（content 524 字符，推理 5687 tokens）直接得到可解析 JSON：admit 0，watch 2，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2749 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker）、KW/mentions（薄栏 KW → 静号 → 核心栏 KW → mentions 顺序）、关注图谱以 setsid 后台并行，写不同文件。 2️⃣ UF 50 号：37 成功 / 13 个 404；必盯 232 号：212 成功 / 20 个 404（只记录未删名单；必盯 404 名单与 R2749 相同）。UF 分片 1400-1449 内与薄栏必盯重叠 0。 3️⃣ KW/mentions 15 次全部一次成功（无 429/503）；无 lane deferred。 4️⃣ 关注图谱：开跑前确认无其它 follow_graph_scan 进程；本轮 09:31 CST 运行 python3 scripts/follow_graph_scan.py，完成（ok，errors 0，calls 70），对比底稿为 R2749 09:20 CST（备份 _r2750_x/fg_baseline/），本轮结果副本 _r2750_x/fg_0933/。 5️⃣ 静号 GetXAPI user/search "fair mint" 返回 20 个用户，未翻页；规范化后 filter：sentToReview 0，skipped 20。 6️⃣ DS 思考开启本轮直接 finish=stop 且输出可解析 JSON，未需思考关闭重试。 7️⃣ x_budget resetAtCST 显示 2026-12-11 08:00 CST（共享 remaining 192 未重置）→ 共享 tight，用付费 GetXAPI。
-- pushSha: （见提交后补记）
+- pushSha: 48e8588
