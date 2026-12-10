@@ -81,6 +81,14 @@
 - R2759 存档回测：覆盖 @superslimes、@fomo_bois、@chippiesNFTs、@MagicNetPets；不覆盖 @latticecat_bsc（官号「Mint结束」）、@orbitdao_xyz（时间线全是转推，bio 是 gtds/fcfs/allowlist/waitlist 标签串）、@premonkeys（bio-only 0 帖）、@Reezrizky1（个人号）。
 - 本轮 RESULT 必须写 `enforceAdmissionAfterDs=true` 和脚本打印的 overrideHandles；没跑脚本的一轮不算修好。
 
+- **每轮必做（2026-12-10 16:40 CST 关键词栏项目号送筛）**：构建 DeepSeek 候选集（`cand_sources.json`）时，除前轮观察名单重判、Discord、关注图谱外，必须运行
+  `python3 scripts/promote_keyword_candidates.py --round-dir _rNNNN_x --library data.json`
+  并把 `<本轮目录>/keyword_promoted.json` 里 `promoted[].handle` 全部并入 DeepSeek 候选集，来源写「关键词栏提升（栏位 …，证据 …）」。然后照常拉这些号的官号 user/info + user/tweets，跑 `scripts/build_cand_timeline.py`。
+  - 背景：R2758 起新卡几乎全是 NFT / 铭文白名单。关键词栏（kwcore_ / kwthin_ / men_：打新、挖矿、台子/Meme、GO盘、Elysium、LayerZero、BTC、GIWA、Tape/电路、DogeEVM、Starknet）其实每轮都扫到了非 NFT 帖，但这些帖里点名的项目号没有进 DeepSeek 候选集。R2764 候选 22 个里只有 1 个来自 X 打新栏（第三方）。
+  - 脚本优先取帖内或 urls 里的官方项目号（x.com/<handle> 主页链接、「X: @handle」、清单条目「1. @handle」「@handle – 介绍」、「Follow @handle」、引用的官号帖），不把评测号/清单号当项目（例：挖矿栏 @Bank_of_eth 评测 TecnoCoin，官方是 urls 里的 @Tecnocoindev）。回复开头 @ 的人不算项目证据。已在库（candidates 卡）的号跳过；大平台/链官方号（Enter_Elysium、GIWA_by_Upbit、Starknet、DogeOS 等）跳过。
+  - 提升只是送筛，不是收录：仍按 ADMISSION_RULE.md 判断。已主网上线的挖矿评测（Nember、WINEX 等）也可以送筛，由 DeepSeek 判是否仍算极早期，不自动建卡。评测只给网站/GitHub、没有 X 官号的项目列在 `unresolvedProjects`，只记录，不建卡。
+  - 本轮 RESULT 必须写 `keywordPromoted=<n>`（脚本首行打印）和 `keywordPromotedNonNft=<m>`，并列出并入候选集的关键词栏号。没跑脚本的一轮不算修好。
+
 - **2026-12-10 16:00 CST Discord 补漏抽取与「coming on @」**：
   - 15:54 CST 浏览器补抓写入 `raw/catchup_*.json`。condensed 文本去掉了 `Username |`，也去掉了 `followed` 和被关注 `@` 之间的竖线，旧 `scripts/discord_raw_diff.py` 抽不到 #alpha-1 和 smart-accounts-tracker。已补两种格式：`| @handle | Followers`，以及 `@watcher followed @project`。复跑 pending 含 `@2048lifeRH`、`@MaskCrime2h`、`@LionHood777`。
   - 预告用语补两条：`coming on @平台`（Lion Hood bio「Roaring Lions coming on @Robinhoodapp」）；`mint date` 后跟日期（「Mint Date: 26th December 2026」）。裸的 `Coming On ?`、`More soon` 仍不算。
