@@ -370,7 +370,7 @@ def probe_soft_debt() -> dict[str, int | str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work-dir", default="", help="External temp dir for raw round artifacts (not committed)")
-    ap.add_argument("--max-candidates", type=int, default=22, help="Max unknown handles to enrich & screen per round")
+    ap.add_argument("--max-candidates", type=int, default=0, help="Max unknown handles to enrich & screen per round (0 = no cap; keyword-lane promotions must all be screened)")
     ap.add_argument("--dry-run-write", action="store_true", help="Do not modify data.json/docs/data.json")
     args = ap.parse_args()
 
@@ -490,9 +490,10 @@ def main() -> int:
         "--round-dir", str(work_dir),
         "--raw", str(raw_file),
         "--library", str(data_path),
-        "--tiers", "ABCD",
-        "--max", str(args.max_candidates),
+        "--tiers", "ABCE",
     ]
+    if args.max_candidates and args.max_candidates > 0:
+        prom_cmd.extend(["--max", str(args.max_candidates)])
     prom_res = subprocess.run(prom_cmd, capture_output=True, text=True, check=False)
     prom_json = work_dir / "keyword_promoted.json"
     prom_data = json.loads(prom_json.read_text(encoding="utf-8")) if prom_json.exists() else {}
@@ -526,8 +527,48 @@ def main() -> int:
                     "evidence": [txt[:200]],
                 }
 
-    # Pick up to args.max_candidates handles, prioritizing keywordPromoted first
-    target_keys = list(cand_sources.keys())[: args.max_candidates]
+    # Prior-round watch rejudge: handles listed on the previous RESULT watch line.
+    prev_result = ROOT / f"RESULT_R{prev_round}.md"
+    if prev_result.exists():
+        prev_text = prev_result.read_text(encoding="utf-8", errors="replace")
+        for line in prev_text.splitlines():
+            if not re.match(r"\s*-\s*watch\s*\(", line):
+                continue
+            for m in re.findall(r"@([A-Za-z0-9_]{1,15})", line):
+                hl = m.lower()
+                if hl not in known_handles and hl not in cand_sources:
+                    cand_sources[hl] = {
+                        "handle": "@" + m,
+                        "source": f"R{prev_round} 观察名单重判",
+                        "evidence": [line.strip()[:240]],
+                    }
+
+    # Follow-graph smart new follows (not the big-follower spam list).
+    fg_path = ROOT / "follow_graph" / "last_result.json"
+    if fg_path.exists():
+        try:
+            fg = json.loads(fg_path.read_text(encoding="utf-8"))
+        except Exception:
+            fg = {}
+        smart = ((fg.get("newNotInLibrary") or {}).get("smart") or [])
+        for item in smart:
+            if not isinstance(item, dict):
+                continue
+            nh = norm_handle(item.get("userName") or item.get("handle") or "")
+            hl = nh.lower()
+            if nh and hl not in known_handles and hl not in cand_sources:
+                cand_sources[hl] = {
+                    "handle": "@" + nh,
+                    "source": "关注图谱 smart 新增",
+                    "evidence": [str(item.get("description") or "")[:200]],
+                }
+
+    # Do not cap the screening set. R2765 improved-scout defaulted --max-candidates 22
+    # and passed that cap into promote_keyword_candidates, dropping keyword-lane
+    # project handles (overflow 57 on the scheduled R2765 raw). 0 = screen all.
+    target_keys = list(cand_sources.keys())
+    if args.max_candidates and args.max_candidates > 0:
+        target_keys = target_keys[: args.max_candidates]
     sources_file = work_dir / "cand_sources.json"
     sources_file.write_text(
         json.dumps({cand_sources[k]["handle"]: cand_sources[k]["source"] for k in target_keys}, ensure_ascii=False, indent=1),

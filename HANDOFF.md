@@ -88,6 +88,9 @@
   - 脚本优先取帖内或 urls 里的官方项目号（x.com/<handle> 主页链接、「X: @handle」、清单条目「1. @handle」「@handle – 介绍」、「Follow @handle」、引用的官号帖），不把评测号/清单号当项目（例：挖矿栏 @Bank_of_eth 评测 TecnoCoin，官方是 urls 里的 @Tecnocoindev）。回复开头 @ 的人不算项目证据。已在库（candidates 卡）的号跳过；大平台/链官方号（Enter_Elysium、GIWA_by_Upbit、Starknet、DogeOS 等）跳过。
   - 提升只是送筛，不是收录：仍按 ADMISSION_RULE.md 判断。已主网上线的挖矿评测（Nember、WINEX 等）也可以送筛，由 DeepSeek 判是否仍算极早期，不自动建卡。评测只给网站/GitHub、没有 X 官号的项目列在 `unresolvedProjects`，只记录，不建卡。
   - 本轮 RESULT 必须写 `keywordPromoted=<n>`（脚本首行打印）和 `keywordPromotedNonNft=<m>`，并列出并入候选集的关键词栏号。没跑脚本的一轮不算修好。
+  - **2026-12-10 17:10 CST 改进版单入口又把上限加回来了**：origin/main `f0efe4b`（16:50 CST）R2765 用 `scripts/run_improved_round.py` 写库，默认 `--max-candidates 22`，并把它传给 `promote_keyword_candidates.py --max`，筛选前再 `target_keys[:22]`。RESULT 写 keywordPromoted=20，DeepSeek 只判了 13 个号。同一份 R2765 原始关键词、不截断时提升 66 个（非 NFT 58），上限 22 时 overflow 57。定时轮次（16:45 开跑的 `_r2765_x`）把 66 个关键词栏提升全部送进 DeepSeek（候选 82 = 关键词 62 + 前轮观察 14 + Discord 4 + 关注图谱 1 + UF 1），但写库前发现远端已推 R2765，停止，未写库。
+  - 已改 `scripts/run_improved_round.py`：`--max-candidates` 默认 0（不截断）；不再默认传 `--max 22`；证据档从 ABCD 改回脚本默认 ABCE；筛选集补上前轮 RESULT 的 watch 行和关注图谱 smart 新增。禁止再给这个脚本加 22 的默认上限。Discord 全量 pending 有 2362 个，大多是 gap/alpha-3 空号，不整批送筛。
+  - 用户 2026-12-10 17:03 CST：「你这边雷达先修好再去扫吧」。修好之前不要另开一轮扫描。这一处代码改动还没被下一轮定时雷达落库验证，不能说完全修好。
 
 - **2026-12-10 16:00 CST Discord 补漏抽取与「coming on @」**：
   - 15:54 CST 浏览器补抓写入 `raw/catchup_*.json`。condensed 文本去掉了 `Username |`，也去掉了 `followed` 和被关注 `@` 之间的竖线，旧 `scripts/discord_raw_diff.py` 抽不到 #alpha-1 和 smart-accounts-tracker。已补两种格式：`| @handle | Followers`，以及 `@watcher followed @project`。复跑 pending 含 `@2048lifeRH`、`@MaskCrime2h`、`@LionHood777`。
