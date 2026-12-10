@@ -80,6 +80,12 @@
 - 覆盖条件：DeepSeek 判 watch/reject；理由属于缺钟点 / 无 mint 时间 / 简介无预告 / 前轮观察一类；官号自己的 bio、资料地点或官号原创帖（转推不算）含预告用语（mint soon、coming soon、drops soon、opening soon、soon on、free mint、grab wl、vip list、on the way、secure your spots、即将…）；且没有排除项（mint 结束 / 已上线 / public mint is live、个人号、游戏、基础设施/台子/服务、第三方）。仅 bio / 0 帖不再是排除项：官号自己的 bio 或资料地点含预告用语时照样覆盖（见下方漏洞 1）。
 - R2759 存档回测：覆盖 @superslimes、@fomo_bois、@chippiesNFTs、@MagicNetPets；不覆盖 @latticecat_bsc（官号「Mint结束」）、@orbitdao_xyz（时间线全是转推，bio 是 gtds/fcfs/allowlist/waitlist 标签串）、@premonkeys（bio-only 0 帖）、@Reezrizky1（个人号）。
 - 本轮 RESULT 必须写 `enforceAdmissionAfterDs=true` 和脚本打印的 overrideHandles；没跑脚本的一轮不算修好。
+
+- **2026-12-10 16:00 CST Discord 补漏抽取与「coming on @」**：
+  - 15:54 CST 浏览器补抓写入 `raw/catchup_*.json`。condensed 文本去掉了 `Username |`，也去掉了 `followed` 和被关注 `@` 之间的竖线，旧 `scripts/discord_raw_diff.py` 抽不到 #alpha-1 和 smart-accounts-tracker。已补两种格式：`| @handle | Followers`，以及 `@watcher followed @project`。复跑 pending 含 `@2048lifeRH`、`@MaskCrime2h`、`@LionHood777`。
+  - 预告用语补两条：`coming on @平台`（Lion Hood bio「Roaring Lions coming on @Robinhoodapp」）；`mint date` 后跟日期（「Mint Date: 26th December 2026」）。裸的 `Coming On ?`、`More soon` 仍不算。
+  - 这三张已作为 R2763 之后补漏写入库，见 `meta.postR2763DiscordCatchupAdds`。不改 meta.round。
+
 - **每轮构建 DeepSeek 候选时间线时必须运行** `python3 scripts/build_cand_timeline.py --round-dir <本轮目录>`。不要再复制 `_rNNNN_x/cand_evidence.py`：那些临时脚本只列最新 7 条官号原创帖，会漏掉更早的官号预告帖。新脚本会补上更早的、含预告用语的官号原创帖，并在标题写清原创/转推条数。RESULT 写 `timelineBuilder=scripts/build_cand_timeline.py`。
 - R2759 之后补漏：superslimes、chippies、fomo-bois、magic-net-pets 4 张已补进库，记在 `meta.postR2759DiscordAdds`；meta.round 仍 2759，meta.newThisRound 仍为 R2759 的 5 张。
 - **2026-12-10 14:40 CST 修两处漏洞（scripts/enforce_admission_after_ds.py）**：

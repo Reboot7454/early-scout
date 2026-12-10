@@ -50,6 +50,18 @@ def extract_handles(text: str) -> list[str]:
         ms = re.findall(r"\| @([A-Za-z0-9_]+) \|", text)
         if ms:
             handles.append(ms[0])
+    # Condensed catch-up captures (2026-12-10 15:54 CST) dropped the
+    # "Username |" label and the pipe between "followed" and the followed @.
+    # alpha-1 condensed: "Name | bio | @handle | Followers ..."
+    if not handles:
+        m3 = re.search(r"\|\s*@([A-Za-z0-9_]+)\s*\|\s*Followers", text)
+        if m3:
+            handles.append(m3.group(1))
+    # smart-accounts condensed: "@watcher followed @project, Name | bio"
+    if not handles:
+        m4 = re.search(r"@[A-Za-z0-9_]+\s+followed\s+@([A-Za-z0-9_]+)", text)
+        if m4:
+            handles.append(m4.group(1))
     return handles
 
 

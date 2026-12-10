@@ -75,6 +75,13 @@ ROOT = Path(__file__).resolve().parent.parent
 PREVIEW_PATTERNS = [
     r"mint\s*soon", r"coming\s*soon", r"drops?\s*soon", r"dropping\s*soon",
     r"opening\s*soon", r"launch(?:ing)?\s*soon", r"soon\s+on\b",
+    # "coming on @Chain" is an official launch preview (Lion Hood bio
+    # "Roaring Lions coming on @Robinhoodapp"). Require the @ so a bare
+    # "Coming On ?" (R2762 @quantumratsnft bio) still does not count.
+    r"coming\s+on\s+@",
+    # Official mint-date announcement with a calendar date, e.g.
+    # "Mint Date: 26th December 2026". "mint date TBA" does not match.
+    r"mint\s*date\s*[:：]?\s*\d",
     # NOTE: no bare r"\bsoon\b". R2762 @quantumratsnft was overridden to admit only
     # because its narrative own post ended with "More soon" (bio "Coming On ?").
     # A bare "soon" without mint/coming/launch/drop/opening/whitelist context is not
