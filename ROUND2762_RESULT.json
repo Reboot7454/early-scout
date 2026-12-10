@@ -1,0 +1,322 @@
+{
+ "round": 2762,
+ "at": "2026-12-10 15:18 CST",
+ "overlapCheck": "开跑 15:05 CST git pull Already up to date（远端 main = 7ba1d4d）；无 _r2762* 目录、无运行中的 fetch/uf_tweets/must_ut/ds/follow_graph 进程；data.json meta.round=2761 → 无重叠，开跑 R2762。UF 只启动 1 个 uf_tweets 进程。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 292,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 292,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 226,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsExtra": {
+  "followGraph": 70,
+  "candidateReviewUserTweets": 22,
+  "candidateReviewUserInfo": 22,
+  "accountMe": 2
+ },
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（stored remaining 192）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏；未调用共享 X 连接器，未申请审批",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 22.027,
+  "balance_total_close": 21.62,
+  "spendUsdEst": 0.407,
+  "note": "开跑 balance_total 22.027（= R2761 收盘）→ 收盘 21.62，含本轮关注图谱 70 次与候选复核"
+ },
+ "ufCursor": {
+  "start": 2000,
+  "startHandle": "SpeculaAgents",
+  "kept": 50,
+  "lastKept": "MelloraLP",
+  "next": 2050,
+  "nextHandle": "EmberfallGiwa",
+  "wrap": false,
+  "overlapWithThin": [
+   "layermachines",
+   "00000dotfun",
+   "ZeroFrens",
+   "zropunks",
+   "LayerRun",
+   "FARMER_Bet"
+  ]
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（39 成功 / 11 个 404）",
+  "must": "user/tweets 226（18 段；208 成功 / 18 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "台子/Meme"
+  ],
+  "silent": 1
+ },
+ "kwDeferred": [],
+ "admissionRuleApplied": true,
+ "admissionRuleFiles": [
+  "_r2762_x/ds_prompt.json",
+  "_r2762_x/ds_copy_prompt.json"
+ ],
+ "admissionRuleNote": "两个实际发送的 DeepSeek 提示均经 python3 scripts/ensure_admission_rule.py 打印 admissionRuleApplied=true；「规则：」最前面为 ADMISSION_RULE.md 原文，含「没有具体 mint/预售钟点，不能因此不收录」。",
+ "enforceAdmissionAfterDs": true,
+ "overrideHandles": [
+  "@quantumratsnft"
+ ],
+ "enforceAdmissionNote": "DeepSeek 返回之后、写 data.json 之前运行 python3 scripts/enforce_admission_after_ds.py --decisions _r2762_x/ds_out_off.txt --evidence _r2762_x/review_info.json --evidence _r2762_x/review_tweets.json --library data.json --report _r2762_x/enforce_admission.json → candidates=17 overrides=1 overrideHandles=['@quantumratsnft']（官号原创帖 12-10 14:13 CST「… More soon」）。4 个 bio-only 观察号（GoblinVerse/Holdryn/premonkeys/Mutro）DeepSeek 本轮已直接 admit，无需覆盖。",
+ "newThisRound": [
+  "goblinverse-nft",
+  "holdryn",
+  "premonkeys",
+  "mutro-nfts",
+  "qrystal-rgb",
+  "quantum-rats-nft"
+ ],
+ "admitted": [
+  {
+   "id": "goblinverse-nft",
+   "name": "GoblinVerse",
+   "lane": "打新",
+   "x": "https://x.com/GoblinVerseNFT",
+   "chain": "Ethereum",
+   "source": "R2761 观察名单重判升级（14:40 修复：bio-only 官号预告）",
+   "basis": "官号 0 帖；bio「Bringing the stock market into NFTs through ERC-6551 Coming soon on @ethereum ⚒️」；DeepSeek admit"
+  },
+  {
+   "id": "holdryn",
+   "name": "Holdryn",
+   "lane": "打新",
+   "x": "https://x.com/Holdryn",
+   "chain": "Robinhood Chain",
+   "source": "R2761 观察名单重判升级（14:40 修复：bio-only 官号预告）",
+   "basis": "官号 0 帖；bio「3500 free mint Holdryns connected to real world launching soon on @RobinhoodApp」；DeepSeek admit"
+  },
+  {
+   "id": "premonkeys",
+   "name": "Premonkeys",
+   "lane": "打新",
+   "x": "https://x.com/premonkeys",
+   "chain": "Ethereum",
+   "source": "R2761 观察名单重判升级（14:40 修复：bio-only 官号预告）",
+   "basis": "官号 0 帖；bio「▣ Collectively unusual. Individually unforgettable. ▣ 9,999 pixel monkeys on Ethereum. ▣ Opening soon.」；DeepSeek admit"
+  },
+  {
+   "id": "mutro-nfts",
+   "name": "Mutro",
+   "lane": "打新",
+   "x": "https://x.com/Mutro_nfts",
+   "chain": "Robinhood Chain",
+   "source": "R2761 观察名单重判升级（14:40 修复：bio-only 官号预告）；Discord gap_15",
+   "basis": "官号 0 帖；bio「3333 freemints Mutros finding their way to @RobinhoodApp」；DeepSeek admit"
+  },
+  {
+   "id": "qrystal-rgb",
+   "name": "Qrystal | Quantum-Safe RGB",
+   "lane": "打新",
+   "x": "https://x.com/QrystalRGB",
+   "chain": "Bitcoin（RGB）",
+   "source": "前轮 R2695 静号观察（无钟点）→ 本轮官号确认开铸时间，升级收录；本轮 X BTC 栏第三方 @0x7776 转述",
+   "basis": "官号原创帖 12-09 23:51 CST「Qrystal mint opens tomorrow — Dec 10, 19:00 (UTC+8) / 11:00 UTC. Whitelist: 420 addresses, 5 free each. Public: up to 10 per address.」；12-10 15:11 CST「Mint opens in under 4 hours, Dec 10 19:00 UTC+8」"
+  },
+  {
+   "id": "quantum-rats-nft",
+   "name": "Quantum Rats",
+   "lane": "打新",
+   "x": "https://x.com/quantumratsnft",
+   "chain": "未公布",
+   "source": "R2761 观察（关注图谱 big 新增）→ 本轮机械复核覆盖",
+   "basis": "官号原创帖 12-10 14:13 CST「Been working on something Quantum Rats 🐀 … 2,000 pixel rats … Early supporters will have advantages … More soon」；bio「2000 Pixel Rats Collection Coming On ?」；enforce OVERRIDE watch -> admit"
+  }
+ ],
+ "watchRejudged": [
+  {
+   "handle": "@GoblinVerseNFT",
+   "result": "admit",
+   "reason": "本轮重拉官号 user/info + user/tweets：仍 0 帖，bio「Coming soon on Ethereum」；DS admit"
+  },
+  {
+   "handle": "@Holdryn",
+   "result": "admit",
+   "reason": "本轮重拉：仍 0 帖，bio「3500 free mint … launching soon」；DS admit"
+  },
+  {
+   "handle": "@premonkeys",
+   "result": "admit",
+   "reason": "本轮重拉：仍 0 帖，bio「9,999 pixel monkeys on Ethereum. Opening soon.」；DS admit"
+  },
+  {
+   "handle": "@Mutro_nfts",
+   "result": "admit",
+   "reason": "本轮重拉：仍 0 帖，bio「3333 freemints Mutros finding their way to @RobinhoodApp」；DS admit"
+  },
+  {
+   "handle": "@quantumratsnft",
+   "result": "admit（机械复核覆盖）",
+   "reason": "本轮重拉：官号原创帖 12-10 14:13 CST「… Early supporters will have advantages … More soon」；DS watch → enforce OVERRIDE -> admit"
+  },
+  {
+   "handle": "@QwaddlePad",
+   "result": "watch",
+   "reason": "本轮重拉：NFT launchpad/marketplace 基础设施，官帖仅自我介绍"
+  },
+  {
+   "handle": "@buisb_ai",
+   "result": "watch",
+   "reason": "本轮重拉：CAS20 发射台基础设施，官帖仅「We are here Waiting #CAS20」"
+  },
+  {
+   "handle": "@aevionlabs",
+   "result": "watch",
+   "reason": "本轮重拉：研发工作室「Project 001 — Coming soon」"
+  },
+  {
+   "handle": "@gremlinzz_co",
+   "result": "watch",
+   "reason": "本轮重拉：GetXAPI user/tweets 与 user/info 仍 404，无法核实"
+  },
+  {
+   "handle": "@StarkQuanta",
+   "result": "watch",
+   "reason": "本轮重拉：GetXAPI user/tweets 与 user/info 仍 404，无法核实"
+  },
+  {
+   "handle": "@QrystalRGB",
+   "result": "admit",
+   "reason": "前轮（R2695–R2697）因无钟点观察；本轮官号确认 12-10 19:00 CST 开铸"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@QwaddlePad",
+   "reason": "NFT launchpad/marketplace 基础设施"
+  },
+  {
+   "handle": "@buisb_ai",
+   "reason": "CAS20 发射台基础设施"
+  },
+  {
+   "handle": "@aevionlabs",
+   "reason": "研发工作室"
+  },
+  {
+   "handle": "@gremlinzz_co",
+   "reason": "GetXAPI 404，无法核实官号"
+  },
+  {
+   "handle": "@StarkQuanta",
+   "reason": "GetXAPI 404，无法核实官号"
+  },
+  {
+   "handle": "@nooddies_hood",
+   "reason": "官号 0 帖，仅第三方 OwlLfg 列表提及，无官号自述预告"
+  },
+  {
+   "handle": "@AbraxusAvatars",
+   "reason": "Discord gap_8；官帖为 Zealy 活动与供应调整，无 mint 预告"
+  },
+  {
+   "handle": "@LeanLaunchSol",
+   "reason": "关注图谱 big 新增；Solana launchpad 台子"
+  },
+  {
+   "handle": "@porter_pad",
+   "reason": "关注图谱 big 新增；0 帖，bio 为 Solana 发币基础设施"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@KenomicAI",
+   "reason": "AI 发币平台（基础设施/台子），第三方所称 Keniverse free mint 无官号确认"
+  },
+  {
+   "handle": "@BlockFarmGame",
+   "reason": "游戏项目，pre-sale 已开始、beta 已上线"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 15:05–17:05 CST：DS le2h []；无新的官号确认 ≤2h 窗口。@QrystalRGB 官号确认 12-10 19:00 CST 开铸（>2h）；Quantum Hood 20:00 CST、Hood Pixel Army 22:00 CST 均 >2h。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "挖矿",
+  "query": "GPU mine",
+  "seen": 20,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 20,
+  "skipReasons": {
+   "posts_unknown": 19,
+   "already_in_library": 1
+  }
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "本轮 15:06 CST 实际运行 python3 scripts/follow_graph_scan.py（结果 _r2762_x/follow_graph_last_result_r2762.json）；对比底稿 _r2762_x/fg_baseline_snapshot_r2761close.json（R2761 收盘快照）",
+  "newSmartFollows": 6,
+  "newBigFollowers": 99,
+  "reviewed": [
+   "@porter_pad",
+   "@LeanLaunchSol"
+  ],
+  "admitted": 0,
+  "admittedIds": []
+ },
+ "discordRawDiff": {
+  "ran": true,
+  "pendingNotInLibraryOpen": 2310,
+  "pendingNotInLibraryAfter": 2306,
+  "admittedFromDiscord": 1,
+  "admittedIds": [
+   "mutro-nfts"
+  ],
+  "note": "mutro-nfts 来源 Discord gap_15，同时也是 R2761 观察名单；本轮按 bio-only 修复升级收录"
+ },
+ "discordPeekDeferred": true,
+ "discordPeekNote": "raw/ 24 个文件 mtime 全为 12-10 12:40 CST → 无比上次更新的抓取。",
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 15:06 CST"
+ },
+ "docsSynced": true,
+ "dsFallback": false,
+ "dsNote": "DeepSeek deepseek-flash：筛选思考开启 finish=length、content 为空 → 思考关闭+json_object 成功（admit 5 / watch 10 / reject 2）；文案与 alert 思考关闭+json_object 成功。",
+ "notify": true,
+ "notifyReason": "6 张真新收录",
+ "alertMessage": "【早期打新雷达 R2762】\n本轮新收录 6 个：@GoblinVerseNFT / @Holdryn / @premonkeys / @Mutro_nfts 为 R2761 观察名单，按 14:40 修复（官号 0 帖仅 bio 预告=官号自述）升级收录；@QrystalRGB 为前轮（R2695）因无钟点观察，本轮官号确认 12-10 19:00 CST 开铸、WL 420 地址×5 免费，升级收录；@quantumratsnft 为机械复核覆盖收录。\n本轮无新的官号确认 ≤2h 开盘窗口（本轮窗口 15:16–17:16 CST；Qrystal 19:00 CST、Quantum Hood 20:00 CST、Hood Pixel Army 22:00 CST，均 >2h）。\n观察名单重判：@QwaddlePad / @buisb_ai 基础设施，@aevionlabs 工作室，@gremlinzz_co / @StarkQuanta 404 无法核实，仍观察。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "2050 @EmberfallGiwa",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "GO盘"
+  ],
+  "silentNext": "台子/Meme（scripts/silent_accounts.py plan --round 2763 → \"launchpad\"）"
+ },
+ "pushSha": null
+}
