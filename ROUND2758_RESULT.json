@@ -1,0 +1,270 @@
+{
+ "round": 2758,
+ "at": "2026-12-10 12:30 CST",
+ "overlapCheck": "开跑 12:13 CST git pull：Already up to date，HEAD=5302ac6（R2757 RESULT 补记），meta.round=2757；无 _r2758 目录、无雷达进程 → 无重叠。写入前再 pull：新增 8f50acf / 73d209f（仅规则文档）。",
+ "provider": "getxapi",
+ "xBlocked": false,
+ "xReads": 292,
+ "xReadsShared": 0,
+ "xReadsGetxapi": 292,
+ "xReadsBreakdown": {
+  "ufUserTweets": 50,
+  "mustUserTweets": 226,
+  "kwThin": 6,
+  "kwCore": 5,
+  "mentionsThin": 3,
+  "mentionsRest": 1,
+  "silent": 1
+ },
+ "xReadsExtra": {
+  "followGraph": 70,
+  "watchRejudgeReview": 32,
+  "note": "观察名单重判复核：user/tweets 19（含 @shrincsdotfun 1）+ user/info 10 + from: 原创帖搜索 3"
+ },
+ "remainingBefore": 192,
+ "remaining": 192,
+ "mode": "tight",
+ "modeNote": "共享 tight（remaining 192）→ 付费 GetXAPI 按 ample 力度扫全栏，不砍栏",
+ "softCap": 10,
+ "minSpend": 10,
+ "silentCap": 1,
+ "getxapi": {
+  "balance_total_open": 23.658,
+  "balance_total_close": 23.264,
+  "spendUsdEst": 0.394,
+  "note": "差额含关注图谱 70 与观察名单复核约 32 次"
+ },
+ "ufCursor": {
+  "start": 1800,
+  "startHandle": "SnipeTech_",
+  "kept": 50,
+  "lastKept": "homeiraxyz",
+  "next": 1850,
+  "nextHandle": "squeekcrumb",
+  "wrap": false,
+  "overlapWithThin": [
+   "0padfun",
+   "dogstarter",
+   "giwagmi",
+   "umbrapad",
+   "DyDxfun",
+   "ozero_fun"
+  ]
+ },
+ "laneReads": {
+  "uf": "user/tweets 50（43 成功 / 7 个 404）",
+  "must": "user/tweets 226（18 段；207 成功 / 19 个 404）",
+  "kwThin": {
+   "LayerZero": true,
+   "Tape/电路": true,
+   "GIWA": true,
+   "DogeEVM": true,
+   "BTC": true,
+   "Starknet": true
+  },
+  "kwCore": 5,
+  "mentionsThin": [
+   "DogeEVM",
+   "LayerZero",
+   "BTC"
+  ],
+  "mentionsRest": [
+   "GO盘"
+  ],
+  "silent": 1
+ },
+ "tenLanes": {
+  "打新": "核心栏 KW（打新 kwCore）已跑；观察名单重判 7 张新卡",
+  "挖矿": "核心栏 KW 已跑",
+  "台子/Meme": "核心栏 KW 已跑",
+  "GO盘": "核心栏 KW + 其余 mentions GO盘 已跑",
+  "LayerZero": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Elysium": "核心栏 KW 已跑",
+  "Tape/电路": "薄栏独立 KW 已跑",
+  "GIWA": "薄栏独立 KW 已跑",
+  "DogeEVM": "薄栏独立 KW + 薄栏 mentions + 静号 user-search \"DogeEVM\" 已跑",
+  "BTC": "薄栏独立 KW + 薄栏 mentions 已跑",
+  "Starknet": "薄栏独立 KW 已跑"
+ },
+ "kwDeferred": [],
+ "admissionRuleApplied": true,
+ "admissionRuleNote": "ADMISSION_RULE.md 原文已放进重筛 DeepSeek 提示「规则：」最前面（_r2758_x/ds_prompt_rule.json）；观察名单重判提示（_r2758_x/ds_rejudge_prompt.json）含 HANDOFF 同段规则原文。首次批量筛选提示（规则提交前构建）未含该段，故之后带规则重筛。",
+ "newThisRound": [
+  "piglets",
+  "broke",
+  "twin-town",
+  "ordi-computers",
+  "whiskr",
+  "bullish-bears",
+  "zequoia"
+ ],
+ "admitted": [
+  {
+   "id": "piglets",
+   "name": "Piglets",
+   "lane": "打新",
+   "x": "https://x.com/Piglets_hq",
+   "chain": "Robinhood Chain（第三方列表）",
+   "basis": "官号 12-09 00:03 CST「THE PIGLETS WHITELIST APPLICATION IS LIVE! … 1111 FREEMINT PIGLETS」"
+  },
+  {
+   "id": "broke",
+   "name": "Broke",
+   "lane": "打新",
+   "x": "https://x.com/brokepilled",
+   "chain": "Robinhood Chain",
+   "basis": "官号 freemint；12-09 21:29 CST「6625 applications in 24h 1167/2000 wls gone」"
+  },
+  {
+   "id": "twin-town",
+   "name": "Twin Town",
+   "lane": "打新",
+   "x": "https://x.com/TwinTownRH",
+   "chain": "Robinhood Chain",
+   "basis": "官号 12-07 00:57 CST「Twin Town whitelist is now open」"
+  },
+  {
+   "id": "ordi-computers",
+   "name": "Ordinal Computers",
+   "lane": "打新",
+   "x": "https://x.com/OrdiComputers",
+   "chain": "Bitcoin Ordinals",
+   "basis": "官号 12-09 18:55 CST「Ordinal Computers are coming … WL applications are now open」"
+  },
+  {
+   "id": "whiskr",
+   "name": "Whiskr",
+   "lane": "打新",
+   "x": "https://x.com/Whiskrchain",
+   "chain": "未公布",
+   "basis": "官号 12-10 06:14 CST「Secure your FREE Whiskr Mint … Applications are officially LIVE!」"
+  },
+  {
+   "id": "bullish-bears",
+   "name": "Bullish Bears",
+   "lane": "打新",
+   "x": "https://x.com/bullishbearsUP",
+   "chain": "Robinhood Chain",
+   "basis": "官号「Coming soon on @RobinhoodApp Apply for GTD free mint」；官网 Mint date December 13"
+  },
+  {
+   "id": "zequoia",
+   "name": "Zequoia",
+   "lane": "打新",
+   "x": "https://x.com/Zequoiahq",
+   "chain": "Zcash",
+   "basis": "官号 12-08 02:36 CST「Join the Waitlist … (FREE MINT)」"
+  }
+ ],
+ "watch": [
+  {
+   "handle": "@superslimes",
+   "reason": "bio/官网「Mint soon on Unvault」，5555 份；DS 重判 watch（无 WL/申请入口；官网有 Gamepad/Dungeon Trials 栏目）"
+  },
+  {
+   "handle": "@Mintsukioo",
+   "reason": "官号「Mintsuki is coming」「Waifu Society is open」，58 粉；DS 重判 watch（无可参与入口）"
+  },
+  {
+   "handle": "@QwaddlePad",
+   "reason": "RH 后量子 NFT launchpad/marketplace，偏基础设施 → watch"
+  },
+  {
+   "handle": "@CelesteDroper / @JoinKrater / @Lean4pad",
+   "reason": "个人开发者 testnet 发射台 / 仍在搭建 / Solana 生态代币 → 不收/watch"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "@shrincsdotfun",
+   "reason": "关注图谱 smart 新增；官号「$SHRINCS is now live on @Pumpfun」带 CA → 已发币，不收"
+  },
+  {
+   "handle": "@useCraftpad",
+   "reason": "官号「CraftPad is live」+ pump CA → 已上线"
+  },
+  {
+   "handle": "@LibertySwapFi",
+   "reason": "PulseChain DEX 已上线"
+  },
+  {
+   "handle": "@Reionchain",
+   "reason": "个人/内容号"
+  },
+  {
+   "handle": "关注图谱 smart 新增 5 / big 新增 31（去重）",
+   "reason": "库内 / 已发币 / 老个人号 / 空号 / 基础设施 → 不收"
+  },
+  {
+   "handle": "静号 DogeEVM 2 用户",
+   "reason": "@DogeEvmos 2022 老 meme 币、@DogeevMurad 个人号 → skipped"
+  }
+ ],
+ "le2h": [],
+ "le2hNote": "本轮窗口 12:13–14:13 CST：带规则重筛 DS le2h []；本地窗口关键词扫描无新的官号确认 ≤2h 窗口。Bullish Bears 官网 12-13 mint（>2h）。",
+ "silentAccounts": {
+  "ran": true,
+  "lane": "DogeEVM",
+  "query": "DogeEVM",
+  "seen": 2,
+  "sentToReview": 0,
+  "admitted": 0,
+  "skipped": 2,
+  "skipReasons": {
+   "posts_unknown": 2
+  }
+ },
+ "followGraph": {
+  "ran": true,
+  "source": "12:15 CST 本 executor 运行 python3 scripts/follow_graph_scan.py（未加 --help，ok，errors 0，calls 70）；对比底稿 _r2758_x/fg_baseline/（= R2757 收盘快照 11:55 CST）",
+  "newSmartFollows": 5,
+  "newBigFollowers": 31,
+  "lastResultCounts": {
+   "newSmart": 5,
+   "newBig": 35
+  },
+  "admitted": 0,
+  "admittedIds": []
+ },
+ "softDebt": {
+  "www.canton.network": 200,
+  "glazecorp.io": 429,
+  "playground.token.works": 200,
+  "probeAt": "2026-12-10 12:15 CST",
+  "written": "lastChecked 2026-12-10 12:28 CST"
+ },
+ "docsSynced": true,
+ "discordPeekDeferred": false,
+ "dsFallback": false,
+ "dsNote": "DeepSeek deepseek-flash：思考开启三次均 finish=length 无 JSON → 思考关闭 + json_object 成功。首次批量（未含新规则）admit 0；带 ADMISSION_RULE 重筛 admit []（7 个已收录），边界 watch；观察名单重判 admit 7；卡片文案与 alert 由 DS 生成。",
+ "notify": true,
+ "notifyReason": "7 张真新收录（观察名单按 12-10 12:12 CST 新门槛重判 admit）",
+ "alert": "【早期打新雷达 R2758】\n本轮新收录 7 个：Piglets（打新/Robinhood）、Broke（打新/Robinhood）、Twin Town（打新/Robinhood）、Ordinal Computers（打新/Bitcoin Ordinals）、Whiskr（打新/链待确认）、Bullish Bears（打新/Robinhood，官网写明 12-13 mint）、Zequoia（打新/Zcash）。\n边界复核：@superslimes、@Mintsukioo 均列观察——官号只有氛围式预告，无 whitelist/apply 可参与入口，下轮出现申请入口即收录。\n本轮无新的官号确认 ≤2h 开盘窗口。\n面板：https://reboot7454.github.io/early-scout/",
+ "alertMessage": "【早期打新雷达 R2758】\n本轮新收录 7 个：Piglets（打新/Robinhood）、Broke（打新/Robinhood）、Twin Town（打新/Robinhood）、Ordinal Computers（打新/Bitcoin Ordinals）、Whiskr（打新/链待确认）、Bullish Bears（打新/Robinhood，官网写明 12-13 mint）、Zequoia（打新/Zcash）。\n边界复核：@superslimes、@Mintsukioo 均列观察——官号只有氛围式预告，无 whitelist/apply 可参与入口，下轮出现申请入口即收录。\n本轮无新的官号确认 ≤2h 开盘窗口。\n面板：https://reboot7454.github.io/early-scout/",
+ "nextRotation": {
+  "ufNext": "1850 @squeekcrumb",
+  "mentionsNext": [
+   "Starknet",
+   "Tape/电路",
+   "GIWA"
+  ],
+  "mentionsNextRest": [
+   "Elysium"
+  ],
+  "silentNext": "BTC"
+ },
+ "nextRotationBasis": "薄栏 mentions 两组交替：奇数轮 Starknet/Tape/电路/GIWA → R2759 奇数。其余 mentions 5 轮循环 打新→挖矿→台子/Meme→GO盘→Elysium（R2758 GO盘）→ R2759 Elysium。静号 11 栏循环 → R2759 BTC（silent_accounts.py plan --round 2759 → \"Ordinals mint\"）。",
+ "ufNext": "1850 @squeekcrumb",
+ "mentionsNext": [
+  "Starknet",
+  "Tape/电路",
+  "GIWA"
+ ],
+ "mentionsNextRest": [
+  "Elysium"
+ ],
+ "silentNext": "BTC",
+ "pushSha": "0c8a59b",
+ "pushShaData": "0c8a59b",
+ "pushShaResult": ""
+}
