@@ -60,4 +60,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 19，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2745 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker）、KW/mentions、静号、关注图谱以 setsid 后台并行，写不同文件。 2️⃣ UF 50 号：38 成功 / 12 个 404；必盯 231 号：212 成功 / 19 个 404（只记录未删名单）。UF 分片 1200-1249 内与薄栏必盯重叠 @globemkts 只读一次（计入 UF）。 3️⃣ KW/mentions 15 次：kwthin_Tape/电路、kwcore_Elysium 各首次 429，退避 5s 后重试成功；其余一次成功；无 lane deferred。 4️⃣ 关注图谱：开跑前确认无其它 follow_graph_scan 进程；本轮 08:19 CST 运行 python3 scripts/follow_graph_scan.py，完成（ok，errors 0，calls 70），对比底稿为 R2745 08:02 CST（备份 _r2746_x/fg_baseline/），本轮结果副本 _r2746_x/fg_0819/；快照 diff 与 last_result 一致（big 47）。 5️⃣ 静号 GetXAPI user/search "GIWA launch" 仅返回 1 个用户（@VordaLaunch，库内），未翻页；规范化后 filter：skipped 1（already_in_library）。 6️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功（finish=stop）。 7️⃣ x_budget resetAtCST 显示 2026-12-11 08:00 CST（共享 remaining 192 未重置）→ 共享 tight，用付费 GetXAPI。
-- pushSha: （见提交后补记）
+- pushSha: 1febd4c
