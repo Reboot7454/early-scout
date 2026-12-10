@@ -60,4 +60,4 @@
 - dsNote: 批量筛选 DeepSeek deepseek-flash：思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭+json_object finish=stop：admit 0，watch 48，le2h []，followGraphAdmit []，silentAdmit []。 dsFallback=false
 - discordPeekDeferred: false（只作对照，本轮未读）
 - 异常：1️⃣ 按 R2734–R2746 做法，UF 分片和必盯直接 user/tweets 逐号读，跳过 from: 合并 advanced_search；UF、必盯（4 个并行分段 worker）、KW/mentions、静号、关注图谱以 setsid 后台并行，写不同文件。 2️⃣ UF 50 号：36 成功 / 14 个 404；必盯 232 号：213 成功 / 19 个 404（只记录未删名单）。UF 分片 1250-1299 内与薄栏必盯重叠 0。 3️⃣ KW/mentions 15 次全部一次成功（无 429/503）；无 lane deferred。 4️⃣ 关注图谱：开跑前确认无其它 follow_graph_scan 进程；本轮 08:39 CST 运行 python3 scripts/follow_graph_scan.py，完成（ok，errors 0，calls 70），对比底稿为 R2746 08:19 CST（备份 _r2747_x/fg_baseline/），本轮结果副本 _r2747_x/fg_0839/；快照 diff big +40 去重，last_result newBig 44（含跨源重复）。 5️⃣ 静号 GetXAPI user/search "DogeEVM" 返回 2 个用户（@DogeEvmos / @DogeevMurad），未翻页；规范化（补 username/screen_name/public_metrics）后 filter：skipped 2（too_many_posts 1 / not_new 1）。 6️⃣ DS 思考开启 finish=length（content 0，推理 6000 tokens 用尽）→ 思考关闭 + json_object 重试成功（finish=stop）。 7️⃣ x_budget resetAtCST 显示 2026-12-11 08:00 CST（共享 remaining 192 未重置）→ 共享 tight，用付费 GetXAPI。
-- pushSha: （见提交后补记）
+- pushSha: e367b82
