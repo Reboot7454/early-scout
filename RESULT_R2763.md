@@ -91,4 +91,4 @@
  4. 候选复核 @gremlinzz_co、@StarkQuanta 仍 404。
  5. Discord raw/ 无 12-10 12:40 CST 之后的新抓取 → discordPeekDeferred=true。
 
-- pushSha: （见提交）
+- pushSha: 434af7e（数据 + docs + follow_graph + RESULT 同一提交）
