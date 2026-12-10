@@ -25,6 +25,17 @@ What it does:
       AND the official account's OWN bio / location / OWN (non-retweet) posts
       contain preview language.
   Retweets are never counted as the account's own preview.
+
+Fixes 2026-12-10 (after R2760 / R2761):
+  * Hole 1: "DS reason: bio-only / 0 posts" no longer blocks an override when the
+    official account's OWN bio / location (or an own non-retweet post) contains
+    preview language. 0 posts is not "no official self-description" when the bio
+    itself is the preview. Infrastructure / studio DS reasons still exclude
+    (e.g. @aevionlabs "Project 001 — Coming soon", @qwaddlepad, @buisb_ai).
+  * Hole 2: no override to admit when the DS reason, or an own non-retweet post
+    that is not followed by a newer own preview post, shows the participation
+    window already closed (final snapshot, comment/WL locks in, deadline passed,
+    已截止, 快照已过, closed applications). R2760 @h00dr00st is the example.
   It prints every override and every blocked near-miss, and writes a report JSON.
   It does NOT write data.json. The round executor adds the overridden cards.
 
@@ -83,7 +94,7 @@ REASON_EXCLUSIONS = [
     ("mint ended / launched", re.compile(r"mint\s*结束|已结束|售罄|sold\s*out|已发币|已上线|已开铸|开铸|launched|上线了|mint\s*ended|mint\s*(?:is\s*)?live|public\s*mint|申请\s*/\s*快照已过|快照已过|已过|无开放入口", re.I)),
     ("personal", re.compile(r"个人号|personal", re.I)),
     ("game", re.compile(r"游戏|\bgame\b|gaming", re.I)),
-    ("infrastructure", re.compile(r"基础设施|台子|launchpad|marketplace|发射台|rollup|\bL2\b|交易所|swap|defi|交易项目|预测市场|永续|服务", re.I)),
+    ("infrastructure", re.compile(r"基础设施|台子|launchpad|marketplace|发射台|rollup|\bL2\b|交易所|swap|defi|交易项目|预测市场|永续|服务|工作室|\bstudio\b", re.I)),
     ("unclear project nature", re.compile(r"属性与打新窗口不明|项目性质不明", re.I)),
     ("bio-only / 0 posts", re.compile(r"0\s*帖|仅\s*bio|无官方动作", re.I)),
     ("third-party only", re.compile(r"第三方|third[- ]party|路人|仅由第三方|社区号|聚合", re.I)),
@@ -94,9 +105,30 @@ CLOCK_REASON_RE = re.compile(
     r"mint\s*时间|钟点|具体时间|无时间|缺时间|时间未|未给出任何\s*mint|"
     r"无\s*mint\s*预告|简介无|没有.*预告|无参与信息|缺可参与入口|"
     r"白名单开放动作|前轮\s*watch|继续观察|仍观察|观察|"
-    r"no\s*(?:mint\s*)?(?:time|clock|date)|missing\s*(?:mint\s*)?(?:time|clock)",
+    r"no\s*(?:mint\s*)?(?:time|clock|date)|missing\s*(?:mint\s*)?(?:time|clock)|"
+    # "官号 0 帖，仅 bio …": bio-only is an evidence-style refusal, not an exclusion,
+    # when the bio itself carries the official preview (fixed 2026-12-10 after R2761).
+    r"0\s*帖|仅\s*bio|无官方动作|无官号(?:发布|发帖)",
     re.I,
 )
+
+# ---------------------------------------------------------------- closed window
+# A participation window that already closed. Used on the DS reason and on the
+# official account's own (non-retweet) posts. R2760: @h00dr00st was overridden to
+# admit from the older 12-04 "application is Open" / "FREE MINT" posts although
+# the DS reason said "GTD 申请与快照已于 12-06 截止" and later own posts said
+# "Final snapshot in 8hrs" (12-06) and "Comment locks in 12 hrs" (12-08).
+CLOSED_WINDOW_RE = re.compile(
+    r"\bfinal\s*snapshot\b|"
+    r"\b(?:comments?|wl|whitelist|applications?|spots?|entr(?:y|ies)|submissions?|registration)\s+(?:will\s+)?locks?\s+in\b|"
+    r"\blocks?\s+in\s+(?:in\s+)?\d+\s*(?:h|hr|hrs|hour|hours|m|min|mins|minutes|d|day|days)\b|"
+    r"\bsnapshot\s*(?:is\s*)?(?:done|closed|taken|complete)\b|"
+    r"\bdeadline\s*(?:has\s*)?(?:passed|closed)\b|"
+    r"\b(?:applications?|whitelist|allowlist|registration|wl|window|sale)\s*(?:is\s*|are\s*|has\s*)?closed\b|"
+    r"已截止|截止了|已于[^，,。]{0,15}截止|快照已(?:过|完成|结束)|申请\s*/\s*快照已过|申请已关|评论.{0,6}锁定",
+    re.I,
+)
+BIO_ONLY_LABEL = "bio-only / 0 posts"
 
 
 def norm(h):
@@ -191,6 +223,10 @@ def collect_evidence(paths):
                 if _is_retweet(t):
                     s["rt"] += 1
                 else:
+                    key = t.get("id") or (t.get("createdAt"), t.get("text"))
+                    if key in s.setdefault("_ownKeys", set()):
+                        continue
+                    s["_ownKeys"].add(key)
                     s["own"].append({"id": t.get("id"), "createdAt": t.get("createdAt"), "text": t.get("text") or ""})
     return ev
 
@@ -209,6 +245,20 @@ def library_handles(path):
         if m:
             hs.add(m.group(1).lower())
     return hs
+
+
+def parse_time(s):
+    if not s:
+        return None
+    for fmt in ("%a %b %d %H:%M:%S %z %Y", "%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%SZ"):
+        try:
+            dt = datetime.strptime(str(s), fmt)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt
+        except Exception:
+            pass
+    return None
 
 
 def preview_hits(text, allow_bare_list):
@@ -237,46 +287,89 @@ def judge(h, decisions, ev, lib):
     bio_texts = list(dict.fromkeys(e["bio"]))
     loc_texts = list(dict.fromkeys(e["location"]))
 
-    # exclusions from DS reason
+    # ---- own preview evidence: own (non-retweet) posts; the account's OWN bio /
+    # location. Bio counts even when the account has 0 posts: the bio itself can
+    # be the official preview (GoblinVerse "Coming soon on @ethereum", Holdryn
+    # "3500 free mint ... launching soon", Premonkeys "Opening soon", Mutro
+    # "3333 freemints"). A bare tag list ("gtds • fcfs • allowlist • waitlist")
+    # is not a preview.
+    hits = []
+    own_preview_times = []
+    for t in e["own"]:
+        ph = preview_hits(t["text"], allow_bare_list=False)
+        for x in ph:
+            hits.append({"where": "own post", "id": t.get("id"), "createdAt": t.get("createdAt"), "phrase": x})
+        if ph:
+            own_preview_times.append(parse_time(t.get("createdAt")))
+    own_post_count = len(own_texts)
+    bio_preview = False
+    for label, texts in (("bio", bio_texts), ("location", loc_texts)):
+        for tx in texts:
+            tag_list = len(TAG_SEPARATORS_RE.findall(tx)) >= 2
+            found = preview_hits(tx, allow_bare_list=False)
+            if not tag_list and own_post_count > 0:
+                found += [x for x in preview_hits(tx, allow_bare_list=True) if x not in found]
+            for x in found:
+                hits.append({"where": label, "phrase": x})
+                bio_preview = True
+    res["ownPosts"] = own_post_count
+    res["retweets"] = e["rt"]
+
+    # ---- exclusions from DS reason
     excl = []
+    bio_only_flag = False
     for d in non_admit:
         for label, rx in REASON_EXCLUSIONS:
             if rx.search(d["reason"] or ""):
+                if label == BIO_ONLY_LABEL:
+                    bio_only_flag = True
+                    continue
                 excl.append(f"DS reason: {label}")
-    # exclusions from the account's own posts
+    if bio_only_flag:
+        if bio_preview or hits:
+            res["bioOnlyWaived"] = "official bio/location itself has preview language; 0 posts is not 'no official self-description'"
+        else:
+            excl.append(f"DS reason: {BIO_ONLY_LABEL}")
+    # ---- exclusions from the account's own posts (mint ended / launched)
     for t in own_texts:
         m = ENDED_RE.search(t)
         if m:
             excl.append(f"own post: ended/launched 「{m.group(0)}」")
             break
+    # ---- closed participation window (DS reason, or a later own post)
+    closed = []
+    for d in non_admit:
+        m = CLOSED_WINDOW_RE.search(d["reason"] or "")
+        if m:
+            closed.append(f"DS reason: window closed 「{m.group(0)}」")
+    closed_posts = []
+    for t in e["own"]:
+        m = CLOSED_WINDOW_RE.search(t["text"])
+        if m:
+            closed_posts.append((parse_time(t.get("createdAt")), t, m.group(0)))
+    if closed_posts:
+        known_prev = [x for x in own_preview_times if x is not None]
+        latest_prev = max(known_prev) if known_prev else None
+        for ct, t, phrase in closed_posts:
+            # A closed-window own post blocks unless a strictly newer own post
+            # carries a fresh preview (window reopened).
+            if latest_prev is not None and ct is not None and latest_prev > ct:
+                res.setdefault("closedWindowSuperseded", []).append(
+                    f"own post {t.get('createdAt')} 「{phrase}」 older than newer own preview")
+                continue
+            closed.append(f"own post {t.get('createdAt')}: window closed 「{phrase}」")
+    if closed:
+        excl.extend(closed)
     if excl:
         res["result"] = "no override (excluded: " + "; ".join(dict.fromkeys(excl)) + ")"
         return res
 
-    # reason must be a clock / missing-preview / prior-watch style reason
+    # reason must be a clock / missing-preview / prior-watch / bio-only style reason
     clockish = [d for d in non_admit if CLOCK_REASON_RE.search(d["reason"] or "")]
     if not clockish:
         res["result"] = "no override (DS reason is not a missing-clock / prior-watch reason)"
         return res
 
-    # own preview: own posts always; bio/location only if the account has at
-    # least one own post OR the bio itself is an announcement (not a tag list).
-    hits = []
-    for t in e["own"]:
-        for x in preview_hits(t["text"], allow_bare_list=False):
-            hits.append({"where": "own post", "id": t.get("id"), "phrase": x})
-    own_post_count = len(own_texts)
-    for label, texts in (("bio", bio_texts), ("location", loc_texts)):
-        for tx in texts:
-            tag_list = len(TAG_SEPARATORS_RE.findall(tx)) >= 2
-            for x in preview_hits(tx, allow_bare_list=False):
-                hits.append({"where": label, "phrase": x})
-            if not tag_list and own_post_count > 0:
-                for x in preview_hits(tx, allow_bare_list=True):
-                    if x not in [hh["phrase"] for hh in hits]:
-                        hits.append({"where": label, "phrase": x})
-    res["ownPosts"] = own_post_count
-    res["retweets"] = e["rt"]
     if not hits:
         why = "no own preview (own bio / own non-retweet posts have no preview language)"
         if e["rt"] and not own_post_count:
@@ -288,6 +381,8 @@ def judge(h, decisions, ev, lib):
         k = (x["where"], x["phrase"].lower())
         if k not in seen:
             seen.add(k); uniq.append(x)
+    # show bio/location hits first so a bio-only preview is visible in the log
+    uniq.sort(key=lambda x: 0 if x["where"] in ("bio", "location") else 1)
     res["previewHits"] = uniq[:6]
     res["result"] = "OVERRIDE watch/reject -> admit"
     res["override"] = True

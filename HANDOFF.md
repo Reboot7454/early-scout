@@ -81,6 +81,14 @@
 - R2759 存档回测：覆盖 @superslimes、@fomo_bois、@chippiesNFTs、@MagicNetPets；不覆盖 @latticecat_bsc（官号「Mint结束」）、@orbitdao_xyz（时间线全是转推，bio 是 gtds/fcfs/allowlist/waitlist 标签串）、@premonkeys（bio-only 0 帖）、@Reezrizky1（个人号）。
 - 本轮 RESULT 必须写 `enforceAdmissionAfterDs=true` 和脚本打印的 overrideHandles；没跑脚本的一轮不算修好。
 - R2759 之后补漏：superslimes、chippies、fomo-bois、magic-net-pets 4 张已补进库，记在 `meta.postR2759DiscordAdds`；meta.round 仍 2759，meta.newThisRound 仍为 R2759 的 5 张。
+- **2026-12-10 14:40 CST 修两处漏洞（scripts/enforce_admission_after_ds.py）**：
+  - 漏洞 1（仅 bio 的官号预告被排除）：DeepSeek 理由「官号 0 帖，仅 bio」不再算排除项。官号自己的 bio / 资料地点（或官号原创帖）含预告用语时，照样覆盖为收录；0 帖不等于「官号没有自述」，bio 本身就是预告。bio 是 gtds/fcfs/allowlist 标签串的仍不算。DeepSeek 理由写了基础设施/台子/工作室（launchpad、marketplace、studio）的仍排除，不因「coming soon」收录（@aevionlabs、@qwaddlepad、@buisb_ai 保持 watch）。
+  - 漏洞 2（旧预告盖过已关闭的窗口）：DeepSeek 理由，或官号原创帖（之后没有更新的官号预告帖）显示参与窗口已关闭（final snapshot、comment/WL locks in、deadline passed、已截止、快照已过、申请已关）时，不覆盖为收录。R2760 的 @h00dr00st 就是这样被旧帖「application is Open」「FREE MINT」误改成收录的。
+  - 回测（用各轮当时写库前的 data.json）：R2760 → 覆盖 @goblinversenft、@holdryn；不覆盖 @h00dr00st。R2761 → 覆盖 @goblinversenft、@holdryn、@premonkeys、@mutro_nfts。R2759（补漏前库）→ 仍覆盖 @superslimes、@fomo_bois；新增覆盖 @premonkeys。基础设施/已上线/老项目/个人号/游戏/仅第三方 均未覆盖。
+  - 注意：`meta.postR2759DiscordAdds.notAdmitted["@premonkeys"] = "bio-only，0 帖，弱"` 是 13:26 的旧决定，R2760 写库时沿用它没给 @premonkeys 建卡。按漏洞 1 的修法，这条旧记录不能再当作不建卡的理由。
+  - 库内 hood-roost 卡（R2760 由旧兜底加入）本次未删，仍在 data.json。
+  - DeepSeek 提示的时间线：没有共用的提示构建脚本。R2760/R2761 是各轮目录里临时写的 `_rNNNN_x/cand_evidence.py`，它只列最新 7 条官号原创帖（`own[:7]`），标题却写全部条数（含转推）；R2759 提示里 @superslimes 标题「21 条」只列了 6 条，漏了 12-04 00:08 CST「Then it's SLIME TIME … VIP LIST」。本次没有改这些临时脚本，也没有新建构建脚本。
+  - 这只修了兜底脚本的两处漏洞，不等于雷达完全修好；要等后续整轮按这个结果落库再判断。
 
 ## 7. 通知
 
