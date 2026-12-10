@@ -344,8 +344,8 @@ def plan(remaining: int, now: datetime | None = None) -> dict:
     now = now or datetime.now(CST)
     reset = next_reset(now)
     hours_left = max(0.05, (reset - now.astimezone(CST)).total_seconds() / 3600)
-    # 2026-12-09 16:52 CST: user set radar back to ~10m rounds (was jafar ~35m).
-    ROUND_INTERVAL_MIN = 10
+    # 2026-12-10 12:53 CST: user set radar back to 35m rounds (was 10m from 2026-12-09 16:52).
+    ROUND_INTERVAL_MIN = 35
     rounds_left = max(1, int(hours_left * 60 / ROUND_INTERVAL_MIN))
     evening_reserve = 80 if now.astimezone(CST).hour < 20 else 0
     spendable = max(0, remaining - evening_reserve)
