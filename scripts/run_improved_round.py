@@ -850,7 +850,7 @@ def main() -> int:
     dc_added = 0
     if dc_path.is_file():
         try:
-            dc_items = json.loads(dc_path.read_text(encoding="utf-8"))
+            dc_items = json.loads(dc_path.read_text(encoding="utf-8-sig"))
             if isinstance(dc_items, dict):
                 dc_items = dc_items.get("items") or dc_items.get("cards") or []
             for it in dc_items:
@@ -862,7 +862,8 @@ def main() -> int:
                 hl = nh.lower()
                 if hl in known_handles or hl in bucket_non_kw or hl in non_project_skip:
                     continue
-                fol_dc = int(it.get("followers") or 0)
+                fol_str = re.sub(r"[^0-9]", "", str(it.get("followers") or "0"))
+                fol_dc = int(fol_str) if fol_str else 0
                 if fol_dc > 20000:
                     continue
                 bucket_non_kw[hl] = {
