@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5917,
+    "candidateCount": 5918,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,10 +5740,10 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 21:12 CST",
+      "lastChecked": "2026-12-11 22:05 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 25,
-      "note": "【Discord 补漏 2026-12-11 21:12 CST】R2822 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 40 卡至 20:59，backup 0 卡（最新仍 19:54），smart 7 卡至 20:49，alpha-1 4 卡至 20:52（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：vigil-agents（台子/Meme）。round 沿用 2822，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "cardsAfterCutoff": 51,
+      "note": "【Discord 补漏 2026-12-11 22:05 CST】R2822 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 42 卡至 21:59，backup 0 卡（最新仍 19:54），smart 8 卡至 21:49，alpha-1 1 卡至 21:20（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：meetglimz（台子/Meme）。round 沿用 2822，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
       "lastRound": 2822,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 20:59",
+        "alpha-3-new-accounts": "2026-12-11 21:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 20:49",
-        "alpha-1": "2026-12-11 20:52"
+        "smart-accounts-tracker": "2026-12-11 21:49",
+        "alpha-1": "2026-12-11 21:20"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,13 +5777,13 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 5a8111f4-29a6-42e5-92fc-c033063b2b70; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 1ef0aaa9-ad5c-42cb-9809-8ee0f0040af5; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 20:59",
+        "alpha-3-new-accounts": "2026-12-11 21:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 20:49",
-        "alpha-1": "2026-12-11 20:52"
+        "smart-accounts-tracker": "2026-12-11 21:49",
+        "alpha-1": "2026-12-11 21:20"
       },
       "oldestReachedByChannel": {
         "alpha-3-new-accounts": "2026-12-11 18:25",
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 40,
+        "alpha-3-new-accounts": 42,
         "alpha-1-backup": 0,
-        "smart-accounts-tracker": 7,
-        "alpha-1": 4
+        "smart-accounts-tracker": 8,
+        "alpha-1": 1
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-3-new-accounts": "2026-12-11 20:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 19:34",
-        "alpha-1": "2026-12-11 19:53"
+        "smart-accounts-tracker": "2026-12-11 20:49",
+        "alpha-1": "2026-12-11 20:52"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 6,
@@ -79491,12 +79491,14 @@
     },
     "postR2822DiscordAdds": {
       "ids": [
-        "vigil-agents"
+        "vigil-agents",
+        "meetglimz"
       ],
       "handles": [
-        "@Vigil_Agents"
+        "@Vigil_Agents",
+        "@meetglimz"
       ],
-      "at": "2026-12-11 21:12 CST",
+      "at": "2026-12-11 22:05 CST",
       "note": "R2822 之后 Discord alpha 补漏。不改 meta.round（仍 2822），不改 meta.newThisRound。卡片 newThisRound=false。",
       "admissionRuleApplied": true,
       "dsCalled": true,
@@ -79513,7 +79515,50 @@
         "alpha-1: @Fatcatpluss/@AustineChu26295/@Kikispams/@Frogtoshi_": "无 bio 空壳或高粉个人号/KOL",
         "smart": "高粉或个人号，无新项目",
         "@slatehood_xyz": "已在库 slatehood"
-      }
+      },
+      "runs": [
+        {
+          "at": "2026-12-11 21:12 CST",
+          "ids": [
+            "vigil-agents"
+          ],
+          "notAdmitted": {
+            "@aeriaworld": "官帖 “$AERIA, today.”，第三方终端 t0ll.xyz 已列 $AERIA 在 Robinhood Chain Pons curve，已发币上线",
+            "@Freshetlive": "$FRST 已在 Robinhood Chain 上线",
+            "@fuuinvault": "$FVL 已在 Pons 上线",
+            "@weirvaults": "$WIR 已在 Pons 上线",
+            "@ShorProof_dev": "2026-06 建号，bio 已有 $SHOR CA，数据统计工具",
+            "@useTarvo": "组合孪生工具，官帖仅 “Soon.”，无代币/mint/参与线索，偏工具",
+            "@QuestBounty": "美国用户奖励站，非加密项目发射",
+            "@RickyTheRollup": "0 推内容号",
+            "alpha-1: @Fatcatpluss/@AustineChu26295/@Kikispams/@Frogtoshi_": "无 bio 空壳或高粉个人号/KOL",
+            "smart": "高粉或个人号，无新项目",
+            "@slatehood_xyz": "已在库 slatehood"
+          }
+        },
+        {
+          "at": "2026-12-11 22:05 CST",
+          "ids": [
+            "meetglimz"
+          ],
+          "notAdmitted": {
+            "@LumeronApps": "链上信誉凭证产品，官帖只介绍产品，无代币/mint/参与线索",
+            "@Hoonker_s": "0 推，bio 仅 “Pixel citizens of the future.”，无 mint/发射线索",
+            "@ZevraSim": "0 推，交易授权安全检测工具，无代币/参与线索",
+            "@yastheartisttt": "2026-10 建号的个人艺术 NFT 作品集，最近帖 10-25",
+            "@nefi_ai": "$NEFI 已在 Pons V2 上线",
+            "@RezonantAI": "$RZNT 已在 Pons V2 上线",
+            "@Ohmy_pi": "编程 agent 开发工具，无代币/发射线索",
+            "@LaunchSkylight": "AI agent 虚拟 Windows 电脑，非加密发射",
+            "@Zero_Sum2": "bio 为 Solana 地址，回复刷屏",
+            "@WaxWaneLabs": "2026-06 建号，0 推",
+            "alpha-1: @FrostHoodR": "已在库",
+            "smart": "8 卡均为 1000+ 粉个人号",
+            "其余": "个人号/求关注号/空壳"
+          },
+          "dsFallback": true
+        }
+      ]
     }
   },
   "candidates": [
@@ -468049,6 +468094,68 @@
         "risk": 68,
         "overall": 60
       }
+    },
+    {
+      "id": "meetglimz",
+      "name": "Glimz",
+      "handle": "@meetglimz",
+      "twitter": "@meetglimz",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2822,
+      "firstSeen": "2026-12-11 22:05 CST",
+      "addedAt": "2026-12-11 22:05 CST",
+      "lastChecked": "2026-12-11 22:05 CST",
+      "updatedAt": "2026-12-11 22:05 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2822DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 1ef0aaa9-ad5c-42cb-9809-8ee0f0040af5）；按 ADMISSION_RULE 本地判定 admit。",
+      "source": "R2822 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 21:23 CST，New follower of @ponsdotfamily 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且官号 21:52 CST 自己发 “$GLIMZ SOON ON @RobinhoodApp”，极早期仍可参与。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖 12-11 21:52 CST：“$GLIMZ SOON ON @RobinhoodApp”。产品：每个钱包一个 AI agent（Glim），每个 Glim 在 Robinhood Chain 有自己的智能账户，用 USDC 注资、一句话写目标，账户链上执行限额，每步留记录、可一签暂停。官网 meetglimz.com（https 200）。无 CA、无发射时间。",
+      "links": {
+        "x": "https://x.com/meetglimz",
+        "twitter": "https://x.com/meetglimz",
+        "website": "https://meetglimz.com"
+      },
+      "accountCreatedCST": "2026-12-10 22:22 CST",
+      "followers": 2,
+      "xFollowers": 2,
+      "xTweets": 5,
+      "tags": [
+        "台子/Meme",
+        "AI agent",
+        "Robinhood Chain",
+        "soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2822后补漏"
+      ],
+      "highlights": [
+        "官号 21:52 CST 自己发 “$GLIMZ SOON ON @RobinhoodApp”",
+        "Robinhood Chain 上每个钱包一个带智能账户的 AI agent，规则链上执行",
+        "12-10 22:22 CST 建号，2 粉 5 推，极早期"
+      ],
+      "drawbacks": [
+        "无 CA、无发射时间",
+        "产品未实测",
+        "仅被 @ponsdotfamily 关注，关注度低"
+      ],
+      "summary": "Glimz：Robinhood Chain 上的 AI agent 智能账户，官号预告 $GLIMZ SOON；2 粉，极早期。",
+      "blurb": "Glimz AI agent 智能账户，$GLIMZ SOON on Robinhood Chain。",
+      "whatsNew": "【R2822后 Discord 补漏】补收录：Glimz（@meetglimz，台子/Meme）— 官号发 “$GLIMZ SOON ON @RobinhoodApp”；2 粉。focus=false。",
+      "scores": {
+        "early": 88,
+        "actionable": 60,
+        "novelty": 55,
+        "risk": 60,
+        "overall": 65
+      }
     }
   ],
   "newThisRound": [],
@@ -468104,7 +468211,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5917,
+  "candidateCount": 5918,
   "round376Added": [
     "build-ai",
     "thankful-pad",
