@@ -5738,11 +5738,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 18:00 CST",
+      "lastChecked": "2026-12-11 19:02 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 25,
-      "note": "【Discord 补漏 2026-12-11 18:00 CST】R2816 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 24 卡至 17:51，backup 0 卡（最新仍 15:39），smart 1 卡至 17:44，alpha-1 0 卡（最新仍 16:23，Spidey 历史仍在）。四频道均 passedCutoff。补收录 0：新卡均为个人号/空壳，或已发币（@etchyNGR 置顶已公布 CA 并写 launched）、个人推荐号（@troyz89knraS AGE OF GRAM 推荐链接）、活动号（@Blockchain360ae）、Rarible 艺术 NFT（@TheNameSeler，8 月建号，无 mint/发射线索）。round 沿用 2816，不改 meta.newThisRound。DeepSeek 未调用（无待筛候选）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2816,
+      "note": "【Discord 补漏 2026-12-11 19:02 CST】R2818 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 27 卡至 18:53，backup 0 卡（最新仍 15:39），smart 1 卡至 18:21，alpha-1 2 卡至 18:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 3：eyekonz（打新）、slatehood（台子/Meme）、stockmas（台子/Meme）。round 沿用 2818，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2818,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5756,10 +5756,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 17:51",
+        "alpha-3-new-accounts": "2026-12-11 18:53",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 17:44",
-        "alpha-1": "2026-12-11 16:23"
+        "smart-accounts-tracker": "2026-12-11 18:21",
+        "alpha-1": "2026-12-11 18:53"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5775,19 +5775,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek key invalid since R2394 (HTTP 401, tail 437d); this fire did not re-probe to avoid another 401; last probe R2520 2026-12-05 ~21:10 CST, request_id 0d2a402f-dc54-4c3f-b83f-bf7158d04b49; local fallback; no high-cost model",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 34e4d587-8642-44f8-b776-c2a6412e0a69; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 17:51",
+        "alpha-3-new-accounts": "2026-12-11 18:53",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 17:44",
-        "alpha-1": "2026-12-11 16:23"
+        "smart-accounts-tracker": "2026-12-11 18:21",
+        "alpha-1": "2026-12-11 18:53"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 16:13",
+        "alpha-3-new-accounts": "2026-12-11 17:16",
         "alpha-1-backup": "2026-12-10 19:26",
         "smart-accounts-tracker": "2026-12-11 16:38",
-        "alpha-1": "2026-12-11 10:53"
+        "alpha-1": "2026-12-11 11:53"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5802,16 +5802,16 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 24,
+        "alpha-3-new-accounts": 27,
         "alpha-1-backup": 0,
         "smart-accounts-tracker": 1,
-        "alpha-1": 0
+        "alpha-1": 2
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 17:01",
+        "alpha-3-new-accounts": "2026-12-11 17:51",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:55",
+        "smart-accounts-tracker": "2026-12-11 17:44",
         "alpha-1": "2026-12-11 16:23"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
@@ -79375,6 +79375,32 @@
       "wrap": false,
       "at": "2026-12-11 18:37 CST",
       "note": "R2818: 改进版批量 from: 查询覆盖 UF shard 1683-1732"
+    },
+    "postR2818DiscordAdds": {
+      "ids": [
+        "eyekonz",
+        "slatehood",
+        "stockmas"
+      ],
+      "handles": [
+        "@EYEKOONZ",
+        "@slatehood_xyz",
+        "@stockmasxyz"
+      ],
+      "at": "2026-12-11 19:02 CST",
+      "note": "R2818 之后 Discord alpha 补漏。不改 meta.round（仍 2818），不改 meta.newThisRound（仍为 []）。卡片 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@Loopheadsrh": "LOOP HEADS 999 free mints，与库内 loopheads-rh（@loopheads_rh，R2302）同项目（同名、同 999 animated pixel heads 描述），按同项目去重不重复建卡",
+        "@SivaCoreSI": "开发者历史行情数据/图表/策略工具，属基础设施；0 推，站点 sivacore.com 无法解析",
+        "@jacek0x": "smart 卡，Founder $DEGEN，41,125 粉，成熟个人/创始人号",
+        "@Bulldog_RH": "已在库 bulldog_rh",
+        "@NeoEdo2099": "已在库 neo-edo-2099",
+        "@PumpoLaunchpad": "已在库 pumpolaunchpad",
+        "其余": "个人号/空壳/喊单个人号"
+      }
     }
   },
   "candidates": [
@@ -467074,6 +467100,185 @@
       "blurb": "Solana 发射台，币铭刻为 Dogecoin Doginal",
       "whatsNew": "官号首条预告视频 Coming soon",
       "dsNote": "R2817 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2818,
+      "firstSeen": "2026-12-11 19:02 CST",
+      "addedAt": "2026-12-11 19:02 CST",
+      "lastChecked": "2026-12-11 19:02 CST",
+      "updatedAt": "2026-12-11 19:02 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2818DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 34e4d587-8642-44f8-b776-c2a6412e0a69）；按 ADMISSION_RULE 本地判定 admit。",
+      "id": "eyekonz",
+      "name": "EYEKONZ",
+      "handle": "@EYEKOONZ",
+      "twitter": "@EYEKOONZ",
+      "source": "R2818 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 18:53 CST，New follower of @opensea 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（bio 写 “Coming soon on RH & @opensea”）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "bio 写 “An independent character art project. 150 unique characters… Coming soon on RH & @opensea”。X 核验：2026-12-11 18:19 CST 建号，0 粉、0 推，无官网、无置顶。mint 时间/价格/数量未公布。",
+      "links": {
+        "x": "https://x.com/EYEKOONZ",
+        "twitter": "https://x.com/EYEKOONZ"
+      },
+      "accountCreatedCST": "2026-12-11 18:19 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "NFT",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2818后补漏"
+      ],
+      "highlights": [
+        "今日 18:19 CST 新建官号，0 粉 0 推，极早期",
+        "独立角色艺术项目，150 个独特角色",
+        "bio 自称 Coming soon on RH & OpenSea"
+      ],
+      "drawbacks": [
+        "尚无任何推文，只有 bio 预告",
+        "无官网、无 mint 时间/价格/供应量",
+        "独立艺术项目，团队背景不明"
+      ],
+      "summary": "EYEKONZ：独立角色艺术 NFT 项目，150 个独特角色，bio 预告即将上 Robinhood Chain 与 OpenSea。",
+      "blurb": "EYEKONZ 角色艺术 NFT，coming soon on RH & OpenSea。",
+      "whatsNew": "【R2818后 Discord 补漏】补收录：EYEKONZ（@EYEKOONZ，打新）— bio 写 Coming soon on RH & @opensea；18:19 CST 建号，0 粉 0 推。focus=false。",
+      "scores": {
+        "early": 95,
+        "actionable": 40,
+        "novelty": 55,
+        "risk": 70,
+        "overall": 58
+      }
+    },
+    {
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2818,
+      "firstSeen": "2026-12-11 19:02 CST",
+      "addedAt": "2026-12-11 19:02 CST",
+      "lastChecked": "2026-12-11 19:02 CST",
+      "updatedAt": "2026-12-11 19:02 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2818DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 34e4d587-8642-44f8-b776-c2a6412e0a69）；按 ADMISSION_RULE 本地判定 admit。",
+      "id": "slatehood",
+      "name": "Slatehood",
+      "handle": "@slatehood_xyz",
+      "twitter": "@slatehood_xyz",
+      "source": "R2818 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 18:25 CST，New follower of @ponsdotfamily 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（bio 与官网均写 ca soon）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官网 https://slatehood.xyz/ 在线，AI agent app 可访问，页面写 “ca · soon”；token 页写 $SLATEHOOD 是 holder pass，Robinhood Chain · Pons 发射，供应 1,000,000,000，并写 “Any other address that uses our name is not ours”。DexScreener 有同名 SLATEHOOD/ETH（0x90e22DE2494FA700bC7AaEDcc0a7df944BF64816，12-10 23:46 CST 建池，24h 量约 116 美元），官网未列出该地址，不当官方 CA。",
+      "links": {
+        "x": "https://x.com/slatehood_xyz",
+        "twitter": "https://x.com/slatehood_xyz",
+        "website": "https://slatehood.xyz"
+      },
+      "accountCreatedCST": "2026-12-10 21:13 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "AI agent",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2818后补漏"
+      ],
+      "highlights": [
+        "Robinhood Chain 上自带密钥的 AI agent：浏览器内生成密钥，按用户规则签名，买入前先做 Pons 筛查，每次操作留签名回执",
+        "官网与 app 已上线",
+        "bio 与官网均写 ca soon，$SLATEHOOD 为 holder pass"
+      ],
+      "drawbacks": [
+        "0 粉、1 推，社区极小",
+        "官方 CA 尚未公布",
+        "DexScreener 已有同名 SLATEHOOD 池，疑似仿冒，需以官网公布的 CA 为准"
+      ],
+      "summary": "Slatehood：Robinhood Chain 上自带密钥、按规则执行并留签名回执的 AI agent，官网已上线，$SLATEHOOD holder pass 合约尚未公布。",
+      "blurb": "Slatehood AI agent（Robinhood Chain），ca soon。",
+      "whatsNew": "【R2818后 Discord 补漏】补收录：Slatehood（@slatehood_xyz，台子/Meme）— 官网在线，ca soon；12-10 21:13 CST 建号，0 粉 1 推。focus=false。",
+      "scores": {
+        "early": 88,
+        "actionable": 60,
+        "novelty": 72,
+        "risk": 62,
+        "overall": 70
+      }
+    },
+    {
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2818,
+      "firstSeen": "2026-12-11 19:02 CST",
+      "addedAt": "2026-12-11 19:02 CST",
+      "lastChecked": "2026-12-11 19:02 CST",
+      "updatedAt": "2026-12-11 19:02 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2818DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 34e4d587-8642-44f8-b776-c2a6412e0a69）；按 ADMISSION_RULE 本地判定 admit。",
+      "id": "stockmas",
+      "name": "Stockmas",
+      "handle": "@stockmasxyz",
+      "twitter": "@stockmasxyz",
+      "source": "R2818 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 18:07 / 18:09 / 18:10 CST，New follower of @ponsdotfamily / @robinhoodcrypto / @robinhoodapp 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号写 “Token launches today, 15:00 UTC”，即 23:00 CST，尚未发射）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖（18:04 CST）写：Gift NVDA, TSLA or ETH on Robinhood Chain, locked till Christmas… Token launches today, 15:00 UTC。官网 https://stockmas.xyz/ 在线，写 “Buy $STOCKMAS at launch”“CA at launch”，礼物 25 Dec 00:00 UTC 解锁。DexScreener 无交易对。",
+      "links": {
+        "x": "https://x.com/stockmasxyz",
+        "twitter": "https://x.com/stockmasxyz",
+        "website": "https://stockmas.xyz"
+      },
+      "accountCreatedCST": "2026-12-11 02:17 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2818后补漏"
+      ],
+      "highlights": [
+        "圣诞礼物应用：把 NVDA、TSLA 等代币化股票或 ETH 装进 stocking，锁定到 12-25 00:00 UTC 打开",
+        "官网已上线可预览",
+        "官号预告 $STOCKMAS 今日 15:00 UTC（23:00 CST）发射"
+      ],
+      "drawbacks": [
+        "1 粉、1 推",
+        "CA 发射时才公布",
+        "圣诞主题，热度可能季节性"
+      ],
+      "summary": "Stockmas：Robinhood Chain 圣诞股票礼物应用，礼物锁定至 12-25；$STOCKMAS 预告今日 23:00 CST 发射。",
+      "blurb": "Stockmas 圣诞股票礼物，$STOCKMAS 今日 23:00 CST 发射。",
+      "whatsNew": "【R2818后 Discord 补漏】补收录：Stockmas（@stockmasxyz，台子/Meme）— 官号写 Token launches today, 15:00 UTC；官网在线，CA at launch。focus=false。",
+      "scores": {
+        "early": 90,
+        "actionable": 65,
+        "novelty": 68,
+        "risk": 60,
+        "overall": 71
+      }
     }
   ],
   "newThisRound": [],
@@ -467129,7 +467334,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5687,
+  "candidateCount": 5905,
   "round376Added": [
     "build-ai",
     "thankful-pad",
