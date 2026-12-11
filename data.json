@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-09 16:51 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 66,
-      "note": "【alpha-3 补读 17:31 CST】alpha-3-new-accounts 已读 12-08 17:22 → 12-09 17:25；仍未读 12-05 23:07 → 12-08 17:22。补漏收录 12 张卡，round 沿用 2700，不标本轮新。 / 【Discord 补漏 2026-12-09 17:05 CST】loginOk=true，loginWall=false；lastChecked→2026-12-09 16:51 CST；alpha-3-new-accounts 只读 12-08 23:23→12-09 12:40，12-05 23:07→12-08 23:23 与 12-09 12:40 之后未读；补漏收录 33 张卡（含 @QuanTroopers），round 沿用 2699。 / R2525：Discord alpha 补漏新收2（打新：kitsusocietyrh；台子/Meme：qshift100）；清掉上一轮 newThisRound 无（打开时远端已是 R2524 zero-x 站点复核 435655a / data 72a135a，R2523 的 quantriumlab/noticraai/actuallytandem 已被清）；lastSeen→2026-12-05 22:56/21:30/22:45/22:58；lastChecked→2026-12-05 23:07 CST；读卡 66 / unique 61 处理后落地 2；本窗四频道均 passedCutoff，无新缺口；Spidey 已在 alpha-1 恢复发卡；未收 @VeilVault_PQ（无官网、0 推，仅 bio 自称 GIWA 后量子隐私永续，且同名是无关安卓密码箱）；未收 @sentry_exchange（无官网无官方 CA，仍在对接 Toly Percolator / More soon，Binance Wallet 同名 pump 盘不能当本项目合约）；未收 @HeyBuildAI（Telegram 机器人/代建，非六栏加密打新）；未收 @turnstone_ai / @aryanvij02（YC AI 助手，非加密项目）；未收 @zepwatcher（资讯/行情号）；11-28 追赶缺口与 11-23 及更早积压仍未补。",
-      "lastRound": 2525,
+      "note": "【Discord 补漏 2026-12-11 14:12 CST】loginOk=true。本轮从 2026-12-10 15:50 CST 起增量读取（12-10 15:59 catch-up 已处理到约 15:54），alpha-3 705 卡至 13:59，backup 19 卡至 13:09，smart 133 卡至 14:01，alpha-1 76 卡至 13:07（Spidey Bot 42 张，仍在发卡）。库外 739 个 handle，X 核验短名单 82。补收录 8：poletoken-rh, postpepe404, tuggo-pouchy, zerodaysaints, nukies-pixel-nft, santaclause-nfts, bodhicoin, sherwood-tomb。round 沿用 2808，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2808,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-05 22:56",
-        "alpha-1-backup": "2026-12-05 21:30",
-        "smart-accounts-tracker": "2026-12-05 22:45",
-        "alpha-1": "2026-12-05 22:58"
+        "alpha-3-new-accounts": "2026-12-11 13:59",
+        "alpha-1-backup": "2026-12-11 13:09",
+        "smart-accounts-tracker": "2026-12-11 14:01",
+        "alpha-1": "2026-12-11 13:07"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -79108,6 +79108,46 @@
       "wrap": false,
       "at": "2026-12-11 13:37 CST",
       "note": "R2808: 改进版批量 from: 查询覆盖 UF shard 1183-1232"
+    },
+    "postR2808DiscordAdds": {
+      "ids": [
+        "poletoken-rh",
+        "postpepe404",
+        "tuggo-pouchy",
+        "zerodaysaints",
+        "nukies-pixel-nft",
+        "santaclause-nfts",
+        "bodhicoin",
+        "sherwood-tomb"
+      ],
+      "handles": [
+        "@poletoken_rh",
+        "@postpepe404",
+        "@Pouchy_lol",
+        "@ZeroDaySaints",
+        "@NUKIESPixelNFT",
+        "@santaclauseNfts",
+        "@TheBodhiCoin",
+        "@Sherwoodprot"
+      ],
+      "at": "2026-12-11 14:12 CST",
+      "note": "R2808 之后 Discord alpha 补漏。不改 meta.round（仍 2808），不改 meta.newThisRound（仍为 ['retaincountxyz']）。卡片 newThisRound=false。",
+      "dsFallback": true,
+      "admissionRuleApplied": true,
+      "notAdmitted": {
+        "@fundkeel": "资金费率套利工具，基础设施",
+        "@exalyn_xyz": "止损工具，基础设施",
+        "@shaobnb_": "发射台，基础设施",
+        "@Nockpadrh": "发射台，基础设施",
+        "@ZytherXyz": "coming soon 但无产品线索，观察",
+        "@civviesart": "盲盒，未写明 soon/mint 预告，观察",
+        "@BlockWarden_": "官帖 the warden opened his gates，可能已开，观察",
+        "@veinzxyz": "积分挖矿，时间线未核到，观察",
+        "@orbiOSapp": "浏览器桌面挖积分，偏产品，观察",
+        "@dawnhoodxyz": "X 查无此号",
+        "live": "sat0shifun usetholos usePythia oikosisland senatrahq 等官号已 live/CA",
+        "games": "korecoin FLIPRUSHFLP playRHW"
+      }
     }
   },
   "candidates": [
@@ -465045,6 +465085,463 @@
       "blurb": "极早期Elysium借贷协议retain，官号活跃可参与",
       "whatsNew": "演示按计数抵押借HYPE及无私钥托管借贷流程",
       "dsNote": "R2808 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "poletoken-rh",
+      "name": "North Pole Token",
+      "handle": "@poletoken_rh",
+      "twitter": "@poletoken_rh",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 02:16 / 04:02 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号预告 $POLE 于 12 月 15 日（周二）在 Robinhood Chain 经 @IgnitionXLP 公平发射，尚未上线。",
+      "links": {
+        "x": "https://x.com/poletoken_rh",
+        "twitter": "https://x.com/poletoken_rh",
+        "website": "https://northpoletoken.com"
+      },
+      "accountCreatedCST": "2026-12-11 01:11 CST",
+      "followers": 44,
+      "xFollowers": 44,
+      "xTweets": 13,
+      "tags": [
+        "打新",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号 bio 与原创帖均写明 12 月 15 日公平发射",
+        "官号 12-11 09:00 CST 给出准备步骤：RH 链钱包、跨链 ETH、关注 @IgnitionXLP",
+        "圣诞前 50% 手续费用于回购 $POLE"
+      ],
+      "drawbacks": [
+        "节日题材 meme，发射后波动风险高",
+        "发射平台为 IgnitionXLP，细节以官号为准"
+      ],
+      "summary": "Robinhood Chain 上的圣诞题材代币 North Pole Token，官号预告 12 月 15 日公平发射，尚未上线。",
+      "blurb": "Robinhood Chain 上的圣诞题材代币 North Pole Token，官号预告 12 月 15 日公平发射，尚未上线。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：North Pole Token（@poletoken_rh，打新）— 官号预告 $POLE 于 12 月 15 日（周二）在 Robinhood Chain 经 @IgnitionXLP 公平发射，尚未上线。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "postpepe404",
+      "name": "POSTPEPE",
+      "handle": "@postpepe404",
+      "twitter": "@postpepe404",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 03:15 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号预告 BNB Chain 上首个 PQC-20 铭文，公平免费铸造即将开启；无预售、无团队份额。",
+      "links": {
+        "x": "https://x.com/postpepe404",
+        "twitter": "https://x.com/postpepe404",
+        "website": "http://pqc.pepe404.online"
+      },
+      "accountCreatedCST": "2026-12-11 03:08 CST",
+      "followers": 3,
+      "xFollowers": 3,
+      "xTweets": 10,
+      "tags": [
+        "打新",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号原创帖 12-11 03:19 CST 写「公平免费铸造即将开启」",
+        "无预售、无团队份额",
+        "后量子主题佩佩铭文"
+      ],
+      "drawbacks": [
+        "粉丝仅 3，信息很少",
+        "未公布具体铸造钟点"
+      ],
+      "summary": "BNB Chain 上的 PQC-20 铭文 POSTPEPE，官号预告公平免费铸造即将开启，仍处预告阶段。",
+      "blurb": "BNB Chain 上的 PQC-20 铭文 POSTPEPE，官号预告公平免费铸造即将开启，仍处预告阶段。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：POSTPEPE（@postpepe404，打新）— 官号预告 BNB Chain 上首个 PQC-20 铭文，公平免费铸造即将开启；无预售、无团队份额。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "tuggo-pouchy",
+      "name": "Tuggo",
+      "handle": "@Pouchy_lol",
+      "twitter": "@Pouchy_lol",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 07:25 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "未写明（官帖称 opens on pump soon）",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "status": "upcoming",
+      "statusNote": "官号 12-11 06:33 CST 原创帖写 $TUGGO opens on pump soon，尚未开盘；玩法为燃烧 $TUGGO 拉锯，胜方分奖池。",
+      "links": {
+        "x": "https://x.com/Pouchy_lol",
+        "twitter": "https://x.com/Pouchy_lol",
+        "website": "https://tuggo.lol"
+      },
+      "accountCreatedCST": "2026-12-05 02:18 CST",
+      "followers": 9,
+      "xFollowers": 9,
+      "xTweets": 2,
+      "tags": [
+        "台子/Meme",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号原创帖预告 $TUGGO 即将在 pump 开盘",
+        "玩法清楚：燃烧代币为 Ketchup 或 Mustard 拉锯，胜方分奖池",
+        "有官网 tuggo.lol"
+      ],
+      "drawbacks": [
+        "粉丝 9，帖子 2 条",
+        "链未在 bio 写明"
+      ],
+      "summary": "腊肠犬拔河玩法 meme Tuggo，官号预告 $TUGGO 即将开盘，尚未上线。",
+      "blurb": "腊肠犬拔河玩法 meme Tuggo，官号预告 $TUGGO 即将开盘，尚未上线。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：Tuggo（@Pouchy_lol，台子/Meme）— 官号 12-11 06:33 CST 原创帖写 $TUGGO opens on pump soon，尚未开盘；玩法为燃烧 $TUGGO 拉锯，胜方分奖池。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "zerodaysaints",
+      "name": "Zero-Day Saints",
+      "handle": "@ZeroDaySaints",
+      "twitter": "@ZeroDaySaints",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 07:45 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Base",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号 bio 写 Dropping on Base soon，链上艺术 NFT，尚未发售。",
+      "links": {
+        "x": "https://x.com/ZeroDaySaints",
+        "twitter": "https://x.com/ZeroDaySaints"
+      },
+      "accountCreatedCST": "2026-12-11 07:31 CST",
+      "followers": 5,
+      "xFollowers": 5,
+      "xTweets": 1,
+      "tags": [
+        "打新",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号 bio 明确 Dropping on @base soon",
+        "安全主题链上艺术",
+        "账号 12-11 新建"
+      ],
+      "drawbacks": [
+        "仅 1 条世界观帖，无 mint 细节",
+        "无官网"
+      ],
+      "summary": "Base 上的安全主题链上艺术项目，官号 bio 预告 dropping soon。",
+      "blurb": "Base 上的安全主题链上艺术项目，官号 bio 预告 dropping soon。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：Zero-Day Saints（@ZeroDaySaints，打新）— 官号 bio 写 Dropping on Base soon，链上艺术 NFT，尚未发售。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "nukies-pixel-nft",
+      "name": "NUKIES Pixel NFT",
+      "handle": "@NUKIESPixelNFT",
+      "twitter": "@NUKIESPixelNFT",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-10 20:57 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号 bio 写 Robinhood Chain · OpenSea Mint soon。0 帖，bio 本身即预告。",
+      "links": {
+        "x": "https://x.com/NUKIESPixelNFT",
+        "twitter": "https://x.com/NUKIESPixelNFT"
+      },
+      "accountCreatedCST": "2026-12-10 04:27 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号 bio 写 Mint soon",
+        "1,000 个像素蘑菇云 NFT",
+        "Robinhood Chain / OpenSea"
+      ],
+      "drawbacks": [
+        "0 帖，只有 bio",
+        "粉丝 1"
+      ],
+      "summary": "Robinhood Chain 像素 NFT，官号 bio 预告 Mint soon，尚未开铸。",
+      "blurb": "Robinhood Chain 像素 NFT，官号 bio 预告 Mint soon，尚未开铸。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：NUKIES Pixel NFT（@NUKIESPixelNFT，打新）— 官号 bio 写 Robinhood Chain · OpenSea Mint soon。0 帖，bio 本身即预告。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "santaclause-nfts",
+      "name": "Santa Clause NFTs",
+      "handle": "@santaclauseNfts",
+      "twitter": "@santaclauseNfts",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 00:28 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "未写明",
+      "category": "打新",
+      "zoneHint": "打新",
+      "status": "upcoming",
+      "statusNote": "官号 bio 写 3D Santa NFTs … Coming this Christmas。0 帖，bio 本身即预告。",
+      "links": {
+        "x": "https://x.com/santaclauseNfts",
+        "twitter": "https://x.com/santaclauseNfts"
+      },
+      "accountCreatedCST": "2026-12-10 23:48 CST",
+      "followers": 7,
+      "xFollowers": 7,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号 bio 预告 Coming this Christmas",
+        "3D 圣诞老人 NFT"
+      ],
+      "drawbacks": [
+        "0 帖，链未写明",
+        "粉丝 7"
+      ],
+      "summary": "3D 圣诞老人 NFT，官号 bio 预告今年圣诞推出，尚无帖子。",
+      "blurb": "3D 圣诞老人 NFT，官号 bio 预告今年圣诞推出，尚无帖子。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：Santa Clause NFTs（@santaclauseNfts，打新）— 官号 bio 写 3D Santa NFTs … Coming this Christmas。0 帖，bio 本身即预告。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "bodhicoin",
+      "name": "$BODHI",
+      "handle": "@TheBodhiCoin",
+      "twitter": "@TheBodhiCoin",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 09:49 / 09:51 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Solana",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "status": "upcoming",
+      "statusNote": "官号 12-11 09:49 CST 原创帖写 $BODHI is coming，尚未上线。",
+      "links": {
+        "x": "https://x.com/TheBodhiCoin",
+        "twitter": "https://x.com/TheBodhiCoin"
+      },
+      "accountCreatedCST": "2026-12-11 09:31 CST",
+      "followers": 23,
+      "xFollowers": 23,
+      "xTweets": 9,
+      "tags": [
+        "台子/Meme",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号原创帖预告 $BODHI is coming",
+        "Solana 禅意狗 meme",
+        "账号当天新建"
+      ],
+      "drawbacks": [
+        "纯 meme，产品信息少",
+        "未见官网"
+      ],
+      "summary": "Solana 禅意狗 meme $BODHI，官号预告即将到来，尚未上线。",
+      "blurb": "Solana 禅意狗 meme $BODHI，官号预告即将到来，尚未上线。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：$BODHI（@TheBodhiCoin，台子/Meme）— 官号 12-11 09:49 CST 原创帖写 $BODHI is coming，尚未上线。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
+    },
+    {
+      "id": "sherwood-tomb",
+      "name": "Sherwood Tomb",
+      "handle": "@Sherwoodprot",
+      "twitter": "@Sherwoodprot",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2808,
+      "firstSeen": "2026-12-11 14:12 CST",
+      "addedAt": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 14:12 CST",
+      "updatedAt": "2026-12-11 14:12 CST",
+      "source": "R2808 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 08:53 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "status": "upcoming",
+      "statusNote": "官号 12-11 09:30 CST 原创帖写 Launch Soon（原文拼作 Lunch Soon），Robinhood Chain 上的 Tomb 复刻，尚未上线。",
+      "links": {
+        "x": "https://x.com/Sherwoodprot",
+        "twitter": "https://x.com/Sherwoodprot"
+      },
+      "accountCreatedCST": "2026-12-11 05:50 CST",
+      "followers": 12,
+      "xFollowers": 12,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2808后补漏"
+      ],
+      "highlights": [
+        "官号原创帖预告即将上线",
+        "Robinhood Chain 上的 Tomb 算法稳定币复刻"
+      ],
+      "drawbacks": [
+        "仅 1 帖，机制细节少",
+        "算法稳定币类风险高"
+      ],
+      "summary": "Robinhood Chain 上的 Tomb 复刻 Sherwood Tomb，官号预告即将上线。",
+      "blurb": "Robinhood Chain 上的 Tomb 复刻 Sherwood Tomb，官号预告即将上线。",
+      "whatsNew": "【R2808后 Discord 补漏】补收录：Sherwood Tomb（@Sherwoodprot，台子/Meme）— 官号 12-11 09:30 CST 原创帖写 Launch Soon（原文拼作 Lunch Soon），Robinhood Chain 上的 Tomb 复刻，尚未上线。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2808DiscordAdds",
+      "scores": {
+        "early": 90,
+        "actionable": 70,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
     }
   ],
   "newThisRound": [],
