@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5896,
+    "candidateCount": 5898,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5743,11 +5743,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 16:06 CST",
+      "lastChecked": "2026-12-11 17:07 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 66,
-      "note": "【Discord 补漏 2026-12-11 16:06 CST】R2812 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 17 卡至 15:51，backup 1 卡至 15:39，smart 3 卡至 16:01，alpha-1 3 卡至 15:49（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：aeternachain（挖矿）。round 沿用 2812，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2808,
+      "note": "【Discord 补漏 2026-12-11 17:07 CST】R2814 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 17:01，backup 0 卡（最新仍 15:39），smart 20 卡至 16:55，alpha-1 2 卡至 16:23（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：hoodscan-world（打新）、quorum-rum（台子/Meme）。round 沿用 2814，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2814,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5761,10 +5761,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 15:51",
+        "alpha-3-new-accounts": "2026-12-11 17:01",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:01",
-        "alpha-1": "2026-12-11 15:49"
+        "smart-accounts-tracker": "2026-12-11 16:55",
+        "alpha-1": "2026-12-11 16:23"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5783,10 +5783,10 @@
       "dsUsage": "DeepSeek key invalid since R2394 (HTTP 401, tail 437d); this fire did not re-probe to avoid another 401; last probe R2520 2026-12-05 ~21:10 CST, request_id 0d2a402f-dc54-4c3f-b83f-bf7158d04b49; local fallback; no high-cost model",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 15:51",
+        "alpha-3-new-accounts": "2026-12-11 17:01",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:01",
-        "alpha-1": "2026-12-11 15:49"
+        "smart-accounts-tracker": "2026-12-11 16:55",
+        "alpha-1": "2026-12-11 16:23"
       },
       "oldestReachedByChannel": {
         "alpha-3-new-accounts": "2026-12-05 21:16",
@@ -5807,17 +5807,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 17,
-        "alpha-1-backup": 1,
-        "smart-accounts-tracker": 3,
-        "alpha-1": 3
+        "alpha-3-new-accounts": 25,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 20,
+        "alpha-1": 2
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 15:01",
-        "alpha-1-backup": "2026-12-11 14:54",
-        "smart-accounts-tracker": "2026-12-11 14:53",
-        "alpha-1": "2026-12-11 14:43"
+        "alpha-3-new-accounts": "2026-12-11 15:51",
+        "alpha-1-backup": "2026-12-11 15:39",
+        "smart-accounts-tracker": "2026-12-11 16:01",
+        "alpha-1": "2026-12-11 15:49"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 2,
@@ -79291,6 +79291,31 @@
       "wrap": false,
       "at": "2026-12-11 16:37 CST",
       "note": "R2814: 改进版批量 from: 查询覆盖 UF shard 1483-1532"
+    },
+    "postR2814DiscordAdds": {
+      "ids": [
+        "hoodscan-world",
+        "quorum-rum"
+      ],
+      "handles": [
+        "@Hoodscanworld",
+        "@quorumrum"
+      ],
+      "at": "2026-12-11 17:07 CST",
+      "note": "R2814 之后 Discord alpha 补漏。不改 meta.round（仍 2814），不改 meta.newThisRound（仍为 R2814 的 4 张）。卡片 newThisRound=false。",
+      "dsFallback": true,
+      "admissionRuleApplied": true,
+      "notAdmitted": {
+        "@Lockincryptos": "免费加密科普课程网站，无代币/发射/玩法线索",
+        "@Nasdeal": "官帖称 $NASDEAL 已在 MontraXYZ 上线，DexScreener 显示 Elysium 已有交易对，已发币上线；2026-07 建号",
+        "@EverGrow_BSC": "2021 老币复刻，置顶已公布 CA，334 粉，已发币",
+        "@usdboi": "2025-07 建号，无项目线索",
+        "其余": "个人号/空壳/高粉个人或 KOL"
+      },
+      "alreadyInLibrary": [
+        "@AlienatedRH",
+        "@WizdomNFT_RH"
+      ]
     }
   },
   "candidates": [
@@ -466656,6 +466681,127 @@
       "blurb": "2222 只免费 mint，12-11 开铸。",
       "whatsNew": "确认 12-11 mint，mint 页与 WL checker 将揭晓。",
       "dsNote": "R2814 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2814,
+      "firstSeen": "2026-12-11 17:07 CST",
+      "addedAt": "2026-12-11 17:07 CST",
+      "lastChecked": "2026-12-11 17:07 CST",
+      "updatedAt": "2026-12-11 17:07 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2814DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id b442399b-1459-4fd9-a092-5bb7648291d1）；按 ADMISSION_RULE 本地判定 admit。",
+      "id": "hoodscan-world",
+      "name": "Hoodscan World",
+      "handle": "@Hoodscanworld",
+      "twitter": "@Hoodscanworld",
+      "source": "R2814 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 16:41 CST，New follower of @robinhoodapp 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号置顶帖写 whitelist registration now open，官网写 Pass mint Upcoming）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "官号置顶帖（12-11 17:04 CST）写 “HOODSCAN Pass, edition 2,222. Whitelist registration now open”；官网 tokenomics 页写 “No Pass mint runs today. Pass mint status stands as Upcoming on OpenSea”，GTD 444 免费、WL 888、Public 890，Pass 合约地址将在开放前公布；无同质化代币。",
+      "links": {
+        "x": "https://x.com/Hoodscanworld",
+        "twitter": "https://x.com/Hoodscanworld",
+        "website": "https://hoodscan.world/"
+      },
+      "accountCreatedCST": "2026-12-01 18:58 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 1,
+      "tags": [
+        "打新",
+        "NFT",
+        "Pass",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2814后补漏"
+      ],
+      "highlights": [
+        "Robinhood Chain 合集登记册 + XMTP 持有人房间，Pass 共 2,222 张",
+        "白名单登记已开放，GTD 444 个名额免费",
+        "官网写明 Pass mint 为 Upcoming，合约尚未公布"
+      ],
+      "drawbacks": [
+        "0 粉、仅 1 推，社区极小",
+        "mint 时间与 WL/公开价未公布",
+        "项目本体偏基础设施（登记册），价值取决于 Pass 权益"
+      ],
+      "summary": "Hoodscan World：Robinhood Chain NFT 合集登记册，2,222 张 HOODSCAN Pass 白名单登记已开放，mint 尚未开始。",
+      "blurb": "Robinhood Chain 合集登记册 Hoodscan，2,222 张 Pass 白名单已开放。",
+      "whatsNew": "【R2814后 Discord 补漏】补收录：Hoodscan World（@Hoodscanworld，打新）— 官号置顶帖（12-11 17:04 CST）写 “HOODSCAN Pass, edition 2,222. Whitelist registration now open”；官网 tokenomics 页写 “No Pass mint runs today. Pass mint status stands as Upcoming on OpenSea”，GTD 444 免费、WL 888、Public 890，Pass 合约地址将在开放前公布；无同质化代币。 focus=false。",
+      "scores": {
+        "early": 86,
+        "actionable": 72,
+        "novelty": 60,
+        "risk": 58,
+        "overall": 71
+      }
+    },
+    {
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2814,
+      "firstSeen": "2026-12-11 17:07 CST",
+      "addedAt": "2026-12-11 17:07 CST",
+      "lastChecked": "2026-12-11 17:07 CST",
+      "updatedAt": "2026-12-11 17:07 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2814DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id b442399b-1459-4fd9-a092-5bb7648291d1）；按 ADMISSION_RULE 本地判定 admit。",
+      "id": "quorum-rum",
+      "name": "Quorum",
+      "handle": "@quorumrum",
+      "twitter": "@quorumrum",
+      "source": "R2814 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 16:16 / 16:16 / 16:17 CST，New follower of @robinhoodcrypto / @robinhoodapp / @ponsdotfamily 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号写 “$RUM is coming”，官网写 Coming to Robinhood Chain）。自称 built on LayerZero 但未独立核验，lzVerified=false，归台子/Meme。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官号置顶帖写 “$RUM is coming. Contract address, supply and distribution will be published on our site first.”；官网 https://www.quorumrum.xyz/ 写 “Coming to Robinhood Chain”“$RUM Quorum token, coming soon”，页面无合约地址。DC 卡 bio 里的 CA 0xf513114fe3a60a6ba746b71adc109f0916d1cac4 与官帖说法矛盾，DexScreener 无交易对，不当官方 CA。",
+      "links": {
+        "x": "https://x.com/quorumrum",
+        "twitter": "https://x.com/quorumrum",
+        "website": "https://www.quorumrum.xyz/"
+      },
+      "accountCreatedCST": "2026-12-11 14:07 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 5,
+      "tags": [
+        "台子/Meme",
+        "发射台",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2814后补漏"
+      ],
+      "highlights": [
+        "今日新建官号，1 粉、5 推，极早期",
+        "omnichain 代币发射台：每个代币配 3 keepers + 2 sentries 验证者委员会，发射后封存",
+        "官号与官网均预告 $RUM 即将推出、即将上 Robinhood Chain"
+      ],
+      "drawbacks": [
+        "官网写 Coming to Robinhood Chain，产品是否已可用未实测",
+        "$RUM 合约、供应与分配尚未公布",
+        "自称基于 LayerZero，未独立核验"
+      ],
+      "summary": "Quorum：Robinhood Chain 上的 omnichain 代币发射台，每个代币由验证者委员会守护，官网与官号预告 $RUM 即将推出。",
+      "blurb": "omnichain 发射台 Quorum，$RUM 即将推出，即将上 Robinhood Chain。",
+      "whatsNew": "【R2814后 Discord 补漏】补收录：Quorum（@quorumrum，台子/Meme）— 官号置顶帖写 “$RUM is coming. Contract address, supply and distribution will be published on our site first.”；官网 https://www.quorumrum.xyz/ 写 “Coming to Robinhood Chain”“$RUM Quorum token, coming soon”，页面无合约地址。DC 卡 bio 里的 CA 0xf513114fe3a60a6ba746b71adc109f0916d1cac4 与官帖说法矛盾，DexScreener 无交易对，不当官方 CA。 focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 62,
+        "novelty": 70,
+        "risk": 60,
+        "overall": 72
+      }
     }
   ],
   "newThisRound": [],
