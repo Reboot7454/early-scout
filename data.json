@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5921,
+    "candidateCount": 5925,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 23:08 CST",
+      "lastChecked": "2026-12-12 01:00 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 51,
-      "note": "【Discord 补漏 2026-12-11 23:08 CST】R2824 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 49 卡至 23:00，backup 1 卡至 22:39，smart 12 卡至 23:01，alpha-1 3 卡至 22:28（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：aurelisvault、mamicash（台子/Meme）。round 沿用 2824，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2824,
+      "note": "【Discord 补漏 2026-12-12 01:00 CST】R2828 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 79 卡至 00:54，backup 0 卡（最新仍 22:39），smart 10 卡至 00:52，alpha-1 3 卡至 00:23（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 4：glimmesh、oddvia（台子/Meme），mepe、bnb-punks（打新）。round 沿用 2828，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2828,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 23:00",
+        "alpha-3-new-accounts": "2026-12-12 00:54",
         "alpha-1-backup": "2026-12-11 22:39",
-        "smart-accounts-tracker": "2026-12-11 23:01",
-        "alpha-1": "2026-12-11 22:28"
+        "smart-accounts-tracker": "2026-12-12 00:52",
+        "alpha-1": "2026-12-12 00:23"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,19 +5777,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 222393ec-fd20-4795-9c9a-2893faaa1587; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 98fd1345-ed26-419a-af5f-8dd529f441fd; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 23:00",
+        "alpha-3-new-accounts": "2026-12-12 00:54",
         "alpha-1-backup": "2026-12-11 22:39",
-        "smart-accounts-tracker": "2026-12-11 23:01",
-        "alpha-1": "2026-12-11 22:28"
+        "smart-accounts-tracker": "2026-12-12 00:52",
+        "alpha-1": "2026-12-12 00:23"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 21:31",
+        "alpha-3-new-accounts": "2026-12-11 22:42",
         "alpha-1-backup": "2026-12-10 22:10",
-        "smart-accounts-tracker": "2026-12-11 21:40",
-        "alpha-1": "2026-12-11 18:59"
+        "smart-accounts-tracker": "2026-12-11 22:11",
+        "alpha-1": "2026-12-11 19:38"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 49,
-        "alpha-1-backup": 1,
-        "smart-accounts-tracker": 12,
+        "alpha-3-new-accounts": 79,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 10,
         "alpha-1": 3
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 21:59",
-        "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 21:49",
-        "alpha-1": "2026-12-11 21:20"
+        "alpha-3-new-accounts": "2026-12-11 23:00",
+        "alpha-1-backup": "2026-12-11 22:39",
+        "smart-accounts-tracker": "2026-12-11 23:01",
+        "alpha-1": "2026-12-11 22:28"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 6,
@@ -79658,6 +79658,46 @@
       "wrap": false,
       "at": "2026-12-12 00:32 CST",
       "note": "R2828: 改进版批量 from: 查询覆盖 UF shard 2183-2232"
+    },
+    "postR2828DiscordAdds": {
+      "ids": [
+        "glimmesh",
+        "mepe",
+        "bnb-punks",
+        "oddvia"
+      ],
+      "handles": [
+        "@glimmesh",
+        "@Mepenftcollect",
+        "@BNB_PUNKS_NFT",
+        "@oddviaxyz"
+      ],
+      "at": "2026-12-12 01:00 CST",
+      "note": "R2828 之后 Discord alpha 补漏。不改 meta.round（仍 2828），不改 meta.newThisRound（保留 jpegraider）。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@Stealbox7": "0 推；站点 sealbox.fun 已可连接钱包，Elysium 上 x402 私密 AI 推理，无代币/mint/预告",
+        "@Pawback_NFT": "0 推，bio 仅 Coming back to life on @gravemint，无 mint 线索",
+        "@TheSimianNFT": "0 推，bio 仅 3,333 Simian Syndicate On Robinhood Chain，无 mint 线索",
+        "@qoveltrade": "产品介绍与回复，无代币/mint/waitlist 预告",
+        "@useverks": "AI 交易 agent 产品介绍，无代币/mint 预告",
+        "@Ship_Fund": "Solana 交易费资助开发者的产品介绍，无代币/mint 预告",
+        "@Overnight_guard": "Base hackathon 实验产品，无代币/mint",
+        "@Ortocheck": "AI 助手风控产品介绍，无代币/mint",
+        "@IzarERC20": "官帖称 live on ethereum mainnet，已发币",
+        "@encycloquantum": "官帖称 Live's on pons，已发币",
+        "@QuantumKeep": "官帖称 $QKP is live，已发币",
+        "@gorvi_oficial": "手游，0 推",
+        "@VernamFi": "0 推，借贷产品描述，无预告",
+        "@DefiBlazeBurn": "0 推，数据追踪",
+        "@Piiqnext": "0 推，Pi app",
+        "@Wyrdaryn": "2024 年艺术号",
+        "smart": "Awakened 11 月 coming soon 后无新动态、Kolmena 2026-02 已上线、lumina B2B 基础设施（R2828 已拒）、其余高粉个人号/KOL",
+        "alpha-1": "@loresdotfun、@Whiskrchain 已在库；@Rzndao NFT WL 合作中介",
+        "alpha-1-backup": "无新卡"
+      }
     }
   },
   "candidates": [
@@ -468431,6 +468471,255 @@
       "blurb": "极早期NFT项目，GTD开放",
       "whatsNew": "宣称GTD名额可抢、申请即将截止",
       "dsNote": "R2828 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "glimmesh",
+      "name": "Glimmesh",
+      "handle": "@glimmesh",
+      "twitter": "@glimmesh",
+      "status": "upcoming",
+      "source": "R2828 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 23:53 CST，New follower of @robinhoodapp 卡。按 ADMISSION_RULE：有项目官方推特，官号 23:19 CST 自己写 “$GLMSH · CA coming soon”，官网写 “$GLMSH via pons coming soon”，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖 12-11 23:19 CST：后量子信使，无信号时手机对手机跳传，有信号时经盲中继；“Live on Robinhood Chain.” “$GLMSH · CA coming soon”。官网 glimmesh.xyz（https 200）写 “$ GLMSH via pons coming soon”，页面有 beacons/relays 计数。无 CA。",
+      "links": {
+        "x": "https://x.com/glimmesh",
+        "twitter": "https://x.com/glimmesh",
+        "website": "https://glimmesh.xyz"
+      },
+      "accountCreatedCST": "2026-12-11 21:18 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 2,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "post-quantum",
+        "messenger",
+        "coming soon",
+        "pons",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2828后补漏"
+      ],
+      "highlights": [
+        "官号自己写 $GLMSH · CA coming soon，官网写 via pons coming soon",
+        "后量子 mesh 信使，产品页已可打开",
+        "今日 21:18 CST 建号，0 粉 2 推，极早期"
+      ],
+      "drawbacks": [
+        "CA 未公布，发射时间未公布",
+        "产品写 Live on Robinhood Chain，指应用而非代币",
+        "产品未实测"
+      ],
+      "summary": "Glimmesh：Robinhood Chain 上的后量子 mesh 信使，官号和官网都预告 $GLMSH via pons coming soon；0 粉，极早期。",
+      "blurb": "Glimmesh 后量子信使，$GLMSH via pons coming soon。",
+      "whatsNew": "【R2828后 Discord 补漏】补收录：Glimmesh（@glimmesh，台子/Meme）— 官号预告 $GLMSH · CA coming soon；0 粉 2 推。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 55,
+        "novelty": 58,
+        "risk": 64,
+        "overall": 63
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2828,
+      "firstSeen": "2026-12-12 01:00 CST",
+      "addedAt": "2026-12-12 01:00 CST",
+      "lastChecked": "2026-12-12 01:00 CST",
+      "updatedAt": "2026-12-12 01:00 CST",
+      "postRoundAdd": "postR2828DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 98fd1345-ed26-419a-af5f-8dd529f441fd）；按 ADMISSION_RULE 本地判定。"
+    },
+    {
+      "id": "mepe",
+      "name": "MEPE",
+      "handle": "@Mepenftcollect",
+      "twitter": "@Mepenftcollect",
+      "status": "upcoming",
+      "source": "R2828 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 23:05 CST，New follower of @robinhoodapp 卡。按 ADMISSION_RULE：有项目官方推特，官号 23:17 CST 自己写 “Coming soon on @RobinhoodApp”，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "官帖 12-11 23:17 CST：MEPE NFT 合集故事，“Coming soon on @RobinhoodApp”。回复 23:21 “MEPE is coming soon”，23:24 带 #RobinhoodChain。无官网、无 mint 时间/价格、无数量。",
+      "links": {
+        "x": "https://x.com/Mepenftcollect",
+        "twitter": "https://x.com/Mepenftcollect"
+      },
+      "accountCreatedCST": "2026-12-11 22:43 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 6,
+      "tags": [
+        "打新",
+        "Robinhood Chain",
+        "NFT",
+        "coming soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2828后补漏"
+      ],
+      "highlights": [
+        "官号自己写 Coming soon on @RobinhoodApp",
+        "今日 22:43 CST 建号，1 粉，极早期"
+      ],
+      "drawbacks": [
+        "无官网、无 mint 时间/价格/数量",
+        "回复里 @ 多个大号，营销味重",
+        "链按 #RobinhoodChain 与 @RobinhoodApp 推断"
+      ],
+      "summary": "MEPE：Robinhood Chain NFT 合集，官号预告 Coming soon on Robinhood；1 粉，极早期。",
+      "blurb": "MEPE NFT，Coming soon on Robinhood。",
+      "whatsNew": "【R2828后 Discord 补漏】补收录：MEPE（@Mepenftcollect，打新）— 官号预告 Coming soon on Robinhood；1 粉。focus=false。",
+      "scores": {
+        "early": 90,
+        "actionable": 50,
+        "novelty": 40,
+        "risk": 70,
+        "overall": 52
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2828,
+      "firstSeen": "2026-12-12 01:00 CST",
+      "addedAt": "2026-12-12 01:00 CST",
+      "lastChecked": "2026-12-12 01:00 CST",
+      "updatedAt": "2026-12-12 01:00 CST",
+      "postRoundAdd": "postR2828DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 98fd1345-ed26-419a-af5f-8dd529f441fd）；按 ADMISSION_RULE 本地判定。"
+    },
+    {
+      "id": "bnb-punks",
+      "name": "BNB Punks",
+      "handle": "@BNB_PUNKS_NFT",
+      "twitter": "@BNB_PUNKS_NFT",
+      "status": "live",
+      "source": "R2828 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-12 00:53 CST，New follower of @opensea 卡。按 ADMISSION_RULE：有项目官方推特，官号 00:52 CST 自己写 “BNB Punk is live. Mint now ... Free mint. BNB Chain. 10,000 punks.”，今日新建、免费 mint 刚开放，仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "官帖 12-12 00:52 CST：“BNB Punk is live. Mint now, reveal drops soon — hold tight and find out who you got. Free mint. BNB Chain. 10,000 punks.” OpenSea 合集 opensea.io/collection/bnbpunkss。bio 写 $BNBP。其余多为回复 “also need 1 free punk”。",
+      "links": {
+        "x": "https://x.com/BNB_PUNKS_NFT",
+        "twitter": "https://x.com/BNB_PUNKS_NFT",
+        "opensea": "https://opensea.io/collection/bnbpunkss"
+      },
+      "accountCreatedCST": "2026-12-11 23:44 CST",
+      "followers": 5,
+      "xFollowers": 5,
+      "xTweets": 54,
+      "tags": [
+        "打新",
+        "BNB Chain",
+        "NFT",
+        "free mint",
+        "mint live",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2828后补漏"
+      ],
+      "highlights": [
+        "官号自己写 Free mint 已 live，Mint now",
+        "今日 23:44 CST 建号，5 粉，极早期",
+        "10,000 个，reveal 尚未"
+      ],
+      "drawbacks": [
+        "mint 已开放，不是待开",
+        "54 推多为刷回复，互动质量低",
+        "$BNBP 只在 bio，未见代币说明"
+      ],
+      "summary": "BNB Punks：BNB Chain 10,000 像素 punks，官号宣布免费 mint 已开放；今日建号，5 粉。",
+      "blurb": "BNB Punks 免费 mint 已开放。",
+      "whatsNew": "【R2828后 Discord 补漏】补收录：BNB Punks（@BNB_PUNKS_NFT，打新）— 官号宣布 BNB Chain 免费 mint 已 live；5 粉。focus=false。",
+      "scores": {
+        "early": 85,
+        "actionable": 62,
+        "novelty": 35,
+        "risk": 72,
+        "overall": 50
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2828,
+      "firstSeen": "2026-12-12 01:00 CST",
+      "addedAt": "2026-12-12 01:00 CST",
+      "lastChecked": "2026-12-12 01:00 CST",
+      "updatedAt": "2026-12-12 01:00 CST",
+      "postRoundAdd": "postR2828DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 98fd1345-ed26-419a-af5f-8dd529f441fd）；按 ADMISSION_RULE 本地判定。"
+    },
+    {
+      "id": "oddvia",
+      "name": "Oddvia",
+      "handle": "@oddviaxyz",
+      "twitter": "@oddviaxyz",
+      "status": "upcoming",
+      "source": "R2828 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-12 00:19 CST，New follower of @robinhoodcrypto 卡。按 ADMISSION_RULE：有项目官方推特，官号 00:27 CST 自己写 “Oddvia is opening soon.”，官网标题 “Opening soon”，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖 12-12 00:27 CST：正在构建 Oddvia，Robinhood Chain 上体育、加密和现实事件的链上预测市场，Yes/No，双方把 ETH 押进同一池，赢家按比例分池；“Oddvia is opening soon.” 官网 oddvia.xyz（https 200）标题 “Oddvia · Opening soon”。无代币、无 CA、无开放时间。",
+      "links": {
+        "x": "https://x.com/oddviaxyz",
+        "twitter": "https://x.com/oddviaxyz",
+        "website": "https://oddvia.xyz"
+      },
+      "accountCreatedCST": "2026-12-11 22:50 CST",
+      "followers": 74,
+      "xFollowers": 74,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "prediction market",
+        "opening soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2828后补漏"
+      ],
+      "highlights": [
+        "官号自己写 Oddvia is opening soon，官网同样 Opening soon",
+        "Robinhood Chain 链上预测市场，共享池 Yes/No",
+        "今日 22:50 CST 建号"
+      ],
+      "drawbacks": [
+        "无代币/积分/空投线索，参与方式是上线后押注",
+        "74 粉相对 1 推偏高",
+        "开放时间未公布"
+      ],
+      "summary": "Oddvia：Robinhood Chain 链上预测市场，官号和官网都写 Opening soon；无代币。",
+      "blurb": "Oddvia 预测市场，Opening soon。",
+      "whatsNew": "【R2828后 Discord 补漏】补收录：Oddvia（@oddviaxyz，台子/Meme）— 官号预告 opening soon；无代币。focus=false。",
+      "scores": {
+        "early": 88,
+        "actionable": 45,
+        "novelty": 50,
+        "risk": 62,
+        "overall": 55
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2828,
+      "firstSeen": "2026-12-12 01:00 CST",
+      "addedAt": "2026-12-12 01:00 CST",
+      "lastChecked": "2026-12-12 01:00 CST",
+      "updatedAt": "2026-12-12 01:00 CST",
+      "postRoundAdd": "postR2828DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 98fd1345-ed26-419a-af5f-8dd529f441fd）；按 ADMISSION_RULE 本地判定。"
     }
   ],
   "newThisRound": [],
@@ -468486,7 +468775,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5920,
+  "candidateCount": 5925,
   "round376Added": [
     "build-ai",
     "thankful-pad",
