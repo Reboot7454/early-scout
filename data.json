@@ -5741,11 +5741,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 17:07 CST",
+      "lastChecked": "2026-12-11 18:00 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 66,
-      "note": "【Discord 补漏 2026-12-11 17:07 CST】R2814 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 17:01，backup 0 卡（最新仍 15:39），smart 20 卡至 16:55，alpha-1 2 卡至 16:23（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：hoodscan-world（打新）、quorum-rum（台子/Meme）。round 沿用 2814，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2814,
+      "cardsAfterCutoff": 25,
+      "note": "【Discord 补漏 2026-12-11 18:00 CST】R2816 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 24 卡至 17:51，backup 0 卡（最新仍 15:39），smart 1 卡至 17:44，alpha-1 0 卡（最新仍 16:23，Spidey 历史仍在）。四频道均 passedCutoff。补收录 0：新卡均为个人号/空壳，或已发币（@etchyNGR 置顶已公布 CA 并写 launched）、个人推荐号（@troyz89knraS AGE OF GRAM 推荐链接）、活动号（@Blockchain360ae）、Rarible 艺术 NFT（@TheNameSeler，8 月建号，无 mint/发射线索）。round 沿用 2816，不改 meta.newThisRound。DeepSeek 未调用（无待筛候选）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2816,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5759,9 +5759,9 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 17:01",
+        "alpha-3-new-accounts": "2026-12-11 17:51",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:55",
+        "smart-accounts-tracker": "2026-12-11 17:44",
         "alpha-1": "2026-12-11 16:23"
       },
       "lastSeenUnchanged": false,
@@ -5781,16 +5781,16 @@
       "dsUsage": "DeepSeek key invalid since R2394 (HTTP 401, tail 437d); this fire did not re-probe to avoid another 401; last probe R2520 2026-12-05 ~21:10 CST, request_id 0d2a402f-dc54-4c3f-b83f-bf7158d04b49; local fallback; no high-cost model",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 17:01",
+        "alpha-3-new-accounts": "2026-12-11 17:51",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:55",
+        "smart-accounts-tracker": "2026-12-11 17:44",
         "alpha-1": "2026-12-11 16:23"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-05 21:16",
-        "alpha-1-backup": "2026-12-04 12:16",
-        "smart-accounts-tracker": "2026-12-05 15:13",
-        "alpha-1": "2026-12-05 09:31"
+        "alpha-3-new-accounts": "2026-12-11 16:13",
+        "alpha-1-backup": "2026-12-10 19:26",
+        "smart-accounts-tracker": "2026-12-11 16:38",
+        "alpha-1": "2026-12-11 10:53"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5805,20 +5805,20 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 25,
+        "alpha-3-new-accounts": 24,
         "alpha-1-backup": 0,
-        "smart-accounts-tracker": 20,
-        "alpha-1": 2
+        "smart-accounts-tracker": 1,
+        "alpha-1": 0
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 15:51",
+        "alpha-3-new-accounts": "2026-12-11 17:01",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 16:01",
-        "alpha-1": "2026-12-11 15:49"
+        "smart-accounts-tracker": "2026-12-11 16:55",
+        "alpha-1": "2026-12-11 16:23"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
-      "xReadsBotConnector": 2,
+      "xReadsBotConnector": 6,
       "xReadsNote": "Grok Bot public X connector only (1 getUsersByUsernames for VeilVault_PQ/Qshift100/KitsuSocietyRH/sentry_exchange/HeyBuildAI, 1 getUsersPosts for sentry_exchange). early-scout x_budget not used. VeilVault_PQ, Qshift100 and KitsuSocietyRH had 0 posts, so no posts fetch for them.",
       "pendingNextCard": null,
       "backfill20261209": {
@@ -5915,7 +5915,8 @@
         ],
         "cardRound": 2700,
         "metaRoundUnchanged": true
-      }
+      },
+      "notify": false
     },
     "round239Added": [
       "tsunamilaunch",
@@ -79337,6 +79338,24 @@
       "wrap": false,
       "at": "2026-12-11 17:37 CST",
       "note": "R2816: 改进版批量 from: 查询覆盖 UF shard 1583-1632"
+    },
+    "postR2816DiscordAdds": {
+      "ids": [],
+      "handles": [],
+      "at": "2026-12-11 18:00 CST",
+      "note": "R2816 之后 Discord alpha 补漏。0 新收录。不改 meta.round（仍 2816），不改 meta.newThisRound（仍为 R2816 的 pumpolaunchpad、nockpadrh）。",
+      "admissionRuleApplied": true,
+      "dsCalled": false,
+      "notAdmitted": {
+        "@etchyNGR": "今日建号，$NGR 置顶已公布 CA 4aWVZq…ETCH，官帖写 officially launched via @EtchydotFun，已发币上线",
+        "@TheNameSeler": "The Name Seller，Rarible 数字艺术 NFT，2026-08 建号，3 粉 3 推，12-10 帖 GENESIS 00 只给 Rarible 链接，无 mint/白名单/发射线索",
+        "@troyz89knraS": "个人号，bio 为 AGE OF GRAM Telegram 推荐链接；帖子多为 gm/gn，$AGECREATOR 已 live",
+        "@Blockchain360ae": "Blockchain & Web3 线下活动（Dubai 9 Jan 2027），非可参与的早期项目",
+        "@TV_antenna_": "自称 agent，只有问候回复，无项目线索",
+        "@Sisigenius": "个人聊天号（Talking crypto...），非项目官号",
+        "@fire_sol04": "X 查无此号",
+        "其余": "个人号/空壳/喊单个人号"
+      }
     }
   },
   "candidates": [
