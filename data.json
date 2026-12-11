@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5943,
+    "candidateCount": 5944,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 05:07 CST",
+      "lastChecked": "2026-12-12 06:00 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 51,
-      "note": "【Discord 补漏 2026-12-12 05:07 CST】R2836 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 31 卡至 2026-12-12 04:59，backup 0 卡（最新仍 2026-12-12 02:24），smart 3 卡至 2026-12-12 04:47，alpha-1 3 卡至 2026-12-12 05:01（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：tokyo-beasts-bnb（打新）、wattaaa（台子/Meme）。round 沿用 2836，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2836,
+      "cardsAfterCutoff": 36,
+      "note": "【Discord 补漏 2026-12-12 06:00 CST】R2838 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 21 卡至 05:51，backup 2 卡至 05:39，smart 8 卡至 05:43，alpha-1 5 卡至 05:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：minelode（挖矿，上轮观察本轮官号已发帖）。round 沿用 2838，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2838,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 04:59",
-        "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 04:47",
-        "alpha-1": "2026-12-12 05:01"
+        "alpha-3-new-accounts": "2026-12-12 05:51",
+        "alpha-1-backup": "2026-12-12 05:39",
+        "smart-accounts-tracker": "2026-12-12 05:43",
+        "alpha-1": "2026-12-12 05:53"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,19 +5777,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id d27ce2db-df0c-48f5-bc54-60bc0e51704a; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 7407231a-00e5-4337-8ed4-cbd8a515d26f; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 04:59",
-        "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 04:47",
-        "alpha-1": "2026-12-12 05:01"
+        "alpha-3-new-accounts": "2026-12-12 05:51",
+        "alpha-1-backup": "2026-12-12 05:39",
+        "smart-accounts-tracker": "2026-12-12 05:43",
+        "alpha-1": "2026-12-12 05:53"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 03:39",
-        "alpha-1-backup": "2026-12-11 01:10",
-        "smart-accounts-tracker": "2026-12-12 03:09",
-        "alpha-1": "2026-12-11 22:16"
+        "alpha-3-new-accounts": "2026-12-12 04:35",
+        "alpha-1-backup": "2026-12-11 10:54",
+        "smart-accounts-tracker": "2026-12-12 03:41",
+        "alpha-1": "2026-12-12 00:58"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 31,
-        "alpha-1-backup": 0,
-        "smart-accounts-tracker": 3,
-        "alpha-1": 3
+        "alpha-3-new-accounts": 21,
+        "alpha-1-backup": 2,
+        "smart-accounts-tracker": 8,
+        "alpha-1": 5
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 03:59",
+        "alpha-3-new-accounts": "2026-12-12 04:59",
         "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 04:01",
-        "alpha-1": "2026-12-12 03:38"
+        "smart-accounts-tracker": "2026-12-12 04:47",
+        "alpha-1": "2026-12-12 05:01"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 8,
@@ -79935,6 +79935,70 @@
     }
   },
   "candidates": [
+    {
+      "id": "minelode",
+      "name": "Lode",
+      "handle": "@MineLodeXYZ",
+      "twitter": "@MineLodeXYZ",
+      "status": "upcoming",
+      "chain": "Robinhood Chain",
+      "category": "挖矿",
+      "zoneHint": "挖矿",
+      "source": "R2838 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-12 04:35 CST，New follower of @ponsdotfamily 卡；上一轮 05:07 因当时 0 推、仅 bio 列为观察，本轮按 ADMISSION_RULE 重新判断。官号 2026-12-12 05:50 CST 自己发帖介绍玩法，官网 minelode.xyz 写明 $LODE 尚未发行、无合约地址，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "家用电脑 AI 挖矿网络：Mac/游戏 PC 跑开源模型、回答真实请求，按写出的 token 计工，每晚 00:00 UTC 由矿池以 ETH 支付；收入来自 $LODE 在 pons 交易的 3.7%（0.7% pons 分成 + 3% 创作者税）。持有 $LODE 每天获得免费 AI 额度。官网 minelode.xyz（200）写 “$LODE has not launched yet… There is no contract address”。无 CA、无发行时间。",
+      "links": {
+        "x": "https://x.com/MineLodeXYZ",
+        "twitter": "https://x.com/MineLodeXYZ",
+        "website": "https://minelode.xyz"
+      },
+      "accountCreatedCST": "2026-12-12 00:47 CST",
+      "followers": 4,
+      "xFollowers": 4,
+      "xTweets": 1,
+      "tags": [
+        "挖矿",
+        "Robinhood Chain",
+        "AI 挖矿",
+        "pons",
+        "$LODE 未发行",
+        "极早期",
+        "有官推",
+        "有官网",
+        "discord-alpha",
+        "R2838后补漏"
+      ],
+      "highlights": [
+        "官号 05:50 CST 自己发帖介绍家用 AI 挖矿玩法与持币免费 AI",
+        "官网已上线，写明 $LODE 尚未发行、无合约地址",
+        "矿工按 token 每晚分 ETH，来自交易费"
+      ],
+      "drawbacks": [
+        "无 CA、无 $LODE 发行时间",
+        "2026-12-12 00:47 CST 建号，4 粉 1 推，信息少",
+        "挖矿需自备 Mac/PC 跑模型，收益取决于交易量；未实测"
+      ],
+      "summary": "Lode（@MineLodeXYZ）：Robinhood Chain 家用电脑 AI 挖矿网络，矿工按 token 每晚分 ETH，$LODE 持有者每天免费 AI；官网写 $LODE 尚未发行；4 粉。",
+      "blurb": "Lode，Robinhood Chain 家用 AI 挖矿，$LODE 未发行。",
+      "whatsNew": "【R2838后 Discord 补漏】补收录：Lode（@MineLodeXYZ，挖矿）— 上轮观察，本轮官号已发帖介绍玩法，官网写 $LODE 未发行；4 粉。focus=false。",
+      "scores": {
+        "early": 85,
+        "actionable": 50,
+        "novelty": 70,
+        "risk": 64,
+        "overall": 60
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2838,
+      "firstSeen": "2026-12-12 06:00 CST",
+      "addedAt": "2026-12-12 06:00 CST",
+      "lastChecked": "2026-12-12 06:00 CST",
+      "updatedAt": "2026-12-12 06:00 CST",
+      "postRoundAdd": "postR2838DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 7407231a-00e5-4337-8ed4-cbd8a515d26f）；按 ADMISSION_RULE 本地判定。"
+    },
     {
       "id": "quantumguys",
       "name": "Quantum Guys",
