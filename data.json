@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 19:02 CST",
+      "lastChecked": "2026-12-11 20:03 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 25,
-      "note": "【Discord 补漏 2026-12-11 19:02 CST】R2818 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 27 卡至 18:53，backup 0 卡（最新仍 15:39），smart 1 卡至 18:21，alpha-1 2 卡至 18:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 3：eyekonz（打新）、slatehood（台子/Meme）、stockmas（台子/Meme）。round 沿用 2818，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2818,
+      "note": "【Discord 补漏 2026-12-11 20:03 CST】R2820 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 33 卡至 19:55，backup 2 卡至 19:54，smart 3 卡至 19:34，alpha-1 8 卡至 19:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：hood-monstra（打新）。round 沿用 2820，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2820,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 18:53",
-        "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 18:21",
-        "alpha-1": "2026-12-11 18:53"
+        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-1-backup": "2026-12-11 19:54",
+        "smart-accounts-tracker": "2026-12-11 19:34",
+        "alpha-1": "2026-12-11 19:53"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,19 +5777,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 34e4d587-8642-44f8-b776-c2a6412e0a69; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 71081dce-4a91-4790-b4e1-348c5c4ed318; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 18:53",
-        "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 18:21",
-        "alpha-1": "2026-12-11 18:53"
+        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-1-backup": "2026-12-11 19:54",
+        "smart-accounts-tracker": "2026-12-11 19:34",
+        "alpha-1": "2026-12-11 19:53"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 17:16",
-        "alpha-1-backup": "2026-12-10 19:26",
-        "smart-accounts-tracker": "2026-12-11 16:38",
-        "alpha-1": "2026-12-11 11:53"
+        "alpha-3-new-accounts": "2026-12-11 18:25",
+        "alpha-1-backup": "2026-12-10 21:24",
+        "smart-accounts-tracker": "2026-12-11 16:39",
+        "alpha-1": "2026-12-11 14:43"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 27,
-        "alpha-1-backup": 0,
-        "smart-accounts-tracker": 1,
-        "alpha-1": 2
+        "alpha-3-new-accounts": 33,
+        "alpha-1-backup": 2,
+        "smart-accounts-tracker": 3,
+        "alpha-1": 8
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 17:51",
+        "alpha-3-new-accounts": "2026-12-11 18:53",
         "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 17:44",
-        "alpha-1": "2026-12-11 16:23"
+        "smart-accounts-tracker": "2026-12-11 18:21",
+        "alpha-1": "2026-12-11 18:53"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 6,
@@ -79435,6 +79435,31 @@
       "wrap": false,
       "at": "2026-12-11 19:37 CST",
       "note": "R2820: 改进版批量 from: 查询覆盖 UF shard 1783-1832"
+    },
+    "postR2820DiscordAdds": {
+      "ids": [
+        "hood-monstra"
+      ],
+      "handles": [
+        "@HoodMonstra"
+      ],
+      "at": "2026-12-11 20:03 CST",
+      "note": "R2820 之后 Discord alpha 补漏。不改 meta.round（仍 2820），不改 meta.newThisRound。卡片 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@loxleyonline": "Loxley，Robinhood Chain 自动流动性管理工具，无代币/mint/参与线索，偏基础设施",
+        "@ChainClaudeAI": "AI 问答/研究/多链 launchpad，官帖仅 “We're building”，无发射或参与线索",
+        "@Qeyhole": "量子就绪度追踪工具，属工具/基础设施",
+        "@fifolioclick": "代币化股票成本/盈亏只读工具，属基础设施",
+        "@Wlckcharts": "免费图表工具，属基础设施，且在他人帖下回复推广",
+        "@jennerchain": "2025-08 建号的 BNB EVM rollup，mainnet 已出块，非极早期",
+        "@NvidiaMom": "0 推，meme 个人号",
+        "@skinsmonkey": "CS2 交易网站，179k 粉，成熟",
+        "smart: @Incentiv_net / @o2dotapp / @qwerky8888": "高粉成熟项目/个人号",
+        "其余": "个人号/空壳；已在库：QuantumComp_btc、onlydotmeme、moonpack_dog、SiliquaCompute、FrostHoodR、NORIGIWA、EYEKOONZ"
+      }
     }
   },
   "candidates": [
@@ -467635,6 +467660,69 @@
       "blurb": "Robinhood Chain 上 GPU 价格指数+押注台，极早期。",
       "whatsNew": "12-11 外部团队首次从主网读取 GRI，并预告 Reveal soon。",
       "dsNote": "R2820 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "hood-monstra",
+      "name": "Hood Monstra",
+      "handle": "@HoodMonstra",
+      "twitter": "@HoodMonstra",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2820,
+      "firstSeen": "2026-12-11 20:03 CST",
+      "addedAt": "2026-12-11 20:03 CST",
+      "lastChecked": "2026-12-11 20:03 CST",
+      "updatedAt": "2026-12-11 20:03 CST",
+      "status": "live",
+      "postRoundAdd": "postR2820DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 71081dce-4a91-4790-b4e1-348c5c4ed318）；按 ADMISSION_RULE 本地判定 admit。",
+      "source": "R2820 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 19:05 / 19:06 CST，New follower of @opensea / @robinhoodcrypto 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官帖 “SUPPORT US AND MINT!”，OpenSea 显示 Minting now）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "官帖（19:43 CST）附 OpenSea 链接并写 “SUPPORT US AND MINT!”。OpenSea 合集 hood-monstra：Robinhood Chain，Minting now，151/1,111 已 mint；阶段 1 Robinhood Community 白名单免费、每钱包 1 个、到 888 个为止（该阶段剩 737）；阶段 2 Public $0.07、每钱包 100 个。官网 hoodmonstra.xyz 未能抓取（HTTP 500）。",
+      "links": {
+        "x": "https://x.com/HoodMonstra",
+        "twitter": "https://x.com/HoodMonstra",
+        "website": "https://hoodmonstra.xyz",
+        "opensea": "https://opensea.io/collection/hood-monstra/overview"
+      },
+      "accountCreatedCST": "2026-12-11 18:27 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 1,
+      "tags": [
+        "打新",
+        "NFT",
+        "Robinhood Chain",
+        "minting",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2820后补漏"
+      ],
+      "highlights": [
+        "Robinhood Chain 1,111 个手绘+程序生成特征的 Monstra NFT，OpenSea 正在 mint",
+        "Robinhood Community 白名单阶段免费 mint，每钱包 1 个",
+        "今日 18:27 CST 新建官号，1 粉 1 推，极早期"
+      ],
+      "drawbacks": [
+        "白名单阶段仅限 Robinhood Community，公开阶段 $0.07",
+        "官号仅 1 条推文，团队背景不明",
+        "官网未能抓取核实"
+      ],
+      "summary": "Hood Monstra：Robinhood Chain 上 1,111 个 Monstra NFT，OpenSea 正在 mint（151/1,111），Robinhood Community 白名单免费，公开阶段 $0.07。",
+      "blurb": "Hood Monstra 1,111 NFT（Robinhood Chain），OpenSea minting now。",
+      "whatsNew": "【R2820后 Discord 补漏】补收录：Hood Monstra（@HoodMonstra，打新）— OpenSea Minting now，151/1,111；白名单免费，公开 $0.07。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 80,
+        "novelty": 55,
+        "risk": 62,
+        "overall": 73
+      }
     }
   ],
   "newThisRound": [],
@@ -467690,7 +467778,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5905,
+  "candidateCount": 5912,
   "round376Added": [
     "build-ai",
     "thankful-pad",
