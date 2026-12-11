@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5916,
+    "candidateCount": 5917,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 20:03 CST",
+      "lastChecked": "2026-12-11 21:12 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 25,
-      "note": "【Discord 补漏 2026-12-11 20:03 CST】R2820 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 33 卡至 19:55，backup 2 卡至 19:54，smart 3 卡至 19:34，alpha-1 8 卡至 19:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：hood-monstra（打新）。round 沿用 2820，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2820,
+      "note": "【Discord 补漏 2026-12-11 21:12 CST】R2822 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 40 卡至 20:59，backup 0 卡（最新仍 19:54），smart 7 卡至 20:49，alpha-1 4 卡至 20:52（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：vigil-agents（台子/Meme）。round 沿用 2822，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2822,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-3-new-accounts": "2026-12-11 20:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 19:34",
-        "alpha-1": "2026-12-11 19:53"
+        "smart-accounts-tracker": "2026-12-11 20:49",
+        "alpha-1": "2026-12-11 20:52"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,13 +5777,13 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 71081dce-4a91-4790-b4e1-348c5c4ed318; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 5a8111f4-29a6-42e5-92fc-c033063b2b70; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-3-new-accounts": "2026-12-11 20:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 19:34",
-        "alpha-1": "2026-12-11 19:53"
+        "smart-accounts-tracker": "2026-12-11 20:49",
+        "alpha-1": "2026-12-11 20:52"
       },
       "oldestReachedByChannel": {
         "alpha-3-new-accounts": "2026-12-11 18:25",
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 33,
-        "alpha-1-backup": 2,
-        "smart-accounts-tracker": 3,
-        "alpha-1": 8
+        "alpha-3-new-accounts": 40,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 7,
+        "alpha-1": 4
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 18:53",
-        "alpha-1-backup": "2026-12-11 15:39",
-        "smart-accounts-tracker": "2026-12-11 18:21",
-        "alpha-1": "2026-12-11 18:53"
+        "alpha-3-new-accounts": "2026-12-11 19:55",
+        "alpha-1-backup": "2026-12-11 19:54",
+        "smart-accounts-tracker": "2026-12-11 19:34",
+        "alpha-1": "2026-12-11 19:53"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 6,
@@ -79488,6 +79488,32 @@
       "wrap": false,
       "at": "2026-12-11 20:37 CST",
       "note": "R2822: 改进版批量 from: 查询覆盖 UF shard 1883-1932"
+    },
+    "postR2822DiscordAdds": {
+      "ids": [
+        "vigil-agents"
+      ],
+      "handles": [
+        "@Vigil_Agents"
+      ],
+      "at": "2026-12-11 21:12 CST",
+      "note": "R2822 之后 Discord alpha 补漏。不改 meta.round（仍 2822），不改 meta.newThisRound。卡片 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@aeriaworld": "官帖 “$AERIA, today.”，第三方终端 t0ll.xyz 已列 $AERIA 在 Robinhood Chain Pons curve，已发币上线",
+        "@Freshetlive": "$FRST 已在 Robinhood Chain 上线",
+        "@fuuinvault": "$FVL 已在 Pons 上线",
+        "@weirvaults": "$WIR 已在 Pons 上线",
+        "@ShorProof_dev": "2026-06 建号，bio 已有 $SHOR CA，数据统计工具",
+        "@useTarvo": "组合孪生工具，官帖仅 “Soon.”，无代币/mint/参与线索，偏工具",
+        "@QuestBounty": "美国用户奖励站，非加密项目发射",
+        "@RickyTheRollup": "0 推内容号",
+        "alpha-1: @Fatcatpluss/@AustineChu26295/@Kikispams/@Frogtoshi_": "无 bio 空壳或高粉个人号/KOL",
+        "smart": "高粉或个人号，无新项目",
+        "@slatehood_xyz": "已在库 slatehood"
+      }
     }
   },
   "candidates": [
@@ -467962,6 +467988,67 @@
       "blurb": "2,992以太坊盲盒，极早期。",
       "whatsNew": "新号首发盲盒mint简介。",
       "dsNote": "R2822 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "vigil-agents",
+      "name": "Vigil",
+      "handle": "@Vigil_Agents",
+      "twitter": "@Vigil_Agents",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2822,
+      "firstSeen": "2026-12-11 21:12 CST",
+      "addedAt": "2026-12-11 21:12 CST",
+      "lastChecked": "2026-12-11 21:12 CST",
+      "updatedAt": "2026-12-11 21:12 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2822DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 5a8111f4-29a6-42e5-92fc-c033063b2b70）；按 ADMISSION_RULE 本地判定 admit。",
+      "source": "R2822 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 20:31 / 20:35 CST，New follower of @robinhoodapp / @ethereum 卡。按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且官号 bio 自己写 “$VIGIL token coming soon to Robinhood Chain”，极早期仍可参与。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官号 bio：“Specialised AI agents for crypto… $VIGIL token coming soon to Robinhood Chain.” 官号 0 条推文，无官网链接、无 CA、无发射时间。DexScreener 上 Solana pump.fun 有同名 VIGIL（20:41 CST 建池），与 Robinhood Chain 无关，未关联该官号。与库内 vigil-elysium（@Vigil_elysium）不是同一项目。",
+      "links": {
+        "x": "https://x.com/Vigil_Agents",
+        "twitter": "https://x.com/Vigil_Agents"
+      },
+      "accountCreatedCST": "2026-12-11 05:32 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "tags": [
+        "台子/Meme",
+        "AI agent",
+        "Robinhood Chain",
+        "coming soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2822后补漏"
+      ],
+      "highlights": [
+        "官号 bio 自己预告 $VIGIL token coming soon to Robinhood Chain",
+        "今日 05:32 CST 建号，0 粉 0 推，极早期",
+        "被 @robinhoodapp 与 @ethereum 关注"
+      ],
+      "drawbacks": [
+        "官号尚无推文，预告只在 bio",
+        "无官网、无 CA、无发射时间",
+        "AI 交易 agent 产品尚未展示"
+      ],
+      "summary": "Vigil：面向加密的 AI agent，官号 bio 预告 $VIGIL token coming soon to Robinhood Chain；0 粉 0 推，极早期。",
+      "blurb": "Vigil AI agent，$VIGIL coming soon to Robinhood Chain。",
+      "whatsNew": "【R2822后 Discord 补漏】补收录：Vigil（@Vigil_Agents，台子/Meme）— bio 预告 $VIGIL token coming soon to Robinhood Chain；0 粉 0 推。focus=false。",
+      "scores": {
+        "early": 90,
+        "actionable": 55,
+        "novelty": 50,
+        "risk": 68,
+        "overall": 60
+      }
     }
   ],
   "newThisRound": [],
@@ -468017,7 +468104,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5912,
+  "candidateCount": 5917,
   "round376Added": [
     "build-ai",
     "thankful-pad",
