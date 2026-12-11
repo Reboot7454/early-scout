@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5918,
+    "candidateCount": 5920,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5738,11 +5738,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 22:05 CST",
+      "lastChecked": "2026-12-11 23:08 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 51,
-      "note": "【Discord 补漏 2026-12-11 22:05 CST】R2822 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 42 卡至 21:59，backup 0 卡（最新仍 19:54），smart 8 卡至 21:49，alpha-1 1 卡至 21:20（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：meetglimz（台子/Meme）。round 沿用 2822，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2822,
+      "note": "【Discord 补漏 2026-12-11 23:08 CST】R2824 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 49 卡至 23:00，backup 1 卡至 22:39，smart 12 卡至 23:01，alpha-1 3 卡至 22:28（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：aurelisvault、mamicash（台子/Meme）。round 沿用 2824，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2824,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5756,10 +5756,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 21:59",
-        "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 21:49",
-        "alpha-1": "2026-12-11 21:20"
+        "alpha-3-new-accounts": "2026-12-11 23:00",
+        "alpha-1-backup": "2026-12-11 22:39",
+        "smart-accounts-tracker": "2026-12-11 23:01",
+        "alpha-1": "2026-12-11 22:28"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5775,19 +5775,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 1ef0aaa9-ad5c-42cb-9809-8ee0f0040af5; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 222393ec-fd20-4795-9c9a-2893faaa1587; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 21:59",
-        "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 21:49",
-        "alpha-1": "2026-12-11 21:20"
+        "alpha-3-new-accounts": "2026-12-11 23:00",
+        "alpha-1-backup": "2026-12-11 22:39",
+        "smart-accounts-tracker": "2026-12-11 23:01",
+        "alpha-1": "2026-12-11 22:28"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 18:25",
-        "alpha-1-backup": "2026-12-10 21:24",
-        "smart-accounts-tracker": "2026-12-11 16:39",
-        "alpha-1": "2026-12-11 14:43"
+        "alpha-3-new-accounts": "2026-12-11 21:31",
+        "alpha-1-backup": "2026-12-10 22:10",
+        "smart-accounts-tracker": "2026-12-11 21:40",
+        "alpha-1": "2026-12-11 18:59"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5802,17 +5802,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 42,
-        "alpha-1-backup": 0,
-        "smart-accounts-tracker": 8,
-        "alpha-1": 1
+        "alpha-3-new-accounts": 49,
+        "alpha-1-backup": 1,
+        "smart-accounts-tracker": 12,
+        "alpha-1": 3
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-11 20:59",
+        "alpha-3-new-accounts": "2026-12-11 21:59",
         "alpha-1-backup": "2026-12-11 19:54",
-        "smart-accounts-tracker": "2026-12-11 20:49",
-        "alpha-1": "2026-12-11 20:52"
+        "smart-accounts-tracker": "2026-12-11 21:49",
+        "alpha-1": "2026-12-11 21:20"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 6,
@@ -79577,6 +79577,37 @@
       "wrap": false,
       "at": "2026-12-11 22:32 CST",
       "note": "R2824: 改进版批量 from: 查询覆盖 UF shard 1983-2032"
+    },
+    "postR2824DiscordAdds": {
+      "ids": [
+        "aurelisvault",
+        "mamicash"
+      ],
+      "handles": [
+        "@aurelisvault",
+        "@Mamicash_26"
+      ],
+      "at": "2026-12-11 23:08 CST",
+      "note": "R2824 之后 Discord alpha 补漏。不改 meta.round（仍 2824），不改 meta.newThisRound。卡片 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@AgntZeroNFT": "今日建号，0 粉 0 推，bio 仅 “3,333 agents on BNB Chain”，无 mint 线索",
+        "@keepcell_app": "钱包产品介绍，结尾 More soon，无代币/mint/参与线索",
+        "@Qrevolabs": "官帖称 token is live，已发币",
+        "@seldonframe": "$SELDON 已在 Pons 上线",
+        "@SphragisQuantum": "bio 写 Mainnet live，已有 $SPHR",
+        "@SuperInFUN": "0 推，X bio 为空，卡面仅 fun meme",
+        "@Fuegocex": "0 推交易所产品描述，无发射预告",
+        "@ETFi_xyz": "研究号，唯一帖为转推",
+        "@insidorapp": "bio 写 There is no coin",
+        "@_StacksAI": "会计 AI 软件，无发射线索",
+        "@Hakiriflame": "个人 1/1 艺术家",
+        "@Ultima_swarm": "官帖写 not launching soon",
+        "alpha-1/backup": "@foryoustd 艺术家、@JpegRaider 中介、@DLCNFTS 已在库",
+        "smart 其余": "1000+ 粉个人号或 KOL"
+      }
     }
   },
   "candidates": [
@@ -468174,6 +468205,130 @@
         "risk": 60,
         "overall": 65
       }
+    },
+    {
+      "id": "aurelisvault",
+      "name": "Aurelis",
+      "handle": "@aurelisvault",
+      "twitter": "@aurelisvault",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2824,
+      "firstSeen": "2026-12-11 23:08 CST",
+      "addedAt": "2026-12-11 23:08 CST",
+      "lastChecked": "2026-12-11 23:08 CST",
+      "updatedAt": "2026-12-11 23:08 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2824DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 222393ec-fd20-4795-9c9a-2893faaa1587）；按 ADMISSION_RULE 本地判定。",
+      "source": "R2824 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 22:24 / 22:25 CST，New follower of @robinhoodcrypto / @ponsdotfamily 卡。按 ADMISSION_RULE：有项目官方推特，且官号 23:02 CST 自己发 “Coming soon on Robinhood Chain”，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖 12-11 23:02 CST：用 NIST 后量子签名 ML-DSA-65（FIPS 204）替代 ECDSA，“Coming soon on Robinhood Chain.” bio：ML-DSA-65 vault 和 AI agent on Robinhood Chain。官网 aurelisvault.xyz（https 200）。无 CA、无代币符号、无发射时间。",
+      "links": {
+        "x": "https://x.com/aurelisvault",
+        "twitter": "https://x.com/aurelisvault",
+        "website": "https://aurelisvault.xyz"
+      },
+      "accountCreatedCST": "2026-12-11 18:11 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "post-quantum",
+        "vault",
+        "coming soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2824后补漏"
+      ],
+      "highlights": [
+        "官号 23:02 CST 自己发 Coming soon on Robinhood Chain",
+        "ML-DSA-65 后量子金库 + AI agent",
+        "今日 18:11 CST 建号，0 粉 1 推，极早期"
+      ],
+      "drawbacks": [
+        "无 CA、无代币符号、无发射时间",
+        "Coming soon 未说明是产品上线还是代币",
+        "产品未实测"
+      ],
+      "summary": "Aurelis：Robinhood Chain 上的 ML-DSA-65 后量子金库和 AI agent，官号预告 Coming soon；0 粉，极早期。",
+      "blurb": "Aurelis 后量子金库，Coming soon on Robinhood Chain。",
+      "whatsNew": "【R2824后 Discord 补漏】补收录：Aurelis（@aurelisvault，台子/Meme）— 官号预告 Coming soon on Robinhood Chain；0 粉 1 推。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 52,
+        "novelty": 55,
+        "risk": 66,
+        "overall": 62
+      }
+    },
+    {
+      "id": "mamicash",
+      "name": "Mamicash",
+      "handle": "@Mamicash_26",
+      "twitter": "@Mamicash_26",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2824,
+      "firstSeen": "2026-12-11 23:08 CST",
+      "addedAt": "2026-12-11 23:08 CST",
+      "lastChecked": "2026-12-11 23:08 CST",
+      "updatedAt": "2026-12-11 23:08 CST",
+      "status": "upcoming",
+      "postRoundAdd": "postR2824DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 222393ec-fd20-4795-9c9a-2893faaa1587）；按 ADMISSION_RULE 本地判定。",
+      "source": "R2824 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 22:24 CST，New follower of @ethereum 卡。按 ADMISSION_RULE：有项目官方推特，且官号自己写 “Join the waitlist for updates”，应用仍在开发，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "未标明",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "官帖 12-11 00:17 CST：网站已上线，介绍储蓄圈；“The app is still in development. Join the waitlist for updates.” bio：锁 ETH 或 BTC 进储蓄圈，轮到自己时拿稳定币预支，分期偿还。官网 mamicash.com（https 200）。无代币、无 CA、链未标明。",
+      "links": {
+        "x": "https://x.com/Mamicash_26",
+        "twitter": "https://x.com/Mamicash_26",
+        "website": "https://www.mamicash.com"
+      },
+      "accountCreatedCST": "2026-12-04 03:26 CST",
+      "followers": 3,
+      "xFollowers": 3,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "储蓄圈",
+        "waitlist",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2824后补漏"
+      ],
+      "highlights": [
+        "官号自己邀请 Join the waitlist，应用仍在开发",
+        "链上储蓄圈：锁 ETH/BTC，轮到时拿稳定币预支",
+        "3 粉 1 推，关注度低"
+      ],
+      "drawbacks": [
+        "只有 waitlist，无代币/mint/发射时间",
+        "链未标明",
+        "12-04 建号，不算当日新号；产品未上线"
+      ],
+      "summary": "Mamicash：链上储蓄圈，网站已上线、应用开发中，官号开放 waitlist；3 粉。",
+      "blurb": "Mamicash 链上储蓄圈，waitlist 开放。",
+      "whatsNew": "【R2824后 Discord 补漏】补收录：Mamicash（@Mamicash_26，台子/Meme）— 官号开放 waitlist，应用开发中；3 粉。focus=false。",
+      "scores": {
+        "early": 78,
+        "actionable": 48,
+        "novelty": 52,
+        "risk": 64,
+        "overall": 55
+      }
     }
   ],
   "newThisRound": [],
@@ -468229,7 +468384,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5918,
+  "candidateCount": 5920,
   "round376Added": [
     "build-ai",
     "thankful-pad",
