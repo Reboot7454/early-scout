@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5881,
+    "candidateCount": 5883,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,10 +5740,10 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-11 14:12 CST",
+      "lastChecked": "2026-12-11 15:09 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 66,
-      "note": "【Discord 补漏 2026-12-11 14:12 CST】loginOk=true。本轮从 2026-12-10 15:50 CST 起增量读取（12-10 15:59 catch-up 已处理到约 15:54），alpha-3 705 卡至 13:59，backup 19 卡至 13:09，smart 133 卡至 14:01，alpha-1 76 卡至 13:07（Spidey Bot 42 张，仍在发卡）。库外 739 个 handle，X 核验短名单 82。补收录 8：poletoken-rh, postpepe404, tuggo-pouchy, zerodaysaints, nukies-pixel-nft, santaclause-nfts, bodhicoin, sherwood-tomb。round 沿用 2808，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "note": "【Discord 补漏 2026-12-11 15:09 CST】loginOk=true。增量读取各自 lastSeen 之后：alpha-3 36 卡至 15:01，backup 1 卡至 14:54，smart 5 卡至 14:53，alpha-1 2 卡至 14:43（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：musgent, vessor。round 沿用 2810，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
       "lastRound": 2808,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-11 13:59",
-        "alpha-1-backup": "2026-12-11 13:09",
-        "smart-accounts-tracker": "2026-12-11 14:01",
-        "alpha-1": "2026-12-11 13:07"
+        "alpha-3-new-accounts": "2026-12-11 15:01",
+        "alpha-1-backup": "2026-12-11 14:54",
+        "smart-accounts-tracker": "2026-12-11 14:53",
+        "alpha-1": "2026-12-11 14:43"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 46,
-        "alpha-1-backup": 0,
-        "smart-accounts-tracker": 16,
-        "alpha-1": 4
+        "alpha-3-new-accounts": 36,
+        "alpha-1-backup": 1,
+        "smart-accounts-tracker": 5,
+        "alpha-1": 2
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-05 21:56",
-        "alpha-1-backup": "2026-12-05 21:30",
-        "smart-accounts-tracker": "2026-12-05 21:56",
-        "alpha-1": "2026-12-05 21:49"
+        "alpha-3-new-accounts": "2026-12-11 13:59",
+        "alpha-1-backup": "2026-12-11 13:09",
+        "smart-accounts-tracker": "2026-12-11 14:01",
+        "alpha-1": "2026-12-11 13:07"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 2,
@@ -79175,6 +79175,32 @@
       "wrap": false,
       "at": "2026-12-11 14:37 CST",
       "note": "R2810: 改进版批量 from: 查询覆盖 UF shard 1283-1332"
+    },
+    "postR2810DiscordAdds": {
+      "ids": [
+        "musgent",
+        "vessor"
+      ],
+      "handles": [
+        "@musgent",
+        "@vessorrun"
+      ],
+      "at": "2026-12-11 15:09 CST",
+      "note": "R2810 之后 Discord alpha 补漏。不改 meta.round（仍 2810），不改 meta.newThisRound（仍为 [\"mercatoragens\"]）。卡片 newThisRound=false。",
+      "dsFallback": true,
+      "admissionRuleApplied": true,
+      "notAdmitted": {
+        "@noirverse_ai": "官帖 $NOIRVERSE is live on Pons，已上线",
+        "@layerv_official": "2026-02 建号、377 粉、131 推，Pre-Launch 但非极早期",
+        "@0l1xwv": "BTB AI 自称发射台，0 推，无预告",
+        "@SatoshiFreeze": "0 推，无预告",
+        "@qyberpq": "仅 'Something is waking up. Today.'，无线索，观察",
+        "@emberswapio": "兑换/虚拟卡，基础设施",
+        "@OffaBean_Sol": "已上线 pump 币",
+        "@maimascotbsc": "自称 Fan Account",
+        "@CTI_Funding": "2018 年起的成熟 prop firm",
+        "@MuseByMonday": "个人艺术家号"
+      }
     }
   },
   "candidates": [
@@ -465729,6 +465755,121 @@
       "blurb": "把真实可测的交易机器人策略做成可跟单、可发行的发射台。",
       "whatsNew": "12-11 官号继续发布 builder roll call，招募机器人与 AI agent 入驻。",
       "dsNote": "R2810 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "musgent",
+      "name": "Muse-Agent",
+      "handle": "@musgent",
+      "twitter": "@musgent",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2810,
+      "firstSeen": "2026-12-11 15:09 CST",
+      "addedAt": "2026-12-11 15:09 CST",
+      "lastChecked": "2026-12-11 15:09 CST",
+      "updatedAt": "2026-12-11 15:09 CST",
+      "source": "R2810 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 14:27 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "BNB Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "status": "upcoming",
+      "statusNote": "官号置顶（12-11 14:21 CST）写 MUSGENT launching January 1, 2027、coming soon；自称可用 AI agent 铸造，0.0025 BNB/share，单钱包最多 10 份，池子在 20,000 份时开启，推荐人即时得 10% BNB。",
+      "links": {
+        "x": "https://x.com/musgent",
+        "twitter": "https://x.com/musgent"
+      },
+      "accountCreatedCST": "2026-12-07 14:22 CST",
+      "followers": 2,
+      "xFollowers": 2,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2810后补漏"
+      ],
+      "highlights": [
+        "官号自己预告 2027-01-01 上线、coming soon",
+        "给出铸造方式与份额价格，仍可参与"
+      ],
+      "drawbacks": [
+        "仅 2 粉、1 推，信息很少",
+        "官号写 2027-01-01，距今较远，日期以官号后续为准",
+        "与库内 @museagentbnb（Muse 智能体）名称相近，但是不同账号"
+      ],
+      "summary": "BNB Chain 上的 Muse 题材 memecoin $musgent，官号预告 2027 年 1 月 1 日上线，目前 coming soon。",
+      "blurb": "BNB Chain 上的 Muse 题材 memecoin $musgent，官号预告 2027 年 1 月 1 日上线，目前 coming soon。",
+      "whatsNew": "【R2810后 Discord 补漏】补收录：Muse-Agent（@musgent，台子/Meme）— 官号置顶（12-11 14:21 CST）写 MUSGENT launching January 1, 2027、coming soon；自称可用 AI agent 铸造，0.0025 BNB/share，单钱包最多 10 份，池子在 20,000 份时开启，推荐人即时得 10% BNB。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2810DiscordAdds",
+      "scores": {
+        "early": 88,
+        "actionable": 68,
+        "novelty": 66,
+        "risk": 60,
+        "overall": 71
+      }
+    },
+    {
+      "id": "vessor",
+      "name": "Vessor",
+      "handle": "@vessorrun",
+      "twitter": "@vessorrun",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2810,
+      "firstSeen": "2026-12-11 15:09 CST",
+      "addedAt": "2026-12-11 15:09 CST",
+      "lastChecked": "2026-12-11 15:09 CST",
+      "updatedAt": "2026-12-11 15:09 CST",
+      "source": "R2810 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-11 14:59 / 15:00 CST，New follower 卡。 按 ADMISSION_RULE（2026-12-10 12:12 CST）：有项目官方推特，且极早期仍可参与（官号自己预告尚未上线）。DeepSeek 本轮调用返回 HTTP 401（密钥无效），由执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "status": "upcoming",
+      "statusNote": "官网 vessor.run 写 “$VESSOR on Pons soon” 与 “$VESSOR launching on Pons”，代币尚未上线；产品为 Robinhood Chain 上的后量子金库（ML-DSA-65 签名由合约自行校验）。",
+      "links": {
+        "x": "https://x.com/vessorrun",
+        "twitter": "https://x.com/vessorrun",
+        "website": "https://vessor.run"
+      },
+      "accountCreatedCST": "2026-12-11 06:00 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 3,
+      "tags": [
+        "台子/Meme",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2810后补漏"
+      ],
+      "highlights": [
+        "官网与官号互链，官网明确预告 $VESSOR 即将在 Pons 上线",
+        "产品说明具体：ML-DSA-65 后量子签名、agent 每日额度、relayer 代付 gas"
+      ],
+      "drawbacks": [
+        "仅 1 粉、3 推",
+        "代币 CA 尚未公布",
+        "后量子金库同类项目较多"
+      ],
+      "summary": "Robinhood Chain 上的后量子金库 Vessor，官网预告 $VESSOR 即将在 Pons 上线。",
+      "blurb": "Robinhood Chain 上的后量子金库 Vessor，官网预告 $VESSOR 即将在 Pons 上线。",
+      "whatsNew": "【R2810后 Discord 补漏】补收录：Vessor（@vessorrun，台子/Meme）— 官网 vessor.run 写 “$VESSOR on Pons soon” 与 “$VESSOR launching on Pons”，代币尚未上线；产品为 Robinhood Chain 上的后量子金库（ML-DSA-65 签名由合约自行校验）。 focus=false。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定 admit。",
+      "postRoundAdd": "postR2810DiscordAdds",
+      "scores": {
+        "early": 88,
+        "actionable": 68,
+        "novelty": 66,
+        "risk": 60,
+        "overall": 71
+      }
     }
   ],
   "newThisRound": [],
