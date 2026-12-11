@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5945,
+    "candidateCount": 5946,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 06:00 CST",
+      "lastChecked": "2026-12-12 07:10 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 36,
-      "note": "【Discord 补漏 2026-12-12 06:00 CST】R2838 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 21 卡至 05:51，backup 2 卡至 05:39，smart 8 卡至 05:43，alpha-1 5 卡至 05:53（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：minelode（挖矿，上轮观察本轮官号已发帖）。round 沿用 2838，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2838,
+      "note": "【Discord 补漏 2026-12-12 07:10 CST】R2840 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 23 卡至 06:57，backup 0 卡（最新仍 05:39），smart 10 卡至 06:45，alpha-1 0 卡（最新仍 05:53，Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：epochians。round 沿用 2840，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：UNIT9TEKK（0 推）、schrodinger_lab、Qashlol、_SmartFly_。",
+      "lastRound": 2840,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,9 +5758,9 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 05:51",
+        "alpha-3-new-accounts": "2026-12-12 06:57",
         "alpha-1-backup": "2026-12-12 05:39",
-        "smart-accounts-tracker": "2026-12-12 05:43",
+        "smart-accounts-tracker": "2026-12-12 06:45",
         "alpha-1": "2026-12-12 05:53"
       },
       "lastSeenUnchanged": false,
@@ -5777,12 +5777,12 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 7407231a-00e5-4337-8ed4-cbd8a515d26f; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id dc8755b6-585c-44b7-9ab2-0631ecb70593; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 05:51",
+        "alpha-3-new-accounts": "2026-12-12 06:57",
         "alpha-1-backup": "2026-12-12 05:39",
-        "smart-accounts-tracker": "2026-12-12 05:43",
+        "smart-accounts-tracker": "2026-12-12 06:45",
         "alpha-1": "2026-12-12 05:53"
       },
       "oldestReachedByChannel": {
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 21,
-        "alpha-1-backup": 2,
-        "smart-accounts-tracker": 8,
-        "alpha-1": 5
+        "alpha-3-new-accounts": 23,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 10,
+        "alpha-1": 0
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 04:59",
-        "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 04:47",
-        "alpha-1": "2026-12-12 05:01"
+        "alpha-3-new-accounts": "2026-12-12 05:51",
+        "alpha-1-backup": "2026-12-12 05:39",
+        "smart-accounts-tracker": "2026-12-12 05:43",
+        "alpha-1": "2026-12-12 05:53"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 8,
@@ -79956,9 +79956,102 @@
       "wrap": false,
       "at": "2026-12-12 06:31 CST",
       "note": "R2840: 改进版批量 from: 查询覆盖 UF shard 2783-2832"
+    },
+    "postR2840DiscordAdds": {
+      "ids": [
+        "epochians"
+      ],
+      "handles": [
+        "@Epochians"
+      ],
+      "at": "2026-12-12 07:10 CST",
+      "note": "R2840 之后 Discord alpha 补漏。不改 meta.round（仍 2840），不改 meta.newThisRound（保留 [\"sashaonhigher\"]）。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@UNIT9TEKK": "Robinhood Chain 免费新币安全扫描器，今日建号，0 推仅 bio 写 CA: Coming Soon，扫描工具偏基础设施，观察",
+        "@People2Call": "本地服务市场，官帖 Introducing $P2C associated community token on Solana，未见交易对；站点为服务市场，无可参与的发射/mint 线索，观察",
+        "@schrodinger_lab": "@pqsbcats 的 Act 2/3，6,400 keycards on BNB，BTC Cat holders claim FREE；本号只有转推 @pqsbcats 与回复 Hi，无本号原创预告；库内已有 schrodinger-cats（@pqsbcats），观察",
+        "@Qashlol": "上轮观察；本轮 1 推仅视频 “Payments for the quantum era.”，无发射/参与线索，观察",
+        "@_SmartFly_": "上轮观察；仍只有 12-01 landing soon，无新动态，观察",
+        "@build_hood": "官帖称 The BUILD Protocol token is live on Robinhood 并给出 CA，已发币上线",
+        "@CoinDepoCo": "官帖称完成第三次季度回购，老项目",
+        "@CAPIVARA_BR_": "回复中贴 pump.fun 链接的喊单号，非项目官号",
+        "@Urbangakure": "2025-09 建号，0 推，bio everything RAW，个人/空壳",
+        "smart": "@useguise 已在库；@usedotai（经 @stagedhappen）2026-05 建号、3833 粉、已在 Base 发币；其余高粉个人号/KOL",
+        "其余": "个人号/空壳/喊单个人号"
+      },
+      "watch": [
+        "@UNIT9TEKK",
+        "@People2Call",
+        "@schrodinger_lab",
+        "@Qashlol",
+        "@_SmartFly_"
+      ]
     }
   },
   "candidates": [
+    {
+      "id": "epochians",
+      "name": "Epochians",
+      "handle": "@Epochians",
+      "twitter": "@Epochians",
+      "status": "upcoming",
+      "chain": "Solana",
+      "category": "打新",
+      "zoneHint": "打新",
+      "source": "R2840 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-12 06:51 CST，New follower of @opensea 卡。按 ADMISSION_RULE：有项目官方推特，官号 2026-12-12 06:49 CST 自己发帖介绍 1,024 Terminal Dwellers 与 WL 玩法（钱包越老 Dweller 越稀有），极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "Solana 1,024 个 Terminal Dwellers NFT（bio “booting epoch one - 1,024 Terminal Dwellers”）。官帖 06:49 CST：“1,024 Terminal Dwellers ▸ the older your wallet, the rarer your Dweller / WL isn't earned here. it's remembered”。无官网、无 CA、无 mint 时间/价格。",
+      "links": {
+        "x": "https://x.com/Epochians",
+        "twitter": "https://x.com/Epochians"
+      },
+      "accountCreatedCST": "2026-12-12 06:38 CST",
+      "followers": 6,
+      "xFollowers": 6,
+      "xTweets": 1,
+      "tags": [
+        "打新",
+        "Solana",
+        "NFT",
+        "Terminal Dwellers",
+        "WL",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2840后补漏"
+      ],
+      "highlights": [
+        "官号自己发帖预告 1,024 Terminal Dwellers，WL 按 Solana 钱包年龄分配",
+        "今日 06:38 CST 新建号，6 粉 1 推，尚未公布 mint"
+      ],
+      "drawbacks": [
+        "无官网、无 mint 时间/价格",
+        "6 粉，项目背景未知；未实测"
+      ],
+      "summary": "Epochians（@Epochians）：Solana 1,024 个 Terminal Dwellers NFT，官号称钱包越老 Dweller 越稀有、WL 按钱包年龄“记住”；今日新号 6 粉。",
+      "blurb": "Epochians，Solana 1,024 Terminal Dwellers NFT，WL 按钱包年龄。",
+      "whatsNew": "【R2840后 Discord 补漏】补收录：Epochians（@Epochians，打新）— 官号发帖预告 1,024 Terminal Dwellers，WL 按 Solana 钱包年龄；今日新号 6 粉。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 55,
+        "novelty": 55,
+        "risk": 64,
+        "overall": 65
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2840,
+      "firstSeen": "2026-12-12 07:10 CST",
+      "addedAt": "2026-12-12 07:10 CST",
+      "lastChecked": "2026-12-12 07:10 CST",
+      "updatedAt": "2026-12-12 07:10 CST",
+      "postRoundAdd": "postR2840DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id dc8755b6-585c-44b7-9ab2-0631ecb70593）；按 ADMISSION_RULE 本地判定。"
+    },
     {
       "id": "minelode",
       "name": "Lode",
