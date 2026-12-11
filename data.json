@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5937,
+    "candidateCount": 5938,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 03:05 CST",
+      "lastChecked": "2026-12-12 04:09 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 51,
-      "note": "【Discord 补漏 2026-12-12 03:05 CST】R2832 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 02:47，backup 1 卡至 02:24，smart 7 卡至 02:39，alpha-1 1 卡至 02:22（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：pquantum（挖矿）、usequell（台子/Meme）。round 沿用 2832，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
-      "lastRound": 2832,
+      "note": "【Discord 补漏 2026-12-12 04:09 CST】R2834 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 34 卡至 03:59，backup 0 卡（最新仍 02:24），smart 17 卡至 04:01，alpha-1 2 卡至 03:38（Spidey 仍在发卡）。四频道均 passedCutoff。补收录 1：uglbnb（打新）。round 沿用 2834，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。仍未补：alpha-3 12-05 23:07→12-08 17:22。",
+      "lastRound": 2834,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 02:47",
+        "alpha-3-new-accounts": "2026-12-12 03:59",
         "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 02:39",
-        "alpha-1": "2026-12-12 02:22"
+        "smart-accounts-tracker": "2026-12-12 04:01",
+        "alpha-1": "2026-12-12 03:38"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,19 +5777,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id e9ff54f8-ec8c-4145-89c3-3bd286ccb7b8; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 1f4f278a-b540-4357-b655-4091355f0a13; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 02:47",
+        "alpha-3-new-accounts": "2026-12-12 03:59",
         "alpha-1-backup": "2026-12-12 02:24",
-        "smart-accounts-tracker": "2026-12-12 02:39",
-        "alpha-1": "2026-12-12 02:22"
+        "smart-accounts-tracker": "2026-12-12 04:01",
+        "alpha-1": "2026-12-12 03:38"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 01:23",
+        "alpha-3-new-accounts": "2026-12-12 02:21",
         "alpha-1-backup": "2026-12-11 01:10",
-        "smart-accounts-tracker": "2026-12-12 00:21",
-        "alpha-1": "2026-12-11 20:39"
+        "smart-accounts-tracker": "2026-12-11 22:10",
+        "alpha-1": "2026-12-11 20:52"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5804,20 +5804,20 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 25,
-        "alpha-1-backup": 1,
-        "smart-accounts-tracker": 7,
-        "alpha-1": 1
+        "alpha-3-new-accounts": 34,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 17,
+        "alpha-1": 2
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 01:53",
-        "alpha-1-backup": "2026-12-12 01:24",
-        "smart-accounts-tracker": "2026-12-12 01:57",
-        "alpha-1": "2026-12-12 01:53"
+        "alpha-3-new-accounts": "2026-12-12 02:47",
+        "alpha-1-backup": "2026-12-12 02:24",
+        "smart-accounts-tracker": "2026-12-12 02:39",
+        "alpha-1": "2026-12-12 02:22"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
-      "xReadsBotConnector": 6,
+      "xReadsBotConnector": 8,
       "xReadsNote": "Grok Bot public X connector only (1 getUsersByUsernames for VeilVault_PQ/Qshift100/KitsuSocietyRH/sentry_exchange/HeyBuildAI, 1 getUsersPosts for sentry_exchange). early-scout x_budget not used. VeilVault_PQ, Qshift100 and KitsuSocietyRH had 0 posts, so no posts fetch for them.",
       "pendingNextCard": null,
       "backfill20261209": {
@@ -79832,6 +79832,29 @@
       "wrap": false,
       "at": "2026-12-12 03:31 CST",
       "note": "R2834: 改进版批量 from: 查询覆盖 UF shard 2483-2532"
+    },
+    "postR2834DiscordAdds": {
+      "ids": [
+        "uglbnb"
+      ],
+      "handles": [
+        "@UGLBNB"
+      ],
+      "at": "2026-12-12 04:09 CST",
+      "note": "R2834 之后 Discord alpha 补漏。不改 meta.round（仍 2834），不改 meta.newThisRound（保留 ['moonterium']）。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@argosmemory": "Robinhood Chain AI agent 后量子记忆存储（MCP/x402），基础设施/工具，无代币或发射线索",
+        "@Aurio_Reason": "$AURIO 已上线（官号写 $AURIO is live，已公布 CA），非极早期",
+        "@Qraftchaindcom": "$QRAFT 已发币交易（锁仓/销毁帖），非极早期",
+        "@fdnlabs": "0 推，仅 bio “Frontier Prediction”，无可操作线索",
+        "@woodiesfnf": "喊单/社区号，非项目",
+        "@caiohsdias": "2021 个人号",
+        "@KingmilesCe": "22k 粉个人号",
+        "personal": "alpha-3 其余为个人号；smart 其余为高粉个人/KOL 号"
+      }
     }
   },
   "candidates": [
@@ -469542,6 +469565,69 @@
       "blurb": "免费 mint WL 开放中的早期预测市场。",
       "whatsNew": "合作社区免费 mint WL 开放",
       "dsNote": "R2834 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "uglbnb",
+      "name": "UGLBNB",
+      "handle": "@UGLBNB",
+      "twitter": "@UGLBNB",
+      "status": "upcoming",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "source": "R2834 之后 Discord alpha 补漏。Discord #alpha-1 2026-12-12 03:38 CST，Spidey Bot 卡。按 ADMISSION_RULE：有项目官方推特，官号 02:11 CST 自己写 “1k UGLBNB coming to @opensea / Like retweet and drop your wallets”，02:12 CST 回复 @opensea @BNBCHAIN “Finally we can launch”，NFT 即将上 OpenSea、征集钱包，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "BNB Chain 1,000 个 ugly mtfers NFT（bio “1000 ugly mtfers on $BNB”）。官帖 02:11 CST “1k UGLBNB coming to @opensea，Like retweet and drop your wallets 👇”，引用 OpenSea 帖；02:12 CST “Finally we can launch”。无官网、无 CA、无 mint 时间/价格。",
+      "links": {
+        "x": "https://x.com/UGLBNB",
+        "twitter": "https://x.com/UGLBNB"
+      },
+      "accountCreatedCST": "2026-09-23 14:15 CST",
+      "followers": 443,
+      "xFollowers": 443,
+      "xTweets": 7,
+      "tags": [
+        "打新",
+        "BNB Chain",
+        "NFT",
+        "OpenSea",
+        "coming",
+        "whitelist",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2834后补漏"
+      ],
+      "highlights": [
+        "官号自己预告 1k UGLBNB coming to OpenSea，并征集钱包地址（点赞转发留言）",
+        "回复 OpenSea 与 BNB Chain 写 Finally we can launch",
+        "443 粉 7 推，尚未公布 mint"
+      ],
+      "drawbacks": [
+        "2026-09-23 建号，非今日新号",
+        "无官网、无 mint 时间/价格",
+        "名称与 mtchers 风格相近，注意仿盘；未实测"
+      ],
+      "summary": "UGLBNB：BNB Chain 1,000 个 ugly mtfers NFT，官号预告 coming to OpenSea 并征集钱包地址；443 粉。",
+      "blurb": "UGLBNB，BNB Chain 1k NFT，coming to OpenSea。",
+      "whatsNew": "【R2834后 Discord 补漏】补收录：UGLBNB（@UGLBNB，打新）— 官号预告 1k NFT coming to OpenSea，征集钱包；443 粉。focus=false。",
+      "scores": {
+        "early": 80,
+        "actionable": 55,
+        "novelty": 35,
+        "risk": 66,
+        "overall": 52
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2834,
+      "firstSeen": "2026-12-12 04:09 CST",
+      "addedAt": "2026-12-12 04:09 CST",
+      "lastChecked": "2026-12-12 04:09 CST",
+      "updatedAt": "2026-12-12 04:09 CST",
+      "postRoundAdd": "postR2834DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（request_id 1f4f278a-b540-4357-b655-4091355f0a13）；按 ADMISSION_RULE 本地判定。"
     }
   ],
   "newThisRound": [],
@@ -469597,7 +469683,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5934,
+  "candidateCount": 5938,
   "round376Added": [
     "build-ai",
     "thankful-pad",
