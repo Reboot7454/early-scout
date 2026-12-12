@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5964,
+    "candidateCount": 5966,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 12:10 CST",
+      "lastChecked": "2026-12-12 13:08 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 22,
-      "note": "【Discord 补漏 2026-12-12 12:10 CST】R2850 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 23 卡至 12:03，backup 1 卡至 11:39（@dogecoinpunks，已在库），smart 6 卡至 12:02（个人/VC 号），alpha-1 1 卡至 11:29（@dogecoinpunks，Spidey 仍在发卡）。四频道均 passedCutoff。新收录 2：usevulcan（台子/Meme）、rebelsonbnb（打新）。round 沿用 2850，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、limit_kenn98114（Fluentum）、elyrafund。",
-      "lastRound": 2850,
+      "note": "【Discord 补漏 2026-12-12 13:08 CST】R2852 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 22 卡至 12:57，backup 1 卡至 12:54（@mETHmarkets，$METH 已发射，不收），smart 2 卡至 12:41（@RentCoinPump 已在库；@BagworkerLayer 代币已发，不收），alpha-1 3 卡至 12:49（Spidey 仍在发卡）。四频道均 passedCutoff。新收录 2：buidigang（打新）、elyrafund（台子/Meme，前轮观察）。round 沿用 2852，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
+      "lastRound": 2852,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 12:03",
-        "alpha-1-backup": "2026-12-12 11:39",
-        "smart-accounts-tracker": "2026-12-12 12:02",
-        "alpha-1": "2026-12-12 11:29"
+        "alpha-3-new-accounts": "2026-12-12 12:57",
+        "alpha-1-backup": "2026-12-12 12:54",
+        "smart-accounts-tracker": "2026-12-12 12:41",
+        "alpha-1": "2026-12-12 12:49"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5780,10 +5780,10 @@
       "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id a2414e39-7212-4ee0-b396-0abf130e64cc; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 12:03",
-        "alpha-1-backup": "2026-12-12 11:39",
-        "smart-accounts-tracker": "2026-12-12 12:02",
-        "alpha-1": "2026-12-12 11:29"
+        "alpha-3-new-accounts": "2026-12-12 12:57",
+        "alpha-1-backup": "2026-12-12 12:54",
+        "smart-accounts-tracker": "2026-12-12 12:41",
+        "alpha-1": "2026-12-12 12:49"
       },
       "oldestReachedByChannel": {
         "alpha-3-new-accounts": "2026-12-12 06:55",
@@ -5804,10 +5804,10 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 23,
+        "alpha-3-new-accounts": 22,
         "alpha-1-backup": 1,
-        "smart-accounts-tracker": 6,
-        "alpha-1": 1
+        "smart-accounts-tracker": 2,
+        "alpha-1": 3
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
@@ -80254,6 +80254,32 @@
       "wrap": false,
       "at": "2026-12-12 12:31 CST",
       "note": "R2852: 改进版批量 from: 查询覆盖 UF shard 266-315"
+    },
+    "postR2852DiscordAdds": {
+      "ids": [
+        "buidigang",
+        "elyrafund"
+      ],
+      "handles": [
+        "@BuidIGang",
+        "@elyrafund"
+      ],
+      "at": "2026-12-12 13:08 CST",
+      "note": "R2852 之后 Discord alpha 补漏。不改 meta.round（仍 2852），不改 meta.newThisRound。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "watch": [
+        "Givora_Official",
+        "Binanbhy",
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）"
+      ]
     }
   },
   "candidates": [
@@ -471508,6 +471534,133 @@
       "blurb": "租金梗 meme 币官号，pump 合约已在简介，刚起步。",
       "whatsNew": "12-12 首日连发多条 $Rent Coin 梗图并公开合约地址。",
       "dsNote": "R2852 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "buidigang",
+      "name": "Buidl Gang",
+      "handle": "@BuidIGang",
+      "twitter": "@BuidIGang",
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2852,
+      "firstSeen": "2026-12-12 13:08 CST",
+      "addedAt": "2026-12-12 13:08 CST",
+      "lastChecked": "2026-12-12 13:08 CST",
+      "updatedAt": "2026-12-12 13:08 CST",
+      "postRoundAdd": "postR2852DiscordAdds",
+      "source": "R2852 之后 Discord alpha 补漏（13:08 CST）。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d），request_id ba4eddb5-6245-4c50-9367-74f50bf42c17；按 ADMISSION_RULE 本地判定。",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "BNB Chain 1,500 个 BUIDL GANG NFT。X 资料写 \"1500 BUIDL GANG are coming soon on @bnbchain\"。唯一推文 2026-12-12 12:16 CST：\"1500 BUIDL Gang Coming soon on @opensea Now, you're early Supporters Drop your wallets\"。无官网，mint 时间/价格/CA 未公布。",
+      "links": {
+        "x": "https://x.com/BuidIGang",
+        "twitter": "https://x.com/BuidIGang"
+      },
+      "accountCreatedCST": "2026-12-12 12:11 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "xTweets": 1,
+      "tags": [
+        "打新",
+        "NFT",
+        "BNB Chain",
+        "OpenSea",
+        "coming soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2852后补漏"
+      ],
+      "highlights": [
+        "官号推文写 1500 BUIDL Gang Coming soon on @opensea，并征集钱包（early supporters）",
+        "今天 12:11 CST 新建号，1 粉，极早期",
+        "被 @opensea 关注（alpha-3 12:21 卡）"
+      ],
+      "drawbacks": [
+        "mint 时间、价格、是否免费、官网、CA 均未公布",
+        "只有 1 条推文"
+      ],
+      "summary": "Buidl Gang（@BuidIGang）：BNB Chain 1,500 NFT，官号称 Coming soon on OpenSea 并征集钱包；今日建号，1 粉。",
+      "blurb": "Buidl Gang，BNB Chain 1,500 NFT，官号称即将上 OpenSea。",
+      "whatsNew": "【R2852后 Discord 补漏】新收录：Buidl Gang（@BuidIGang，打新）— 官号推文写 Coming soon on @opensea、Drop your wallets；今日建号，1 粉。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 52,
+        "novelty": 42,
+        "risk": 62,
+        "overall": 62
+      }
+    },
+    {
+      "id": "elyrafund",
+      "name": "Elyra",
+      "handle": "@elyrafund",
+      "twitter": "@elyrafund",
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2852,
+      "firstSeen": "2026-12-12 13:08 CST",
+      "addedAt": "2026-12-12 13:08 CST",
+      "lastChecked": "2026-12-12 13:08 CST",
+      "updatedAt": "2026-12-12 13:08 CST",
+      "postRoundAdd": "postR2852DiscordAdds",
+      "source": "R2852 之后 Discord alpha 补漏（13:08 CST）。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d），request_id ba4eddb5-6245-4c50-9367-74f50bf42c17；按 ADMISSION_RULE 本地判定。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "Robinhood Chain 链上资金 app：钱包、兑换、跨链（Base/Arbitrum/Ethereum/Optimism/HyperEVM/BSC → USDG）、收款链接、pay page、Elyra AI、Elyra Card。2026-12-12 12:08–12:10 CST 官号连续回复介绍产品，并写 \"Elyra Card, spend your USDG & ETH anywhere. Waitlist → … $ELYRA coming soon.\"。官网 elyrafund.com（HTTP 200）。无 CA。前轮（12:10）因推文多为转推列入观察，本轮官号已发产品与 waitlist/$ELYRA coming soon 预告，收录。",
+      "links": {
+        "x": "https://x.com/elyrafund",
+        "twitter": "https://x.com/elyrafund",
+        "website": "https://elyrafund.com"
+      },
+      "accountCreatedCST": "2026-11-29 14:37 CST",
+      "followers": 6,
+      "xFollowers": 6,
+      "xTweets": 13,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "钱包",
+        "支付",
+        "waitlist",
+        "$ELYRA",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2852后补漏"
+      ],
+      "highlights": [
+        "官号 12:10 CST 写 Waitlist 与 $ELYRA coming soon",
+        "已展示 bridge、pay links、pay page、Elyra AI 等产品功能",
+        "官网可打开",
+        "6 粉，仍早期"
+      ],
+      "drawbacks": [
+        "推文多为回复 @RobinhoodApp",
+        "$ELYRA 合约与发行时间未公布",
+        "产品未实测",
+        "2026-11-29 建号，不算今天新号"
+      ],
+      "summary": "Elyra（@elyrafund）：Robinhood Chain 钱包/跨链/收款 app，官号开放 Waitlist 并称 $ELYRA coming soon；6 粉。",
+      "blurb": "Elyra，Robinhood Chain 链上资金 app，Waitlist 开放，$ELYRA coming soon。",
+      "whatsNew": "【R2852后 Discord 补漏】新收录：Elyra（@elyrafund，台子/Meme）— 前轮观察，本轮官号发 Waitlist、$ELYRA coming soon 与产品介绍；6 粉。focus=false。",
+      "scores": {
+        "early": 72,
+        "actionable": 62,
+        "novelty": 55,
+        "risk": 50,
+        "overall": 66
+      }
     }
   ],
   "newThisRound": [],
