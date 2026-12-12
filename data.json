@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5957,
+    "candidateCount": 5958,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5738,11 +5738,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 10:02 CST",
+      "lastChecked": "2026-12-12 11:07 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 22,
-      "note": "【Discord 补漏 2026-12-12 10:02 CST】R2846 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 21 卡至 09:53，backup 0 卡（最新仍 08:24），smart 2 卡至 09:51，alpha-1 1 卡（overload_xyz 09:20，已在库，Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：immortlnfts、smartfly（观察复查）。round 沿用 2846，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、stampedfi、limit_kenn98114（Fluentum）。",
-      "lastRound": 2846,
+      "note": "【Discord 补漏 2026-12-12 11:07 CST】R2848 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 17 卡至 10:53，backup 1 卡至 10:24（@bot），smart 0 卡（最新仍 09:51），alpha-1 1 卡至 10:23（@bot，Spidey 仍在发卡）。四频道均 passedCutoff。观察复查补收录 1：stampedfi（台子/Meme）。round 沿用 2848，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、limit_kenn98114（Fluentum）。",
+      "lastRound": 2848,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5756,10 +5756,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 09:53",
-        "alpha-1-backup": "2026-12-12 08:24",
+        "alpha-3-new-accounts": "2026-12-12 10:53",
+        "alpha-1-backup": "2026-12-12 10:24",
         "smart-accounts-tracker": "2026-12-12 09:51",
-        "alpha-1": "2026-12-12 09:20"
+        "alpha-1": "2026-12-12 10:23"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5775,7 +5775,7 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id 8b2915b9-39a4-4be6-a706-b3a94c7fe3f1; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id ae78e8c6-9852-444c-bf21-f68fac0ee25f; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
         "alpha-3-new-accounts": "2026-12-12 08:53",
@@ -5802,9 +5802,9 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 19,
+        "alpha-3-new-accounts": 17,
         "alpha-1-backup": 1,
-        "smart-accounts-tracker": 1,
+        "smart-accounts-tracker": 0,
         "alpha-1": 1
       },
       "cardsReadApprox": 217,
@@ -80122,6 +80122,42 @@
       "wrap": false,
       "at": "2026-12-12 10:31 CST",
       "note": "R2848: 改进版批量 from: 查询覆盖 UF shard 66-115"
+    },
+    "postR2848DiscordAdds": {
+      "ids": [
+        "stampedfi"
+      ],
+      "handles": [
+        "@stampedfi"
+      ],
+      "at": "2026-12-12 11:07 CST",
+      "note": "R2848 之后 Discord alpha 补漏。不改 meta.round（仍 2848），不改 meta.newThisRound。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "watch": [
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）"
+      ],
+      "notAdmitted": {
+        "@rugpullcoim": "RugsolAi，推文推广 \"Learn how to rug pull memecoins\"，rug pull 教学推广号，不收",
+        "@oscarchyma": "2011 老个人号，bio 仅 blockchain，不收",
+        "@idahus64": "2021 个人推荐号，不收",
+        "@bot": "Grok Bot 官方号，约 59.6 万粉，非早期项目",
+        "@schrodinger_lab": "@pqsbcats Act 2/3 keycards，本号仍只有转推与回复；库内已有 schrodinger-cats，观察",
+        "@agodaohub": "仍 0 推，仅 bio，观察",
+        "@ceresrxyz": "仍只有 gossiping.，观察",
+        "@CerberuShield": "仍 0 推，观察",
+        "@Qashlol": "仍只有 Payments for the quantum era.，观察",
+        "@KA_Monsters": "仍只有介绍画师的一条推文，观察",
+        "@limit_kenn98114": "Fluentum 实验链测试网，偏基础设施，观察",
+        "其余 alpha-3 卡": "个人号/教会号，不收"
+      }
     }
   },
   "candidates": [
@@ -470973,6 +471009,70 @@
       "lastChecked": "2026-12-12 10:02 CST",
       "updatedAt": "2026-12-12 10:02 CST",
       "postRoundAdd": "postR2846DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定。"
+    },
+    {
+      "id": "stampedfi",
+      "name": "StampedFi",
+      "handle": "@stampedfi",
+      "twitter": "@stampedfi",
+      "status": "upcoming",
+      "chain": "Solana",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "source": "R2848 之后 Discord alpha 补漏。前轮观察名单复查（ADMISSION_RULE：观察名单每轮重新判断；官号自己发了预告的早期项目照样收录）。前轮因无可读推文观察；本轮官号 2026-12-12 10:12 CST 自己发帖 \"We're opening the doors to StampedFi ... You are early.\"。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "Solana meme 社交发现站（自称 The Boutique for Memecoins）：浏览 Solana 币、分享 thesis 卡片、领取 Shop My Thesis 页面。官帖 2026-12-12 10:12 CST：\"Conviction, stamped. We're opening the doors to StampedFi — browse Solana coins, share your thesis, and claim your Shop My Thesis page. You can explore everything now; trading opens in waves by invite. Stay tuned. You are early.\" 官网 stampedfi.com 可打开，写 \"Open to browse · Trading by invite\"。无 CA、无代币线索、交易开放钟点未公布。",
+      "links": {
+        "x": "https://x.com/stampedfi",
+        "twitter": "https://x.com/stampedfi",
+        "website": "https://stampedfi.com"
+      },
+      "accountCreatedCST": "2026-11-05 04:51 CST",
+      "followers": 12,
+      "xFollowers": 12,
+      "tags": [
+        "台子/Meme",
+        "Solana",
+        "memecoin",
+        "社交交易",
+        "邀请制",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "观察复查",
+        "R2848后补漏"
+      ],
+      "highlights": [
+        "官号今天 10:12 CST 自己发帖称 We're opening the doors to StampedFi，并说 You are early",
+        "官网 stampedfi.com 可打开，现在可浏览，交易按邀请分批开放",
+        "12 粉，仍很早期"
+      ],
+      "drawbacks": [
+        "交易尚未全面开放，按邀请分批，无开放钟点",
+        "无 CA、无代币/空投线索",
+        "2026-11-05 建号，不算全新号",
+        "产品未实测"
+      ],
+      "summary": "StampedFi（@stampedfi）：Solana meme 社交发现/交易站，官号今天 10:12 CST 宣布开门，可浏览、交易按邀请分批开放；12 粉。",
+      "blurb": "StampedFi，Solana meme 社交站，官号宣布开门，交易按邀请开放。",
+      "whatsNew": "【R2848后 Discord 补漏】观察复查补收录：StampedFi（@stampedfi，台子/Meme）— 官号今天 10:12 CST 宣布开门；官网可浏览，交易按邀请分批开放；12 粉。focus=false。",
+      "scores": {
+        "early": 72,
+        "actionable": 55,
+        "novelty": 55,
+        "risk": 58,
+        "overall": 64
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2848,
+      "firstSeen": "2026-12-12 11:07 CST",
+      "addedAt": "2026-12-12 11:07 CST",
+      "lastChecked": "2026-12-12 11:07 CST",
+      "updatedAt": "2026-12-12 11:07 CST",
+      "postRoundAdd": "postR2848DiscordAdds",
       "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定。"
     }
   ],
