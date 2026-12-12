@@ -93,7 +93,45 @@ def github_sync_first(root: Path) -> str:
     return head_sha
 
 
-def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: str) -> str:
+def merge_remote_head_into_local(root: Path, live_sha: str, round_n: int) -> tuple[list[str], int, int]:
+    """Merge remote candidates and non-round meta updates when heads/main moved mid-scan."""
+    r = requests.get(f"https://raw.githubusercontent.com/{REPO_SLUG}/{live_sha}/data.json", timeout=30)
+    r.raise_for_status()
+    remote = r.json()
+    data_path = root / "data.json"
+    local = json.loads(data_path.read_text(encoding="utf-8"))
+
+    local_ids = {c.get("id") for c in (local.get("candidates") or []) if isinstance(c, dict) and c.get("id")}
+    merged_ids = []
+    for rc in remote.get("candidates") or []:
+        cid = rc.get("id") if isinstance(rc, dict) else None
+        if cid and cid not in local_ids:
+            local.setdefault("candidates", []).append(rc)
+            local_ids.add(cid)
+            merged_ids.append(cid)
+
+    rmeta = remote.get("meta") or {}
+    lmeta = local.setdefault("meta", {})
+    for k, v in rmeta.items():
+        if k == "discordAlphaPeek" or k.startswith("postR") or k not in lmeta:
+            lmeta[k] = v
+    lmeta["candidateCount"] = len(local.get("candidates") or [])
+
+    data_path.write_text(json.dumps(local, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    slim_cnt, slim_bytes, _, _ = sync_docs_panel(root)
+    res_path = root / f"RESULT_R{round_n}.md"
+    if res_path.is_file():
+        res_txt = res_path.read_text(encoding="utf-8")
+        res_txt = re.sub(
+            r"docsSynced: true \(candidates=\d+, bytes=\d+\)",
+            f"docsSynced: true (candidates={slim_cnt}, bytes={slim_bytes})",
+            res_txt,
+        )
+        res_path.write_text(res_txt, encoding="utf-8")
+    return merged_ids, slim_cnt, slim_bytes
+
+
+def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: str, round_n: int | None = None) -> str:
     """Atomically commit & push changed files on top of parent_sha via GitHub Git Data API."""
     hdrs = _gh_headers()
     base = f"https://api.github.com/repos/{REPO_SLUG}"
@@ -101,7 +139,12 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
     cur_ref.raise_for_status()
     live_sha = cur_ref.json()["object"]["sha"]
     if live_sha != parent_sha:
-        raise RuntimeError(f"Remote heads/main moved ({parent_sha[:7]} -> {live_sha[:7]}) during scan; aborting push to avoid clobbering.")
+        if round_n is None:
+            raise RuntimeError(f"Remote heads/main moved ({parent_sha[:7]} -> {live_sha[:7]}) during scan; aborting push to avoid clobbering.")
+        merged_ids, _, _ = merge_remote_head_into_local(root, live_sha, round_n)
+        parent_sha = live_sha
+        if merged_ids:
+            message = f"{message} [merged {','.join(merged_ids)}]"
 
     ci = requests.get(f"{base}/git/commits/{parent_sha}", headers=hdrs, timeout=15)
     ci.raise_for_status()
@@ -1307,6 +1350,7 @@ def main() -> int:
                 parent_sha,
                 ["data.json", "docs/data.json", f"RESULT_R{round_n}.md", "scripts/run_improved_round.py"],
                 commit_msg,
+                round_n=round_n,
             )
             summary_out["pushSha"] = new_sha[:7]
 
