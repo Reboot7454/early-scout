@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5959,
+    "candidateCount": 5961,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 11:07 CST",
+      "lastChecked": "2026-12-12 12:10 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 22,
-      "note": "【Discord 补漏 2026-12-12 11:07 CST】R2848 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 17 卡至 10:53，backup 1 卡至 10:24（@bot），smart 0 卡（最新仍 09:51），alpha-1 1 卡至 10:23（@bot，Spidey 仍在发卡）。四频道均 passedCutoff。观察复查补收录 1：stampedfi（台子/Meme）。round 沿用 2848，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、limit_kenn98114（Fluentum）。",
-      "lastRound": 2848,
+      "note": "【Discord 补漏 2026-12-12 12:10 CST】R2850 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 23 卡至 12:03，backup 1 卡至 11:39（@dogecoinpunks，已在库），smart 6 卡至 12:02（个人/VC 号），alpha-1 1 卡至 11:29（@dogecoinpunks，Spidey 仍在发卡）。四频道均 passedCutoff。新收录 2：usevulcan（台子/Meme）、rebelsonbnb（打新）。round 沿用 2850，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、limit_kenn98114（Fluentum）、elyrafund。",
+      "lastRound": 2850,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,10 +5758,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 10:53",
-        "alpha-1-backup": "2026-12-12 10:24",
-        "smart-accounts-tracker": "2026-12-12 09:51",
-        "alpha-1": "2026-12-12 10:23"
+        "alpha-3-new-accounts": "2026-12-12 12:03",
+        "alpha-1-backup": "2026-12-12 11:39",
+        "smart-accounts-tracker": "2026-12-12 12:02",
+        "alpha-1": "2026-12-12 11:29"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5777,13 +5777,13 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id ae78e8c6-9852-444c-bf21-f68fac0ee25f; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id a2414e39-7212-4ee0-b396-0abf130e64cc; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 08:53",
-        "alpha-1-backup": "2026-12-12 08:24",
-        "smart-accounts-tracker": "2026-12-12 08:33",
-        "alpha-1": "2026-12-12 08:13"
+        "alpha-3-new-accounts": "2026-12-12 12:03",
+        "alpha-1-backup": "2026-12-12 11:39",
+        "smart-accounts-tracker": "2026-12-12 12:02",
+        "alpha-1": "2026-12-12 11:29"
       },
       "oldestReachedByChannel": {
         "alpha-3-new-accounts": "2026-12-12 06:55",
@@ -5804,9 +5804,9 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 17,
+        "alpha-3-new-accounts": 23,
         "alpha-1-backup": 1,
-        "smart-accounts-tracker": 0,
+        "smart-accounts-tracker": 6,
         "alpha-1": 1
       },
       "cardsReadApprox": 217,
@@ -80186,6 +80186,47 @@
       "wrap": false,
       "at": "2026-12-12 11:31 CST",
       "note": "R2850: 改进版批量 from: 查询覆盖 UF shard 166-215"
+    },
+    "postR2850DiscordAdds": {
+      "ids": [
+        "usevulcan",
+        "rebelsonbnb"
+      ],
+      "handles": [
+        "@usevulcan",
+        "@Rebelsonbnb"
+      ],
+      "at": "2026-12-12 12:10 CST",
+      "note": "R2850 之后 Discord alpha 补漏。不改 meta.round（仍 2850），不改 meta.newThisRound。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "watch": [
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）",
+        "elyrafund"
+      ],
+      "notAdmitted": {
+        "@elyrafund": "Robinhood Chain 钱包/兑换/跨链/卡 app，官网可打开；但官号 6 条推文全是转推/回复 Robinhood 相关账号，没有自己的产品或上线预告，观察",
+        "@scaledsky": "RWA 资讯/媒体号，Coming Soon，0 推，域名停放页，不收",
+        "@Squishtrades": "BTC 图表/预测市场雷达，推文为行情回复，无项目预告，不收",
+        "@Hanijfg": "Sible 推荐链接个人号，不收",
+        "@dogecoinpunks": "库内已有（R2850 主扫收录），去重",
+        "smart 6 卡": "@Alphaseeker21 关注的个人/VC/政治人物号，1k–22k 粉，不收",
+        "@schrodinger_lab": "仍只有转推与回复；库内已有 schrodinger-cats，观察",
+        "@agodaohub": "仍 0 推，仅 bio，观察",
+        "@ceresrxyz": "仍只有 gossiping.，观察",
+        "@CerberuShield": "仍 0 推，清算提醒工具，观察",
+        "@Qashlol": "仍只有 Payments for the quantum era.，观察",
+        "@KA_Monsters": "仍只有介绍画师的一条推文，观察",
+        "@limit_kenn98114": "Fluentum 实验链测试网，偏基础设施，观察",
+        "其余 alpha-3 卡": "个人号/无项目 bio，不收"
+      }
     }
   },
   "candidates": [
@@ -471155,6 +471196,131 @@
       "blurb": "狗狗链铭文Punks，官宣即将mint",
       "whatsNew": "官号发'Minting 🔜'预告视频",
       "dsNote": "R2850 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "usevulcan",
+      "name": "Vulcan",
+      "handle": "@usevulcan",
+      "twitter": "@usevulcan",
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2850,
+      "firstSeen": "2026-12-12 12:10 CST",
+      "addedAt": "2026-12-12 12:10 CST",
+      "lastChecked": "2026-12-12 12:10 CST",
+      "updatedAt": "2026-12-12 12:10 CST",
+      "postRoundAdd": "postR2850DiscordAdds",
+      "source": "R2850 之后 Discord alpha 补漏。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d）；按 ADMISSION_RULE 本地判定。",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "statusNote": "Robinhood Chain 按次付费 AI 计算（图片、语音、转写，起价 $0.002/次，先报价、失败退款，钱包即账户）。官号唯一推文 2026-12-11 04:54 CST：\"Vulcan is lit ... pay in ETH, or burn $VULCAN for +25% ... every receipt sealed on Robinhood Chain. Launching on Pons.\" 官网 usevulcan.xyz 写 FORGE LIVE、$VULCAN CA coming soon、Launching on Pons。无 CA。",
+      "links": {
+        "x": "https://x.com/usevulcan",
+        "twitter": "https://x.com/usevulcan",
+        "website": "https://usevulcan.xyz"
+      },
+      "accountCreatedCST": "2026-12-11 04:27 CST",
+      "followers": 2,
+      "xFollowers": 2,
+      "xTweets": 1,
+      "tags": [
+        "台子/Meme",
+        "Robinhood Chain",
+        "AI compute",
+        "Pons",
+        "$VULCAN",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2850后补漏"
+      ],
+      "highlights": [
+        "官号自己发帖写 Launching on Pons",
+        "官网可打开，写 FORGE LIVE、$VULCAN CA coming soon",
+        "2 粉，仍极早期",
+        "被 @ponsdotfamily 关注（alpha-3 11:27 卡）"
+      ],
+      "drawbacks": [
+        "$VULCAN 合约未公布，发射时间未公布",
+        "产品未实测",
+        "只有 1 条推文"
+      ],
+      "summary": "Vulcan（@usevulcan）：Robinhood Chain 按次付费 AI 计算，官号称 Launching on Pons，$VULCAN CA coming soon；2 粉。",
+      "blurb": "Vulcan，Robinhood Chain AI 计算，官号称将在 Pons 发射，CA coming soon。",
+      "whatsNew": "【R2850后 Discord 补漏】新收录：Vulcan（@usevulcan，台子/Meme）— 官号推文写 Launching on Pons；官网 FORGE LIVE、CA coming soon；2 粉。focus=false。",
+      "scores": {
+        "early": 85,
+        "actionable": 60,
+        "novelty": 62,
+        "risk": 55,
+        "overall": 68
+      }
+    },
+    {
+      "id": "rebelsonbnb",
+      "name": "The Rebels",
+      "handle": "@Rebelsonbnb",
+      "twitter": "@Rebelsonbnb",
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2850,
+      "firstSeen": "2026-12-12 12:10 CST",
+      "addedAt": "2026-12-12 12:10 CST",
+      "lastChecked": "2026-12-12 12:10 CST",
+      "updatedAt": "2026-12-12 12:10 CST",
+      "postRoundAdd": "postR2850DiscordAdds",
+      "source": "R2850 之后 Discord alpha 补漏。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d）；按 ADMISSION_RULE 本地判定。",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "BNB Chain 1,111 个赛博朋克风 NFT。X 资料写 \"1,111 cybernetic outlaws on BNB Chain. Free mint . Built different. Launching on @opensea\"。0 推，无官网，mint 时间/CA 未公布。",
+      "links": {
+        "x": "https://x.com/Rebelsonbnb",
+        "twitter": "https://x.com/Rebelsonbnb"
+      },
+      "accountCreatedCST": "2026-12-12 10:52 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "NFT",
+        "BNB Chain",
+        "free mint",
+        "OpenSea",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2850后补漏"
+      ],
+      "highlights": [
+        "官方资料自称 Free mint、Launching on @opensea",
+        "今天 10:52 CST 新建号，0 粉，极早期"
+      ],
+      "drawbacks": [
+        "0 推，只有资料简介",
+        "mint 时间、价格、官网、CA 均未公布",
+        "产品未实测"
+      ],
+      "summary": "The Rebels（@Rebelsonbnb）：BNB Chain 1,111 NFT，资料写 Free mint、Launching on OpenSea；今日建号，0 粉 0 推。",
+      "blurb": "The Rebels，BNB Chain 1,111 NFT，资料写免费 mint、将上 OpenSea。",
+      "whatsNew": "【R2850后 Discord 补漏】新收录：The Rebels（@Rebelsonbnb，打新）— 资料写 Free mint、Launching on @opensea；今日建号，0 粉 0 推。focus=false。",
+      "scores": {
+        "early": 90,
+        "actionable": 50,
+        "novelty": 45,
+        "risk": 62,
+        "overall": 63
+      }
     }
   ],
   "newThisRound": [],
