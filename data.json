@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5984,
+    "candidateCount": 5985,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 16:09 CST",
+      "lastChecked": "2026-12-12 17:03 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 28,
-      "note": "【Discord 补漏 2026-12-12 16:09 CST】R2858 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 23 卡至 15:57，backup 2 卡至 15:54，smart 0 卡（最新仍 14:10），alpha-1 3 卡至 15:54（Spidey 仍在发卡）。四频道均 passedCutoff。新收录 2：quorlot、binancestonenft。round 沿用 2858，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
-      "lastRound": 2858,
+      "cardsAfterCutoff": 26,
+      "note": "【Discord 补漏 2026-12-12 17:03 CST】R2860 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 16:56，backup 0 卡（最新仍 15:54），smart 1 卡至 16:44，alpha-1 0 卡（最新仍 15:54，Spidey 卡仍在）。四频道均 passedCutoff。新收录 1：snowglobe-nft。round 沿用 2860，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
+      "lastRound": 2860,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,9 +5758,9 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 15:57",
+        "alpha-3-new-accounts": "2026-12-12 16:56",
         "alpha-1-backup": "2026-12-12 15:54",
-        "smart-accounts-tracker": "2026-12-12 14:10",
+        "smart-accounts-tracker": "2026-12-12 16:44",
         "alpha-1": "2026-12-12 15:54"
       },
       "lastSeenUnchanged": false,
@@ -5777,16 +5777,16 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id ecb98aeb-a400-487f-bf5a-976cff21cf5e; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id b96be44a-a88f-4af6-9b82-ad8ce15151c7; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 15:57",
+        "alpha-3-new-accounts": "2026-12-12 16:56",
         "alpha-1-backup": "2026-12-12 15:54",
-        "smart-accounts-tracker": "2026-12-12 14:10",
+        "smart-accounts-tracker": "2026-12-12 16:44",
         "alpha-1": "2026-12-12 15:54"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 14:17",
+        "alpha-3-new-accounts": "2026-12-12 15:13",
         "alpha-1-backup": "2026-12-11 14:54",
         "smart-accounts-tracker": "2026-12-12 12:01",
         "alpha-1": "2026-12-12 05:31"
@@ -5804,17 +5804,17 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 23,
-        "alpha-1-backup": 2,
-        "smart-accounts-tracker": 0,
-        "alpha-1": 3
+        "alpha-3-new-accounts": 25,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 1,
+        "alpha-1": 0
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 14:55",
-        "alpha-1-backup": "2026-12-12 12:54",
+        "alpha-3-new-accounts": "2026-12-12 15:57",
+        "alpha-1-backup": "2026-12-12 15:54",
         "smart-accounts-tracker": "2026-12-12 14:10",
-        "alpha-1": "2026-12-12 14:49"
+        "alpha-1": "2026-12-12 15:54"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
       "xReadsBotConnector": 14,
@@ -80492,6 +80492,43 @@
       "wrap": false,
       "at": "2026-12-12 16:31 CST",
       "note": "R2860: 改进版批量 from: 查询覆盖 UF shard 666-715"
+    },
+    "postR2860DiscordAdds": {
+      "ids": [
+        "snowglobe-nft"
+      ],
+      "handles": [
+        "@Snowglobe_nft"
+      ],
+      "at": "2026-12-12 17:03 CST",
+      "note": "R2860 之后 Discord alpha 补漏。不改 meta.round（仍 2860），不改 meta.newThisRound。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@tickrove": "Tickrove，Robinhood Chain LP 区间策略工具，官推 16:52 CST 称 factory is live，无代币/mint/积分等可参与的早期动作，偏已上线工具，观察",
+        "@z0network": "z0，官推 12-12 08:05 CST 称 Mainnet is live，380 粉，已上主网，不收",
+        "@BNBAlphaRadar": "Binance Alpha 行情播报工具，非打新项目",
+        "@Waptickz": "个人号，回复称某币 launched with Pons",
+        "@Oxbarak": "个人号",
+        "@SangPencariNFT": "个人 NFT 号",
+        "观察复查": "Givora 仍 0 推；Binanbhy 仍无 mint 预告；schrodinger_lab 仍只有转推/回复；agodaohub、CerberuShield、QryntexHQ、TeleLaunchAI 仍 0 推；ceresrxyz、Qashlol、KA_Monsters、Fluentum、CapyaCoin 无新变化"
+      },
+      "watch": [
+        "Givora_Official",
+        "Binanbhy",
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）",
+        "CapyaCoin",
+        "QryntexHQ",
+        "TeleLaunchAI",
+        "tickrove"
+      ]
     }
   },
   "candidates": [
@@ -472866,6 +472903,71 @@
       "blurb": "222 枚极低供应，0.00104 ETH，官号已确认铸造时间。",
       "whatsNew": "发推确认 MINT IS TOMORROW，15:00 UTC，名额 24 小时内截止。",
       "dsNote": "R2860 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "id": "snowglobe-nft",
+      "name": "Snowglobe",
+      "handle": "@Snowglobe_nft",
+      "twitter": "@Snowglobe_nft",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "newThisRound": false,
+      "statusNote": "BNB Chain 2,222 个雪景球立体场景 NFT，按编号顺序 mint（无随机揭示），5 个场景，最后 68 个为 Legendary Golden Globe。bio 写 \"First mint FREE with a Binance Agent ID\"。官网 snowglobe-nft.vercel.app（https 200）顶部写 \"PREVIEW — contracts not deployed yet. Mint opens soon. Nothing on this page mints yet.\"；仅 Binance Agentic Wallet（Agent ID）可 mint，每个钱包首次 mint 免费；付费 mint 每个累计 120,000 $GLOBE。无推文，mint 时间/价格未公布，无 CA。",
+      "links": {
+        "x": "https://x.com/Snowglobe_nft",
+        "twitter": "https://x.com/Snowglobe_nft",
+        "site": "https://snowglobe-nft.vercel.app/"
+      },
+      "accountCreatedCST": "2026-12-12 16:41 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "NFT",
+        "BNB Chain",
+        "free mint",
+        "Mint opens soon",
+        "Agent ID",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2860后补漏"
+      ],
+      "highlights": [
+        "官网写 Mint opens soon、合约尚未部署，仍在 mint 前",
+        "bio 与官网均写持 Binance Agent ID 的钱包首次 mint 免费",
+        "今日 16:41 CST 建号，0 粉，0 推，极早期",
+        "被 @opensea 关注（alpha-3 16:55 卡）"
+      ],
+      "drawbacks": [
+        "只能通过 Binance Agentic Wallet / Agent ID 由 AI agent mint，普通钱包无法直接参与",
+        "官号尚无推文，mint 时间、价格、CA 未公布",
+        "与 Binance 官方关系未核实"
+      ],
+      "summary": "Snowglobe（@Snowglobe_nft）：BNB Chain 2,222 雪景球 NFT，官网写 Mint opens soon、合约未部署，Agent ID 钱包首次 mint 免费；今日建号，0 粉。",
+      "blurb": "Snowglobe，BNB Chain 2,222 雪景球 NFT，官网称 Mint opens soon，Agent ID 首次免费。",
+      "whatsNew": "【R2860后 Discord 补漏】新收录：Snowglobe（@Snowglobe_nft，打新）— 官网写 Mint opens soon；今日建号，0 粉。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 50,
+        "novelty": 45,
+        "risk": 60,
+        "overall": 62
+      },
+      "round": 2860,
+      "firstSeen": "2026-12-12 17:03 CST",
+      "addedAt": "2026-12-12 17:03 CST",
+      "lastChecked": "2026-12-12 17:03 CST",
+      "updatedAt": "2026-12-12 17:03 CST",
+      "postRoundAdd": "postR2860DiscordAdds",
+      "source": "R2860 之后 Discord alpha 补漏（17:03 CST）。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d），request_id b96be44a-a88f-4af6-9b82-ad8ce15151c7；按 ADMISSION_RULE 本地判定。"
     }
   ],
   "newThisRound": [],
@@ -472921,7 +473023,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5939,
+  "candidateCount": 5985,
   "round376Added": [
     "build-ai",
     "thankful-pad",
@@ -473141,7 +473243,7 @@
   "round493Added": [
     "catalyst-labs-x"
   ],
-  "discordPeekDeferred": true,
+  "discordPeekDeferred": false,
   "round495Added": [
     "lets-connect-card"
   ],
