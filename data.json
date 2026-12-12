@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5988,
+    "candidateCount": 5989,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5740,11 +5740,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 17:03 CST",
+      "lastChecked": "2026-12-12 18:02 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 26,
-      "note": "【Discord 补漏 2026-12-12 17:03 CST】R2860 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 16:56，backup 0 卡（最新仍 15:54），smart 1 卡至 16:44，alpha-1 0 卡（最新仍 15:54，Spidey 卡仍在）。四频道均 passedCutoff。新收录 1：snowglobe-nft。round 沿用 2860，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
-      "lastRound": 2860,
+      "cardsAfterCutoff": 32,
+      "note": "【Discord 补漏 2026-12-12 18:02 CST】R2862 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 27 卡至 17:55，backup 0 卡（最新仍 15:54），smart 5 卡至 17:43，alpha-1 0 卡（最新仍 15:54，Spidey 卡仍在）。四频道均 passedCutoff。新收录 1：hoodiebear-xbnb。round 沿用 2862，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
+      "lastRound": 2862,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5758,9 +5758,9 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 16:56",
+        "alpha-3-new-accounts": "2026-12-12 17:55",
         "alpha-1-backup": "2026-12-12 15:54",
-        "smart-accounts-tracker": "2026-12-12 16:44",
+        "smart-accounts-tracker": "2026-12-12 17:43",
         "alpha-1": "2026-12-12 15:54"
       },
       "lastSeenUnchanged": false,
@@ -5777,18 +5777,18 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id b96be44a-a88f-4af6-9b82-ad8ce15151c7; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id ac2c01e7-ac4b-4114-8d63-f48bf01cf7db; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 16:56",
+        "alpha-3-new-accounts": "2026-12-12 17:55",
         "alpha-1-backup": "2026-12-12 15:54",
-        "smart-accounts-tracker": "2026-12-12 16:44",
+        "smart-accounts-tracker": "2026-12-12 17:43",
         "alpha-1": "2026-12-12 15:54"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 15:13",
+        "alpha-3-new-accounts": "2026-12-12 16:27",
         "alpha-1-backup": "2026-12-11 14:54",
-        "smart-accounts-tracker": "2026-12-12 12:01",
+        "smart-accounts-tracker": "2026-12-12 12:41",
         "alpha-1": "2026-12-12 05:31"
       },
       "cappedByChannel": {
@@ -5804,16 +5804,16 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 25,
+        "alpha-3-new-accounts": 27,
         "alpha-1-backup": 0,
-        "smart-accounts-tracker": 1,
+        "smart-accounts-tracker": 5,
         "alpha-1": 0
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 15:57",
+        "alpha-3-new-accounts": "2026-12-12 16:56",
         "alpha-1-backup": "2026-12-12 15:54",
-        "smart-accounts-tracker": "2026-12-12 14:10",
+        "smart-accounts-tracker": "2026-12-12 16:44",
         "alpha-1": "2026-12-12 15:54"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
@@ -80556,6 +80556,45 @@
       "wrap": false,
       "at": "2026-12-12 17:31 CST",
       "note": "R2862: 改进版批量 from: 查询覆盖 UF shard 766-815"
+    },
+    "postR2862DiscordAdds": {
+      "ids": [
+        "hoodiebear-xbnb"
+      ],
+      "handles": [
+        "@HoodiebearXBNB"
+      ],
+      "at": "2026-12-12 18:02 CST",
+      "note": "R2862 之后 Discord alpha 补漏。不改 meta.round（仍 2862），不改 meta.newThisRound。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@dingit_fun": "Dingit，BNB Chain meme 发射/交易台，今日 16:51 建号，2 粉，仅一条 Hello world，官网 dingit.fun https 525 不可用，无上线/参与预告，观察",
+        "@dcVires": "Compute Substrate $CSD，11-15 建号，146 粉，讨论已有网络，非极早期打新",
+        "@FriendProof": "好友问答小应用，推文全是回复，无加密发行线索",
+        "@oasishealthapp": "消费者健康/产品安全查询应用，非加密项目",
+        "@Bee__Networking": "转推 $INK 分发，非项目官号",
+        "@AlphaDrop1": "个人号",
+        "@pilotena": "个人号",
+        "观察复查": "Givora 仍 0 推；Binanbhy 仍无 mint 预告；agodaohub、TeleLaunchAI 仍 0 推；schrodinger_lab、ceresrxyz、CerberuShield、Qashlol、KA_Monsters、Fluentum、CapyaCoin、QryntexHQ、tickrove 无新的可参与预告"
+      },
+      "watch": [
+        "Givora_Official",
+        "Binanbhy",
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）",
+        "CapyaCoin",
+        "QryntexHQ",
+        "TeleLaunchAI",
+        "tickrove",
+        "dingit_fun"
+      ]
     }
   },
   "candidates": [
@@ -473154,6 +473193,66 @@
       "blurb": "比特币知识问答 App，waitlist 开放中。",
       "whatsNew": "开放 waitlist，加入即送 3 个月 Premium 免费。",
       "dsNote": "R2862 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "status": "upcoming",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "id": "hoodiebear-xbnb",
+      "name": "HoodieBear X BNB",
+      "handle": "@HoodiebearXBNB",
+      "twitter": "@HoodiebearXBNB",
+      "chain": "BNB Chain",
+      "category": "打新",
+      "zoneHint": "打新",
+      "statusNote": "bio 写 \"3,333 HoodieBear artworks coming soon to @BNBCHAIN @Opensea\"，官号自己预告即将上线。无官网、无 CA，mint 时间/价格未公布，官号暂无推文。",
+      "links": {
+        "x": "https://x.com/HoodiebearXBNB",
+        "twitter": "https://x.com/HoodiebearXBNB"
+      },
+      "accountCreatedCST": "2026-12-12 17:18 CST",
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "tags": [
+        "打新",
+        "NFT",
+        "BNB Chain",
+        "coming soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2862后补漏"
+      ],
+      "highlights": [
+        "官号 bio 自己预告 3,333 个 HoodieBear 作品 coming soon，将上 BNB Chain 与 OpenSea",
+        "今日 17:18 CST 建号，0 粉，0 推，极早期",
+        "被 @opensea 关注（alpha-3 17:29 卡）"
+      ],
+      "drawbacks": [
+        "官号尚无推文，mint 时间、价格、官网、CA 均未公布",
+        "仅 bio 一句预告，作品与团队信息未知"
+      ],
+      "summary": "HoodieBear X BNB（@HoodiebearXBNB）：BNB Chain 3,333 个 HoodieBear NFT，bio 称 coming soon；今日建号，0 粉。",
+      "blurb": "HoodieBear X BNB，BNB Chain 3,333 NFT，bio 称 coming soon。",
+      "whatsNew": "【R2862后 Discord 补漏】新收录：HoodieBear X BNB（@HoodiebearXBNB，打新）— bio 称 3,333 HoodieBear coming soon；今日建号，0 粉。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 40,
+        "novelty": 35,
+        "risk": 65,
+        "overall": 58
+      },
+      "round": 2862,
+      "firstSeen": "2026-12-12 18:02 CST",
+      "addedAt": "2026-12-12 18:02 CST",
+      "lastChecked": "2026-12-12 18:02 CST",
+      "updatedAt": "2026-12-12 18:02 CST",
+      "postRoundAdd": "postR2862DiscordAdds",
+      "newThisRound": false,
+      "source": "R2862 之后 Discord alpha 补漏（18:02 CST）。DeepSeek 本轮 HTTP 401，执行端按 ADMISSION_RULE 原文判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key（尾号 437d），request_id ac2c01e7-ac4b-4114-8d63-f48bf01cf7db；按 ADMISSION_RULE 本地判定。"
     }
   ],
   "newThisRound": [],
@@ -473209,7 +473308,7 @@
     "farthing-pad",
     "meme-os"
   ],
-  "candidateCount": 5939,
+  "candidateCount": 5989,
   "round376Added": [
     "build-ai",
     "thankful-pad",
@@ -473429,7 +473528,7 @@
   "round493Added": [
     "catalyst-labs-x"
   ],
-  "discordPeekDeferred": true,
+  "discordPeekDeferred": false,
   "round495Added": [
     "lets-connect-card"
   ],
