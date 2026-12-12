@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 5955,
+    "candidateCount": 5957,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -5738,11 +5738,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 09:02 CST",
+      "lastChecked": "2026-12-12 10:02 CST",
       "newestCardTime": "2026-12-05 22:58",
       "cardsAfterCutoff": 22,
-      "note": "【Discord 补漏 2026-12-12 09:02 CST】R2844 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 19 卡至 08:53，backup 1 卡（realfi_co 08:24），smart 1 卡（0xSunRun 08:33），alpha-1 1 卡（realfi_co 08:13，Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：moonwalkbnb、stonklordfun。round 沿用 2844，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：ceresrxyz、CerberuShield、UNIT9TEKK、schrodinger_lab、Qashlol、_SmartFly_、limit_kenn98114（Fluentum）。",
-      "lastRound": 2844,
+      "note": "【Discord 补漏 2026-12-12 10:02 CST】R2846 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 21 卡至 09:53，backup 0 卡（最新仍 08:24），smart 2 卡至 09:51，alpha-1 1 卡（overload_xyz 09:20，已在库，Spidey 仍在发卡）。四频道均 passedCutoff。补收录 2：immortlnfts、smartfly（观察复查）。round 沿用 2846，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。观察：agodaohub、ceresrxyz、CerberuShield、schrodinger_lab、Qashlol、KA_Monsters、stampedfi、limit_kenn98114（Fluentum）。",
+      "lastRound": 2846,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5756,10 +5756,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 08:53",
+        "alpha-3-new-accounts": "2026-12-12 09:53",
         "alpha-1-backup": "2026-12-12 08:24",
-        "smart-accounts-tracker": "2026-12-12 08:33",
-        "alpha-1": "2026-12-12 08:13"
+        "smart-accounts-tracker": "2026-12-12 09:51",
+        "alpha-1": "2026-12-12 09:20"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -80058,6 +80058,48 @@
       "wrap": true,
       "at": "2026-12-12 09:31 CST",
       "note": "R2846: 改进版批量 from: 查询覆盖 UF shard 3083-3132"
+    },
+    "postR2846DiscordAdds": {
+      "ids": [
+        "immortlnfts",
+        "smartfly"
+      ],
+      "handles": [
+        "@immortlnfts",
+        "@_SmartFly_"
+      ],
+      "at": "2026-12-12 10:02 CST",
+      "note": "R2846 之后 Discord alpha 补漏。不改 meta.round（仍 2846），不改 meta.newThisRound。新卡 newThisRound=false。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "watch": [
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "stampedfi",
+        "limit_kenn98114（Fluentum）"
+      ],
+      "notAdmitted": {
+        "@UNIT9TEKK": "官帖 09:36 CST 称 UNIT9 is officially live on Robinhood Chain 并给出 $UNIT9 CA，已发币上线，不收",
+        "@agodaohub": "今日建号 0 粉 0 推，仅 bio 描述 AI 交易 agent，无官号预告，观察",
+        "@futairchy": "09-26 建号，唯一一条是回复，无项目线索，不收",
+        "@KA_Monsters": "NFT 合集，唯一推文只介绍画师，无 mint/发售线索，观察",
+        "@stampedfi": "Solana meme 社交交易站，交易按邀请分批开放，11-05 建号，无可读推文，观察",
+        "@schrodinger_lab": "bio 写 BTC Cat holders claim FREE keycards，但本号仍只有转推与回复 Hi；库内已有 schrodinger-cats，观察",
+        "@ceresrxyz": "仍只有 gossiping.，观察",
+        "@CerberuShield": "仍 0 推，观察",
+        "@Qashlol": "仍只有 Payments for the quantum era.，观察",
+        "@Heroraidofficia": "浏览器游戏，不收",
+        "@KoinXpay": "P2P 推广号，不收",
+        "@overload_xyz": "已在库 overload-xyz",
+        "@Leewayicu": "已在库",
+        "@davis7": "YouTuber/KOL，不收",
+        "@limit_kenn98114": "Fluentum 实验链测试网，偏基础设施，观察"
+      }
     }
   },
   "candidates": [
@@ -470786,6 +470828,130 @@
       "blurb": "极早期多链发射台，预售进行中，可参与。",
       "whatsNew": "12-12 宣布 $PHEW 预售开启，预售价 $0.012。",
       "dsNote": "R2845 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "immortlnfts",
+      "name": "Immortal",
+      "handle": "@immortlnfts",
+      "twitter": "@immortlnfts",
+      "status": "live",
+      "chain": "Solana",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "source": "R2846 之后 Discord alpha 补漏。Discord #alpha-3-new-accounts 2026-12-12 09:25 CST，New follower of @opensea 卡。按 ADMISSION_RULE：有项目官方推特，官号 09:23 CST 自己发帖 \"Immortal Studio is live on Solana\"，极早期仍可参与。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "自称首个 NFT + memecoin 发射台：每个整币同时是一个独特 NFT。官帖 09:23 CST：\"Immortal Studio is live on Solana\"，可命名币、选角色和 art seed，供应量 10,000，签一次把 10,000 枚币全部拿到钱包且之后永久不能再增发。bio 自称 \"Backed by @OpenSea developers\"，未核验。无官网、无 CA。",
+      "links": {
+        "x": "https://x.com/immortlnfts",
+        "twitter": "https://x.com/immortlnfts"
+      },
+      "accountCreatedCST": "2026-12-12 08:20 CST",
+      "followers": 1,
+      "xFollowers": 1,
+      "tags": [
+        "台子/Meme",
+        "发射台",
+        "NFT",
+        "memecoin",
+        "Solana",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "R2846后补漏"
+      ],
+      "highlights": [
+        "官号自己发帖称 Immortal Studio is live on Solana，可直接创建币",
+        "玩法特别：每个整币同时是一个独特 NFT，固定 10,000 供应、签一次后永久不能增发",
+        "今日 08:20 CST 新建号，1 粉"
+      ],
+      "drawbacks": [
+        "无官网、无 CA",
+        "\"Backed by @OpenSea developers\" 为自称，未核验",
+        "产品未实测"
+      ],
+      "summary": "Immortal（@immortlnfts）：Solana 上 NFT + memecoin 发射台，每个整币同时是独特 NFT；官号称 Immortal Studio is live on Solana；今日新号 1 粉。",
+      "blurb": "Immortal，Solana NFT+memecoin 发射台，Studio 已上线。",
+      "whatsNew": "【R2846后 Discord 补漏】补收录：Immortal（@immortlnfts，台子/Meme）— Solana NFT+memecoin 发射台，官号称 Studio is live on Solana；今日新号 1 粉。focus=false。",
+      "scores": {
+        "early": 92,
+        "actionable": 62,
+        "novelty": 62,
+        "risk": 64,
+        "overall": 67
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2846,
+      "firstSeen": "2026-12-12 10:02 CST",
+      "addedAt": "2026-12-12 10:02 CST",
+      "lastChecked": "2026-12-12 10:02 CST",
+      "updatedAt": "2026-12-12 10:02 CST",
+      "postRoundAdd": "postR2846DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定。"
+    },
+    {
+      "id": "smartfly",
+      "name": "SmartFly",
+      "handle": "@_SmartFly_",
+      "twitter": "@_SmartFly_",
+      "status": "upcoming",
+      "chain": "Robinhood Chain",
+      "category": "台子/Meme",
+      "zoneHint": "台子/Meme",
+      "source": "R2846 之后 Discord alpha 补漏。前轮观察名单复查（ADMISSION_RULE：观察名单每轮重新判断；官号自己发了 coming soon/landing soon 类预告的早期项目照样收录）。官号 12-01 发帖 \"SmartFly is landing soon. Stay close.\"。链取自官网 smartfly.wtf \"OUR NEXT DESTINATION Robinhood Chain\"。DeepSeek 本轮 HTTP 401，执行端按该规则本地判定，dsFallback=true。不改 meta.round，不改 meta.newThisRound。",
+      "statusNote": "蜜蜂主题项目。官帖 2026-12-01 18:01 CST：\"Something is buzzing... A new project is about to take flight. Sharp. Fast. Smart. SmartFly is landing soon. Stay close.\" 官网 smartfly.wtf 可打开，写 \"THE HIVE IS FORMING\"、\"Join the hive\"、\"OUR NEXT DESTINATION Robinhood Chain\"。无 CA、无发射钟点；之后无新推文。",
+      "links": {
+        "x": "https://x.com/_SmartFly_",
+        "twitter": "https://x.com/_SmartFly_",
+        "website": "https://smartfly.wtf"
+      },
+      "accountCreatedCST": "2026-09-13 12:50 CST",
+      "followers": 4,
+      "xFollowers": 4,
+      "tags": [
+        "台子/Meme",
+        "meme",
+        "蜜蜂",
+        "Robinhood Chain",
+        "landing soon",
+        "极早期",
+        "有官推",
+        "discord-alpha",
+        "观察复查",
+        "R2846后补漏"
+      ],
+      "highlights": [
+        "官号 12-01 自己预告 SmartFly is landing soon",
+        "官网 smartfly.wtf 可打开，写 THE HIVE IS FORMING、Join the hive，下一站 Robinhood Chain",
+        "4 粉，仍很早期"
+      ],
+      "drawbacks": [
+        "无 CA、无发射钟点，预告后 11 天无新推文",
+        "2026-09-13 建号，不算全新号",
+        "具体玩法/是否发币未说明"
+      ],
+      "summary": "SmartFly（@_SmartFly_）：蜜蜂主题项目，官网指向 Robinhood Chain；官号 12-01 预告 landing soon；4 粉。",
+      "blurb": "SmartFly，蜜蜂主题，官号预告 landing soon，官网指向 Robinhood Chain。",
+      "whatsNew": "【R2846后 Discord 补漏】观察复查补收录：SmartFly（@_SmartFly_，台子/Meme）— 官号 12-01 预告 landing soon；官网 smartfly.wtf 指向 Robinhood Chain；4 粉。focus=false。",
+      "scores": {
+        "early": 70,
+        "actionable": 40,
+        "novelty": 45,
+        "risk": 66,
+        "overall": 50
+      },
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": false,
+      "round": 2846,
+      "firstSeen": "2026-12-12 10:02 CST",
+      "addedAt": "2026-12-12 10:02 CST",
+      "lastChecked": "2026-12-12 10:02 CST",
+      "updatedAt": "2026-12-12 10:02 CST",
+      "postRoundAdd": "postR2846DiscordAdds",
+      "dsNote": "dsFallback=true：deepseek-flash 返回 401 invalid api key；按 ADMISSION_RULE 本地判定。"
     }
   ],
   "newThisRound": [],
