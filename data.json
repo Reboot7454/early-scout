@@ -5746,11 +5746,11 @@
     "discordAlphaPeek": {
       "deferred": false,
       "lastSeen": "2026-12-05 22:58",
-      "lastChecked": "2026-12-12 13:08 CST",
+      "lastChecked": "2026-12-12 14:08 CST",
       "newestCardTime": "2026-12-05 22:58",
-      "cardsAfterCutoff": 22,
-      "note": "【Discord 补漏 2026-12-12 13:08 CST】R2852 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 22 卡至 12:57，backup 1 卡至 12:54（@mETHmarkets，$METH 已发射，不收），smart 2 卡至 12:41（@RentCoinPump 已在库；@BagworkerLayer 代币已发，不收），alpha-1 3 卡至 12:49（Spidey 仍在发卡）。四频道均 passedCutoff。新收录 2：buidigang（打新）、elyrafund（台子/Meme，前轮观察）。round 沿用 2852，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
-      "lastRound": 2852,
+      "cardsAfterCutoff": 33,
+      "note": "【Discord 补漏 2026-12-12 14:08 CST】R2854 之后。loginOk=true。增量读取各自 lastSeen 之后：alpha-3 25 卡至 13:57，backup 0 卡（最新仍 12:54），smart 7 卡至 14:01，alpha-1 1 卡至 13:05（Spidey 仍在发卡）。四频道均 passedCutoff。新收录 0。round 沿用 2854，不改 meta.newThisRound。dsFallback=true（DeepSeek 401）。",
+      "lastRound": 2854,
       "discordPeekDeferred": false,
       "didNotOpenBrowser": false,
       "loginOk": true,
@@ -5764,10 +5764,10 @@
       "spideyPosting": true,
       "gapIncomplete": true,
       "lastSeenByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 12:57",
+        "alpha-3-new-accounts": "2026-12-12 13:57",
         "alpha-1-backup": "2026-12-12 12:54",
-        "smart-accounts-tracker": "2026-12-12 12:41",
-        "alpha-1": "2026-12-12 12:49"
+        "smart-accounts-tracker": "2026-12-12 14:01",
+        "alpha-1": "2026-12-12 13:05"
       },
       "lastSeenUnchanged": false,
       "cardsRead": 217,
@@ -5783,19 +5783,19 @@
       "priorUnfilledRangesOutOfScope": true,
       "spideyResumedAlpha1": true,
       "dsFallback": true,
-      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id a2414e39-7212-4ee0-b396-0abf130e64cc; local fallback per ADMISSION_RULE",
+      "dsUsage": "DeepSeek deepseek-flash HTTP 401 invalid api key (tail 437d), request_id e1e7c92b-091e-4fae-9a62-9c74af9f0f1d; local fallback per ADMISSION_RULE",
       "scannedAtCST": "2026-12-05 23:02",
       "newestByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 12:57",
+        "alpha-3-new-accounts": "2026-12-12 13:57",
         "alpha-1-backup": "2026-12-12 12:54",
-        "smart-accounts-tracker": "2026-12-12 12:41",
-        "alpha-1": "2026-12-12 12:49"
+        "smart-accounts-tracker": "2026-12-12 14:01",
+        "alpha-1": "2026-12-12 13:05"
       },
       "oldestReachedByChannel": {
-        "alpha-3-new-accounts": "2026-12-12 06:55",
-        "alpha-1-backup": "2026-12-11 11:54",
-        "smart-accounts-tracker": "2026-12-12 05:11",
-        "alpha-1": "2026-12-12 01:20"
+        "alpha-3-new-accounts": "2026-12-12 12:05",
+        "alpha-1-backup": "2026-12-11 12:39",
+        "smart-accounts-tracker": "2026-12-12 09:51",
+        "alpha-1": "2026-12-12 04:19"
       },
       "cappedByChannel": {
         "alpha-3-new-accounts": false,
@@ -5810,20 +5810,20 @@
         "alpha-1": true
       },
       "countsByChannel": {
-        "alpha-3-new-accounts": 22,
-        "alpha-1-backup": 1,
-        "smart-accounts-tracker": 2,
-        "alpha-1": 3
+        "alpha-3-new-accounts": 25,
+        "alpha-1-backup": 0,
+        "smart-accounts-tracker": 7,
+        "alpha-1": 1
       },
       "cardsReadApprox": 217,
       "lastSeenByChannelCutoff": {
-        "alpha-3-new-accounts": "2026-12-12 07:59",
-        "alpha-1-backup": "2026-12-12 05:39",
-        "smart-accounts-tracker": "2026-12-12 06:45",
-        "alpha-1": "2026-12-12 05:53"
+        "alpha-3-new-accounts": "2026-12-12 12:57",
+        "alpha-1-backup": "2026-12-12 12:54",
+        "smart-accounts-tracker": "2026-12-12 12:41",
+        "alpha-1": "2026-12-12 12:49"
       },
       "newUnfilledGap": "none; all four channels passedCutoff=true and capped=false on this hourly incremental pass (no new unfilled range from oldestReached back to this run's cutoff)",
-      "xReadsBotConnector": 7,
+      "xReadsBotConnector": 14,
       "xReadsNote": "Grok Bot public X connector only (1 getUsersByUsernames for VeilVault_PQ/Qshift100/KitsuSocietyRH/sentry_exchange/HeyBuildAI, 1 getUsersPosts for sentry_exchange). early-scout x_budget not used. VeilVault_PQ, Qshift100 and KitsuSocietyRH had 0 posts, so no posts fetch for them.",
       "pendingNextCard": null,
       "backfill20261209": {
@@ -5921,7 +5921,7 @@
         "cardRound": 2700,
         "metaRoundUnchanged": true
       },
-      "notify": true
+      "notify": false
     },
     "round239Added": [
       "tsunamilaunch",
@@ -80326,6 +80326,34 @@
       "wrap": false,
       "at": "2026-12-12 13:31 CST",
       "note": "R2854: 改进版批量 from: 查询覆盖 UF shard 366-415"
+    },
+    "postR2854DiscordAdds": {
+      "ids": [],
+      "handles": [],
+      "at": "2026-12-12 14:08 CST",
+      "note": "R2854 之后 Discord alpha 补漏。0 新收录。不改 meta.round（仍 2854），不改 meta.newThisRound（仍为 R2854 的 7 个）。",
+      "admissionRuleApplied": true,
+      "dsCalled": true,
+      "dsFallback": true,
+      "notAdmitted": {
+        "@archvarn_org": "AI coding agent，13:56 CST 置顶 $ARCV is live on pons，已发币上线",
+        "@DotFieldBnb": "2026-11-18 建号，$DOT 12-03 已上市/12-08 称 LIVE，老项目",
+        "@blastisles": "P2E 游戏，已运营",
+        "@CoinStock888": "社区号，非独立早期项目",
+        "@CalypsoMeme": "$CALYPSO 已在 Solana 上线",
+        "其余": "个人号或库内已有"
+      },
+      "watch": [
+        "Givora_Official",
+        "Binanbhy",
+        "agodaohub",
+        "ceresrxyz",
+        "CerberuShield",
+        "schrodinger_lab",
+        "Qashlol",
+        "KA_Monsters",
+        "limit_kenn98114（Fluentum）"
+      ]
     }
   },
   "candidates": [
@@ -472511,7 +472539,7 @@
   "round493Added": [
     "catalyst-labs-x"
   ],
-  "discordPeekDeferred": true,
+  "discordPeekDeferred": false,
   "round495Added": [
     "lets-connect-card"
   ],
