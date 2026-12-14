@@ -210,7 +210,7 @@ KW_THIN_IMPROVED = {
     "Tape/电路": '(TapeOut OR TapeAI OR 电路NFT OR bitcointapes OR Blonskr OR Tapefi) -is:retweet',
     "GIWA": '(GIWA OR GIWA_by_Upbit) (mint OR launch OR fair OR testnet OR soon) -is:retweet',
     "DogeEVM": '(DogeEVM OR DogeOS OR "Doge EVM") (mint OR launch OR testnet OR soon) -is:retweet',
-    "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "BTC launchpad" OR "Bitcoin fair") (mint OR soon OR launch OR waitlist) -is:retweet',
+    "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "RGB token" OR "RGB launchpad" OR "RGB asset" OR Alkanes OR "Runes launchpad" OR "BTC launchpad" OR "Bitcoin fair" OR "Bitcoin meme") (mint OR curve OR launch OR soon OR waitlist) -is:retweet',
     "Starknet": 'Starknet (mint OR launchpad OR fairlaunch OR "coming soon" OR testnet) -is:retweet',
 }
 
