@@ -42,7 +42,7 @@ EVM_RPCS = {
     "ethereum": ["https://ethereum.publicnode.com", "https://rpc.ankr.com/eth"],
     "base": ["https://base.publicnode.com", "https://mainnet.base.org"],
     "ink": ["https://rpc-gel.inkonchain.com", "https://ink.drpc.org"],
-    "robinhood": ["https://rpc.robinhood.xyz", "https://robinhood-chain.drpc.org"],
+    "robinhood": ["https://rpc.mainnet.chain.robinhood.com/", "https://rpc.testnet.chain.robinhood.com"],
 }
 REPO_SLUG = "Reboot7454/early-scout"
 SECRETS_FILE = Path.home() / ".early_scout_secrets.json"
