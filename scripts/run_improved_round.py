@@ -154,11 +154,22 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
     for rel in rel_files:
         raw = (root / rel).read_bytes().replace(b"\r\n", b"\n")
         b64 = base64.b64encode(raw).decode("ascii")
-        rb = requests.post(f"{base}/git/blobs", headers=hdrs, json={"content": b64, "encoding": "base64"}, timeout=60)
-        rb.raise_for_status()
+        last_exc = None
+        for attempt in range(3):
+            try:
+                rb = requests.post(f"{base}/git/blobs", headers=hdrs, json={"content": b64, "encoding": "base64"}, timeout=120)
+                rb.raise_for_status()
+                last_exc = None
+                break
+            except requests.RequestException as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(2 * (attempt + 1))
+        if last_exc is not None:
+            raise last_exc
         tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": rb.json()["sha"]})
 
-    rt = requests.post(f"{base}/git/trees", headers=hdrs, json={"base_tree": base_tree, "tree": tree_items}, timeout=30)
+    rt = requests.post(f"{base}/git/trees", headers=hdrs, json={"base_tree": base_tree, "tree": tree_items}, timeout=60)
     rt.raise_for_status()
     rc = requests.post(
         f"{base}/git/commits",
@@ -169,11 +180,11 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
             "parents": [parent_sha],
             "author": {"name": "Reboot7454", "email": "reboot7454@users.noreply.github.com"},
         },
-        timeout=20,
+        timeout=30,
     )
     rc.raise_for_status()
     new_sha = rc.json()["sha"]
-    rp = requests.patch(f"{base}/git/refs/heads/main", headers=hdrs, json={"sha": new_sha, "force": False}, timeout=20)
+    rp = requests.patch(f"{base}/git/refs/heads/main", headers=hdrs, json={"sha": new_sha, "force": False}, timeout=30)
     rp.raise_for_status()
     (root / ".remote_head_sha").write_text(new_sha, encoding="utf-8")
     return new_sha
