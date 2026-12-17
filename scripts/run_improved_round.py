@@ -169,12 +169,25 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
             raise last_exc
         tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": rb.json()["sha"]})
 
-    rt = requests.post(f"{base}/git/trees", headers=hdrs, json={"base_tree": base_tree, "tree": tree_items}, timeout=60)
-    rt.raise_for_status()
-    rc = requests.post(
+    def _post_or_patch_retry(method: str, url: str, payload: dict, timeout: int = 60) -> requests.Response:
+        last_exc = None
+        for attempt in range(4):
+            try:
+                resp = requests.request(method, url, headers=hdrs, json=payload, timeout=timeout)
+                resp.raise_for_status()
+                return resp
+            except requests.RequestException as exc:
+                last_exc = exc
+                if attempt < 3:
+                    time.sleep(2 * (attempt + 1))
+        assert last_exc is not None
+        raise last_exc
+
+    rt = _post_or_patch_retry("POST", f"{base}/git/trees", {"base_tree": base_tree, "tree": tree_items}, timeout=60)
+    rc = _post_or_patch_retry(
+        "POST",
         f"{base}/git/commits",
-        headers=hdrs,
-        json={
+        {
             "message": message,
             "tree": rt.json()["sha"],
             "parents": [parent_sha],
@@ -182,10 +195,8 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
         },
         timeout=30,
     )
-    rc.raise_for_status()
     new_sha = rc.json()["sha"]
-    rp = requests.patch(f"{base}/git/refs/heads/main", headers=hdrs, json={"sha": new_sha, "force": False}, timeout=30)
-    rp.raise_for_status()
+    _post_or_patch_retry("PATCH", f"{base}/git/refs/heads/main", {"sha": new_sha, "force": False}, timeout=30)
     (root / ".remote_head_sha").write_text(new_sha, encoding="utf-8")
     return new_sha
 
