@@ -696,7 +696,8 @@
     const focusClass = focus ? "card-focus" : "";
     const hasFlag = Boolean(flagClass);
     const x = twitterUrl(c);
-    const site = c.links?.site;
+    const site = c.links?.site || c.links?.website || c.links?.github || "";
+    const ghUrl = c.links?.github || "";
     const riskLevelKey = String(c.riskLevel || "medium");
     // Dedup: category chip already shows zone name; never repeat it (or PLATFORM_CATS aliases) as extra tags.
     const extraTags = (c.tags || [])
@@ -760,6 +761,7 @@
           ${favBtnHtml(c.id)}
           <a class="btn ${x ? "" : "disabled"}" href="${x || "#"}" target="_blank" rel="noopener noreferrer">${xIcon()} X</a>
           <a class="btn ${site ? "" : "disabled"}" href="${site || "#"}" target="_blank" rel="noopener noreferrer">${siteIcon()} 官网</a>
+          ${ghUrl ? `<a class="btn" href="${escapeHtml(ghUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ""}
         </div>
       </article>
     `;
@@ -823,9 +825,11 @@
     return "";
   }
 
-  /** Hard gate: a card is visible only with a real X/Twitter profile URL. */
+  /** Hard gate: visible with X/Twitter, OR a mining card with a real GitHub/website link. */
   function hasTwitter(c) {
-    return Boolean(twitterUrl(c));
+    if (twitterUrl(c)) return true;
+    const links = (c && c.links) || {};
+    return Boolean(c && c.category === "挖矿" && (links.site || links.website || links.github));
   }
 
   function passesShared(c) {
