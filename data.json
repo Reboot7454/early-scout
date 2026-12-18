@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "早期打新雷达",
-    "updated": "2026-12-19 00:19 CST",
+    "updated": "2026-12-19 00:21 CST",
     "timezone": "Asia/Shanghai",
     "disclaimer": "高风险·非投资建议",
     "source": "x-radar",
@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 6559,
+    "candidateCount": 6562,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -2566,7 +2566,10 @@
       "armaxcoin-armx",
       "veinium-vnm",
       "panopt-coin-pnpt",
-      "sphragis"
+      "sphragis",
+      "nostro",
+      "rime",
+      "camo-camo-coin"
     ],
     "round125Added": [
       "earthlings-vittoria",
@@ -11773,7 +11776,7 @@
       "aura-nodes",
       "ink-pixel-ghosts"
     ],
-    "updatedAt": "2026-12-19 00:19 CST",
+    "updatedAt": "2026-12-19 00:21 CST",
     "lastRun": "2026-12-05 13:44 CST",
     "round351Added": [
       "aao-pad",
@@ -507831,6 +507834,173 @@
       "summary": "独立PoW L1链，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与命令行钱包",
       "blurb": "Sphragis：独立PoW L1链，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与命令行钱包",
       "whatsNew": "安装CLI后运行 sphragis mine --network mainnet 挖矿，或 sphragis node ",
+      "dsNote": "pow-github-radar+deepseek-flash"
+    },
+    {
+      "id": "nostro",
+      "name": "Nostro",
+      "handle": "@NostroPQ",
+      "twitter": "@NostroPQ",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": true,
+      "round": 3161,
+      "firstSeen": "2026-12-19 00:20 CST",
+      "addedAt": "2026-12-19 00:20 CST",
+      "lastChecked": "2026-12-19 00:20 CST",
+      "updatedAt": "2026-12-19 00:20 CST",
+      "source": "GitHub",
+      "chain": "后量子L1",
+      "category": "挖矿",
+      "zoneHint": "挖矿",
+      "status": "upcoming",
+      "statusNote": "独立PoW L1测试网，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与终端钱包",
+      "links": {
+        "x": "https://x.com/NostroPQ",
+        "twitter": "https://x.com/NostroPQ",
+        "site": "https://nostro-5x7.pages.dev",
+        "website": "https://nostro-5x7.pages.dev",
+        "github": "https://github.com/NostroPQ/nostro-chain"
+      },
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "scores": {
+        "early": 75,
+        "actionable": 67,
+        "novelty": 68,
+        "risk": 58,
+        "overall": 62
+      },
+      "tags": [
+        "挖矿",
+        "后量子L1",
+        "GitHub"
+      ],
+      "highlights": [
+        "独立PoW L1测试网，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与终端钱包",
+        "安装CLI后运行 nostro mine <地址> 挖测试币，或 nostro node --public 跑全节点"
+      ],
+      "drawbacks": [
+        "仅测试网，节点通信未加密，代码无外部审计，勿投入真实资产"
+      ],
+      "whyWatch": "独立PoW L1测试网，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与终端钱包",
+      "background": "GitHub 捕获 | 语言: JavaScript | Stars: 0 | 安装CLI后运行 nostro mine <地址> 挖测试币，或 nostro node --public 跑全节点",
+      "risk": "仅测试网，节点通信未加密，代码无外部审计，勿投入真实资产",
+      "summary": "独立PoW L1测试网，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与终端钱包",
+      "blurb": "Nostro：独立PoW L1测试网，每笔支付需ML-DSA-65与SLH-DSA双后量子签名，含节点、矿工与终端钱包",
+      "whatsNew": "安装CLI后运行 nostro mine <地址> 挖测试币，或 nostro node --public 跑全节点",
+      "dsNote": "pow-github-radar+deepseek-flash"
+    },
+    {
+      "id": "rime",
+      "name": "Rime",
+      "handle": "",
+      "twitter": "",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": false,
+      "newThisRound": true,
+      "round": 3161,
+      "firstSeen": "2026-12-19 00:20 CST",
+      "addedAt": "2026-12-19 00:20 CST",
+      "lastChecked": "2026-12-19 00:20 CST",
+      "updatedAt": "2026-12-19 00:20 CST",
+      "source": "GitHub",
+      "chain": "后量子L1",
+      "category": "挖矿",
+      "zoneHint": "挖矿",
+      "status": "upcoming",
+      "statusNote": "Rust 编写的抗量子 PoW UTXO 链，RandomX 挖矿，默认 Vault 地址需 ML-DSA-65 与 SLH-DSA-128s 双签名",
+      "links": {
+        "site": "https://rime.network",
+        "website": "https://rime.network",
+        "github": "https://github.com/rime-network/rime"
+      },
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "scores": {
+        "early": 84,
+        "actionable": 77,
+        "novelty": 78,
+        "risk": 58,
+        "overall": 72
+      },
+      "tags": [
+        "挖矿",
+        "后量子L1",
+        "GitHub"
+      ],
+      "highlights": [
+        "Rust 编写的抗量子 PoW UTXO 链，RandomX 挖矿，默认 Vault 地址需 ML-DSA-65 与 SLH-DSA-128s 双签名",
+        "cargo build --release 后 rime new miner.wallet，再 rime node --peer seed.rime.network:9333 --mine 挖矿"
+      ],
+      "drawbacks": [
+        "T0 测试网可能重置、币无价值、代码未审计，勿投入真实资产"
+      ],
+      "whyWatch": "Rust 编写的抗量子 PoW UTXO 链，RandomX 挖矿，默认 Vault 地址需 ML-DSA-65 与 SLH-DSA-128s 双签名",
+      "background": "GitHub 捕获 | 语言: Rust | Stars: 0 | cargo build --release 后 rime new miner.wallet，再 rime node --peer seed.rime.network:9333 --mine 挖矿",
+      "risk": "T0 测试网可能重置、币无价值、代码未审计，勿投入真实资产",
+      "summary": "Rust 编写的抗量子 PoW UTXO 链，RandomX 挖矿，默认 Vault 地址需 ML-DSA-65 与 SLH-DSA-128s 双签名",
+      "blurb": "Rime：Rust 编写的抗量子 PoW UTXO 链，RandomX 挖矿，默认 Vault 地址需 ML-DSA-6",
+      "whatsNew": "cargo build --release 后 rime new miner.wallet，再 rime node --",
+      "dsNote": "pow-github-radar+deepseek-flash"
+    },
+    {
+      "id": "camo-camo-coin",
+      "name": "CAMO (Camo Coin)",
+      "handle": "",
+      "twitter": "",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": false,
+      "newThisRound": true,
+      "round": 3161,
+      "firstSeen": "2026-12-19 00:20 CST",
+      "addedAt": "2026-12-19 00:20 CST",
+      "lastChecked": "2026-12-19 00:20 CST",
+      "updatedAt": "2026-12-19 00:20 CST",
+      "source": "GitHub",
+      "chain": "PoW矿币",
+      "category": "挖矿",
+      "zoneHint": "挖矿",
+      "status": "upcoming",
+      "statusNote": "基于Monero的RandomX CPU挖矿币，2026年12月15日上线，配套自研Stratum矿池（1%费、PPLNS、免注册）",
+      "links": {
+        "site": "https://github.com/niang951-cmd/camo-pool",
+        "website": "https://github.com/niang951-cmd/camo-pool",
+        "github": "https://github.com/niang951-cmd/camo-pool"
+      },
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "scores": {
+        "early": 75,
+        "actionable": 67,
+        "novelty": 68,
+        "risk": 58,
+        "overall": 62
+      },
+      "tags": [
+        "挖矿",
+        "PoW矿币",
+        "GitHub"
+      ],
+      "highlights": [
+        "基于Monero的RandomX CPU挖矿币，2026年12月15日上线，配套自研Stratum矿池（1%费、PPLNS、免注册）",
+        "用XMRig连矿池stratum地址挖矿，或克隆仓库自建节点/矿池"
+      ],
+      "drawbacks": [
+        "新币无历史与流动性，矿池为个人运营，IPv4隧道地址常变"
+      ],
+      "whyWatch": "基于Monero的RandomX CPU挖矿币，2026年12月15日上线，配套自研Stratum矿池（1%费、PPLNS、免注册）",
+      "background": "GitHub 捕获 | 语言: Python | Stars: 0 | 用XMRig连矿池stratum地址挖矿，或克隆仓库自建节点/矿池",
+      "risk": "新币无历史与流动性，矿池为个人运营，IPv4隧道地址常变",
+      "summary": "基于Monero的RandomX CPU挖矿币，2026年12月15日上线，配套自研Stratum矿池（1%费、PPLNS、免注册）",
+      "blurb": "CAMO (Camo Coin)：基于Monero的RandomX CPU挖矿币，2026年12月15日上线，配套自研S",
+      "whatsNew": "用XMRig连矿池stratum地址挖矿，或克隆仓库自建节点/矿池",
       "dsNote": "pow-github-radar+deepseek-flash"
     }
   ],
