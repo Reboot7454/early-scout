@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "早期打新雷达",
-    "updated": "2026-12-21 16:29 CST",
+    "updated": "2026-12-21 16:45 CST",
     "timezone": "Asia/Shanghai",
     "disclaimer": "高风险·非投资建议",
     "source": "x-radar",
@@ -1055,7 +1055,7 @@
       "programmablehq"
     ],
     "round61Added": [],
-    "candidateCount": 6730,
+    "candidateCount": 6731,
     "round62Added": [
       "the-vault-rh"
     ],
@@ -2550,7 +2550,9 @@
     "round124Added": [
       "hoodtrons"
     ],
-    "newThisRound": [],
+    "newThisRound": [
+      "sanctum"
+    ],
     "round125Added": [
       "earthlings-vittoria",
       "super-monkey",
@@ -11757,7 +11759,7 @@
       "aura-nodes",
       "ink-pixel-ghosts"
     ],
-    "updatedAt": "2026-12-21T16:29:05.613919+08:00",
+    "updatedAt": "2026-12-21 16:45 CST",
     "lastRun": "2026-12-05 13:44 CST",
     "round351Added": [
       "aao-pad",
@@ -518651,6 +518653,63 @@
       "blurb": "极早期 AI 项目，官号首条推文 Hello World，官网已上线。",
       "whatsNew": "官号发布 Hello World，品牌首次亮相。",
       "dsNote": "R3288 ADMISSION_RULE+deepseek-flash+enforce_after_ds"
+    },
+    {
+      "id": "sanctum",
+      "name": "SANCTUM",
+      "handle": "@sanctum_chain",
+      "twitter": "@sanctum_chain",
+      "focus": false,
+      "lzVerified": false,
+      "hasTwitter": true,
+      "newThisRound": true,
+      "round": 3290,
+      "firstSeen": "2026-12-21 16:45 CST",
+      "addedAt": "2026-12-21 16:45 CST",
+      "lastChecked": "2026-12-21 16:45 CST",
+      "updatedAt": "2026-12-21 16:45 CST",
+      "source": "GitHub",
+      "chain": "后量子L1",
+      "category": "挖矿",
+      "zoneHint": "挖矿",
+      "status": "upcoming",
+      "statusNote": "隐私PoW链：Argon2id挖矿，环签名16环隐藏发送方，一次性密钥+ML-KEM-768后量子地址，Pedersen承诺隐藏金额，测试网阶段",
+      "links": {
+        "x": "https://x.com/sanctum_chain",
+        "twitter": "https://x.com/sanctum_chain",
+        "site": "https://sanctumchain.network",
+        "website": "https://sanctumchain.network",
+        "github": "https://github.com/SanctumQchain/sanctum"
+      },
+      "followers": 0,
+      "xFollowers": 0,
+      "xTweets": 0,
+      "scores": {
+        "early": 80,
+        "actionable": 73,
+        "novelty": 74,
+        "risk": 58,
+        "overall": 68
+      },
+      "tags": [
+        "挖矿",
+        "后量子L1",
+        "GitHub"
+      ],
+      "highlights": [
+        "隐私PoW链：Argon2id挖矿，环签名16环隐藏发送方，一次性密钥+ML-KEM-768后量子地址，Pedersen承诺隐藏金额，测试网阶段",
+        "npm install后npm start跑节点自带矿工，或用tools/miner.mjs连节点挖矿，PEER跟随他人节点"
+      ],
+      "drawbacks": [
+        "测试网、0星新项目，发送方仍依赖椭圆曲线，无审计，勿投真金"
+      ],
+      "whyWatch": "隐私PoW链：Argon2id挖矿，环签名16环隐藏发送方，一次性密钥+ML-KEM-768后量子地址，Pedersen承诺隐藏金额，测试网阶段",
+      "background": "GitHub 捕获 | 语言: JavaScript | Stars: 0 | npm install后npm start跑节点自带矿工，或用tools/miner.mjs连节点挖矿，PEER跟随他人节点",
+      "risk": "测试网、0星新项目，发送方仍依赖椭圆曲线，无审计，勿投真金",
+      "summary": "隐私PoW链：Argon2id挖矿，环签名16环隐藏发送方，一次性密钥+ML-KEM-768后量子地址，Pedersen承诺隐藏金额，测试网阶段",
+      "blurb": "SANCTUM：隐私PoW链：Argon2id挖矿，环签名16环隐藏发送方，一次性密钥+ML-KEM-768后量子地址，",
+      "whatsNew": "npm install后npm start跑节点自带矿工，或用tools/miner.mjs连节点挖矿，PEER跟随他人",
+      "dsNote": "pow-github-radar+deepseek-flash"
     }
   ],
   "newThisRound": [],
