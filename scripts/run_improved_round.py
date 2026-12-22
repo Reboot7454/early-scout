@@ -1264,9 +1264,11 @@ def main() -> int:
     summary_out = {
         "round": round_n,
         "at": now_str,
-        "provider": "getxapi (batched)",
+        "provider": client.stats().get("provider", "twxapi -> getxapi"),
+        "providerStats": client.stats(),
         "balanceBefore": bal_before,
         "balanceAfter": bal_after,
+        "twxCreditsRemaining": me1.get("twx_credits_remaining"),
         "spendUsdEst": round(client.spend_usd, 4),
         "clientCalls": client.calls,
         "readStats": read_stats,
