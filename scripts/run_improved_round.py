@@ -131,8 +131,62 @@ def merge_remote_head_into_local(root: Path, live_sha: str, round_n: int) -> tup
     return merged_ids, slim_cnt, slim_bytes
 
 
+def _git_delta_push(root: Path, parent_sha: str, rel_files: list[str], message: str, round_n: int | None = None) -> str:
+    """Atomically commit & push via Git plumbing + packfile delta compression (fast for large data.json)."""
+    tok = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=True).stdout.strip()
+    px = (
+        os.environ.get("HTTPS_PROXY")
+        or os.environ.get("HTTP_PROXY")
+        or urllib.request.getproxies().get("https")
+        or urllib.request.getproxies().get("http")
+        or ""
+    )
+    auth_b64 = base64.b64encode(f"x-access-token:{tok}".encode("utf-8")).decode("ascii")
+    g_base = ["git"]
+    if px:
+        g_base += ["-c", f"http.proxy={px}"]
+    g_base += ["-c", f"http.https://github.com/.extraheader=AUTHORIZATION: basic {auth_b64}", "-C", str(root)]
+
+    subprocess.run(g_base + ["fetch", "origin", "refs/heads/main"], check=True, capture_output=True, text=True)
+    live_sha = subprocess.check_output(g_base + ["rev-parse", "FETCH_HEAD"], text=True).strip()
+    if live_sha != parent_sha:
+        if round_n is None:
+            raise RuntimeError(f"Remote heads/main moved ({parent_sha[:7]} -> {live_sha[:7]}) during scan; aborting push to avoid clobbering.")
+        merged_ids, _, _ = merge_remote_head_into_local(root, live_sha, round_n)
+        parent_sha = live_sha
+        if merged_ids:
+            message = f"{message} [merged {','.join(merged_ids)}]"
+
+    tmp_idx = root / ".git" / f"tmp_push_{os.getpid()}.idx"
+    env = dict(os.environ)
+    env["GIT_INDEX_FILE"] = str(tmp_idx)
+    env["GIT_AUTHOR_NAME"] = "Reboot7454"
+    env["GIT_AUTHOR_EMAIL"] = "reboot7454@users.noreply.github.com"
+    env["GIT_COMMITTER_NAME"] = "Reboot7454"
+    env["GIT_COMMITTER_EMAIL"] = "reboot7454@users.noreply.github.com"
+    try:
+        subprocess.run(g_base + ["read-tree", parent_sha], env=env, check=True, capture_output=True, text=True)
+        for rel in rel_files:
+            raw = (root / rel).read_bytes().replace(b"\r\n", b"\n")
+            blob_sha = subprocess.check_output(g_base + ["hash-object", "-w", "--stdin"], input=raw, env=env).decode("ascii").strip()
+            norm_rel = rel.replace("\\", "/")
+            subprocess.run(g_base + ["update-index", "--add", "--cacheinfo", f"100644,{blob_sha},{norm_rel}"], env=env, check=True, capture_output=True, text=True)
+        tree_sha = subprocess.check_output(g_base + ["write-tree"], env=env, text=True).strip()
+        new_sha = subprocess.check_output(g_base + ["commit-tree", tree_sha, "-p", parent_sha, "-m", message], env=env, text=True).strip()
+        subprocess.run(g_base + ["push", "origin", f"{new_sha}:refs/heads/main"], env=env, check=True, capture_output=True, text=True)
+    finally:
+        if tmp_idx.exists():
+            tmp_idx.unlink(missing_ok=True)
+    (root / ".remote_head_sha").write_text(new_sha, encoding="utf-8")
+    return new_sha
+
+
 def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: str, round_n: int | None = None) -> str:
-    """Atomically commit & push changed files on top of parent_sha via GitHub Git Data API."""
+    """Atomically commit & push changed files on top of parent_sha via GitHub Git Data API (with delta git fallback for large files)."""
+    max_blob_bytes = max(((root / rel).stat().st_size for rel in rel_files if (root / rel).exists()), default=0)
+    if max_blob_bytes > 8 * 1024 * 1024:
+        return _git_delta_push(root, parent_sha, rel_files, message, round_n=round_n)
+
     hdrs = _gh_headers()
     base = f"https://api.github.com/repos/{REPO_SLUG}"
     cur_ref = requests.get(f"{base}/git/ref/heads/main", headers=hdrs, timeout=15)
@@ -166,7 +220,7 @@ def github_api_push(root: Path, parent_sha: str, rel_files: list[str], message: 
                 if attempt < 2:
                     time.sleep(2 * (attempt + 1))
         if last_exc is not None:
-            raise last_exc
+            return _git_delta_push(root, parent_sha, rel_files, message, round_n=round_n)
         tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": rb.json()["sha"]})
 
     def _post_or_patch_retry(method: str, url: str, payload: dict, timeout: int = 60) -> requests.Response:
@@ -232,6 +286,7 @@ MUST_HANDLES = [
     "ink20app",
     "ink20protocol",
     "Bibi20dotcom",
+    "qorbitfamily",
 ]
 
 KW_THIN_IMPROVED = {
@@ -246,7 +301,7 @@ KW_THIN_IMPROVED = {
 KW_CORE_IMPROVED = {
     "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist) -is:retweet -giveaway',
     "挖矿": '((("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate") (launch OR testnet OR "coming soon" OR fair)) OR "AI inscriptions" OR "mined inside AI" OR "mined through AI" OR "AIInscriptions" OR "free mint by ai" OR "tell your agent to mint" OR "AI 铭文" OR "AI铭文" OR "BSC 铭文" OR "BSC铭文" OR ("inscriptions" "AI" "mint")) -is:retweet',
-    "台子/Meme": '(launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet) -is:retweet',
+    "台子/Meme": '(((launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet OR "X Layer" OR "ML-DSA-65" OR "post-quantum")) OR "X Layer launchpad") -is:retweet',
     "CAS20": '("CAS20 launchpad" OR "CAS20 pad" OR "CAS20 meme" OR "for CAS20" OR "0xCA520") -is:retweet',
     "GO盘": '("GO盘" OR "GO launch" OR "AR launch") -is:retweet',
     "Elysium": '(Elysium OR Enter_Elysium) (mint OR launch OR testnet OR "coming soon") -is:retweet',
