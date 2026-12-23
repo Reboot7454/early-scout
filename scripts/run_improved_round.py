@@ -287,6 +287,8 @@ MUST_HANDLES = [
     "ink20protocol",
     "Bibi20dotcom",
     "qorbitfamily",
+    "PQ20_Xlayer",
+    "XLayerOfficial",
 ]
 
 KW_THIN_IMPROVED = {
@@ -296,6 +298,7 @@ KW_THIN_IMPROVED = {
     "DogeEVM": '(DogeEVM OR DogeOS OR "Doge EVM") (mint OR launch OR testnet OR soon) -is:retweet',
     "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "RGB token" OR "RGB launchpad" OR "RGB asset" OR Alkanes OR "Runes launchpad" OR "BTC launchpad" OR "Bitcoin fair" OR "Bitcoin meme" OR "bound for Bitcoin") (mint OR curve OR launch OR soon OR waitlist) -is:retweet',
     "Starknet": 'Starknet (mint OR launchpad OR fairlaunch OR "coming soon" OR testnet) -is:retweet',
+    "XLayer": '(XLayerOfficial OR "X Layer" OR XLayer) (mint OR launch OR launchpad OR inscription OR "ML-DSA-65" OR "SLH-DSA" OR "抗量子" OR "后量子") -is:retweet',
 }
 
 KW_CORE_IMPROVED = {
@@ -314,6 +317,7 @@ MENTION_OFFICIAL = {
     "DogeEVM": ["DogeOS"],
     "BTC": ["ShieldedNaka", "quantum_punks"],
     "Starknet": ["Starknet", "Bramble_fi"],
+    "XLayer": ["XLayerOfficial"],
     "Elysium": ["Enter_Elysium"],
     "打新": ["bibiainft", "quantum_punks", "Dogeojrw"],
     "挖矿": ["squeekchain", "RuninAI_com"],
