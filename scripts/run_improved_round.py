@@ -225,6 +225,8 @@ MUST_HANDLES = [
     "ShieldedNaka",
     "Starknet",
     "LayerZero_Labs",
+    "paintheon_ai",
+    "sais20_pro",
 ]
 
 KW_THIN_IMPROVED = {
@@ -232,13 +234,13 @@ KW_THIN_IMPROVED = {
     "Tape/电路": '(TapeOut OR TapeAI OR 电路NFT OR bitcointapes OR Blonskr OR Tapefi) -is:retweet',
     "GIWA": '(GIWA OR GIWA_by_Upbit) (mint OR launch OR fair OR testnet OR soon) -is:retweet',
     "DogeEVM": '(DogeEVM OR DogeOS OR "Doge EVM") (mint OR launch OR testnet OR soon) -is:retweet',
-    "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "RGB token" OR "RGB launchpad" OR "RGB asset" OR Alkanes OR "Runes launchpad" OR "BTC launchpad" OR "Bitcoin fair" OR "Bitcoin meme") (mint OR curve OR launch OR soon OR waitlist) -is:retweet',
+    "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "RGB token" OR "RGB launchpad" OR "RGB asset" OR Alkanes OR "Runes launchpad" OR "BTC launchpad" OR "Bitcoin fair" OR "Bitcoin meme" OR "bound for Bitcoin") (mint OR curve OR launch OR soon OR waitlist) -is:retweet',
     "Starknet": 'Starknet (mint OR launchpad OR fairlaunch OR "coming soon" OR testnet) -is:retweet',
 }
 
 KW_CORE_IMPROVED = {
     "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist) -is:retweet -giveaway',
-    "挖矿": '("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate") (launch OR testnet OR "coming soon" OR fair) -is:retweet',
+    "挖矿": '("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate" OR "mined inside AI" OR ("inscriptions" "AI" "mint")) (launch OR testnet OR "coming soon" OR fair OR solana OR supply) -is:retweet',
     "台子/Meme": '(launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet) -is:retweet',
     "CAS20": '("CAS20 launchpad" OR "CAS20 pad" OR "CAS20 meme" OR "for CAS20" OR "0xCA520") -is:retweet',
     "GO盘": '("GO盘" OR "GO launch" OR "AR launch") -is:retweet',
