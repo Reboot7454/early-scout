@@ -298,11 +298,11 @@ KW_THIN_IMPROVED = {
     "DogeEVM": '(DogeEVM OR DogeOS OR "Doge EVM") (mint OR launch OR testnet OR soon) -is:retweet',
     "BTC": '("Ordinals" OR CRC20 OR ShieldedNaka OR "RGB token" OR "RGB launchpad" OR "RGB asset" OR Alkanes OR "Runes launchpad" OR "BTC launchpad" OR "Bitcoin fair" OR "Bitcoin meme" OR "bound for Bitcoin") (mint OR curve OR launch OR soon OR waitlist) -is:retweet',
     "Starknet": 'Starknet (mint OR launchpad OR fairlaunch OR "coming soon" OR testnet) -is:retweet',
-    "XLayer": '(XLayerOfficial OR "X Layer" OR XLayer) (mint OR launch OR launchpad OR inscription OR "ML-DSA-65" OR "SLH-DSA" OR "抗量子" OR "后量子") -is:retweet',
+    "XLayer": '(XLayerOfficial OR "X Layer" OR XLayer OR "xlayer.tech" OR "PQ20" OR "PQ-20" OR "X20" OR "OKB mint") (mint OR launch OR launchpad OR inscribe OR inscription OR "fair mint" OR "ML-DSA-65" OR "SLH-DSA" OR "抗量子" OR "后量子") -is:retweet',
 }
 
 KW_CORE_IMPROVED = {
-    "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist) -is:retweet -giveaway',
+    "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist OR inscription OR inscribe OR "20") -is:retweet -giveaway',
     "挖矿": '((("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate") (launch OR testnet OR "coming soon" OR fair)) OR "AI inscriptions" OR "mined inside AI" OR "mined through AI" OR "AIInscriptions" OR "free mint by ai" OR "tell your agent to mint" OR "AI 铭文" OR "AI铭文" OR "BSC 铭文" OR "BSC铭文" OR ("inscriptions" "AI" "mint")) -is:retweet',
     "台子/Meme": '(((launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet OR "X Layer" OR "ML-DSA-65" OR "post-quantum")) OR "X Layer launchpad") -is:retweet',
     "CAS20": '("CAS20 launchpad" OR "CAS20 pad" OR "CAS20 meme" OR "for CAS20" OR "0xCA520") -is:retweet',
@@ -317,7 +317,7 @@ MENTION_OFFICIAL = {
     "DogeEVM": ["DogeOS"],
     "BTC": ["ShieldedNaka", "quantum_punks"],
     "Starknet": ["Starknet", "Bramble_fi"],
-    "XLayer": ["XLayerOfficial"],
+    "XLayer": ["XLayerOfficial", "PQ20_Xlayer"],
     "Elysium": ["Enter_Elysium"],
     "打新": ["bibiainft", "quantum_punks", "Dogeojrw"],
     "挖矿": ["squeekchain", "RuninAI_com"],
@@ -725,8 +725,24 @@ def send_telegram_alert(round_n: int, admitted_cards: list[dict], le2h_hits: lis
 
 
 def fetch_onchain_leads(known_handles: set[str]) -> list[dict]:
-    """Cross-feed local BSC/Flap/Four.meme dashboard sentinel (`127.0.0.1:8788`)."""
+    """Cross-feed local 8788 (BSC), 8789 (XLayer/Ink/Base/BSC/ETH/Robin), and multichain queue."""
     leads: list[dict] = []
+    seen_low: set[str] = set()
+    noise = {"four_meme_", "fourdotmemezh", "flapdotsh", "xlayerofficial", "okx", "inkonchain", "github", "openzeppelin", "uniswap", "pancakeswap"}
+
+    def _add_handles(blob: str, src: str, title: str) -> int:
+        added = 0
+        for m in re.findall(r"(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})", blob, re.I):
+            hl = m.lower()
+            if hl in {"home", "explore", "search", "intent", "share", "i", "status"}:
+                continue
+            if hl not in known_handles and hl not in noise and hl not in seen_low:
+                seen_low.add(hl)
+                leads.append({"handle": m, "source": src, "title": title})
+                added += 1
+        return added
+
+    # 1) 8788 Flap/Four.meme dashboard
     try:
         with urllib.request.urlopen("http://127.0.0.1:8788/api/feed", timeout=3) as resp:
             feed = json.loads(resp.read().decode("utf-8"))
@@ -734,12 +750,51 @@ def fetch_onchain_leads(known_handles: set[str]) -> list[dict]:
             if it.get("category") not in ("openfour_presets", "vault_template", "flap_apps", "protocol_changes"):
                 continue
             blob = f"{it.get('title','')} {it.get('what','')} {it.get('website','')} {it.get('link','')}"
-            for m in re.findall(r"(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})", blob, re.I):
-                hl = m.lower()
-                if hl not in known_handles and hl not in {"four_meme_", "fourdotmemezh", "flapdotsh"}:
-                    leads.append({"handle": m, "source": f"BSC_OnChain:{it.get('id')}", "title": it.get("title")})
+            _add_handles(blob, f"BSC_OnChain:{it.get('id')}", str(it.get("title") or ""))
     except Exception:
         pass
+
+    # 2) 8789 On-chain Mint Radar + shared queue from multichain-launchpad-radar
+    extra_records: list[dict] = []
+    try:
+        with urllib.request.urlopen("http://127.0.0.1:8789/api/status", timeout=3) as resp:
+            st89 = json.loads(resp.read().decode("utf-8"))
+        for a in st89.get("alerts") or []:
+            if isinstance(a, dict):
+                extra_records.append({
+                    "source": f"8789:{a.get('chain','')}",
+                    "title": f"[{a.get('chain','')}] {a.get('title','')}",
+                    "twitter": a.get("twitter") or "",
+                    "website": a.get("website") or "",
+                    "what": a.get("what_is_it") or "",
+                })
+    except Exception:
+        pass
+    q_path = ROOT.parent / "_onchain_radar_leads.json"
+    if q_path.is_file():
+        try:
+            q_items = json.loads(q_path.read_text(encoding="utf-8"))
+            if isinstance(q_items, list):
+                extra_records.extend(x for x in q_items if isinstance(x, dict))
+        except Exception:
+            pass
+
+    site_probes = 0
+    for rec in extra_records:
+        src = str(rec.get("source") or "OnchainRadar")
+        title = str(rec.get("title") or "")
+        blob = f"{title} {rec.get('twitter','')} {rec.get('website','')} {rec.get('what','')}"
+        cnt = _add_handles(blob, src, title)
+        site = str(rec.get("website") or "").strip()
+        if cnt == 0 and site.startswith("http") and site_probes < 4:
+            site_probes += 1
+            try:
+                req = urllib.request.Request(site, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=2.5) as r:
+                    html_txt = r.read(65536).decode("utf-8", "ignore")
+                _add_handles(html_txt, src, title)
+            except Exception:
+                pass
     return leads
 
 
