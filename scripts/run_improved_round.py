@@ -227,6 +227,7 @@ MUST_HANDLES = [
     "LayerZero_Labs",
     "paintheon_ai",
     "sais20_pro",
+    "ZADI_20",
 ]
 
 KW_THIN_IMPROVED = {
@@ -240,7 +241,7 @@ KW_THIN_IMPROVED = {
 
 KW_CORE_IMPROVED = {
     "打新": '("free mint" OR "fair mint" OR "WL open" OR "mint soon" OR "coming soon") (nft OR whitelist OR waitlist) -is:retweet -giveaway',
-    "挖矿": '("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate" OR "mined inside AI" OR ("inscriptions" "AI" "mint")) (launch OR testnet OR "coming soon" OR fair OR solana OR supply) -is:retweet',
+    "挖矿": '((("PoW" OR "GPU mine" OR "NFT miner" OR "mining" OR "hashrate") (launch OR testnet OR "coming soon" OR fair)) OR "AI inscriptions" OR "mined inside AI" OR "mined through AI" OR "AIInscriptions" OR ("inscriptions" "AI" "mint")) -is:retweet',
     "台子/Meme": '(launchpad OR "bonding curve" OR "meme pad" OR "fair launch") (live OR launch OR "coming soon" OR testnet) -is:retweet',
     "CAS20": '("CAS20 launchpad" OR "CAS20 pad" OR "CAS20 meme" OR "for CAS20" OR "0xCA520") -is:retweet',
     "GO盘": '("GO盘" OR "GO launch" OR "AR launch") -is:retweet',
